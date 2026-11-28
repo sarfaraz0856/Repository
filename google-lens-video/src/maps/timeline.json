@@ -1,0 +1,51 @@
+{
+ "fps": 30,
+ "durationInFrames": 972,
+ "cues": [
+  {
+   "file": "maps/vo/s1_1.wav",
+   "text": "रात के आठ बज रहे हैं, आप एक नए शहर में हैं, और आपको एक दोस्त के घर पहुँचना है।",
+   "from": 21,
+   "dur": 127
+  },
+  {
+   "file": "maps/vo/s1_2.wav",
+   "text": "आप Phone में Maps खोलते हैं, Address डालते हैं, और कुछ ही Seconds में एक नीली Line आपको रास्ता दिखाने लगती है।",
+   "from": 163,
+   "dur": 173
+  },
+  {
+   "file": "maps/vo/s1_3.wav",
+   "text": "साथ में ये भी बताती है, कि आगे Traffic है, और आप लगभग बीस Minute में पहुँच जाएँगे।",
+   "from": 350,
+   "dur": 130
+  },
+  {
+   "file": "maps/vo/s1_4.wav",
+   "text": "लेकिन Maps को कैसे पता चलता है कि आप कहाँ खड़े हैं, कौन सा रास्ता सबसे Fast है, और Traffic कहाँ है?",
+   "from": 495,
+   "dur": 218
+  },
+  {
+   "file": "maps/vo/s1_5.wav",
+   "text": "आज हम Google Maps के पीछे की पूरी Technology, आसान भाषा में, Step by Step समझेंगे।",
+   "from": 737,
+   "dur": 160
+  }
+ ],
+ "beats": {
+  "night": 0,
+  "dot": 67,
+  "dest": 111,
+  "open": 163,
+  "search": 209,
+  "route": 278,
+  "traffic": 399,
+  "eta": 436,
+  "q1": 576,
+  "q2": 625,
+  "q3": 678,
+  "title": 741,
+  "end": 972
+ }
+}
