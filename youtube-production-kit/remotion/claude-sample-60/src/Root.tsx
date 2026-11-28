@@ -4,6 +4,7 @@ import { Sample30Composition } from "./real/Sample30";
 import { RealComposition } from "./real/RealVideo";
 import { DubComposition } from "./dub/DubVideo";
 import { CreditCardComposition } from "./cc/CreditCard";
+import { CcFullComposition } from "./ccfull/CcFullVideo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -14,6 +15,7 @@ export const RemotionRoot: React.FC = () => {
       <RealComposition />
       <DubComposition />
       <CreditCardComposition />
+      <CcFullComposition />
     </>
   );
 };
