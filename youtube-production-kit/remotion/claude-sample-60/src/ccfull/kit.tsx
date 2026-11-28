@@ -88,7 +88,7 @@ export const CardArt: React.FC<{ w?: number; tilt?: number; label?: string; styl
       <div style={{ position: "absolute", left: 40 * s, top: 36 * s, fontSize: 26 * s, fontWeight: 800, letterSpacing: 1 }}>BANK</div>
       <div style={{ position: "absolute", left: 40 * s, top: 112 * s, width: 74 * s, height: 56 * s, borderRadius: 10 * s, background: "linear-gradient(135deg,#F7D79A,#D9AE5F)" }} />
       <div style={{ position: "absolute", left: 40 * s, top: 202 * s, fontSize: 34 * s, fontWeight: 600, letterSpacing: 4 * s, whiteSpace: "nowrap" }}>•••• •••• •••• 4821</div>
-      <div style={{ position: "absolute", left: 40 * s, bottom: 30 * s, fontSize: 22 * s, fontWeight: 600, opacity: 0.9, letterSpacing: 2 * s }}>AAPKA NAAM</div>
+      <div style={{ position: "absolute", left: 40 * s, bottom: 30 * s, fontSize: 22 * s, fontWeight: 600, opacity: 0.9, letterSpacing: 2 * s }}>YOUR NAME</div>
       <div style={{ position: "absolute", right: 36 * s, bottom: 26 * s, fontSize: 28 * s, fontWeight: 900, fontStyle: "italic" }}>{label}</div>
     </div>
   );
