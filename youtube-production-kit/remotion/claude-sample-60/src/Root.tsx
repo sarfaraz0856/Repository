@@ -6,6 +6,7 @@ import { DubComposition } from "./dub/DubVideo";
 import { CreditCardComposition } from "./cc/CreditCard";
 import { CcFullComposition } from "./ccfull/CcFullVideo";
 import { ShortComposition } from "./ccshort/ShortVideo";
+import { MistakesShortComposition } from "./ccshort2/MistakesShort";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -18,6 +19,7 @@ export const RemotionRoot: React.FC = () => {
       <CreditCardComposition />
       <CcFullComposition />
       <ShortComposition />
+      <MistakesShortComposition />
     </>
   );
 };

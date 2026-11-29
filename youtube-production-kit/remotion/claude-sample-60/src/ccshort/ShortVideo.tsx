@@ -2,27 +2,10 @@
 // All on-screen text in English, no burned-in subtitles. Content stays in the centre safe area
 // (Shorts UI covers the bottom ~380 px and the right edge).
 import React from "react";
-import { AbsoluteFill, Composition, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
-import { Audio } from "@remotion/media";
+import { Composition, interpolate, useCurrentFrame } from "remotion";
 import { FPS, LINES, SCENES, TOTAL } from "./timing";
-import { BAD, BAD_BG, CardArt, ICON, Icon, K, Meter, OK, OK_BG, Rs, SANS, SERIF, SceneProps, Tag, at, p01, pop, rise, win } from "../ccfull/kit";
-
-const W = 1080, PAD = 80, CW = W - 2 * PAD;
-/** Frame at fraction x of local line k. */
-const mid = (L: SceneProps["L"], k: number, x: number) => (k < L.length ? L[k].s + L[k].d * x : 1e6);
-
-const Head: React.FC<{ f: number; kicker: string; children: React.ReactNode; color?: string; top?: number }> = ({ f, kicker, children, color = K.text, top = 250 }) => (
-  <div style={{ position: "absolute", left: PAD, width: CW, top, textAlign: "center", ...rise(f, 2) }}>
-    <div style={{ fontSize: 30, fontWeight: 800, letterSpacing: 3, color: K.clay }}>{kicker}</div>
-    <div style={{ fontFamily: SERIF, fontSize: 80, lineHeight: 1.08, marginTop: 14, color }}>{children}</div>
-  </div>
-);
-const Card: React.FC<{ top: number; style?: React.CSSProperties; children: React.ReactNode }> = ({ top, style, children }) => (
-  <div style={{ position: "absolute", left: PAD, width: CW, top, background: K.card, border: `2px solid ${K.border}`, borderRadius: 34, boxShadow: "0 24px 60px rgba(40,35,20,0.08)", padding: "40px 48px", boxSizing: "border-box", fontFamily: SANS, ...style }}>{children}</div>
-);
-const Center: React.FC<{ top: number; style?: React.CSSProperties; children: React.ReactNode }> = ({ top, style, children }) => (
-  <div style={{ position: "absolute", left: PAD, width: CW, top, display: "flex", justifyContent: "center", alignItems: "center", gap: 18, ...style }}>{children}</div>
-);
+import { BAD, BAD_BG, CardArt, ICON, Icon, K, Meter, OK, OK_BG, Rs, SANS, SceneProps, Tag, at, p01, pop, rise } from "../ccfull/kit";
+import { CW, Card, Center, Head, ShortFrame, W, mid } from "./parts";
 
 // 1. Hook
 const S1: React.FC<SceneProps> = ({ L }) => {
@@ -197,32 +180,9 @@ const S8: React.FC<SceneProps> = ({ L }) => {
 
 const SCENE_COMPONENTS = [S1, S2, S3, S4, S5, S6, S7, S8];
 
-export const ShortVideo: React.FC<{ audio?: string }> = ({ audio = "audio/ccshort_mix.wav" }) => {
-  const f = useCurrentFrame();
-  return (
-    <AbsoluteFill style={{ background: K.page, fontFamily: SANS, color: K.text }}>
-      <div style={{ position: "absolute", inset: 0, backgroundImage: `radial-gradient(${K.border} 1.6px, transparent 1.6px)`, backgroundSize: "34px 34px", opacity: 0.6 }} />
-      <div style={{ position: "absolute", left: PAD, right: PAD, top: 120, height: 10, borderRadius: 5, background: "#EFEBE1" }}>
-        <div style={{ width: `${(f / TOTAL) * 100}%`, height: "100%", borderRadius: 5, background: K.clay }} />
-      </div>
-      <div style={{ position: "absolute", left: PAD, top: 150, fontSize: 28, fontWeight: 800, color: K.sub, letterSpacing: 2 }}>HOW A CREDIT CARD WORKS</div>
-      {SCENES.map((s, i) => {
-        const Scene = SCENE_COMPONENTS[i];
-        const L = LINES.filter((l) => l.scene === i + 1).map((l) => ({ s: l.from - s.from, d: l.dur }));
-        return (
-          <Sequence key={i} from={s.from} durationInFrames={s.dur} name={`Scene ${i + 1}`}>
-            <Fade dur={s.dur} last={i === SCENES.length - 1}><Scene dur={s.dur} L={L} /></Fade>
-          </Sequence>
-        );
-      })}
-      {audio ? <Audio src={staticFile(audio)} /> : null}
-    </AbsoluteFill>
-  );
-};
-const Fade: React.FC<{ dur: number; last: boolean; children: React.ReactNode }> = ({ dur, last, children }) => {
-  const f = useCurrentFrame();
-  return <AbsoluteFill style={{ opacity: last ? 1 : win(f, 0, dur, 8) }}>{children}</AbsoluteFill>;
-};
+export const ShortVideo: React.FC<{ audio?: string }> = ({ audio = "audio/ccshort_mix.wav" }) => (
+  <ShortFrame label="HOW A CREDIT CARD WORKS" total={TOTAL} audio={audio} scenes={SCENES} lines={LINES} components={SCENE_COMPONENTS} />
+);
 
 export const ShortComposition: React.FC = () => (
   <Composition id="CreditCardShort" component={ShortVideo} durationInFrames={TOTAL} fps={FPS} width={1080} height={1920} defaultProps={{ audio: "audio/ccshort_mix.wav" }} />

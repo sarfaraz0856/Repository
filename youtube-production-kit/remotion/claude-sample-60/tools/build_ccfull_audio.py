@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLIPS = sys.argv[1]; EST = CLIPS == "--estimate"; NAME = sys.argv[2] if len(sys.argv) > 2 else "ccfull"
 V = os.path.join(ROOT, "voiceover", NAME)
 SR, FPS = 48000, 30
-LEAD, GAP, SCENE_GAP, TAIL = (0.3, 0.25, 0.5, 1.6) if NAME == "ccshort" else (0.8, 0.3, 0.85, 3.0)
+LEAD, GAP, SCENE_GAP, TAIL = (0.3, 0.25, 0.5, 1.6) if NAME.startswith("ccshort") else (0.8, 0.3, 0.85, 3.0)
 S = [l.rstrip("\n").split("|", 1) for l in open(os.path.join(V, "script.txt"), encoding="utf-8") if l.strip()]
 def opt(name):
     p = os.path.join(V, name)
