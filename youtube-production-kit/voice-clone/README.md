@@ -18,7 +18,6 @@ into the chat and keep it outside git (e.g. the scratchpad).
    `sheet.py clean 5,9 s.png` (spectrogram).
 6. Fix: regenerate the line, or mute a bit with `fixcut.py in out spec.json`,
    spec `{"5": [[2.1, 2.6], [6.0, null]]}` (null = to the end).
-7. Final mix: loudnorm to -14 LUFS, true peak about -1.8 dBTP
-   (`aresample=192000,alimiter=limit=0.8:attack=1:release=50:level=false,aresample=48000`).
+7. Final narration: `join_and_master.py clean narration.wav` (joins lines, masters to -14 LUFS).
 
 Upload note: "Altered or synthetic content" = Yes.
