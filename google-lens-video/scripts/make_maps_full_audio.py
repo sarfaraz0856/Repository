@@ -184,8 +184,12 @@ HOLD = 320 if DUB == 'en' else 120; SMOOTH = 100 if DUB == 'en' else 60
 gate = (np.convolve(gate, np.ones(HOLD), 'same') > 0).astype(float)
 act = np.convolve(gate, np.hanning(SMOOTH) / np.hanning(SMOOTH).sum(), 'same')
 act = np.interp(np.arange(N) / hop, np.arange(nf), act)
-duck = 1 - 0.45 * np.clip(act, 0, 1)
-L *= duck * 0.42; R *= duck * 0.42; L += voice * 0.9; R += voice * 0.9
+MUSIC = float(os.environ.get('MAPS_MUSIC', '0.17')); DEPTH = float(os.environ.get('MAPS_DUCK', '0.57'))  # was 0.42 / 0.45 (creator: music too loud)
+duck = 1 - DEPTH * np.clip(act, 0, 1)
+L *= duck * MUSIC; R *= duck * MUSIC
+_sp = act > 0.9
+print('music under speech vs voice: %.1f dB | music between lines vs voice: %.1f dB' % (20 * np.log10(np.sqrt((((L + R) / 2)[_sp] ** 2).mean()) / np.sqrt(((voice[_sp] * 0.9) ** 2).mean())), 20 * np.log10(np.sqrt((((L + R) / 2)[~_sp] ** 2).mean()) / np.sqrt(((voice[_sp] * 0.9) ** 2).mean()))))
+L += voice * 0.9; R += voice * 0.9
 pk = max(np.abs(L).max(), np.abs(R).max()); L /= pk; R /= pk; L *= 0.84; R *= 0.84
 
 
