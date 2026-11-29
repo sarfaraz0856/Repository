@@ -96,7 +96,7 @@ const S4: React.FC<SceneProps> = ({ L, dur }) => {
   const BW = CW - 96, w1 = BW * 0.6, w2 = BW * 0.4;
   return (
     <>
-      <Head f={f} kicker="THE BILL">Up to <span style={{ color: OK }}>50 days</span> interest-free</Head>
+      <Head f={f} kicker="THE BILL">Up to <span style={{ color: OK }}>50 days</span><br /><span style={{ whiteSpace: "nowrap" }}>interest-free</span></Head>
       <Card top={620}>
         <div style={{ display: "flex", height: 90, borderRadius: 20, overflow: "hidden", background: "#EFEBE1" }}>
           <div style={{ width: w1 * g1, background: K.clay }} />
