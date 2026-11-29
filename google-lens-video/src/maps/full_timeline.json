@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 31889,
+ "durationInFrames": 27199,
  "scenes": [
   {
    "id": "s1",
@@ -44,1019 +44,1019 @@
    "id": "s2",
    "title": "GOOGLE MAPS – 3 BIG JOBS",
    "from": 972,
-   "dur": 1631,
+   "dur": 1339,
    "cues": [
     {
      "file": "maps/vo/s2_1.wav",
      "text": "Google Maps आज दुनिया के सबसे ज़्यादा use होने वाले Apps में से एक है।",
      "from": 1011,
-     "dur": 156
+     "dur": 102
     },
     {
      "file": "maps/vo/s2_2.wav",
      "text": "Auto वाले भैया हों, Delivery Partner हों, या कोई Tourist, सब रास्ता ढूँढने के लिए Maps खोलते हैं।",
-     "from": 1183,
-     "dur": 214
+     "from": 1129,
+     "dur": 173
     },
     {
      "file": "maps/vo/s2_3.wav",
      "text": "ये App दो हज़ार पाँच में शुरू हुआ था, और तब से लगातार बेहतर होता जा रहा है।",
-     "from": 1413,
-     "dur": 165
+     "from": 1318,
+     "dur": 137
     },
     {
      "file": "maps/vo/s2_4.wav",
      "text": "अगर आसान भाषा में कहें, तो Google Maps तीन बड़े काम करता है।",
-     "from": 1594,
-     "dur": 132
+     "from": 1471,
+     "dur": 106
     },
     {
      "file": "maps/vo/s2_5.wav",
      "text": "पहला काम, दुनिया का एक Digital Map बनाना, और उसे Update रखना।",
-     "from": 1741,
-     "dur": 132
+     "from": 1593,
+     "dur": 113
     },
     {
      "file": "maps/vo/s2_6.wav",
      "text": "दूसरा काम, ये पता करना कि आप इस वक्त Map पर ठीक कहाँ हैं।",
-     "from": 1889,
-     "dur": 127
+     "from": 1723,
+     "dur": 92
     },
     {
      "file": "maps/vo/s2_7.wav",
      "text": "और तीसरा काम, आपके लिए सबसे अच्छा रास्ता निकालना, और बताना कि आप कितनी देर में पहुँचेंगे।",
-     "from": 2032,
-     "dur": 198
+     "from": 1831,
+     "dur": 158
     },
     {
      "file": "maps/vo/s2_8.wav",
      "text": "इन तीनों कामों के पीछे अलग-अलग Technology है, और आज हम हर एक को अलग से समझेंगे।",
-     "from": 2246,
-     "dur": 176
+     "from": 2005,
+     "dur": 143
     },
     {
      "file": "maps/vo/s2_9.wav",
      "text": "शुरुआत करते हैं सबसे पहले सवाल से, कि ये Map बनता कैसे है?",
-     "from": 2439,
-     "dur": 129
+     "from": 2163,
+     "dur": 112
     }
    ]
   },
   {
    "id": "s3",
    "title": "HOW THE MAP IS MADE",
-   "from": 2603,
-   "dur": 4172,
+   "from": 2311,
+   "dur": 3679,
    "cues": [
     {
      "file": "maps/vo/s3_1.wav",
      "text": "किसी भी Map को बनाने के लिए सबसे पहले चाहिए, ऊपर से ली गई Photos।",
-     "from": 2642,
-     "dur": 147
+     "from": 2350,
+     "dur": 125
     },
     {
      "file": "maps/vo/s3_2.wav",
      "text": "इसके लिए Satellite Images, और हवाई जहाज़ से ली गई Aerial Photos use होती हैं।",
-     "from": 2805,
-     "dur": 174
+     "from": 2491,
+     "dur": 154
     },
     {
      "file": "maps/vo/s3_3.wav",
      "text": "इन Photos में सड़कें, इमारतें, नदियाँ, खेत और Parks साफ़ दिखाई देते हैं।",
-     "from": 2995,
-     "dur": 167
+     "from": 2661,
+     "dur": 155
     },
     {
      "file": "maps/vo/s3_4.wav",
      "text": "लेकिन सिर्फ़ Photo से काम नहीं चलता, क्योंकि Photo में सड़क का नाम नहीं लिखा होता।",
-     "from": 3178,
-     "dur": 183
+     "from": 2832,
+     "dur": 174
     },
     {
      "file": "maps/vo/s3_5.wav",
      "text": "इसलिए सड़क पर भी Data इकट्ठा किया जाता है, Street View Cars के ज़रिए।",
-     "from": 3377,
-     "dur": 158
+     "from": 3022,
+     "dur": 149
     },
     {
      "file": "maps/vo/s3_6.wav",
      "text": "इन Cars की छत पर चारों तरफ़ Cameras लगे होते हैं, जो चलते-चलते हर सड़क की Photos लेते हैं।",
-     "from": 3551,
-     "dur": 205
+     "from": 3186,
+     "dur": 182
     },
     {
      "file": "maps/vo/s3_7.wav",
      "text": "साथ में GPS और दूसरे Sensors भी होते हैं, जो Record करते हैं कि हर Photo ठीक किस जगह ली गई।",
-     "from": 3772,
-     "dur": 216
+     "from": 3384,
+     "dur": 230
     },
     {
      "file": "maps/vo/s3_8.wav",
      "text": "फिर Software इन Photos में से, सड़क के Signboards, दुकानों के नाम, और घरों के Number पढ़ लेता है।",
-     "from": 4004,
+     "from": 3630,
      "dur": 220
     },
     {
      "file": "maps/vo/s3_9.wav",
      "text": "Government और Local Data से भी जानकारी मिलती है, जैसे Pin Codes, सड़कों के नाम, और सीमाएँ।",
-     "from": 4241,
-     "dur": 196
+     "from": 3867,
+     "dur": 151
     },
     {
      "file": "maps/vo/s3_10.wav",
      "text": "और एक बहुत बड़ा Source हैं, हम और आप जैसे Users।",
-     "from": 4453,
-     "dur": 109
+     "from": 4034,
+     "dur": 90
     },
     {
      "file": "maps/vo/s3_11.wav",
      "text": "जब कोई नई दुकान खुलती है, तो लोग उसे Map पर जोड़ते हैं, Photos डालते हैं, और Reviews लिखते हैं।",
-     "from": 4578,
-     "dur": 216
+     "from": 4140,
+     "dur": 195
     },
     {
      "file": "maps/vo/s3_12.wav",
      "text": "कोई सड़क बंद हो जाए, या कोई गलत जानकारी दिखे, तो Users उसकी Report भी कर सकते हैं।",
-     "from": 4810,
-     "dur": 189
+     "from": 4350,
+     "dur": 159
     },
     {
      "file": "maps/vo/s3_13.wav",
      "text": "इन सब Sources को मिलाकर, Map की एक बहुत बड़ी Digital Copy तैयार होती है।",
-     "from": 5016,
-     "dur": 160
+     "from": 4526,
+     "dur": 114
     },
     {
      "file": "maps/vo/s3_14.wav",
      "text": "अब सवाल ये है, कि इतना बड़ा Map आपके छोटे से Phone पर, इतनी जल्दी कैसे खुल जाता है?",
-     "from": 5192,
-     "dur": 183
+     "from": 4656,
+     "dur": 136
     },
     {
      "file": "maps/vo/s3_15.wav",
      "text": "इसका जवाब है, Map Tiles।",
-     "from": 5391,
-     "dur": 56
+     "from": 4807,
+     "dur": 48
     },
     {
      "file": "maps/vo/s3_16.wav",
      "text": "पूरी दुनिया के Map को छोटे-छोटे चौकोर टुकड़ों में बाँट दिया जाता है, जिन्हें Tiles कहते हैं।",
-     "from": 5463,
-     "dur": 207
+     "from": 4871,
+     "dur": 147
     },
     {
      "file": "maps/vo/s3_17.wav",
      "text": "जब आप Map खोलते हैं, तो Phone सिर्फ़ वही Tiles Download करता है, जो Screen पर दिख रहे हैं।",
-     "from": 5686,
+     "from": 5034,
      "dur": 200
     },
     {
      "file": "maps/vo/s3_18.wav",
      "text": "और जब आप Zoom करते हैं, तो उसी जगह के ज़्यादा Detail वाले Tiles आ जाते हैं।",
-     "from": 5902,
-     "dur": 167
+     "from": 5250,
+     "dur": 112
     },
     {
      "file": "maps/vo/s3_19.wav",
      "text": "Zoom Out करने पर पूरा देश दिखता है, और Zoom In करने पर, आपकी गली का एक-एक घर।",
-     "from": 6086,
+     "from": 5378,
      "dur": 172
     },
     {
      "file": "maps/vo/s3_20.wav",
      "text": "आजकल ये Tiles ज़्यादातर Vector Data होते हैं, यानी Photo नहीं, बल्कि Lines और Shapes की जानकारी।",
-     "from": 6273,
-     "dur": 214
+     "from": 5566,
+     "dur": 174
     },
     {
      "file": "maps/vo/s3_21.wav",
      "text": "इसलिए Map को घुमाने और Zoom करने पर भी, Text और सड़कें एकदम साफ़ दिखती हैं, और Data भी कम खर्च होता है।",
-     "from": 6503,
-     "dur": 236
+     "from": 5756,
+     "dur": 199
     }
    ]
   },
   {
    "id": "s4",
    "title": "GPS – WHERE ARE YOU?",
-   "from": 6775,
-   "dur": 4247,
+   "from": 5990,
+   "dur": 3535,
    "cues": [
     {
      "file": "maps/vo/s4_1.wav",
      "text": "Map तो बन गया, लेकिन अब सबसे दिलचस्प सवाल, Maps को कैसे पता चलता है कि आप ठीक कहाँ खड़े हैं?",
-     "from": 6814,
-     "dur": 207
+     "from": 6029,
+     "dur": 180
     },
     {
      "file": "maps/vo/s4_2.wav",
      "text": "इसका सबसे बड़ा हिस्सा है GPS, यानी Global Positioning System।",
-     "from": 7037,
-     "dur": 145
+     "from": 6225,
+     "dur": 111
     },
     {
      "file": "maps/vo/s4_3.wav",
      "text": "धरती के चारों तरफ़, लगभग बीस हज़ार किलोमीटर की ऊँचाई पर, तीस से ज़्यादा GPS Satellites घूम रहे हैं।",
-     "from": 7198,
-     "dur": 232
+     "from": 6351,
+     "dur": 188
     },
     {
      "file": "maps/vo/s4_4.wav",
      "text": "ये System असल में America का है, और पूरी दुनिया इसे Free में use करती है।",
-     "from": 7446,
-     "dur": 167
+     "from": 6555,
+     "dur": 182
     },
     {
      "file": "maps/vo/s4_5.wav",
      "text": "हर Satellite के अंदर, एक बहुत ही Accurate Atomic Clock होती है।",
-     "from": 7629,
-     "dur": 138
+     "from": 6754,
+     "dur": 98
     },
     {
      "file": "maps/vo/s4_6.wav",
      "text": "और हर Satellite लगातार एक Signal भेजता रहता है, जिसमें लिखा होता है, कि मैं कौन हूँ, मैं कहाँ हूँ, और ये Signal किस Time पर भेजा गया।",
-     "from": 7783,
-     "dur": 294
+     "from": 6867,
+     "dur": 264
     },
     {
      "file": "maps/vo/s4_7.wav",
      "text": "आपके Phone में एक छोटा सा GPS Receiver होता है, जो इन Signals को सुनता रहता है।",
-     "from": 8093,
+     "from": 7147,
      "dur": 183
     },
     {
      "file": "maps/vo/s4_8.wav",
      "text": "Signal Light की Speed से चलता है, फिर भी उसे Phone तक पहुँचने में थोड़ा सा Time लगता है।",
-     "from": 8292,
-     "dur": 192
+     "from": 7346,
+     "dur": 139
     },
     {
      "file": "maps/vo/s4_9.wav",
      "text": "Phone देखता है कि Signal कब भेजा गया था, और कब पहुँचा।",
-     "from": 8499,
-     "dur": 118
+     "from": 7502,
+     "dur": 93
     },
     {
      "file": "maps/vo/s4_10.wav",
      "text": "इस छोटे से Time Difference से, Phone Calculate करता है, कि वो उस Satellite से कितनी दूरी पर है।",
-     "from": 8634,
-     "dur": 200
+     "from": 7610,
+     "dur": 150
     },
     {
      "file": "maps/vo/s4_11.wav",
      "text": "अब एक Satellite से सिर्फ़ इतना पता चलता है, कि आप उससे इतनी दूरी पर, एक बड़े गोले पर कहीं हैं।",
-     "from": 8850,
-     "dur": 207
+     "from": 7776,
+     "dur": 158
     },
     {
      "file": "maps/vo/s4_12.wav",
      "text": "दूसरे Satellite की दूरी जोड़ने पर, जगह और छोटी हो जाती है।",
-     "from": 9073,
-     "dur": 127
+     "from": 7950,
+     "dur": 101
     },
     {
      "file": "maps/vo/s4_13.wav",
      "text": "तीसरे Satellite से, आपकी Location लगभग एक Point पर आ जाती है।",
-     "from": 9216,
-     "dur": 129
+     "from": 8067,
+     "dur": 107
     },
     {
      "file": "maps/vo/s4_14.wav",
      "text": "और चौथा Satellite, Phone की Clock की गलती को ठीक करता है, क्योंकि Phone में Atomic Clock नहीं होती।",
-     "from": 9362,
-     "dur": 214
+     "from": 8190,
+     "dur": 165
     },
     {
      "file": "maps/vo/s4_15.wav",
      "text": "इसी तरीके को Trilateration कहते हैं, यानी दूरी के ज़रिए Position निकालना।",
-     "from": 9592,
-     "dur": 158
+     "from": 8372,
+     "dur": 144
     },
     {
      "file": "maps/vo/s4_16.wav",
      "text": "Timing कितनी ज़रूरी है, इसका अंदाज़ा ऐसे लगाइए, कि सिर्फ़ एक Microsecond की गलती से, Location लगभग तीन सौ Meter गलत हो सकती है।",
-     "from": 9766,
-     "dur": 280
+     "from": 8532,
+     "dur": 220
     },
     {
      "file": "maps/vo/s4_17.wav",
      "text": "इसीलिए Satellites में Atomic Clocks लगी होती हैं, और उनका Time लगातार ठीक किया जाता है।",
-     "from": 10062,
-     "dur": 196
+     "from": 8768,
+     "dur": 139
     },
     {
      "file": "maps/vo/s4_18.wav",
      "text": "खुले आसमान के नीचे, Phone का GPS आमतौर पर, कुछ Meters तक सही Location बता देता है।",
-     "from": 10275,
-     "dur": 187
+     "from": 8923,
+     "dur": 149
     },
     {
      "file": "maps/vo/s4_19.wav",
      "text": "और एक ज़रूरी बात, GPS सिर्फ़ एक तरफ़ा है।",
-     "from": 10478,
-     "dur": 103
+     "from": 9088,
+     "dur": 68
     },
     {
      "file": "maps/vo/s4_20.wav",
      "text": "Satellites सिर्फ़ Signal भेजते हैं, आपका Phone उन्हें कुछ भी वापस नहीं भेजता।",
-     "from": 10596,
-     "dur": 169
+     "from": 9172,
+     "dur": 132
     },
     {
      "file": "maps/vo/s4_21.wav",
      "text": "यानी Satellite को नहीं पता कि आप कौन हैं, या कहाँ हैं, Location आपका Phone खुद Calculate करता है।",
-     "from": 10782,
-     "dur": 205
+     "from": 9320,
+     "dur": 170
     }
    ]
   },
   {
    "id": "s5",
    "title": "NavIC & OTHER SYSTEMS",
-   "from": 11022,
-   "dur": 1075,
+   "from": 9525,
+   "dur": 847,
    "cues": [
     {
      "file": "maps/vo/s5_1.wav",
      "text": "GPS के अलावा, दुनिया में और भी Satellite Navigation Systems हैं।",
-     "from": 11061,
-     "dur": 149
+     "from": 9564,
+     "dur": 100
     },
     {
      "file": "maps/vo/s5_2.wav",
      "text": "Russia का GLONASS, Europe का Galileo, और China का BeiDou।",
-     "from": 11226,
-     "dur": 125
+     "from": 9680,
+     "dur": 109
     },
     {
      "file": "maps/vo/s5_3.wav",
      "text": "और India का अपना System भी है, जिसका नाम है NavIC।",
-     "from": 11367,
-     "dur": 114
+     "from": 9805,
+     "dur": 87
     },
     {
      "file": "maps/vo/s5_4.wav",
      "text": "NavIC को ISRO ने बनाया है, और ये खास तौर पर, India और उसके आसपास के इलाके के लिए है।",
-     "from": 11497,
-     "dur": 189
+     "from": 9908,
+     "dur": 141
     },
     {
      "file": "maps/vo/s5_5.wav",
      "text": "आजकल के कई Phones, एक साथ कई Systems के Satellites से Signal लेते हैं।",
-     "from": 11703,
-     "dur": 158
+     "from": 10065,
+     "dur": 116
     },
     {
      "file": "maps/vo/s5_6.wav",
      "text": "जितने ज़्यादा Satellites दिखेंगे, Location उतनी ही जल्दी, और उतनी ही Accurate मिलेगी।",
-     "from": 11877,
-     "dur": 185
+     "from": 10198,
+     "dur": 138
     }
    ]
   },
   {
    "id": "s6",
    "title": "WI-FI, TOWERS & THE BLUE DOT",
-   "from": 12097,
-   "dur": 2527,
+   "from": 10372,
+   "dur": 2324,
    "cues": [
     {
      "file": "maps/vo/s6_1.wav",
      "text": "लेकिन GPS हर जगह अच्छा काम नहीं करता।",
-     "from": 12136,
-     "dur": 94
+     "from": 10411,
+     "dur": 67
     },
     {
      "file": "maps/vo/s6_2.wav",
      "text": "ऊँची इमारतों के बीच, Flyover के नीचे, या घर के अंदर, Satellite का Signal कमज़ोर हो जाता है।",
-     "from": 12246,
-     "dur": 205
+     "from": 10494,
+     "dur": 190
     },
     {
      "file": "maps/vo/s6_3.wav",
      "text": "ऐसे में Phone दूसरे तरीके भी use करता है।",
-     "from": 12467,
-     "dur": 92
+     "from": 10700,
+     "dur": 68
     },
     {
      "file": "maps/vo/s6_4.wav",
      "text": "पहला तरीका है, Mobile Towers।",
-     "from": 12574,
-     "dur": 65
+     "from": 10784,
+     "dur": 49
     },
     {
      "file": "maps/vo/s6_5.wav",
      "text": "आपका Phone जिन Towers से जुड़ा है, उनकी Location पहले से पता होती है, उससे एक मोटा-मोटा अंदाज़ा मिल जाता है।",
-     "from": 12655,
-     "dur": 234
+     "from": 10850,
+     "dur": 221
     },
     {
      "file": "maps/vo/s6_6.wav",
      "text": "दूसरा तरीका है, आसपास के Wi-Fi Networks।",
-     "from": 12905,
-     "dur": 98
+     "from": 11086,
+     "dur": 74
     },
     {
      "file": "maps/vo/s6_7.wav",
      "text": "हर Wi-Fi Router एक Signal भेजता है, भले ही आप उससे Connect न हों।",
-     "from": 13019,
-     "dur": 147
+     "from": 11177,
+     "dur": 168
     },
     {
      "file": "maps/vo/s6_8.wav",
      "text": "Phone आसपास के Wi-Fi Signals को पहचान कर, एक Database से Match करता है, कि ये Networks आमतौर पर कहाँ पाए जाते हैं।",
-     "from": 13183,
+     "from": 11361,
      "dur": 256
     },
     {
      "file": "maps/vo/s6_9.wav",
      "text": "इसके अलावा, Phone के अंदर के Sensors भी मदद करते हैं।",
-     "from": 13455,
-     "dur": 116
+     "from": 11633,
+     "dur": 90
     },
     {
      "file": "maps/vo/s6_10.wav",
      "text": "Compass बताता है कि आपका मुँह किस दिशा में है, और Accelerometer बताता है, कि आप चल रहे हैं या रुके हुए हैं।",
-     "from": 13587,
-     "dur": 234
+     "from": 11739,
+     "dur": 255
     },
     {
      "file": "maps/vo/s6_11.wav",
      "text": "इन सब जानकारियों को मिलाकर, Map पर वो नीला Dot दिखता है।",
-     "from": 13837,
-     "dur": 125
+     "from": 12010,
+     "dur": 103
     },
     {
      "file": "maps/vo/s6_12.wav",
      "text": "और नीले Dot के चारों तरफ़ जो हल्का नीला गोला होता है, वो बताता है कि Location कितनी Accurate है।",
-     "from": 13978,
-     "dur": 209
+     "from": 12129,
+     "dur": 170
     },
     {
      "file": "maps/vo/s6_13.wav",
      "text": "गोला छोटा है, तो Location पक्की है, और गोला बड़ा है, तो Phone थोड़ा Confused है।",
-     "from": 14203,
-     "dur": 180
+     "from": 12315,
+     "dur": 171
     },
     {
      "file": "maps/vo/s6_14.wav",
      "text": "नीले Dot के साथ जो Torch जैसी Beam दिखती है, वो बताती है कि आपका Phone किस दिशा में है।",
-     "from": 14399,
-     "dur": 189
+     "from": 12503,
+     "dur": 158
     }
    ]
   },
   {
    "id": "s7",
    "title": "FINDING THE FASTEST ROUTE",
-   "from": 14624,
-   "dur": 3606,
+   "from": 12696,
+   "dur": 3061,
    "cues": [
     {
      "file": "maps/vo/s7_1.wav",
      "text": "अब आते हैं तीसरे बड़े काम पर, सबसे अच्छा रास्ता कैसे निकाला जाता है?",
-     "from": 14663,
+     "from": 12735,
      "dur": 152
     },
     {
      "file": "maps/vo/s7_2.wav",
      "text": "Computer के लिए, सड़कों का Map एक बड़े Network जैसा होता है।",
-     "from": 14831,
-     "dur": 134
+     "from": 12903,
+     "dur": 97
     },
     {
      "file": "maps/vo/s7_3.wav",
      "text": "हर चौराहा या Turn एक Point है, जिसे Node कहते हैं।",
-     "from": 14980,
+     "from": 13016,
      "dur": 109
     },
     {
      "file": "maps/vo/s7_4.wav",
      "text": "और दो Points को जोड़ने वाली हर सड़क एक Line है, जिसे Edge कहते हैं।",
-     "from": 15106,
-     "dur": 147
+     "from": 13141,
+     "dur": 114
     },
     {
      "file": "maps/vo/s7_5.wav",
      "text": "हर Edge के साथ कुछ जानकारी जुड़ी होती है, जैसे सड़क की लंबाई, Speed Limit, One Way है या नहीं, और कहाँ Turn लेना मना है।",
-     "from": 15269,
-     "dur": 258
+     "from": 13271,
+     "dur": 215
     },
     {
      "file": "maps/vo/s7_6.wav",
      "text": "अब यहाँ एक मज़ेदार बात है, Maps सबसे छोटा रास्ता नहीं, बल्कि सबसे Fast रास्ता ढूँढता है।",
-     "from": 15543,
-     "dur": 203
+     "from": 13502,
+     "dur": 174
     },
     {
      "file": "maps/vo/s7_7.wav",
      "text": "इसलिए हर सड़क की असली कीमत, उसकी दूरी नहीं, बल्कि उस पर लगने वाला Time होता है।",
-     "from": 15762,
-     "dur": 176
+     "from": 13691,
+     "dur": 151
     },
     {
      "file": "maps/vo/s7_8.wav",
      "text": "हो सकता है एक रास्ता दो किलोमीटर छोटा हो, लेकिन उसमें बहुत Traffic हो, या बहुत सारे Signals हों।",
-     "from": 15954,
-     "dur": 218
+     "from": 13859,
+     "dur": 154
     },
     {
      "file": "maps/vo/s7_9.wav",
      "text": "ऐसे में थोड़ा लंबा, लेकिन खाली रास्ता, आपको जल्दी पहुँचा देता है।",
-     "from": 16188,
-     "dur": 145
+     "from": 14029,
+     "dur": 110
     },
     {
      "file": "maps/vo/s7_10.wav",
      "text": "सबसे कम Time वाला रास्ता ढूँढने के लिए, Computer Science के खास तरीके use होते हैं, जिन्हें Algorithms कहते हैं।",
-     "from": 16349,
-     "dur": 249
+     "from": 14155,
+     "dur": 190
     },
     {
      "file": "maps/vo/s7_11.wav",
      "text": "इनमें सबसे मशहूर है Dijkstra Algorithm, और उसका एक तेज़ रूप है, A Star।",
-     "from": 16615,
-     "dur": 167
+     "from": 14361,
+     "dur": 143
     },
     {
      "file": "maps/vo/s7_12.wav",
      "text": "आसान भाषा में, ये Algorithm आपकी जगह से शुरू करके, आसपास के रास्तों को धीरे-धीरे Check करता है, और हर Point तक पहुँचने का सबसे कम Time याद रखता है।",
-     "from": 16798,
-     "dur": 323
+     "from": 14520,
+     "dur": 270
     },
     {
      "file": "maps/vo/s7_13.wav",
      "text": "A Star थोड़ा समझदार है, वो पहले उन्हीं रास्तों को Check करता है, जो Destination की तरफ़ जा रहे हैं।",
-     "from": 17137,
-     "dur": 216
+     "from": 14807,
+     "dur": 204
     },
     {
      "file": "maps/vo/s7_14.wav",
      "text": "लेकिन पूरे देश की करोड़ों सड़कों पर, हर बार ये Calculation करना बहुत भारी काम है।",
-     "from": 17369,
-     "dur": 176
+     "from": 15026,
+     "dur": 135
     },
     {
      "file": "maps/vo/s7_15.wav",
      "text": "इसलिए Maps पहले से कुछ Calculation करके रख लेता है, जैसे Highways और बड़ी सड़कों के Shortcuts।",
-     "from": 17561,
-     "dur": 205
+     "from": 15177,
+     "dur": 155
     },
     {
      "file": "maps/vo/s7_16.wav",
      "text": "यही वजह है कि सैकड़ों किलोमीटर का रास्ता भी, कुछ ही Seconds में मिल जाता है।",
-     "from": 17782,
-     "dur": 169
+     "from": 15349,
+     "dur": 124
     },
     {
      "file": "maps/vo/s7_17.wav",
      "text": "और Maps अक्सर आपको एक नहीं, दो-तीन रास्ते दिखाता है, साथ में हर रास्ते का Time, ताकि आप खुद चुन सकें।",
-     "from": 17967,
-     "dur": 227
+     "from": 15488,
+     "dur": 233
     }
    ]
   },
   {
    "id": "s8",
    "title": "LIVE TRAFFIC",
-   "from": 18230,
-   "dur": 3173,
+   "from": 15757,
+   "dur": 2562,
    "cues": [
     {
      "file": "maps/vo/s8_1.wav",
      "text": "अब बात करते हैं उन हरी, नारंगी और लाल Lines की, जो सड़कों पर Traffic दिखाती हैं।",
-     "from": 18269,
-     "dur": 180
+     "from": 15796,
+     "dur": 144
     },
     {
      "file": "maps/vo/s8_2.wav",
      "text": "Maps को Traffic का पता, ज़्यादातर सड़क पर चल रहे लोगों के Phones से चलता है।",
-     "from": 18465,
-     "dur": 174
+     "from": 15956,
+     "dur": 128
     },
     {
      "file": "maps/vo/s8_3.wav",
      "text": "जिन Users ने Location की Permission दी हुई है, उनके Phones Anonymous तरीके से बताते हैं, कि वो कहाँ हैं, और कितनी Speed से चल रहे हैं।",
-     "from": 18655,
-     "dur": 285
+     "from": 16100,
+     "dur": 231
     },
     {
      "file": "maps/vo/s8_4.wav",
      "text": "Anonymous का मतलब है, कि ये Data किसी के नाम या पहचान के साथ नहीं, बल्कि सिर्फ़ Speed और जगह के रूप में use होता है।",
-     "from": 18956,
-     "dur": 256
+     "from": 16347,
+     "dur": 203
     },
     {
      "file": "maps/vo/s8_5.wav",
      "text": "अब सोचिए, किसी सड़क पर बहुत सारे Phones, एक साथ बहुत धीरे चल रहे हैं।",
-     "from": 19228,
-     "dur": 154
+     "from": 16566,
+     "dur": 117
     },
     {
      "file": "maps/vo/s8_6.wav",
      "text": "तो Maps समझ जाता है, कि यहाँ Traffic है।",
-     "from": 19398,
-     "dur": 94
+     "from": 16700,
+     "dur": 54
     },
     {
      "file": "maps/vo/s8_7.wav",
      "text": "अगर गाड़ियाँ आराम से अपनी Normal Speed पर चल रही हैं, तो सड़क हरी दिखती है।",
-     "from": 19508,
-     "dur": 167
+     "from": 16770,
+     "dur": 118
     },
     {
      "file": "maps/vo/s8_8.wav",
      "text": "थोड़ी धीमी हैं, तो नारंगी, और बहुत धीमी या लगभग रुकी हुई हैं, तो लाल।",
-     "from": 19691,
-     "dur": 154
+     "from": 16904,
+     "dur": 169
     },
     {
      "file": "maps/vo/s8_9.wav",
      "text": "Users की Reports भी इसमें मदद करती हैं, जैसे Accident, सड़क बंद होना, या Construction का काम।",
-     "from": 19861,
-     "dur": 216
+     "from": 17089,
+     "dur": 180
     },
     {
      "file": "maps/vo/s8_10.wav",
      "text": "इस तरीके से जुड़ी, एक बहुत Interesting सच्ची कहानी है।",
-     "from": 20093,
-     "dur": 123
+     "from": 17284,
+     "dur": 75
     },
     {
      "file": "maps/vo/s8_11.wav",
      "text": "दो हज़ार बीस में, Germany के Berlin शहर में, एक Artist ने एक छोटी सी हाथगाड़ी में, निन्यानवे Smartphones रखे।",
-     "from": 20232,
-     "dur": 249
+     "from": 17375,
+     "dur": 195
     },
     {
      "file": "maps/vo/s8_12.wav",
      "text": "सभी Phones में Maps चालू था, और वो उस गाड़ी को धीरे-धीरे, खाली सड़कों पर लेकर चला।",
-     "from": 20497,
-     "dur": 185
+     "from": 17586,
+     "dur": 165
     },
     {
      "file": "maps/vo/s8_13.wav",
      "text": "Maps को लगा कि बहुत सारे लोग बहुत धीरे चल रहे हैं, और उसने उन खाली सड़कों को लाल दिखा दिया, जैसे वहाँ भारी Traffic Jam हो।",
-     "from": 20698,
-     "dur": 276
+     "from": 17767,
+     "dur": 204
     },
     {
      "file": "maps/vo/s8_14.wav",
      "text": "इस Experiment ने साफ़ दिखा दिया, कि Live Traffic, असल में Phones की Speed से ही निकाला जाता है।",
-     "from": 20990,
-     "dur": 218
+     "from": 17987,
+     "dur": 148
     },
     {
      "file": "maps/vo/s8_15.wav",
      "text": "यानी Traffic का Data जितना सच्चा, Maps का अंदाज़ा उतना ही सही।",
-     "from": 21224,
-     "dur": 143
+     "from": 18152,
+     "dur": 132
     }
    ]
   },
   {
    "id": "s9",
    "title": "ETA – ARRIVAL TIME",
-   "from": 21403,
-   "dur": 2534,
+   "from": 18319,
+   "dur": 2154,
    "cues": [
     {
      "file": "maps/vo/s9_1.wav",
      "text": "अब आता है वो Number, जिसे हम सबसे ज़्यादा देखते हैं, ETA, यानी Estimated Time of Arrival।",
-     "from": 21442,
-     "dur": 203
+     "from": 18358,
+     "dur": 150
     },
     {
      "file": "maps/vo/s9_2.wav",
      "text": "Maps बताता है कि आप बीस Minute में पहुँचेंगे, ये Time कैसे निकलता है?",
-     "from": 21661,
-     "dur": 152
+     "from": 18524,
+     "dur": 123
     },
     {
      "file": "maps/vo/s9_3.wav",
      "text": "इसके लिए Maps दो तरह का Data मिलाता है।",
-     "from": 21828,
-     "dur": 89
+     "from": 18664,
+     "dur": 58
     },
     {
      "file": "maps/vo/s9_4.wav",
      "text": "पहला, Live Traffic, यानी इस वक्त सड़कों पर क्या हाल है।",
-     "from": 21934,
-     "dur": 125
+     "from": 18737,
+     "dur": 91
     },
     {
      "file": "maps/vo/s9_5.wav",
      "text": "दूसरा, Historical Data, यानी पिछले कई हफ़्तों और महीनों में, उसी सड़क पर, उसी दिन और उसी Time पर, कितना Traffic रहता है।",
-     "from": 22075,
-     "dur": 269
+     "from": 18845,
+     "dur": 215
     },
     {
      "file": "maps/vo/s9_6.wav",
      "text": "जैसे Monday सुबह नौ बजे, Office जाने वाली सड़कों पर हमेशा भीड़ रहती है, ये Maps को पहले से पता होता है।",
-     "from": 22360,
-     "dur": 225
+     "from": 19076,
+     "dur": 198
     },
     {
      "file": "maps/vo/s9_7.wav",
      "text": "इन दोनों को मिलाकर, Machine Learning Models अंदाज़ा लगाते हैं, कि अगले बीस-तीस Minutes में Traffic कैसा रहेगा।",
-     "from": 22601,
-     "dur": 236
+     "from": 19290,
+     "dur": 177
     },
     {
      "file": "maps/vo/s9_8.wav",
      "text": "क्योंकि जब तक आप किसी सड़क तक पहुँचेंगे, तब तक वहाँ का Traffic बदल चुका होगा।",
-     "from": 22853,
-     "dur": 174
+     "from": 19483,
+     "dur": 125
     },
     {
      "file": "maps/vo/s9_9.wav",
      "text": "Maps ये भी देखता है कि आप Car में हैं, Bike पर हैं, पैदल हैं, या Bus से जा रहे हैं, क्योंकि सबकी Speed अलग होती है।",
-     "from": 23043,
-     "dur": 256
+     "from": 19625,
+     "dur": 280
     },
     {
      "file": "maps/vo/s9_10.wav",
      "text": "सफ़र के दौरान भी, Maps लगातार Check करता रहता है।",
-     "from": 23315,
-     "dur": 107
+     "from": 19921,
+     "dur": 95
     },
     {
      "file": "maps/vo/s9_11.wav",
      "text": "अगर आगे अचानक Jam लग जाए, तो ETA बदल जाता है, और कभी-कभी Maps आपको एक नया, तेज़ रास्ता भी Suggest करता है।",
-     "from": 23438,
-     "dur": 243
+     "from": 20031,
+     "dur": 204
     },
     {
      "file": "maps/vo/s9_12.wav",
      "text": "और अगर आप गलत Turn ले लें, तो Maps तुरंत Recalculate करके, नई जगह से नया रास्ता बना देता है।",
-     "from": 23697,
-     "dur": 205
+     "from": 20252,
+     "dur": 186
     }
    ]
   },
   {
    "id": "s10",
    "title": "STREET VIEW, LIVE VIEW, OFFLINE",
-   "from": 23937,
-   "dur": 1738,
+   "from": 20473,
+   "dur": 1412,
    "cues": [
     {
      "file": "maps/vo/s10_1.wav",
      "text": "अब कुछ और Features, जो Maps को और भी काम का बनाते हैं।",
-     "from": 23976,
-     "dur": 120
+     "from": 20512,
+     "dur": 94
     },
     {
      "file": "maps/vo/s10_2.wav",
      "text": "पहला है Street View, जिसमें आप सड़क पर खड़े होकर, चारों तरफ़ की असली Photos देख सकते हैं।",
-     "from": 24112,
-     "dur": 203
+     "from": 20622,
+     "dur": 153
     },
     {
      "file": "maps/vo/s10_3.wav",
      "text": "ये वही Photos हैं, जो Street View Cars ने ली थीं, और ये नई जगह को पहचानने में बहुत काम आती हैं।",
-     "from": 24331,
-     "dur": 218
+     "from": 20791,
+     "dur": 160
     },
     {
      "file": "maps/vo/s10_4.wav",
      "text": "दूसरा है Live View, जिसमें पैदल चलते वक्त, आप Phone का Camera सामने करते हैं।",
-     "from": 24565,
-     "dur": 167
+     "from": 20967,
+     "dur": 141
     },
     {
      "file": "maps/vo/s10_5.wav",
      "text": "Maps Camera में दिख रही इमारतों को पहचानकर, आपकी सही दिशा समझता है, और Screen पर बड़े-बड़े Arrows दिखाता है।",
-     "from": 24749,
-     "dur": 240
+     "from": 21125,
+     "dur": 184
     },
     {
      "file": "maps/vo/s10_6.wav",
      "text": "इसे Augmented Reality कहते हैं, यानी असली दुनिया के ऊपर Digital जानकारी।",
-     "from": 25005,
-     "dur": 156
+     "from": 21324,
+     "dur": 137
     },
     {
      "file": "maps/vo/s10_7.wav",
      "text": "तीसरा Feature है, Offline Maps।",
-     "from": 25177,
-     "dur": 67
+     "from": 21478,
+     "dur": 51
     },
     {
      "file": "maps/vo/s10_8.wav",
      "text": "आप पहले से किसी इलाके का Map Download कर सकते हैं, ताकि बिना Internet के भी रास्ता देख सकें।",
-     "from": 25260,
-     "dur": 200
+     "from": 21545,
+     "dur": 146
     },
     {
      "file": "maps/vo/s10_9.wav",
      "text": "ये पहाड़ों में, या ऐसी जगहों पर बहुत काम आता है, जहाँ Network नहीं मिलता।",
-     "from": 25477,
-     "dur": 163
+     "from": 21707,
+     "dur": 143
     }
    ]
   },
   {
    "id": "s11",
    "title": "MYTH vs FACT",
-   "from": 25675,
-   "dur": 2158,
+   "from": 21885,
+   "dur": 1851,
    "cues": [
     {
      "file": "maps/vo/s11_1.wav",
      "text": "अब एक छोटा सा, Myth versus Fact Round।",
-     "from": 25714,
-     "dur": 87
+     "from": 21924,
+     "dur": 58
     },
     {
      "file": "maps/vo/s11_2.wav",
      "text": "पहला Myth, GPS चलाने के लिए Internet चाहिए।",
-     "from": 25817,
-     "dur": 103
+     "from": 21998,
+     "dur": 80
     },
     {
      "file": "maps/vo/s11_3.wav",
      "text": "Fact, GPS को Internet की ज़रूरत नहीं होती, क्योंकि Signal सीधे Satellites से आता है।",
-     "from": 25936,
-     "dur": 200
+     "from": 22094,
+     "dur": 167
     },
     {
      "file": "maps/vo/s11_4.wav",
      "text": "Internet सिर्फ़ Map Tiles, Traffic और Search के लिए चाहिए, इसीलिए Offline Map होने पर, बिना Internet के भी नीला Dot चलता रहता है।",
-     "from": 26152,
-     "dur": 283
+     "from": 22277,
+     "dur": 207
     },
     {
      "file": "maps/vo/s11_5.wav",
      "text": "दूसरा Myth, Satellite मेरी Location देखकर मुझे Track करता है।",
-     "from": 26451,
-     "dur": 127
+     "from": 22501,
+     "dur": 93
     },
     {
      "file": "maps/vo/s11_6.wav",
      "text": "Fact, GPS Satellites सिर्फ़ Signal भेजते हैं, वो कुछ भी Receive नहीं करते, Location आपका Phone खुद निकालता है।",
-     "from": 26594,
-     "dur": 249
+     "from": 22609,
+     "dur": 216
     },
     {
      "file": "maps/vo/s11_7.wav",
      "text": "हाँ, अगर आपने किसी App को Location की Permission दी है, तो वो App आपकी Location जान सकता है, Satellite नहीं।",
-     "from": 26860,
+     "from": 22842,
      "dur": 216
     },
     {
      "file": "maps/vo/s11_8.wav",
      "text": "तीसरा Myth, लाल Line का मतलब है, कि आगे Accident हुआ है।",
-     "from": 27092,
+     "from": 23074,
      "dur": 125
     },
     {
      "file": "maps/vo/s11_9.wav",
      "text": "Fact, लाल Line का मतलब सिर्फ़ इतना है, कि वहाँ गाड़ियाँ बहुत धीरे चल रही हैं, वजह कुछ भी हो सकती है।",
-     "from": 27233,
-     "dur": 227
+     "from": 23214,
+     "dur": 221
     },
     {
      "file": "maps/vo/s11_10.wav",
      "text": "चौथा Myth, Maps हमेशा सबसे छोटा रास्ता दिखाता है।",
-     "from": 27476,
-     "dur": 109
+     "from": 23451,
+     "dur": 83
     },
     {
      "file": "maps/vo/s11_11.wav",
      "text": "Fact, Maps आमतौर पर सबसे Fast रास्ता दिखाता है, जो कई बार थोड़ा लंबा भी हो सकता है।",
-     "from": 27601,
-     "dur": 196
+     "from": 23550,
+     "dur": 150
     }
    ]
   },
   {
    "id": "s12",
    "title": "SAFETY & PRIVACY TIPS",
-   "from": 27833,
-   "dur": 2088,
+   "from": 23736,
+   "dur": 1778,
    "cues": [
     {
      "file": "maps/vo/s12_1.wav",
      "text": "अब कुछ ज़रूरी Tips, ताकि Maps का use Safe और Smart तरीके से हो।",
-     "from": 27872,
-     "dur": 152
+     "from": 23775,
+     "dur": 104
     },
     {
      "file": "maps/vo/s12_2.wav",
      "text": "पहला, अपनी Location Settings Check करते रहिए, और सिर्फ़ ज़रूरी Apps को ही Location की Permission दीजिए।",
-     "from": 28040,
-     "dur": 207
+     "from": 23895,
+     "dur": 176
     },
     {
      "file": "maps/vo/s12_3.wav",
      "text": "Maps में Timeline या Location History जैसी Settings होती हैं, जिन्हें आप खुद On, Off, या Delete कर सकते हैं।",
-     "from": 28263,
-     "dur": 238
+     "from": 24087,
+     "dur": 168
     },
     {
      "file": "maps/vo/s12_4.wav",
      "text": "दूसरा, Live Location सिर्फ़ भरोसेमंद लोगों के साथ Share कीजिए, और काम होने के बाद Sharing बंद कर दीजिए।",
-     "from": 28517,
-     "dur": 223
+     "from": 24271,
+     "dur": 186
     },
     {
      "file": "maps/vo/s12_5.wav",
      "text": "Late Night सफ़र में, घर वालों के साथ Live Location Share करना, Safety के लिए बहुत अच्छा है।",
-     "from": 28756,
-     "dur": 194
+     "from": 24473,
+     "dur": 146
     },
     {
      "file": "maps/vo/s12_6.wav",
      "text": "तीसरा, Maps पर आँख बंद करके भरोसा मत कीजिए।",
-     "from": 28966,
-     "dur": 98
+     "from": 24635,
+     "dur": 87
     },
     {
      "file": "maps/vo/s12_7.wav",
      "text": "कभी-कभी Map Update नहीं होता, और रास्ता बंद, कच्चा, या बहुत संकरा हो सकता है।",
-     "from": 29080,
-     "dur": 169
+     "from": 24738,
+     "dur": 141
     },
     {
      "file": "maps/vo/s12_8.wav",
      "text": "Sign Boards, Police की हिदायतें, और अपनी समझ को हमेशा पहले रखिए, खासकर रात में, और पहाड़ी इलाकों में।",
-     "from": 29265,
+     "from": 24895,
      "dur": 225
     },
     {
      "file": "maps/vo/s12_9.wav",
      "text": "चौथा, Drive करते वक्त Phone हाथ में मत पकड़िए, Phone Holder लगाइए, और Voice Navigation सुनिए।",
-     "from": 29506,
-     "dur": 198
+     "from": 25136,
+     "dur": 179
     },
     {
      "file": "maps/vo/s12_10.wav",
      "text": "और पाँचवाँ, Long Trip से पहले, उस इलाके का Offline Map Download कर लीजिए।",
-     "from": 29720,
-     "dur": 165
+     "from": 25331,
+     "dur": 148
     }
    ]
   },
   {
    "id": "s13",
    "title": "SUMMARY",
-   "from": 29921,
-   "dur": 1968,
+   "from": 25514,
+   "dur": 1685,
    "cues": [
     {
      "file": "maps/vo/s13_1.wav",
      "text": "तो चलिए, पूरी कहानी को एक बार जल्दी से दोहरा लेते हैं।",
-     "from": 29960,
-     "dur": 120
+     "from": 25553,
+     "dur": 83
     },
     {
      "file": "maps/vo/s13_2.wav",
      "text": "Map बनता है, Satellite Images, Street View Cars, Government Data, और Users की मदद से।",
-     "from": 30096,
-     "dur": 196
+     "from": 25652,
+     "dur": 184
     },
     {
      "file": "maps/vo/s13_3.wav",
      "text": "आपकी Location निकलती है, GPS Satellites, Mobile Towers, Wi-Fi, और Phone के Sensors से।",
-     "from": 30309,
-     "dur": 203
+     "from": 25851,
+     "dur": 152
     },
     {
      "file": "maps/vo/s13_4.wav",
      "text": "सबसे Fast रास्ता निकलता है, सड़कों के Network और Smart Algorithms से।",
-     "from": 30527,
-     "dur": 165
+     "from": 26020,
+     "dur": 161
     },
     {
      "file": "maps/vo/s13_5.wav",
      "text": "और Traffic और ETA निकलते हैं, लाखों Phones के Anonymous Speed Data, और Machine Learning से।",
-     "from": 30708,
-     "dur": 198
+     "from": 26197,
+     "dur": 161
     },
     {
      "file": "maps/vo/s13_6.wav",
      "text": "अगली बार जब नीली Line आपको रास्ता दिखाए, तो याद रखिए, कि उसके पीछे अंतरिक्ष के Satellites से लेकर, आपकी जेब के Phone तक, एक पूरी Team काम कर रही है।",
-     "from": 30922,
-     "dur": 325
+     "from": 26373,
+     "dur": 266
     },
     {
      "file": "maps/vo/s13_7.wav",
      "text": "अगर आपको ये Video अच्छा लगा हो, तो please इसे Like और Share कीजिए, और Channel को Subscribe कीजिए।",
-     "from": 31263,
-     "dur": 212
+     "from": 26655,
+     "dur": 170
     },
     {
      "file": "maps/vo/s13_8.wav",
      "text": "Comment में बताइए, कि आप अगला Video किस Technology पर देखना चाहते हैं।",
-     "from": 31491,
-     "dur": 154
+     "from": 26842,
+     "dur": 115
     },
     {
      "file": "maps/vo/s13_9.wav",
      "text": "Thank you!",
-     "from": 31661,
-     "dur": 18
+     "from": 26973,
+     "dur": 17
     }
    ]
   }
