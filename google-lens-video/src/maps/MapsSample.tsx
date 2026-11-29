@@ -77,9 +77,8 @@ const Title: React.FC<{f: number}> = ({f}) => {
   );
 };
 
-export const MapsSample: React.FC = () => {
-  useMapFonts();
-  const f = useCurrentFrame();
+/** the cold-open scene (also scene 1 of the full video); full=true drops the sample's own audio + end fade */
+export const SampleScene: React.FC<{f: number; full?: boolean}> = ({f, full}) => {
   const night = ip(f, [b.open, b.route + 30], [1, 0.15], EIO);
   const cx = kf(f, [[0, 760], [b.dest - 10, 760], [b.dest + 40, 1310], [b.traffic - 6, 1310], [b.traffic + 30, 1150], [b.q1 - 10, 1150], [b.q1 + 30, 1200], [b.title - 6, 1250], [b.title + 40, 1900]]);
   const cy = kf(f, [[0, 1130], [b.dest - 10, 1080], [b.dest + 40, 820], [b.traffic - 6, 820], [b.traffic + 30, 760], [b.q1 - 10, 760], [b.q1 + 30, 760], [b.title - 6, 760], [b.title + 40, 520]]);
@@ -89,7 +88,7 @@ export const MapsSample: React.FC = () => {
   const trafficO = ip(f, [b.traffic, b.traffic + 20], [0, 1]);
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: C.paper}}>
-      <Audio src={staticFile('maps/sample_soundtrack.wav')} />
+      {!full && <Audio src={staticFile('maps/sample_soundtrack.wav')} />}
       <Paper />
       <Camera cx={cx} cy={cy} z={z} r={r}>
         <City night={night} labels={ip(f, [b.dest, b.dest + 20], [0.4, 1])} />
@@ -113,7 +112,12 @@ export const MapsSample: React.FC = () => {
       <Tag f={f} at={b.q3} x={520} y={700} emoji="🚦" text="Traffic कहाँ है?" rot={-2} />
       <Title f={f} />
       <div style={{position: 'absolute', right: 30, bottom: 18, fontFamily: BODY, fontSize: 22, color: C.inkSoft, opacity: 0.8}}>Illustrative map · fictional places</div>
-      <AbsoluteFill style={{background: C.paper, opacity: ip(f, [T.durationInFrames - 15, T.durationInFrames - 1], [0, 1])}} />
+      {!full && <AbsoluteFill style={{background: C.paper, opacity: ip(f, [T.durationInFrames - 15, T.durationInFrames - 1], [0, 1])}} />}
     </AbsoluteFill>
   );
+};
+
+export const MapsSample: React.FC = () => {
+  useMapFonts();
+  return <SampleScene f={useCurrentFrame()} />;
 };

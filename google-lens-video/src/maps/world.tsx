@@ -113,9 +113,9 @@ export const City: React.FC<{labels?: number; night?: number}> = ({labels = 1, n
 );
 
 /** camera over the world: centre (cx, cy) in world units, zoom z, slight rotation r (deg) */
-export const Camera: React.FC<{cx: number; cy: number; z: number; r?: number; children: React.ReactNode}> = ({cx, cy, z, r = 0, children}) => (
+export const Camera: React.FC<{cx: number; cy: number; z: number; r?: number; vw?: number; vh?: number; children: React.ReactNode}> = ({cx, cy, z, r = 0, vw = 1920, vh = 1080, children}) => (
   <div style={{position: 'absolute', left: 0, top: 0, width: WORLD.w, height: WORLD.h, transformOrigin: '0 0',
-    transform: `translate(960px, 540px) rotate(${r}deg) scale(${z}) translate(${-cx}px, ${-cy}px)`}}>{children}</div>
+    transform: `translate(${vw / 2}px, ${vh / 2}px) rotate(${r}deg) scale(${z}) translate(${-cx}px, ${-cy}px)`}}>{children}</div>
 );
 
 /** pulsing blue location dot with accuracy circle */
