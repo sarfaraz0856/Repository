@@ -51,9 +51,10 @@ export const S13: React.FC<{f: number}> = ({f}) => {
         <AbsoluteFill style={{opacity: Cc}}>
           <div style={{position: 'absolute', left: 0, right: 0, top: 200, display: 'flex', justifyContent: 'center', gap: 60}}>
             {([['👍', 'Like', w(7, 'Like')], ['↗️', 'Share', w(7, 'Share')], ['🔔', 'Subscribe', w(7, 'Subscribe')]] as [string, string, number][]).map(([em, t, a]) => {
-              const o = pop(f, a);
+              const hit = pop(f, a);
+              const o = Math.max(0.45 * pop(f, c(7) - 4), hit);
               return (
-                <div key={t} style={{textAlign: 'center', opacity: o, transform: `scale(${0.6 + 0.4 * o}) translateY(${Math.sin((f - a) / 6) * 6 * o}px)`}}>
+                <div key={t} style={{textAlign: 'center', opacity: o, transform: `scale(${0.75 + 0.25 * hit}) translateY(${Math.sin((f - a) / 6) * 6 * hit}px)`}}>
                   <div style={{width: 230, height: 230, borderRadius: 115, background: t === 'Subscribe' ? C.red : '#FFFBF0', border: `5px solid ${C.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 110, boxShadow: '10px 12px 0 rgba(31,42,68,0.15)'}}>{em}</div>
                   <T s={50} w={800} head style={{marginTop: 18}}>{t}</T>
                 </div>
