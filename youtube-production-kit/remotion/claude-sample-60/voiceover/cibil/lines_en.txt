@@ -26,12 +26,12 @@ Most banks lend easily to people with 750 plus, and often at lower interest too.
 One more thing: if you've never taken any loan or credit card, your score isn't built at all.
 In that case your report shows NH or minus one instead of a score, meaning no history.
 That's not a bad score, the bank just has no data to judge you.
-I'll share the solution for this later in the video.
+And I'll share the solution for this later in the video.
 Now the question is, why is this score so important?
 First, loan approval. Home loan, car loan or personal loan, the bank checks your score first.
 Second, the interest rate. And this is where real money is saved or lost.
 Let's understand with an example.
-Say you're taking a 30 lakh home loan for 20 years.
+Say you took a 30 lakh home loan for 20 years.
 With a good score, you get the loan at, say, 8.5 percent.
 And someone else, because of a weak score, gets the same loan at 9.5 percent.
 Feels like just a 1 percent difference, right?
@@ -100,7 +100,7 @@ Compare offers first, then apply only where it looks best.
 Now the good news: when you check your own score, it's a soft enquiry.
 A soft enquiry has no effect on your score, so you can check your score as often as you like.
 Now let's talk about how to check your score for free.
-First way: CIBIL's official website.
+The first way is CIBIL's official website.
 There you can get 1 free credit report every year.
 And the other bureaus, like Experian and Equifax, also give 1 free report every year.
 Second way: your bank app.
@@ -108,7 +108,7 @@ These days many bank apps and finance apps have a free credit score option.
 Just enter your PAN and mobile number, verify the OTP, and your score is in front of you.
 But be careful, enter your details only on a trusted app or the official website.
 And don't just look at the score, open and read the full report.
-It lists all your loans, cards, payment history and enquiries.
+It has details of all your loans and cards, along with your payment history and the list of enquiries.
 If you see a loan you never took, it could be fraud, and you should report it right away.
 Now let's look at the 6 reasons a score drops.
 First, paying a bill or EMI late, or an auto debit bouncing.

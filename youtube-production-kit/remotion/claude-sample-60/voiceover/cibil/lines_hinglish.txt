@@ -26,14 +26,14 @@ Zyadatar bank seven fifty plus wale logon ko aasaani se loan dete hain, aur kai 
 Ab ek baat aur, agar aapne kabhi koi loan ya credit card liya hi nahi, to aapka score banta hi nahi.
 Aise mein report mein score ki jagah NH ya minus one likha dikhta hai, matlab no history.
 Ye kharab score nahi hai, bas bank ke paas aapko judge karne ke liye koi data nahi hai.
-Iska solution bhi aage video mein bataunga.
+Aur iska solution bhi, main aage video mein bataunga.
 Ab sawaal aata hai, ki ye score itna zaroori kyun hai?
 First, loan approval. Home loan ho, car loan ho, ya personal loan, bank sabse pehle aapka score hi check karta hai.
 Second, interest rate. Aur yahin par asli paisa bachta ya jata hai.
 Ek example se samjhiye.
-Maan lijiye aap thirty lakh ka home loan le rahe hain, twenty years ke liye.
+Maan lijiye aapne thirty lakh ka home loan liya, twenty years ke liye.
 Achhe score par aapko maan lijiye eight point five percent par loan mila.
-Aur kamzor score ki wajah se kisi aur ko wahi loan nine point five percent par mila.
+Aur kamzor score ki wajah se, kisi aur ko wahi loan nine point five percent par mila.
 Sirf one percent ka farak lagta hai na?
 Lekin isse EMI mein har mahine kareeb nineteen hundred rupaye ka farak aa jata hai.
 Aur twenty years mein ye farak kareeb four point six lakh rupaye ho jata hai.
@@ -47,7 +47,7 @@ First, payment history, yaani aap bill aur EMI time par bharte ho ya nahi.
 Ye sabse bada factor hai, aam taur par kareeb thirty percent weightage isi ka mana jata hai.
 Second, credit utilization, yaani aap apni credit limit ka kitna hissa istemaal karte ho.
 Iska weightage kareeb twenty five percent mana jata hai.
-Third, credit history ki lambai aur credit mix, yaani aapka credit kitna purana hai, aur aapke paas kis kis type ke loan hain.
+Third, credit history ki lambai aur credit mix. Yaani aapka credit kitna purana hai, aur aapke paas kis kis type ke loan hain.
 Iska bhi kareeb twenty five percent weightage hota hai.
 Aur fourth, baaki cheezein, jaise aapne haal hi mein kitne loan ya card ke liye apply kiya hai.
 Chaliye ab in fours ko ek ek karke detail mein samajhte hain, kyunki score badhane ki asli chaabi yahin hai.
@@ -61,7 +61,7 @@ Aur ek baat dhyan rakhiye, sirf one bada late payment bhi aapke score ko achha k
 EMI ka cheque ya auto debit bounce hona bhi yahin count hota hai.
 Sabse khatarnaak hota hai loan ka settlement.
 Matlab aap poora paisa nahi chuka paye, aur bank ne kuch kam paise lekar maamla band kar diya.
-Sunne mein ye achha lagta hai, lekin report mein settled likha aata hai, aur ye kai saal tak aapke score ko neeche rakhta hai.
+Sunne mein ye achha lagta hai, lekin report mein settled likha aata hai. Aur ye kai saal tak aapke score ko neeche rakhta hai.
 To jahan tak ho sake, loan ko close karwaiye, settle nahi.
 Second factor, credit utilization.
 Ye bahut aasaan hai, lekin zyadatar log yahin galti karte hain.
@@ -100,7 +100,7 @@ Pehle offers ko compare kijiye, phir jahan sabse achha lage, sirf wahin apply ki
 Ab achhi khabar, jab aap khud apna score check karte hain, to wo soft enquiry hoti hai.
 Soft enquiry se aapke score par koi asar nahi padta, to aap jitni baar chahein, apna score check kar sakte hain.
 Ab baat karte hain ki apna score free mein check kaise karein.
-First tarika, CIBIL ki official website.
+First tarika hai, CIBIL ki official website.
 Wahan har saal one free credit report aap le sakte hain.
 Aur baaki bureau, jaise Experian aur Equifax bhi, har saal one free report dete hain.
 Second tarika, aapka bank app.
@@ -108,7 +108,7 @@ Aajkal bahut se bank apps aur finance apps mein free credit score ka option hota
 Bas apna PAN number aur mobile number daaliye, OTP verify kijiye, aur score aapke saamne.
 Lekin dhyan rakhiye, sirf bharosemand app ya official website par hi apni detail daaliye.
 Aur sirf score mat dekhiye, poori report kholkar dekhiye.
-Usmein aapke saare loan, card, payment history, aur enquiry ki list hoti hai.
+Usmein aapke saare loan aur card ki detail hoti hai, saath mein payment history, aur enquiry ki list bhi.
 Agar koi aisa loan dikhe jo aapne liya hi nahi, to wo fraud ho sakta hai, aur use turant report karna chahiye.
 Ab jaante hain, wo six kaaran jinki wajah se score girta hai.
 First, bill ya EMI late bharna, ya auto debit bounce hona.
