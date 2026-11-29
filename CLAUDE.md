@@ -16,6 +16,10 @@
 - Descriptions should sound human: few or no emojis, no em dashes, first person.
 - Outro: ask viewers to subscribe by channel name, "Service Queries" (सर्विस क्वेरीज़), in narration and on screen.
 
+## Clone voice
+- Narration uses the user's own clone voice: tools and steps are in `youtube-production-kit/voice-clone/` (README.md).
+- The voice reference WAV is not in the repo; ask the user to upload `voice_reference.wav` in the chat.
+
 ## Rules
 - Never commit voice recordings or MP3s.
 - Analyses are delivered as an A4 PDF.
