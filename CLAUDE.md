@@ -14,6 +14,7 @@
 - Do NOT put `voice-script.txt` or a `narration/` folder (per-line WAVs, all_lines.wav) in the kit or zip.
 - Narration speaks respectfully (aap form: करें/देखें/बनाएँ, never करो/देखो/बनाओ).
 - Descriptions should sound human: few or no emojis, no em dashes, first person.
+- Outro: ask viewers to subscribe by channel name, "Service Queries" (सर्विस क्वेरीज़), in narration and on screen.
 
 ## Rules
 - Never commit voice recordings or MP3s.

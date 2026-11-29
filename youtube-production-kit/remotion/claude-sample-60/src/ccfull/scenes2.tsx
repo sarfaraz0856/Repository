@@ -3,7 +3,7 @@ import React from "react";
 import { useCurrentFrame } from "remotion";
 import { BoardShell } from "../dub/boards";
 import {
-  BAD, Banner, Box, CardArt, Dot, Gauge, ICON, Icon, K, Meter, OK, Phone, Row, Rs, SERIF, SceneProps, Tag, Title, Toggle,
+  BAD, Banner, Box, CardArt, Dot, Gauge, ICON, Icon, K, Meter, OK, OK_BG, Phone, Row, Rs, SERIF, SceneProps, Tag, Title, Toggle,
   at, p01, pop, rise, win,
 } from "./kit";
 
@@ -118,12 +118,13 @@ export const C11: React.FC<SceneProps> = ({ dur, L }) => {
   return (
     <BoardShell f={f} dur={dur} n={11} chapter="Choosing the right card">
       <Title f={f} kicker="FOR YOU" text="Which card should you get?" />
-      <div style={{ position: "absolute", left: 110, top: 250, display: "flex", flexDirection: "column", gap: 18 }}>
+      <div style={{ position: "absolute", left: 110, top: 236, display: "flex", flexDirection: "column", gap: 14 }}>
         <Row f={f} a={a(1)} n={1} title="Look at your spending" sub="Where does most of your money go?" w={760} />
         <Row f={f} a={a(3)} n={2} title="Check the annual fee" sub="Is it waived on a set spend?" w={760} />
         <Row f={f} a={a(4)} n={3} title="Beginners: lifetime free card" w={760} />
         <Row f={f} a={a(5)} n={4} title="First card? A secured card on FD" w={760} />
-        <Row f={f} a={a(7)} n={5} title="Documents" sub="PAN · Aadhaar · Income proof" w={760} />
+        <Row f={f} a={a(7)} n={5} title="Good CIBIL? You may get an offer" sub="No offer? You can apply yourself" w={760} />
+        <Row f={f} a={a(10)} n={6} title="Documents" sub="PAN · Aadhaar · Income proof" w={760} />
       </div>
       {/* right: visual per step */}
       <div style={{ opacity: win(f, a(1), a(3)) }}>
@@ -150,9 +151,29 @@ export const C11: React.FC<SceneProps> = ({ dur, L }) => {
         <div style={{ position: "absolute", left: 1440, top: 320, ...pop(f, a(6) + 20) }}><CardArt w={330} label="SECURED" /></div>
         <div style={{ position: "absolute", left: 960, top: 600, ...rise(f, a(6) + 30) }}><Tag tone="ok">Limit against your FD · builds your credit score</Tag></div>
       </div>
-      <div style={{ position: "absolute", left: 960, top: 290, display: "flex", flexDirection: "column", gap: 20, opacity: p01(f, a(7), 10) }}>
+      <div style={{ opacity: win(f, a(7), a(10)) }}>
+        <Box x={960} y={250} w={850} style={{ padding: "30px 40px", display: "flex", alignItems: "center", gap: 28, ...pop(f, a(7) + 4) }}>
+          <div style={{ width: 96, height: 96, borderRadius: 48, background: OK_BG, display: "grid", placeItems: "center", flexShrink: 0 }}><Icon d={ICON.phone} size={52} color={OK} /></div>
+          <div>
+            <div style={{ fontSize: 26, color: K.sub, fontWeight: 600 }}>Incoming call · Your bank</div>
+            <div style={{ fontSize: 40, fontWeight: 900 }}>Pre-approved credit card offer</div>
+          </div>
+        </Box>
+        <div style={{ position: "absolute", left: 960, top: 440, display: "flex", gap: 14, ...rise(f, a(7) + 40) }}>
+          <Tag tone="ok">Good CIBIL score</Tag><Tag tone="ok">Steady income</Tag><Tag tone="ok">On-time payments</Tag>
+        </div>
+        <Box x={960} y={530} w={850} style={{ padding: "26px 40px", ...rise(f, a(8)) }}>
+          <div style={{ fontSize: 28, color: K.sub, fontWeight: 600 }}>Offer also shows up in your bank app / net banking</div>
+          <div style={{ fontSize: 36, fontWeight: 900, marginTop: 10 }}>No offer? Apply yourself:</div>
+          <div style={{ display: "flex", gap: 14, marginTop: 14 }}>
+            {["Bank website", "Bank app", "Branch"].map((t, i) => <div key={t} style={pop(f, a(8) + 50 + i * 10)}><Tag tone="clay">{t}</Tag></div>)}
+          </div>
+        </Box>
+        <div style={{ position: "absolute", left: 960, top: 800, ...pop(f, a(9)) }}><Tag tone="bad" style={{ fontSize: 30, padding: "16px 30px" }}>⚠ Never share OTP or card details on an offer call</Tag></div>
+      </div>
+      <div style={{ position: "absolute", left: 960, top: 290, display: "flex", flexDirection: "column", gap: 20, opacity: p01(f, a(10), 10) }}>
         {[[ICON.idcard, "PAN card"], [ICON.idcard, "Aadhaar"], [ICON.doc, "Income proof"]].map(([d, t], i) => (
-          <div key={t} style={{ display: "flex", alignItems: "center", gap: 22, fontSize: 38, fontWeight: 800, ...rise(f, a(7) + 8 + i * 10) }}><Icon d={d} size={60} />{t}</div>
+          <div key={t} style={{ display: "flex", alignItems: "center", gap: 22, fontSize: 38, fontWeight: 800, ...rise(f, a(10) + 8 + i * 10) }}><Icon d={d} size={60} />{t}</div>
         ))}
       </div>
     </BoardShell>
@@ -249,7 +270,12 @@ export const C14: React.FC<SceneProps> = ({ dur, L }) => {
               <div key={t as string} style={{ background: c as string, color: "#fff", borderRadius: 999, padding: "22px 46px", fontSize: 38, fontWeight: 800, ...pop(f, a(6) + (d as number)) }}>{t}</div>
             ))}
           </div>
-          <div style={{ position: "absolute", left: 0, right: 0, top: 660, display: "flex", justifyContent: "center", gap: 18, ...rise(f, a(7) + 10) }}>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 630, display: "flex", justifyContent: "center", alignItems: "center", gap: 22, ...rise(f, a(7) + 10) }}>
+            <div style={{ fontSize: 30, color: K.sub, fontWeight: 600 }}>Subscribe to</div>
+            <div style={{ fontSize: 50, fontWeight: 900 }}>Service Queries</div>
+            <div style={pop(f, a(7) + 70)}><Tag tone="dark">🔔 Bell icon</Tag></div>
+          </div>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 720, display: "flex", justifyContent: "center", gap: 18, ...rise(f, a(7) + 30) }}>
             <Tag>Money</Tag><Tag>Technology</Tag><Tag>Simple videos</Tag>
           </div>
           <div style={{ position: "absolute", left: 0, right: 0, top: 800, textAlign: "center", fontFamily: SERIF, fontSize: 56, ...rise(f, a(8)) }}>See you in the next video!</div>
