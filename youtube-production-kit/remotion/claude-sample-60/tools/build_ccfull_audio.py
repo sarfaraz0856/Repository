@@ -14,7 +14,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLIPS = sys.argv[1]; EST = CLIPS == "--estimate"; NAME = sys.argv[2] if len(sys.argv) > 2 else "ccfull"
 V = os.path.join(ROOT, "voiceover", NAME)
 SR, FPS = 48000, 30
-LEAD, GAP, SCENE_GAP, TAIL = (0.3, 0.25, 0.5, 1.6) if NAME.startswith("ccshort") else (0.8, 0.3, 0.85, 3.0)
+LEAD, GAP, SCENE_GAP, TAIL = (0.3, 0.25, 0.5, 1.6) if NAME.startswith("ccshort") else (0.6, 0.22, 0.6, 3.0) if NAME == "cibil" else (0.8, 0.3, 0.85, 3.0)
+TEMPO = 1.07 if NAME == "cibil" else 1.0   # slightly faster, denser delivery (pitch unchanged)
 S = [l.rstrip("\n").split("|", 1) for l in open(os.path.join(V, "script.txt"), encoding="utf-8") if l.strip()]
 def opt(name):
     p = os.path.join(V, name)
@@ -22,8 +23,9 @@ def opt(name):
 HING, EN = opt("lines_hinglish.txt"), opt("lines_en.txt")
 
 def load(i, text):
-    if EST: return np.zeros(int(len(text.split()) / 3.0 * SR), np.float32)
+    if EST: return np.zeros(int(len(text.split()) / 3.0 / TEMPO * SR), np.float32)
     af = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
+    if TEMPO != 1.0: af += f",atempo={TEMPO}"
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(CLIPS, f"line_{i + 1:03d}.wav"), "-af", af, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.float32).copy()
