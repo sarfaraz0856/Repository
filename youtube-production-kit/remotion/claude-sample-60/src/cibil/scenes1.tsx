@@ -271,7 +271,7 @@ export const B07: React.FC<SceneProps> = ({ dur, L }) => {
         </div>
         <div style={{ marginTop: 14, ...pop(f, a(5)) }}><Tag tone={f >= a(6) ? "ok" : "bad"} style={{ fontSize: 28 }}>{f >= a(6) ? "✓ Under 30%: under ₹30,000 on ₹1 lakh" : "Looks credit-hungry to the bank"}</Tag></div>
       </Box>
-      <div style={{ position: "absolute", left: 110, top: 770, display: "flex", alignItems: "center", gap: 14, fontSize: 30, fontWeight: 800, ...rise(f, a(8)) }}>
+      <div style={{ position: "absolute", left: 110, top: 860, display: "flex", alignItems: "center", gap: 14, fontSize: 30, fontWeight: 800, ...rise(f, a(8)) }}>
         <Tag>Card A: ₹60,000</Tag><span>+</span><Tag>Card B: ₹40,000</Tag><span>=</span><Tag tone="dark">Total limit ₹1 lakh</Tag>
       </div>
       <div style={{ opacity: p01(f, a(9) - 4, 10) }}>
