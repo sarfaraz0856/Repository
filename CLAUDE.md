@@ -16,6 +16,12 @@
 - Descriptions should sound human: few or no emojis, no em dashes, first person.
 - Outro: ask viewers to subscribe by channel name, "Service Queries" (सर्विस क्वेरीज़), in narration and on screen.
 
+## Video style
+- Narration: everyday spoken Hindi (not pure/formal Hindi), dense and brisk, respectful aap form.
+- Numbers are spoken in English (थ्री हंड्रेड, सेवन फिफ्टी, थर्टी परसेंट); steps as फर्स्ट, सेकंड, थर्ड.
+- All on-screen text in the video is English; no burned-in subtitles (SRTs go in the kit).
+- Audio must be checked line by line before delivery (see voice-clone README, "Checked workflow"); fuller background music bed, -14 LUFS.
+
 ## Clone voice
 - Narration uses the user's own clone voice: tools and steps are in `youtube-production-kit/voice-clone/` (README.md).
 - The voice reference WAV is not in the repo; ask the user to upload `voice_reference.wav` in the chat.

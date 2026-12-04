@@ -1,4 +1,4 @@
-"""Silence non-speech junk (murmur, hum, breath bursts, click trains) between/around words.
+"""(v2: keeps everything before the first word, reports mid_s) Silence non-speech junk (murmur, hum, breath bursts, click trains) between/around words.
 usage: clean.py <in_dir> <out_dir> <ids|all> <report.json>"""
 import sys, os, json, numpy as np, librosa, soundfile as sf
 from faster_whisper import WhisperModel
@@ -26,6 +26,8 @@ for n in ids:
         while i0 > 0 and voiced[i0 - 1]: i0 -= 1                         # Whisper edges can be early/late
         while i1 < m and voiced[i1]: i1 += 1
         keep[i0:i1] = True
+    # never cut anything before the first recognised word: short opening words ("फर्स्ट", "नहीं") are often missed by Whisper
+    if words: keep[:int(words[0][0] / hop) + 1] = True
     # never silence a short hole inside speech (<120 ms), only real pauses
     i = 0
     while i < m:
@@ -39,6 +41,8 @@ for n in ids:
     k = int(sr * 0.015); g = np.convolve(g, np.ones(k) / k, mode="same")                 # 15 ms fades
     muted = [(round(i * hop, 2)) for i in range(1, m) if keep[i - 1] and not keep[i]]
     junk_db = float(db[~keep].max() - pk) if (~keep).any() else -99
+    i0 = int(words[0][0] / hop) if words else 0; i1 = int(words[-1][1] / hop) if words else 0
+    mid_s = float(((~keep[i0:i1]) & (db[i0:i1] > pk - 25)).sum() * hop)   # loud audio muted between first and last word
     yc = y * g
     # trim leading/trailing silence to 40 ms, cap inner silences at 0.5 s
     nz = np.where(g > 0.001)[0]
@@ -55,6 +59,6 @@ for n in ids:
             o.append(yc[i:j]); i = j
     yc = np.concatenate(o) if o else yc
     sf.write(f"{dst}/line_{n:03d}.wav", yc, sr, subtype="PCM_16")
-    out[n] = dict(before=round(len(y) / sr, 2), after=round(len(yc) / sr, 2), junk_db=round(junk_db, 1), cuts=muted, text="".join(x[2] + " " for x in words).strip())
+    out[n] = dict(before=round(len(y) / sr, 2), after=round(len(yc) / sr, 2), junk_db=round(junk_db, 1), mid_s=round(mid_s, 2), cuts=muted, text="".join(x[2] + " " for x in words).strip())
     print(n, json.dumps(out[n], ensure_ascii=False), flush=True)
 json.dump(out, open(rep, "w"), ensure_ascii=False, indent=0)
