@@ -1,53 +1,53 @@
 {
  "fps": 30,
- "durationInFrames": 1128,
+ "durationInFrames": 1001,
  "cues": [
   {
    "file": "wifi/vo/s1_1.wav",
    "text": "आप Laptop या Phone पर एक Video Play करते हैं, और एक Second से भी कम में, वो चलने लगता है।",
    "from": 30,
-   "dur": 196
+   "dur": 176
   },
   {
    "file": "wifi/vo/s1_2.wav",
    "text": "लेकिन ये Video, शायद हज़ारों किलोमीटर दूर, किसी Server पर रखा होता है।",
-   "from": 241,
-   "dur": 156
+   "from": 220,
+   "dur": 168
   },
   {
    "file": "wifi/vo/s1_3.wav",
    "text": "वहाँ से Data, समुद्र के नीचे बिछी Cables से होकर, Light की Speed से आपके शहर तक आता है।",
-   "from": 411,
-   "dur": 192
+   "from": 403,
+   "dur": 149
   },
   {
    "file": "wifi/vo/s1_4.wav",
    "text": "फिर आपका Wi-Fi Router उसे Radio Waves में बदलकर, हवा के रास्ते आपके Device तक पहुँचा देता है।",
-   "from": 617,
-   "dur": 214
+   "from": 566,
+   "dur": 184
   },
   {
    "file": "wifi/vo/s1_5.wav",
    "text": "आज हम Internet के इस पूरे सफ़र को, एक-एक Step में, बिल्कुल आसान भाषा में समझेंगे।",
-   "from": 858,
-   "dur": 180
+   "from": 776,
+   "dur": 135
   }
  ],
  "beats": {
-  "click": 98,
-  "plays": 197,
-  "zoom": 241,
-  "km": 288,
-  "server": 348,
-  "dive": 405,
-  "cable": 486,
-  "light": 521,
-  "city": 572,
-  "router": 652,
-  "waves": 677,
-  "device": 773,
-  "title": 860,
-  "step": 949,
-  "end": 1128
+  "click": 91,
+  "plays": 180,
+  "zoom": 220,
+  "km": 270,
+  "server": 335,
+  "dive": 397,
+  "cable": 461,
+  "light": 489,
+  "city": 528,
+  "router": 596,
+  "waves": 617,
+  "device": 701,
+  "title": 778,
+  "step": 844,
+  "end": 1001
  }
 }
