@@ -21,7 +21,7 @@ S = [l.rstrip("\n").split("|", 1) for l in open(os.path.join(V, "script.txt"), e
 def opt(name):
     p = os.path.join(V, name)
     return [l.strip() for l in open(p, encoding="utf-8") if l.strip()] if os.path.exists(p) else None
-HING, EN = opt("lines_hinglish.txt"), opt("lines_en.txt")
+HING, EN, HI = opt("lines_hinglish.txt"), opt("lines_en.txt"), opt("lines_hi.txt")   # lines_hi.txt: display Hindi (digits, EMI/OTP) for the Hindi SRT
 
 def load(i, text):
     if EST: return np.zeros(int(len(text.split()) / 3.0 / TEMPO * SR), np.float32)
@@ -93,8 +93,9 @@ def srt(texts, name):
             cs = chunks(txt); tot = sum(len(c) for c in cs); s = l["start"]
             for c in cs:
                 d = l["dur"] * len(c) / tot; k += 1; f.write(f"{k}\n{ts(s)} --> {ts(s + d)}\n{c}\n\n"); s += d
-srt([x[1] for x in S], f"{NAME}.hi.srt"); srt(HING, f"{NAME}.hinglish.srt"); srt(EN, f"{NAME}.en.srt")
+srt(HI or [x[1] for x in S], f"{NAME}.hi.srt"); srt(HING, f"{NAME}.hinglish.srt"); srt(EN, f"{NAME}.en.srt")
 if EST: sys.exit(print(json.dumps(dict(estimate=True, secs=round(TOTAL_S, 1), frames=TOTAL))))
+if os.environ.get("SRT_ONLY"): sys.exit(print(json.dumps(dict(srt_only=True, secs=round(TOTAL_S, 1)))))   # timing + SRTs rewritten, audio untouched
 
 # ---------------- audio ----------------
 if BED:   # even out line-to-line loudness (lines are generated separately, some much later than others)
