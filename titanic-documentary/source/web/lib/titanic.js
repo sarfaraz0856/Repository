@@ -134,7 +134,13 @@ export function makeTitanic({ seed = 1912, lights = 1.0 } = {}) {
   const lampG = new THREE.SphereGeometry(0.22, 6, 4);
   const lamps = new THREE.InstancedMesh(lampG, lampM, 140); let n = 0; const M = new THREE.Matrix4();
   for (let x = -90; x <= 80 && n < 140; x += 5) for (const s of [-1, 1]) { M.makeTranslation(x, TI.BOAT + 2.4, s * 13.4); lamps.setMatrixAt(n++, M); }
-  lamps.count = n; g.add(lamps);
+  lamps.count = n; lamps.visible = lights > 0; g.add(lamps);
+  // railings along the boat deck and the forecastle
+  const railM = lit([0.85, 0.83, 0.78], 0.6, 0.2, 'tirail');
+  const rail = (x0, x1, y, z) => { for (const h of [0.55, 1.05]) { const r = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, 0.06, 0.06), railM); r.position.set((x0 + x1) / 2, y + h, z); g.add(r); }
+    const posts = new THREE.InstancedMesh(new THREE.BoxGeometry(0.06, 1.1, 0.06), railM, Math.ceil((x1 - x0) / 2) + 1); let k = 0; const PM = new THREE.Matrix4();
+    for (let x = x0; x <= x1; x += 2) { PM.makeTranslation(x, y + 0.55, z); posts.setMatrixAt(k++, PM); } posts.count = k; g.add(posts); };
+  for (const s of [-1, 1]) { rail(-92, 82, TI.BOAT, s * 13.5); rail(TI.XB - 40, TI.XB - 6, TI.DECK + sheer(TI.XB - 20), s * (halfW(TI.XB - 20) - 0.4)); }
   // masthead light and the navigation lights
   const navW = new THREE.Mesh(new THREE.SphereGeometry(0.4, 8, 6), new THREE.MeshBasicMaterial({ color: new THREE.Color(8, 8, 7) })); navW.position.set(106.5, TI.DECK + 35, 0); g.add(navW);
   for (const [s, col] of [[1, [0.2, 6, 0.6]], [-1, [7, 0.3, 0.2]]]) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.35, 8, 6), new THREE.MeshBasicMaterial({ color: new THREE.Color(...col) })); l.position.set(80, TI.BOAT + 2, s * 14.6); g.add(l); }
