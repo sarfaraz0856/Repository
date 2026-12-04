@@ -126,8 +126,14 @@ import { FK7A, FK7B, FK7C, FK8A } from './fuku7.js';
 import { TA1 } from './tita.js';
 import { TA2, TA3, TA4, TA5, TA6, TA7 } from './tita2.js';
 import { TB1, TB2, TB3, TB4 } from './tita3.js';
+import { TC1, TC2, TC3, TC4, TC5, TC6 } from './tita4.js';
+import { TD1, TD2, TD3, TD4, TD5, TD6, TD7 } from './tita5.js';
+import { TB1b, TB2b, TB3b, TB4b, TA2b, TA5b, TA6b, TA7b, TC1b, TC4b, TD1b, TD2b, TD3b, TD6b, TA8 } from './tita6.js';
 export const SHOTS = {
   TA1: { duration: 16.0, build: TA1, ss: 1, msaa: 4, volScale: 0.4 },
+  TB1b: { duration: 16.0, build: TB1b, ss: 1, msaa: 4 }, TB2b: { duration: 16.0, build: TB2b, ss: 1, msaa: 4 }, TB3b: { duration: 16.0, build: TB3b, ss: 1, msaa: 4 }, TB4b: { duration: 16.0, build: TB4b, ss: 1, msaa: 4 }, TA2b: { duration: 16.0, build: TA2b, ss: 1, msaa: 4 }, TA5b: { duration: 18.0, build: TA5b, ss: 1, msaa: 4 }, TA6b: { duration: 18.0, build: TA6b, ss: 1, msaa: 4 }, TA7b: { duration: 16.0, build: TA7b, ss: 1, msaa: 4 }, TC1b: { duration: 16.0, build: TC1b, ss: 1, msaa: 4 }, TC4b: { duration: 16.0, build: TC4b, ss: 1, msaa: 4 }, TD1b: { duration: 18.0, build: TD1b, ss: 1, msaa: 4 }, TD2b: { duration: 16.0, build: TD2b, ss: 1, msaa: 4 }, TD3b: { duration: 16.0, build: TD3b, ss: 1, msaa: 4 }, TD6b: { duration: 18.0, build: TD6b, ss: 1, msaa: 4 }, TA8: { duration: 18.0, build: TA8, ss: 1, msaa: 4 },
+  TD1: { duration: 18.0, build: TD1, ss: 1, msaa: 4 }, TD2: { duration: 16.0, build: TD2, ss: 1, msaa: 4 }, TD3: { duration: 16.0, build: TD3, ss: 1, msaa: 4 }, TD4: { duration: 14.0, build: TD4, ss: 1, msaa: 4 }, TD5: { duration: 16.0, build: TD5, ss: 1, msaa: 4 }, TD6: { duration: 18.0, build: TD6, ss: 1, msaa: 4 }, TD7: { duration: 16.0, build: TD7, ss: 1, msaa: 4 },
+  TC1: { duration: 16.0, build: TC1, ss: 1, msaa: 4 }, TC2: { duration: 16.0, build: TC2, ss: 1, msaa: 4 }, TC3: { duration: 14.0, build: TC3, ss: 1, msaa: 4 }, TC4: { duration: 16.0, build: TC4, ss: 1, msaa: 4 }, TC5: { duration: 12.0, build: TC5, ss: 1, msaa: 4 }, TC6: { duration: 14.0, build: TC6, ss: 1, msaa: 4 },
   TB1: { duration: 16.0, build: TB1, ss: 1, msaa: 4 }, TB2: { duration: 16.0, build: TB2, ss: 1, msaa: 4 }, TB3: { duration: 16.0, build: TB3, ss: 1, msaa: 4 }, TB4: { duration: 16.0, build: TB4, ss: 1, msaa: 4 },
   TA2: { duration: 16.0, build: TA2, ss: 1, msaa: 4 }, TA3: { duration: 14.0, build: TA3, ss: 1, msaa: 4 }, TA4: { duration: 14.0, build: TA4, ss: 1, msaa: 4 }, TA5: { duration: 18.0, build: TA5, ss: 1, msaa: 4 }, TA6: { duration: 18.0, build: TA6, ss: 1, msaa: 4 }, TA7: { duration: 16.0, build: TA7, ss: 1, msaa: 4 },
   FK7A: { duration: 18.0, build: FK7A, ss: 1, msaa: 4, volScale: 0.4 }, FK7B: { duration: 18.0, build: FK7B, ss: 1, msaa: 4, volScale: 0.4 }, FK7C: { duration: 14.0, build: FK7C, ss: 1, msaa: 4, volScale: 0.4 }, FK8A: { duration: 20.0, build: FK8A, ss: 1, msaa: 4, volScale: 0.4 },

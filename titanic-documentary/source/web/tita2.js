@@ -57,7 +57,7 @@ function rockets(scene, times, origin) {
 export async function TA2(ctx) {
   const { scene, ship } = nightSea(ctx);
   const camera = new THREE.PerspectiveCamera(40, ctx.aspect, 0.5, 20000);
-  return { scene, camera, look: LOOK,
+  return { scene, camera, ship, look: LOOK,
     update(t) {
       const z = 100 - v * t; shipAt(ship, z);
       const k = easeInOutSine(t / 16);
@@ -70,7 +70,7 @@ export async function TA3(ctx) {
   const { scene, ship } = nightSea(ctx);
   const berg = makeIceberg(3, 1); scene.add(berg);
   const camera = new THREE.PerspectiveCamera(40, ctx.aspect, 0.3, 20000);
-  return { scene, camera, look: Object.assign({}, LOOK, { uExposure: 1.9 }),
+  return { scene, camera, ship, look: Object.assign({}, LOOK, { uExposure: 1.9 }),
     update(t) {
       const z = 0 - v * t; shipAt(ship, z, { roll: 0 });
       // the iceberg sits slightly to starboard ahead; at t = 14 it is about 40 m off the bow
@@ -91,7 +91,7 @@ export async function TA4(ctx) {
   chunks.frustumCulled = false; scene.add(chunks); const r = mulberry32(5);
   const ch = Array.from({ length: 60 }, () => ({ t0: 3 + r() * 6, x: r() * 6, z: 80 + r() * 25, s: 0.4 + r() * 1.4 }));
   const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler();
-  return { scene, camera, look: Object.assign({}, LOOK, { uExposure: 1.8 }),
+  return { scene, camera, ship, look: Object.assign({}, LOOK, { uExposure: 1.8 }),
     update(t) {
       // the ship swings to port (its bow turns towards +x in world) while it slides past the berg
       const turn = 0.06 * smoothstep(0, 10, t);
@@ -113,7 +113,7 @@ export async function TA5(ctx) {
   const camera = new THREE.PerspectiveCamera(40, ctx.aspect, 0.3, 20000);
   const fire = rockets(scene, [3, 11], V3(0, 0, 0));
   const lower = ship.boats.filter(b => b.side < 0).slice(0, 4);   // starboard forward boats
-  return { scene, camera, look: Object.assign({}, LOOK, { uExposure: 1.7 }),
+  return { scene, camera, ship, look: Object.assign({}, LOOK, { uExposure: 1.7 }),
     update(t) {
       shipAt(ship, 0, { pitch: 0.04, sink: 2.5 }); ship.group.updateMatrixWorld(true);
       lower.forEach((b, i) => { const d = clamp((t - 1 - i * 3.5) / 9, 0, 1); b.g.position.copy(b.home).add(V3(0, -d * (TI.BOAT + 0.5 - (b.x > 0 ? 0.04 * b.x : 0)), -1.6)); });
@@ -134,7 +134,7 @@ export async function TA6(ctx) {
   const pts = []; ship.group.traverse(o => { if (o.isPointLight) pts.push([o, o.intensity]); });
   const em0 = [ship.hullM.emissiveIntensity, ship.whiteM.emissiveIntensity], lamp0 = ship.lampM.color.clone();
   const fun = ship.funnels[0];
-  return { scene, camera, look: Object.assign({}, LOOK, { uExposure: 1.8 }),
+  return { scene, camera, ship, look: Object.assign({}, LOOK, { uExposure: 1.8 }),
     update(t) {
       sinking(ship, 0.15 + 0.4 * smoothstep(0, 18, t));
       // the forward funnel collapses at t = 8
@@ -160,7 +160,7 @@ export async function TA7(ctx) {
   const pF = new THREE.Plane(V3(1, 0, 0), 26), pS = new THREE.Plane(V3(-1, 0, 0), -26);
   hull.material = ship.hullM.clone(); hull.material.clippingPlanes = [pF]; hullS.material = ship.hullM.clone(); hullS.material.clippingPlanes = [pS];
   g.add(stern);
-  return { scene, camera, look: Object.assign({}, LOOK, { uExposure: 2.0 }),
+  return { scene, camera, ship, look: Object.assign({}, LOOK, { uExposure: 2.0 }),
     update(t) {
       // 0-5 s: the stern high, the hull bends and parts; 5-16 s: the stern rights, rises vertical, then slides under
       const brk = smoothstep(1, 5, t);

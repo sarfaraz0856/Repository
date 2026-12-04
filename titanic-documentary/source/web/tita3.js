@@ -54,7 +54,7 @@ export async function TB1(ctx) {
   }
   for (const x of xs) for (const y of [20, 40, H - 8.5]) beam(V3(SEA_X + x, y, -128), V3(SEA_X + x, y, 128), 0.6);
   const camera = new THREE.PerspectiveCamera(40, ctx.aspect, 0.5, 20000);
-  return { scene, camera, look: Object.assign({}, LOOK, { uLookSat: 0.6 }),
+  return { scene, camera, ship, look: Object.assign({}, LOOK, { uLookSat: 0.6 }),
     update(t) {
       const k = easeInOutSine(t / 16);
       placeCamera(camera, ctx, V3(SEA_X + 190, 6 + 40 * k, 210 - 40 * k), V3(SEA_X, 12 + 10 * k, 20), { focal: 26, shake: 0.06, shakeFreq: 0.2, t, seed: 9201 });
@@ -65,7 +65,7 @@ export async function TB1(ctx) {
 export async function TB2(ctx) {
   const { scene, ship } = daySea(ctx);
   const camera = new THREE.PerspectiveCamera(40, ctx.aspect, 0.5, 20000);
-  return { scene, camera, look: LOOK,
+  return { scene, camera, ship, look: LOOK,
     update(t) {
       const z = 120 - 11 * t; sailing(ship, z);
       const k = easeInOutSine(t / 16);
@@ -93,7 +93,7 @@ export async function TB3(ctx) {
   const tugM = lit([0.08, 0.08, 0.08], 0.6, 0, 'tbtug'), tugF = lit([0.65, 0.35, 0.12], 0.6, 0, 'tbtugf');
   const tugs = [0, 1].map(i => { const g = new THREE.Group(); const h = new THREE.Mesh(new THREE.BoxGeometry(6, 3, 26), tugM); h.position.y = 1; g.add(h); const f = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 6, 12), tugF); f.position.set(0, 5, 2); g.add(f); scene.add(g); return g; });
   const camera = new THREE.PerspectiveCamera(40, ctx.aspect, 0.5, 20000);
-  return { scene, camera, look: LOOK,
+  return { scene, camera, ship, look: LOOK,
     update(t) {
       const z = 40 - 2.2 * t, off = 4 * smoothstep(2, 16, t); ship.group.position.set(SEA_X + off, 0, z); ship.group.rotation.set(0, Math.PI / 2, 0);
       tugs.forEach((g, i) => g.position.set(SEA_X + 10 + i * 30 + off * 2, 0, z - 190 - i * 20));
@@ -106,7 +106,7 @@ export async function TB3(ctx) {
 export async function TB4(ctx) {
   const { scene, ship } = daySea(ctx, { sun: sunDir(200, 35) });
   const camera = new THREE.PerspectiveCamera(40, ctx.aspect, 0.2, 20000);
-  return { scene, camera, look: LOOK,
+  return { scene, camera, ship, look: LOOK,
     update(t) {
       sailing(ship, 0); ship.group.updateMatrixWorld(true);
       const k = easeInOutSine(t / 16);
