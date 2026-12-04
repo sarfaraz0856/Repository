@@ -3,9 +3,9 @@
   public/audio/ccfull_mix.wav     narration + soft music bed + light sound design, ducked, -14 LUFS
   out/ccfull.hi.srt / .hinglish.srt / .en.srt   (subtitles are NOT burned into the video)
 Inputs: voiceover/ccfull/script.txt (scene|tts), lines_hinglish.txt, lines_en.txt (one line per narration line).
-Usage: python tools/build_ccfull_audio.py <clips_dir> [name]
+Usage: python tools/build_ccfull_audio.py <clips_dir> [name]        (DUMP_VOICE=1 also writes out/<name>_voice.wav + .json for QC)
        python tools/build_ccfull_audio.py --estimate [name]   (timing from text length, no audio)
-name: "ccfull" (default, 16:9 explainer) or "ccshort" (vertical Short: same files under voiceover/ccshort, src/ccshort,
+name: "ccfull" (default, 16:9 explainer), "cibil" (stereo music bed from tools/music_bed.py, per-line levelling) or "ccshort" (vertical Short: same files under voiceover/ccshort, src/ccshort,
       public/audio/ccshort_mix.wav, out/ccshort.*.srt, with tighter gaps)."""
 import json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
@@ -15,7 +15,8 @@ CLIPS = sys.argv[1]; EST = CLIPS == "--estimate"; NAME = sys.argv[2] if len(sys.
 V = os.path.join(ROOT, "voiceover", NAME)
 SR, FPS = 48000, 30
 LEAD, GAP, SCENE_GAP, TAIL = (0.3, 0.25, 0.5, 1.6) if NAME.startswith("ccshort") else (0.6, 0.22, 0.6, 3.0) if NAME == "cibil" else (0.8, 0.3, 0.85, 3.0)
-TEMPO = 1.03 if NAME == "cibil" else 1.0   # slightly faster, denser delivery (pitch unchanged)
+TEMPO = 1.0    # no time-stretch: atempo can smear the cloned voice
+BED = NAME == "cibil"   # newer mix: per-line levelling, stereo music bed (tools/music_bed.py), no per-line ticks, static loudness gain
 S = [l.rstrip("\n").split("|", 1) for l in open(os.path.join(V, "script.txt"), encoding="utf-8") if l.strip()]
 def opt(name):
     p = os.path.join(V, name)
@@ -78,6 +79,14 @@ srt([x[1] for x in S], f"{NAME}.hi.srt"); srt(HING, f"{NAME}.hinglish.srt"); srt
 if EST: sys.exit(print(json.dumps(dict(estimate=True, secs=round(TOTAL_S, 1), frames=TOTAL))))
 
 # ---------------- audio ----------------
+if BED:   # even out line-to-line loudness (lines are generated separately, some much later than others)
+    def act_rms(c):
+        h = int(SR * .02); k = len(c) // h
+        if not k: return 0.0
+        e = np.sqrt((c[:k * h].reshape(k, h) ** 2).mean(1)); e = e[e > e.max() * 0.03]
+        return float(np.sqrt((e ** 2).mean())) if len(e) else 0.0
+    rms = np.array([act_rms(c) for c in clips]); ref = float(np.median(rms[rms > 0]))
+    clips = [c * float(np.clip(ref / r, 10 ** (-5 / 20), 10 ** (5 / 20))) if r > 0 else c for c, r in zip(clips, rms)]
 NS = int(TOTAL_S * SR); voice = np.zeros(NS, np.float32); vmask = np.zeros(NS, np.float32)
 for l, c in zip(lines, clips):
     a = int(l["start"] * SR); b = min(NS, a + len(c)); voice[a:b] += c[:b - a]; vmask[a:b] = 1
@@ -86,11 +95,16 @@ voice /= np.abs(voice).max() + 1e-9
 H = int(SR * .01); m = NS // H
 vdb = 20 * np.log10(np.sqrt((voice[:m * H].reshape(m, H) ** 2).mean(1)) + 1e-9); act = vdb > np.percentile(vdb, 99) - 40
 edges = np.flatnonzero(np.diff(np.concatenate([[0], act.astype(np.int8), [0]])))
-isl = list(zip(edges[::2], edges[1::2])); gmask = np.ones(NS, np.float32); nblip = 0
+isl = list(zip(edges[::2], edges[1::2])); gmask = np.ones(NS, np.float32); nblip = 0; blips = []
 for k, (a, b) in enumerate(isl):
     pre = a - (isl[k - 1][1] if k else 0); post = (isl[k + 1][0] if k + 1 < len(isl) else m) - b
-    if b - a < 20 and pre >= 15 and post >= 15: gmask[max(0, (a - 2) * H):(b + 2) * H] = 0; nblip += 1
+    if b - a < 20 and pre >= 15 and post >= 15 and (not BED or (b - a < 8 and vdb[a:b].max() < np.percentile(vdb, 99) - 18)):
+        gmask[max(0, (a - 2) * H):(b + 2) * H] = 0; nblip += 1
+        blips.append(dict(t=round(a * .01, 2), dur=round((b - a) * .01, 2), db=round(float(vdb[a:b].max() - np.percentile(vdb, 99)), 1)))
 fk = int(SR * .01); voice *= np.convolve(gmask, np.ones(fk) / fk, mode="same").astype(np.float32)
+if os.environ.get("DUMP_VOICE"):   # QC aid: the exact narration track that goes into the mix + what the de-glitch removed
+    sf.write(os.path.join(ROOT, "out", f"{NAME}_voice.wav"), voice, SR, subtype="PCM_16")
+    json.dump(dict(blips=blips, lines=lines), open(os.path.join(ROOT, "out", f"{NAME}_voice.json"), "w"))
 rng = np.random.default_rng(7)
 def tone(fq, amp, dec, ln, f2=None):
     tt = np.arange(int(ln * SR)) / SR; fr = fq if f2 is None else fq + (f2 - fq) * tt / ln
@@ -106,27 +120,55 @@ def put(sig, sec, g=1.0):
 put(tone(55, .5, 3.5, 1.6), 0.2, .8)
 whoosh, tick = noise(.6, 250, 3500, .12), tone(760, .045, 30, .12, 1000)
 for s in scenes[1:]: put(whoosh, s["fr"] / FPS - 0.1)
-for l in lines: put(tick, l["start"] + 0.05, .45)
-beat = 60 / 92; bar = 4 * beat
-progs = [[[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 207.65, 246.94]],
-         [[174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [246.94, 293.66, 369.99]]]
-music = np.zeros(NS, np.float32)
-for ci in range(int(TOTAL_S / bar) + 1):
-    a = int(ci * bar * SR)
-    if a >= NS: break
-    ch = progs[(ci // 16) % 2][ci % 4]; b = min(NS, a + int(bar * SR)); tt = np.arange(b - a) / SR
-    env = np.minimum(1, tt / .6) * np.minimum(1, (bar - tt) / .7)
-    pad = sum(np.sin(2 * np.pi * fq * tt) + .45 * np.sin(2 * np.pi * fq * 1.004 * tt) + .15 * np.sin(2 * np.pi * 2 * fq * tt) for fq in ch)
-    music[a:b] += (pad * env * .035).astype(np.float32)
-    for j in range(8):
-        p = a + int(j * beat / 2 * SR); pl = tone(ch[j % 3] * (4 if j % 4 == 3 else 2), .03, 6, .5); e = min(NS, p + len(pl))
-        if p < NS: music[p:e] += pl[:e - p]
-ker = np.ones(int(.35 * SR)) / int(.35 * SR); vm = np.convolve(vmask, ker, mode="same")
-music *= (1 - .7 * np.clip(vm, 0, 1)).astype(np.float32)
-ta = np.arange(NS) / SR; fade = np.minimum(1, ta / 1.0) * np.minimum(1, (TOTAL_S - ta) / 2.5)
-mix = (voice + sfx * .7 + music * .5) * fade.astype(np.float32); mix /= np.abs(mix).max() + 1e-9
-raw = os.path.join(ROOT, "out", f"{NAME}_mix_raw.wav"); sf.write(raw, np.stack([mix, mix], 1) * .95, SR)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), os.path.join(ROOT, "public", "audio", f"{NAME}_mix.wav")], check=True)
-os.remove(raw)
+if not BED:
+    for l in lines: put(tick, l["start"] + 0.05, .45)
+if BED:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from music_bed import make_bed
+    bed = make_bed(TOTAL_S, [sc["fr"] / FPS for sc in scenes], sr=SR)
+    # duck under speech: hold 0.3 s after each line so the bed does not pump in the short gaps between lines
+    hold = int(.30 * SR); pre = int(.08 * SR); vm = vmask.copy()
+    idx = np.flatnonzero(np.diff(np.concatenate([[0], vmask, [0]])))
+    for a, b in zip(idx[::2], idx[1::2]): vm[max(0, a - pre):min(NS, b + hold)] = 1
+    k = int(.25 * SR); vm = np.convolve(vm, np.hanning(k) / np.hanning(k).sum(), mode="same")
+    rv = float(np.sqrt((voice[vmask > 0] ** 2).mean())); rb = float(np.sqrt((bed ** 2).mean()))
+    g = (rv / rb) * (10 ** (-12 / 20) * (1 - vm) + 10 ** (-22 / 20) * vm)       # bed sits 22 dB under speech, 12 dB under in pauses
+    ta = np.arange(NS) / SR; fade = (np.minimum(1, ta / 0.6) * np.minimum(1, (TOTAL_S - ta) / 2.5)).astype(np.float32)
+    mix = (voice[:, None] + (sfx * .5)[:, None] + bed[:NS] * g[:, None].astype(np.float32)) * fade[:, None]
+    mix = mix / (np.abs(mix).max() + 1e-9) * .9
+    raw = os.path.join(ROOT, "out", f"{NAME}_mix_raw.wav"); sf.write(raw, mix, SR)
+    def lufs(f):
+        m = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-af", "loudnorm=print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+        return float(json.loads(re.search(r"\{[^{}]*\}\s*$", m).group(0))["input_i"])
+    LIM = "aresample=192000,alimiter=limit=0.8:attack=1:release=50:level=false,aresample=48000"
+    dst = os.path.join(ROOT, "public", "audio", f"{NAME}_mix.wav"); gain = -14 - lufs(raw)
+    for _ in range(3):   # one static gain for the whole track (no loudness riding), then a peak limiter
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"volume={gain:.2f}dB,{LIM}", "-ar", str(SR), dst], check=True)
+        err = -14 - lufs(dst)
+        if abs(err) < 0.2: break
+        gain += err
+    os.remove(raw)
+else:
+    beat = 60 / 92; bar = 4 * beat
+    progs = [[[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 207.65, 246.94]],
+             [[174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [246.94, 293.66, 369.99]]]
+    music = np.zeros(NS, np.float32)
+    for ci in range(int(TOTAL_S / bar) + 1):
+        a = int(ci * bar * SR)
+        if a >= NS: break
+        ch = progs[(ci // 16) % 2][ci % 4]; b = min(NS, a + int(bar * SR)); tt = np.arange(b - a) / SR
+        env = np.minimum(1, tt / .6) * np.minimum(1, (bar - tt) / .7)
+        pad = sum(np.sin(2 * np.pi * fq * tt) + .45 * np.sin(2 * np.pi * fq * 1.004 * tt) + .15 * np.sin(2 * np.pi * 2 * fq * tt) for fq in ch)
+        music[a:b] += (pad * env * .035).astype(np.float32)
+        for j in range(8):
+            p = a + int(j * beat / 2 * SR); pl = tone(ch[j % 3] * (4 if j % 4 == 3 else 2), .03, 6, .5); e = min(NS, p + len(pl))
+            if p < NS: music[p:e] += pl[:e - p]
+    ker = np.ones(int(.35 * SR)) / int(.35 * SR); vm = np.convolve(vmask, ker, mode="same")
+    music *= (1 - .7 * np.clip(vm, 0, 1)).astype(np.float32)
+    ta = np.arange(NS) / SR; fade = np.minimum(1, ta / 1.0) * np.minimum(1, (TOTAL_S - ta) / 2.5)
+    mix = (voice + sfx * .7 + music * .5) * fade.astype(np.float32); mix /= np.abs(mix).max() + 1e-9
+    raw = os.path.join(ROOT, "out", f"{NAME}_mix_raw.wav"); sf.write(raw, np.stack([mix, mix], 1) * .95, SR)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), os.path.join(ROOT, "public", "audio", f"{NAME}_mix.wav")], check=True)
+    os.remove(raw)
 print(json.dumps(dict(total=f"{int(TOTAL_S // 60)}:{TOTAL_S % 60:05.2f}", frames=TOTAL, lines=len(lines), blips=nblip,
                       scenes=[f"{i + 1}@{int(s['fr'] / FPS // 60)}:{(s['fr'] / FPS) % 60:04.1f}" for i, s in enumerate(scenes)])))
