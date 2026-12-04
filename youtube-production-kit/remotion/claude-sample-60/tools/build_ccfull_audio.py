@@ -29,7 +29,25 @@ def load(i, text):
     if TEMPO != 1.0: af += f",atempo={TEMPO}"
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(CLIPS, f"line_{i + 1:03d}.wav"), "-af", af, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
-    return np.frombuffer(raw, np.float32).copy()
+    c = np.frombuffer(raw, np.float32).copy()
+    return cap_pauses(c) if BED else c
+
+def cap_pauses(c, max_s=0.45):
+    """Shorten silent pauses inside a line to max_s (the TTS sometimes leaves ~1 s between two halves of a sentence)."""
+    h = int(SR * .01); k = len(c) // h
+    if k < 10: return c
+    e = np.sqrt((c[:k * h].reshape(k, h) ** 2).mean(1)); q = e < max(e.max() * 10 ** (-42 / 20), 1e-5)
+    out, pos, i, lim = [], 0, 0, int(max_s / .01)
+    while i < k:
+        if q[i]:
+            j = i
+            while j < k and q[j]: j += 1
+            if j - i > lim and i > 0 and j < k:
+                out.append(c[pos:(i + lim // 2) * h]); pos = (j - (lim - lim // 2)) * h
+            i = j
+        else: i += 1
+    out.append(c[pos:])
+    return np.concatenate(out)
 
 clips = [load(i, t) for i, (_, t) in enumerate(S)]
 lines, t, prev = [], LEAD, None
@@ -98,7 +116,7 @@ edges = np.flatnonzero(np.diff(np.concatenate([[0], act.astype(np.int8), [0]])))
 isl = list(zip(edges[::2], edges[1::2])); gmask = np.ones(NS, np.float32); nblip = 0; blips = []
 for k, (a, b) in enumerate(isl):
     pre = a - (isl[k - 1][1] if k else 0); post = (isl[k + 1][0] if k + 1 < len(isl) else m) - b
-    if b - a < 20 and pre >= 15 and post >= 15 and (not BED or (b - a < 8 and vdb[a:b].max() < np.percentile(vdb, 99) - 18)):
+    if b - a < 20 and pre >= 15 and post >= 15 and (not BED or b - a < 8 or vdb[a:b].max() < np.percentile(vdb, 99) - 18):   # BED: 80-200 ms loud pieces may be real syllables, QC decides
         gmask[max(0, (a - 2) * H):(b + 2) * H] = 0; nblip += 1
         blips.append(dict(t=round(a * .01, 2), dur=round((b - a) * .01, 2), db=round(float(vdb[a:b].max() - np.percentile(vdb, 99)), 1)))
 fk = int(SR * .01); voice *= np.convolve(gmask, np.ones(fk) / fk, mode="same").astype(np.float32)
