@@ -1,0 +1,38 @@
+Short-17-Titanic-The-Band – YouTube Short
+============================================================
+
+TITLE (use this one)
+------------------------------------------------------------
+Titanic: जहाज़ डूबता रहा, बैंड बजता रहा 🎻 #shorts
+
+Other title options
+• Titanic Band Story in Hindi | आख़िर तक बजता रहा संगीत
+• Titanic के 8 संगीतकारों की सच्ची कहानी
+
+DESCRIPTION (paste as it is)
+------------------------------------------------------------
+Titanic band की सच्ची कहानी। 15 अप्रैल 1912 की रात, जब टाइटैनिक डूब रहा था, जहाज़ के 8 संगीतकार डेक पर बजाते रहे, ताकि लोग घबराएँ नहीं। उनमें से कोई नहीं बचा। पूरी Titanic documentary इसी चैनल पर है।
+
+#Shorts #Titanic #TitanicBand #HistoryInHindi
+
+TAGS (paste into Tags, comma separated)
+------------------------------------------------------------
+titanic, titanic band, titanic musicians, titanic in hindi, titanic story, titanic 1912, titanic sinking, titanic real story, titanic documentary hindi, history in hindi
+
+PINNED COMMENT
+------------------------------------------------------------
+पूरी Titanic documentary इसी चैनल पर है 👆 इन 8 संगीतकारों के बारे में आप क्या कहेंगे?
+
+------------------------------------------------------------
+UPLOAD SETTINGS
+------------------------------------------------------------
+• Video: upload the MP4 in this folder (vertical 1080x1920; it is under 60 s, so YouTube treats it as a Short).
+• Title: copy the TITLE above as it is. The first words carry the main keyword, so the title stays short enough to show fully in the Shorts feed.
+• Description: paste the DESCRIPTION above. The first three hashtags appear above the title.
+• Tags: paste the TAGS line into "Tags" (YouTube Studio > Show more).
+• Thumbnail: in the YouTube app's Shorts upload, tap "Thumbnail". Pick the strongest frame, or upload the Thumbnail.jpg in this folder if your app shows that option.
+• Subtitles: YouTube Studio > Subtitles > the Short > Add language > Hindi > Upload file > "With timing" > Hindi.srt. Do the same for English with English.srt.
+• Related video: link your full Titanic documentary, so a link to it appears under the Short.
+• Altered or synthetic content: choose YES (3D animation and a cloned narration voice).
+• Audience: "No, it's not made for kids".
+• Language: Hindi. Category: Education.
