@@ -62,7 +62,7 @@ def still(rows, yc, path, shadow=0.5, glow=1.0):
 def build(sec):
     c = C[sec]; L = json.load(open(f'{DOC}/lines.json'))
     lines = L[sec]; dur = [len(wavfile.read(f'{DOC}/G_{sec}_{i}.wav')[1]) / 48000 for i in range(len(lines))]
-    T0 = c.get('t0', 3.4); GAP = 0.55; st = []; s = T0
+    T0 = c.get('t0', 4.0); GAP = 1.1; st = []; s = T0
     for d in dur: st.append(round(s, 3)); s += d + GAP
     LC = round(st[-1] + dur[-1] + (6.0 if c.get('endcard') else 2.2), 2)
     if c['card'] is None: LC = max(LC, st[-1] + dur[-1] + 3.4)
@@ -80,9 +80,9 @@ def build(sec):
     t = 0.0
     for k, (sh, a, d) in enumerate(segs):
         f = shot_file(sh)
-        cmd += (['-f', 'concat', '-safe', '0'] if f.endswith('.txt') else []) + ['-ss', f'{a:.3f}', '-t', f'{d * r + 0.1:.3f}', '-i', f]
+        cmd += (['-f', 'concat', '-safe', '0'] if f.endswith('.txt') else []) + ['-i', f]   # no input -ss/-t: they truncate concat inputs
         pad = f',tpad=stop_mode=clone:stop_duration={hold:.3f}' if k == len(segs) - 1 and hold > 0 else ''
-        fc.append(f'[{k}:v]setpts=(PTS-STARTPTS)/{r:.5f},fps=24,trim=0:{d:.3f},setpts=PTS-STARTPTS{pad},format=yuv444p[v{k}]')
+        fc.append(f'[{k}:v]trim=start={a:.3f}:duration={d * r + 0.1:.3f},setpts=(PTS-STARTPTS)/{r:.5f},fps=24,trim=0:{d:.3f},setpts=PTS-STARTPTS{pad},format=yuv444p[v{k}]')
         starts.setdefault(sh, (t, a)); t += d
     fc.append(''.join(f'[v{k}]' for k in range(len(segs))) + f'concat=n={len(segs)}:v=1:a=0[base]')
     n = len(segs); last = 'base'; ov = []
