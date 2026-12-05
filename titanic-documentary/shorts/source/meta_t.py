@@ -11,7 +11,7 @@ UPLOAD SETTINGS
 • Tags: paste the TAGS line into "Tags" (YouTube Studio > Show more).
 • Thumbnail: in the YouTube app's Shorts upload, tap "Thumbnail". Pick the strongest frame, or upload the Thumbnail.jpg in this folder if your app shows that option.
 • Subtitles: YouTube Studio > Subtitles > the Short > Add language > Hindi > Upload file > "With timing" > Hindi.srt. Do the same for English with English.srt.
-• Related video: link your full Titanic documentary, so a link to it appears under the Short.
+• Related video (IMPORTANT): in YouTube Studio > the Short > Details > "Related video", pick your full Titanic documentary. The Short ends by asking viewers to tap the link below, and this is that link.
 • Altered or synthetic content: choose YES (3D animation and a cloned narration voice).
 • Audience: "No, it's not made for kids".
 • Language: Hindi. Category: Education.
