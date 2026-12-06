@@ -1,0 +1,173 @@
+h1	Kya aapne kabhi socha hai, ki ek simple Microsoft Word document se, aap professional Resume, Office Letter, aur Business Documents bana sakte hain?
+h2	Lekin problem ye hai, ki bahut saare log Word use toh karte hain, par unhe iske important features pata hi nahi hote.
+h3	Aaj hum Word ko bilkul zero se seekhenge. So, welcome to LEARN VEXA!
+h4	Is video mein hum Word ka interface, formatting, tables, page layout, header footer, aur saving, sab kuch step by step seekhenge.
+h5	Aur last mein, hum milkar ek professional office application banayenge, aur use PDF mein save karenge.
+h6	Toh video ko end tak zaroor dekhiye. Chaliye shuru karte hain!
+w1	Sabse pehle samajhte hain, ki Microsoft Word hai kya.
+w2	Microsoft Word ek word processing software hai, jise Microsoft company ne banaya hai.
+w3	Word processing ka matlab hai, text ko type karna, edit karna, format karna, aur print karna.
+w4	Ye Microsoft Office package ka hissa hai, jisme Excel aur PowerPoint bhi aate hain.
+w5	Word ki file ko document kehte hain, aur iska extension hota hai, .docx
+u1	Ab dekhte hain, ki Word ka use kahan kahan hota hai.
+u2	Offices mein letters, applications, notices, aur reports Word mein hi banaye jaate hain.
+u3	Students isme assignments, projects, aur notes banate hain.
+u4	Job dhoondhne wale log isme apna resume, aur cover letter banate hain.
+u5	Aur business mein invoices, agreements, aur proposals ke liye bhi Word use hota hai.
+u6	Matlab, computer seekhne wale har insaan ko Word aana hi chahiye.
+o1	Chaliye, ab Word ko open karte hain.
+o2	Neeche taskbar mein Start button par click kijiye.
+o3	Search box mein type kijiye, word.
+o4	Ab result mein Word app dikh raha hai, is par click kijiye.
+o5	Agar desktop par Word ka shortcut ho, toh us par double click karke bhi Word khul jaata hai.
+s1	Word open hote hi, sabse pehle ye Start screen aati hai.
+s2	Left side mein Home, New, aur Open ke options hain.
+s3	Beech mein naya document banane ke options hain, aur neeche Recent list mein aapki purani files dikhti hain.
+s4	Kisi purani file ko kholna ho, toh bas Recent list mein us par click kar dijiye.
+b1	Yahan sabse pehla option hai, Blank document.
+b2	Blank document ek khaali page hota hai, jisme aap zero se apna content likhte hain.
+t1	Iske saath hi aapko ready-made Templates bhi milte hain.
+t2	More templates par click karte hain.
+t3	Dekhiye, yahan Resume, Letter, Report, Invoice, aur Calendar jaise bahut saare designs ready hain.
+t4	Template choose karke, aapko sirf apni details bharni hoti hain, design pehle se bana hota hai.
+t5	Lekin seekhne ke liye, hum Blank document se shuru karenge. Back jaakar Blank document par click karte hain.
+i1	Ye hai Word ka main window. Ab iske har hisse ko ek ek karke samajhte hain.
+i2	Beech mein ye safed area aapka page hai, jahan aap typing karte hain.
+i3	Ye blink karti hui line cursor hai, jo batati hai ki text kahan type hoga.
+i4	Neeche Status bar hai, jisme page number, word count, aur zoom dikhta hai.
+tb1	Sabse upar ye Title bar hai.
+tb2	Isme aapki file ka naam dikhta hai. Abhi naam hai, Document1.
+tb3	Right side mein teen buttons hain, Minimize, Maximize, aur Close.
+q1	Title bar ke left mein, ye chhote icons Quick Access Toolbar hain.
+q2	Isme Save, Undo, aur Redo jaise sabse zyada use hone wale buttons hote hain, taaki aap ek click mein kaam kar saken.
+q3	Is chhote arrow se aap apne pasand ke buttons bhi isme add kar sakte hain.
+r1	Ab aate hain Word ke sabse important hisse par, jise Ribbon kehte hain.
+r2	Upar File, Home, Insert, Design, Layout, jaise naam dikh rahe hain, inhe Tabs kehte hain.
+r3	Har tab par click karne se, neeche uske alag tools aa jaate hain. Dekhiye, Insert par click kiya, toh Insert ke tools aa gaye.
+r4	Aur tools ko chhote chhote Groups mein baanta gaya hai, jaise Font group, Paragraph group.
+hm1	Wapas Home tab par aate hain. Home tab mein wo tools hain, jo hum roz sabse zyada use karte hain.
+hm2	Isme Clipboard, Font, Paragraph, Styles, aur Editing ke groups hain.
+hm3	Practice ke liye, pehle page par thoda text type kar lete hain.
+f1	Kisi bhi text ki styling badalne se pehle, use select karna zaroori hai.
+f2	Mouse se drag karke heading ko select karte hain.
+f3	Ab Font box ke arrow par click kijiye. Yahan bahut saare fonts ki list hai.
+f4	Hum Arial Black choose karte hain. Dekhiye, heading ka font badal gaya.
+f5	Ab bagal mein Font Size box hai. Isse text chhota ya bada hota hai.
+f6	Size 24 select karte hain. Ab heading kaafi badi aur clear dikh rahi hai.
+bi1	Ab baat karte hain Bold, Italic, aur Underline ki.
+bi2	Bold se text mota ho jaata hai. Iska shortcut hai, Ctrl + B.
+bi3	Italic se text thoda tircha ho jaata hai. Shortcut hai, Ctrl + I.
+bi4	Aur Underline se text ke neeche line aa jaati hai. Shortcut hai, Ctrl + U.
+bi5	Important words ko highlight karne ke liye, ye teeno tools bahut kaam aate hain.
+fc1	Ab text ka rang badalte hain. Heading select karke, Font Color ke arrow par click kijiye.
+fc2	Yahan se blue color choose karte hain. Heading ab blue ho gayi.
+fc3	Aur ye bagal wala tool hai, Text Highlight Color. Ye bilkul highlighter pen ki tarah kaam karta hai.
+fc4	Kisi zaroori line ko select karke yellow highlight lagaiye, wo turant nazar mein aa jaati hai.
+al1	Ab Paragraph group mein aate hain. Sabse pehle Text Alignment.
+al2	Alignment se tay hota hai, ki text page par left mein rahega, beech mein, ya right mein.
+al3	Heading par click karke Center par click kijiye. Heading page ke beech mein aa gayi. Shortcut hai, Ctrl + E.
+al4	Align Right se text right side chala jaata hai, aur Align Left se wapas left.
+al5	Aur Justify se paragraph dono taraf se barabar ho jaata hai, jo letters aur reports mein bahut professional lagta hai.
+bu1	Jab aapko koi list banani ho, tab Bullets aur Numbering kaam aate hain.
+bu2	Hum course ke topics ki list type karte hain. Word, Excel, PowerPoint, aur Internet.
+bu3	In lines ko select karke Bullets par click kijiye. Har line ke aage ek dot aa gaya.
+bu4	Agar steps ya sequence dikhana ho, toh Numbering use kijiye. Ab har line ke aage 1, 2, 3 aa gaya.
+sp1	Ab Line aur Paragraph Spacing samajhte hain.
+sp2	Line spacing matlab, do lines ke beech ki doori. Paragraph select karke, is Line Spacing button par click kijiye.
+sp3	1.5 choose karte hain. Dekhiye, lines ke beech thodi jagah badh gayi, aur text padhne mein aasaan ho gaya.
+sp4	Isi menu mein, paragraph se pehle aur baad mein space add karne ka option bhi hota hai.
+cc1	Ab seekhte hain Copy, Cut, aur Paste.
+cc2	Copy ka matlab hai, text ki ek copy banana. Text select karke Copy par click kijiye, ya Ctrl + C dabaiye.
+cc3	Ab jahan text chahiye, wahan click karke Paste kijiye. Shortcut hai, Ctrl + V.
+cc4	Cut, text ko ek jagah se hata kar doosri jagah le jaane ke liye hota hai. Iska shortcut hai, Ctrl + X.
+cc5	Yaani copy mein original text wahin rehta hai, aur cut mein text apni jagah se hat jaata hai.
+ur1	Galti ho jaaye toh ghabraiye mat. Undo button aapka last kaam wapas le leta hai. Shortcut hai, Ctrl + Z.
+ur2	Dekhiye, maine galti se ek line delete kar di. Undo dabaya, toh line wapas aa gayi.
+ur3	Aur Redo, undo kiye hue kaam ko dobara kar deta hai. Iska shortcut hai, Ctrl + Y.
+fp1	Ab ek bahut kamaal ka tool, Format Painter.
+fp2	Ye ek text ki formatting copy karke, doosre text par laga deta hai.
+fp3	Pehle formatted text par click kijiye, phir Format Painter par click kijiye. Mouse ka cursor brush ban gaya.
+fp4	Ab jis text par formatting chahiye, us par drag kijiye. Same formatting turant lag gayi, wo bhi bina dobara settings kiye.
+in1	Home tab ho gaya. Ab chalte hain Insert tab par.
+in2	Insert tab se aap document mein table, picture, shapes, header, footer, aur page number jaisi cheezein daal sakte hain.
+ta1	Sabse pehle Table. Table data ko rows aur columns mein saaf saaf dikhane ke kaam aata hai.
+ta2	Table par click kijiye, aur grid mein mouse le jaakar, 3 columns aur 4 rows select kijiye.
+ta3	Table ban gayi. Ab har cell mein click karke data type kijiye, jaise Course, Duration, aur Fees.
+ta4	Ek cell se agle cell mein jaane ke liye, Tab key dabaiye.
+ta5	Table select karte hi upar Table Design tab aata hai, jisse aap ek click mein table ko sundar design de sakte hain.
+pi1	Ab document mein picture lagate hain. Insert tab mein Pictures par click kijiye, aur This Device choose kijiye.
+pi2	Apne computer se image select karke Insert dabaiye. Picture document mein aa gayi.
+pi3	Corners ke in chhote circles ko drag karke, aap picture ka size chhota ya bada kar sakte hain.
+pi4	Aur Shapes mein rectangle, circle, arrow, aur star jaise shapes milte hain.
+pi5	Shape choose karke page par drag kijiye. Shape ban gaya. Shape Format tab se aap iska color bhi badal sakte hain.
+pl1	Ab chalte hain Layout tab par, jise purane versions mein Page Layout kaha jaata tha.
+pl2	Is tab se aap poore page ki setting karte hain, jaise margins, orientation, aur page size.
+mg1	Margins matlab, page ke charon taraf ki khaali jagah.
+mg2	Margins par click kijiye. Yahan Normal, Narrow, Moderate, aur Wide jaise options hain.
+mg3	Narrow choose kiya, toh text page ke kinaron ke paas aa gaya. Office letters ke liye Normal margin sabse sahi rehta hai.
+or1	Orientation se page ki disha badalti hai.
+or2	Portrait mein page khada hota hai, aur Landscape mein page leta hua hota hai.
+or3	Landscape par click kijiye. Badi tables aur certificates ke liye landscape best hai. Hum wapas Portrait kar dete hain.
+sz1	Ab Size option. Yahan se page ka size chuna jaata hai.
+sz2	India mein zyadatar A4 size use hota hai, jabki America mein Letter size chalta hai.
+sz3	Print karne se pehle hamesha check kijiye, ki page size A4 hi select ho.
+de1	Ab Design tab par click karte hain.
+de2	Yahan Themes aur Document Formatting ke ready-made styles hain, jinse poore document ka look ek saath badal jaata hai.
+de3	Colors aur Fonts se aap document ka color scheme aur font set bhi badal sakte hain.
+pb1	Design tab ke right side mein Page Background ke options hain.
+pb2	Page Borders par click kijiye. Box choose kijiye, style aur color select kijiye, aur OK dabaiye. Page ke charon taraf border aa gaya.
+pb3	Ab Watermark. Watermark page ke peeche halka sa likha hua text hota hai.
+pb4	Watermark par click karke Confidential choose kijiye. Ye important documents ko pehchaan dene ke kaam aata hai.
+hf1	Ab Header aur Footer. Header page ke sabse upar wala hissa hai, aur Footer sabse neeche wala.
+hf2	Inme likha text har page par apne aap repeat hota hai, jaise company ka naam ya address.
+hf3	Insert tab mein Header par click kijiye, aur Blank choose kijiye. Ab yahan type kijiye, LEARN VEXA Computer Classes.
+hf4	Header se bahar aane ke liye, Close Header and Footer par click kijiye, ya page par double click kijiye.
+pn1	Lambe documents mein Page Numbers bahut zaroori hote hain.
+pn2	Insert tab mein Page Number par click kijiye, Bottom of Page choose kijiye, aur center wala design select kijiye.
+pn3	Ab har page ke neeche beech mein, page number apne aap aa jaayega.
+fr1	Ab ek time bachane wala feature, Find and Replace.
+fr2	Ctrl + F dabaiye. Navigation pane mein jo word search karenge, wo document mein highlight ho jaayega.
+fr3	Aur kisi word ko har jagah badalna ho, toh Ctrl + H dabaiye. Find what mein purana word, aur Replace with mein naya word likhiye.
+fr4	Replace All par click kiya, aur poore document mein word ek saath badal gaya.
+sg1	Typing mein galtiyan ho jaana normal hai. Word galat spelling ke neeche laal line dikhata hai.
+sg2	Aur grammar ki galti par neeli double line aati hai.
+sg3	Galat word par right click kijiye, aur sahi spelling choose kar lijiye.
+sg4	Poore document ko ek saath check karne ke liye, Review tab mein Spelling & Grammar, ya naye versions mein Editor par click kijiye, ya F7 dabaiye.
+wc1	Review tab mein hi Word Count ka option hai.
+wc2	Is par click karte hi pata chal jaata hai, ki document mein kitne pages, words, aur characters hain.
+wc3	Neeche status bar mein bhi word count hamesha dikhta rehta hai.
+sv1	Ab sabse zaroori kaam, document ko Save karna. Save na kiya, toh saari mehnat ja sakti hai.
+sv2	Ctrl + S dabaiye, ya File mein jaakar Save As par click kijiye.
+sv3	Browse par click karke folder choose kijiye, file ka naam likhiye, aur Save dabaiye.
+sv4	Save aur Save As mein farq ye hai, ki Save usi file ko update karta hai, aur Save As se aap file ki nayi copy, naye naam se bana sakte hain.
+ff1	Save As mein, Save as type ki list mein bahut saare formats hote hain.
+ff2	Word Document yaani .docx, editable format hai. Isse aap baad mein file ko edit kar sakte hain.
+ff3	Aur PDF, share karne ke liye best hai, kyunki ye har device par bilkul same dikhta hai, aur aasaani se edit nahi hota.
+pr1	Ab Print. Ctrl + P dabaiye, ya File mein Print par click kijiye.
+pr2	Right side mein Print Preview dikhta hai, yaani page print hone ke baad kaisa dikhega.
+pr3	Left mein printer choose kijiye, copies ki sankhya daaliye, pages aur orientation check kijiye, aur Print button dabaiye.
+pr4	Hamesha print se pehle preview zaroor dekhiye, isse kaagaz aur time dono bachte hain.
+ks1	Ab kuch zaroori Keyboard Shortcuts, jo aapka kaam bahut fast kar denge.
+ks2	Ctrl + N se naya document, Ctrl + O se file open, aur Ctrl + S se save.
+ks3	Ctrl + A se poora text select, aur Ctrl + C se copy.
+ks3b	Ctrl + X se cut, aur Ctrl + V se paste.
+ks4	Ctrl + Z se undo, aur Ctrl + Y se redo.
+ks5	Ctrl + B, I, aur U se bold, italic, aur underline. Aur Ctrl + P se print.
+ks6	In shortcuts ka screenshot le lijiye, aur roz practice kijiye.
+pp1	Ab jo kuch seekha, us sabko milakar ek professional office application banate hain.
+pp2	Ctrl + N se naya blank document kholiye. Pehle Layout tab mein Margins Normal, aur Size A4 check kar lete hain.
+pp3	Ab application type karte hain. Sabse upar To, phir receiver ka designation aur company ka naam.
+pp4	Phir date, aur subject line. Subject ko select karke Bold aur Underline kar dete hain, taaki wo alag se dikhe.
+pp5	Ab Respected Sir, aur uske baad application ki main body type karte hain.
+pp6	Body paragraph ko select karke Justify kar dete hain, aur line spacing 1.15 rakhte hain.
+pp7	Last mein Yours faithfully, aur apna naam likhte hain.
+pp8	Ab ise professional touch dete hain. Upar heading, Leave Application, ko center karke bold kar dete hain.
+pp9	Insert tab se Header mein company ka naam, aur Footer mein Page Number add karte hain.
+pp10	Ctrl + S dabakar, ise Leave Application naam se save kar dete hain.
+pp11	Aur ab PDF banate hain. File mein Export par jaakar, Create PDF par click kijiye, aur Publish dabaiye.
+pp12	Dekhiye, hamari application PDF ban kar khul gayi. Ab aap ise email ya WhatsApp par kisi ko bhi bhej sakte hain.
+rc1	Toh dosto, aaj humne Microsoft Word ki saari basic cheezein seekh li.
+rc2	Interface, formatting, tables, pictures, page layout, header footer, find replace, save, PDF, aur print.
+rc3	Aaj ki practice ke liye, aap apne liye ek leave application khud banaiye.
+rc4	Next video mein hum seekhenge, Word mein professional Resume kaise banate hain, step by step.
+rc5	Agar video pasand aaya ho, toh like kijiye, share kijiye, aur LEARN VEXA ko subscribe zaroor kijiye. Thank you!

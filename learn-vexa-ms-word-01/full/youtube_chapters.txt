@@ -1,0 +1,40 @@
+0:00 Intro
+0:39 01. What is Microsoft Word?
+1:06 02. Uses of MS Word
+1:33 03. How to Open MS Word
+1:51 04. Word Start Screen
+2:09 05. Blank Document + Templates
+2:44 07. Word Interface
+3:07 08. Title Bar
+3:17 09. Quick Access Toolbar
+3:31 10. Ribbon and Tabs
+3:58 11. Home Tab
+4:23 12. Font and Font Size
+4:51 13. Bold, Italic & Underline
+5:19 14. Font Color and Highlight
+5:41 15. Text Alignment
+6:13 16. Bullets and Numbering
+6:40 17. Line and Paragraph Spacing
+7:03 18. Copy, Cut and Paste
+7:36 19. Undo and Redo
+7:54 20. Format Painter
+8:21 21. Insert Tab
+8:34 22. Tables
+9:06 23. Pictures and Shapes
+9:36 24. Page Layout
+9:46 25. Margins
+10:05 26. Orientation
+10:19 27. Page Size
+10:32 28. Design Tab
+10:46 29. Page Borders and Watermark
+11:11 30. Header and Footer
+11:36 31. Page Numbers
+11:52 32. Find and Replace
+12:15 33. Spelling and Grammar
+12:37 34. Word Count
+12:50 35. Save and Save As
+13:18 36. File Formats: DOCX and PDF
+13:38 37. Print and Print Preview
+14:04 38. Useful Keyboard Shortcuts
+14:40 39. Practical Project: Office Application
+16:41 40. Recap and Next Video
