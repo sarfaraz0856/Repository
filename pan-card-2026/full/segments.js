@@ -154,7 +154,7 @@ module.exports = {
 
   G: (L) => ({
     url: 'https://tinpan.proteantech.in/services/pan/pan-aocode.html',
-    steps: [{ at: 0.2, v: ['STEP 7', 'AO Code'] }],
+    steps: [{ at: 0.2, v: ['STEP 8', 'AO Code'] }],
     scrolls: [{ a: s(L, 0, 0.2), z: s(L, 0, 1.1), sel: 'text=Search Your AO Code', frac: 0.15 }],
     hl: [
       { a: s(L, 0, 1.0), z: e(L, 0, 0.3), sel: 'text=Search Your AO Code' },
@@ -169,7 +169,7 @@ module.exports = {
 
   H: (L) => ({
     url: 'https://tin.tin.proteantech.in/pantan/StatusTrack.html',
-    steps: [{ at: 0.2, v: ['STEP 9', 'Track Status'] }],
+    steps: [{ at: 0.2, v: ['STEP 10', 'Track Status'] }],
     actions: [
       { at: s(L, 1, 0.9), click: '[name=ST_SEARCH_TYPE]', fake: true, run: (p) => p.selectOption('[name=ST_SEARCH_TYPE]', { label: 'PAN - New / Change Request' }) },
       { at: s(L, 2, 0.2), click: '[name=ST_SEARCH_OPTION]' },

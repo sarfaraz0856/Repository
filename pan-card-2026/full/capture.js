@@ -56,7 +56,7 @@ const OVERLAY = (ADDR) => {
   };
 };
 
-const SEGMENTS = require('./segments.js');
+const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js') };
 
 (async () => {
   const cfg = SEGMENTS[SEG](T.lines);
@@ -80,6 +80,7 @@ const SEGMENTS = require('./segments.js');
   const jobs = (cfg.type || []).map((j) => ({ ...j, n: 0, started: false }));
   let cur = { ...(cfg.cursorStart || { x: VW * 0.7, y: VH * 0.7 }) };
   let scrollY = 0;
+  let curUrl = cfg.urlShown || cfg.url;
   const typeUrl = cfg.typeUrl; // {a, z}
   const coverOut = typeUrl ? typeUrl.z + 0.25 : 0.0;
 
@@ -91,6 +92,7 @@ const SEGMENTS = require('./segments.js');
         done.add(k);
         if (act.click) { const bx = await box(act.click); if (bx) { const c = { x: bx.x + (act.dx ?? bx.width / 2), y: bx.y + bx.height / 2 }; clicks.push({ at: t, ...c }); if (!act.fake) await p.mouse.click(c.x, c.y); await p.waitForTimeout(act.wait || 300); } }
         if (act.run) await act.run(p);
+        if (act.goto) { await p.goto(act.goto, { waitUntil: 'networkidle', timeout: 120000 }); await p.waitForTimeout(600); await p.evaluate(OVERLAY, ADDR); curUrl = act.goto; scrollY = 0; if (cfg.prep) await cfg.prep(p); }
         if (act.blur) await p.evaluate((s) => { const e = document.querySelector(s); if (e) e.style.filter = 'blur(6px)'; }, act.blur);
       }
     }
@@ -153,7 +155,7 @@ const SEGMENTS = require('./segments.js');
       }
       calls.push({ x, y, o: fade(k.a, k.z), html: k.html, cls: k.cls });
     }
-    const url = cfg.urlShown || cfg.url;
+    const url = curUrl;
     const nT = typeUrl ? Math.floor(lerp(0, url.length, ease((t - typeUrl.a) / (typeUrl.z - typeUrl.a)))) : url.length;
     const s = {
       url: typeUrl && t < typeUrl.a ? '' : url.slice(0, nT),
