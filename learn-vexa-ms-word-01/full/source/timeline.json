@@ -832,39 +832,64 @@
 },
 "pp11": {
 "s": 985.397,
-"d": 5.797,
+"d": 6.334,
 "wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/pp11.wav"
 },
+"pp11b": {
+"s": 992.081,
+"d": 4.916,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/pp11b.wav"
+},
+"pp11c": {
+"s": 997.347,
+"d": 7.848,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/pp11c.wav"
+},
+"pp11d": {
+"s": 1005.545,
+"d": 5.65,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/pp11d.wav"
+},
 "pp12": {
-"s": 993.664,
+"s": 1012.305,
 "d": 7.761,
 "wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/pp12.wav"
 },
+"pp13": {
+"s": 1020.416,
+"d": 7.369,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/pp13.wav"
+},
+"pp14": {
+"s": 1028.135,
+"d": 5.018,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/pp14.wav"
+},
 "rc1": {
-"s": 1002.675,
+"s": 1034.403,
 "d": 4.302,
 "wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/rc1.wav"
 },
 "rc2": {
-"s": 1007.327,
+"s": 1039.055,
 "d": 6.736,
 "wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/rc2.wav"
 },
 "rc3": {
-"s": 1014.414,
+"s": 1046.141,
 "d": 4.283,
 "wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/rc3.wav"
 },
 "rc4": {
-"s": 1019.047,
+"s": 1050.775,
 "d": 9.121,
 "wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/rc4.wav"
 },
 "rc5": {
-"s": 1028.518,
+"s": 1060.246,
 "d": 6.218,
 "wav": "/tmp/claude-0/s/806278690135/scratchpad/full/final/rc5.wav"
 }
 },
-"total": 1036.09
+"total": 1067.81
 }

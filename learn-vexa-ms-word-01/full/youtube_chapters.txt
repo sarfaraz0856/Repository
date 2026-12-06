@@ -37,4 +37,4 @@
 13:38 37. Print and Print Preview
 14:04 38. Useful Keyboard Shortcuts
 14:40 39. Practical Project: Office Application
-16:41 40. Recap and Next Video
+17:13 40. Recap and Next Video

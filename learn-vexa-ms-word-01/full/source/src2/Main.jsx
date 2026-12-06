@@ -7,7 +7,7 @@ import {hitTest, resolveRect} from './engine';
 import {NAVY, TEAL, BLUE, AMBER, WBLUE, UI, SEGOE, TitleBar, Ribbon, StatusBar, Taskbar, Wallpaper, DesktopIcons, Icon} from './ui';
 import {layoutDoc, Page, Ruler, wordCount, findMatches} from './doc';
 import {Dropdown, Dialog, Backstage, StartScreen, TemplatesPage, StartMenu, Splash, NavPane, EditorPane, typedVal} from './overlays';
-import {CARDS, SaveVs, Mono, ramp, pop, outE} from './cards';
+import {CARDS, SaveVs, PdfVsDocx, Mono, ramp, pop, outE} from './cards';
 
 export const FPS = 30;
 export const TOTAL = TL.total;
@@ -263,10 +263,15 @@ const Watermark = ({card}) => (
   </div>
 );
 const CHAPTERS = E.chips.map((c) => c.t);
+// EP01 v3: only the PDF part at the end was re-rendered. The bar keeps the exact
+// mapping of the earlier render up to SPL, then runs piecewise-linear to 100%.
+const OLD_TOTAL = 1036.09, SPL = 975.0, RC1_OLD = 1002.675;
+const KN = [[0, 0], [SPL, SPL / OLD_TOTAL], [TL.beats.rc1.s, RC1_OLD / OLD_TOTAL], [TOTAL, 1]];
+const pmap = (x) => { for (let i = 1; i < KN.length; i++) { const [a, fa] = KN[i - 1], [b, fb] = KN[i]; if (x <= b) return fa + (fb - fa) * Math.max(0, x - a) / (b - a); } return 1; };
 const Progress = ({t}) => (
   <div style={{position: 'absolute', left: 0, bottom: 0, width: 1920, height: 6, background: 'rgba(0,0,0,0.25)'}}>
-    <div style={{height: 6, width: `${(t / TOTAL) * 100}%`, background: `linear-gradient(90deg, ${TEAL}, ${BLUE})`}} />
-    {CHAPTERS.map((c, i) => <div key={i} style={{position: 'absolute', left: `${(c / TOTAL) * 100}%`, top: 0, width: 2, height: 6, background: 'rgba(255,255,255,0.7)'}} />)}
+    <div style={{height: 6, width: `${pmap(t) * 100}%`, background: `linear-gradient(90deg, ${TEAL}, ${BLUE})`}} />
+    {CHAPTERS.map((c, i) => <div key={i} style={{position: 'absolute', left: `${pmap(c) * 100}%`, top: 0, width: 2, height: 6, background: 'rgba(255,255,255,0.7)'}} />)}
   </div>
 );
 
@@ -304,6 +309,7 @@ export const Main = () => {
       {!card && E.clicks.map((c, i) => { if (t < c.t || t > c.t + 0.5) return null; const p = toOut(C, c.p); const u = ramp(t, c.t, c.t + 0.5, 0, 1, outE); return <div key={i} style={{position: 'absolute', left: p.x - 30 * u, top: p.y - 30 * u, width: 60 * u, height: 60 * u, borderRadius: '50%', border: `4px solid ${c.right ? '#FF7A45' : AMBER}`, background: 'rgba(255,200,69,0.22)', opacity: 1 - u}} />; })}
       {!card && E.callouts.map((c, i) => (t > c.t0 - 0.1 && t < c.t1 + 0.1 ? <Callout key={i} c={c} C={C} t={t} /> : null))}
       {S.overlayCard === 'saveVs' && <SaveVs t={t} B={B} />}
+      {S.overlayCard === 'pdfVsDocx' && <PdfVsDocx t={t} B={B} />}
       {cur}
       <Chip t={t} />
       <Badge t={t} />

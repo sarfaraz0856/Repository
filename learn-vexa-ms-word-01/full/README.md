@@ -1,6 +1,6 @@
 # Learn Vexa – MS Word Complete Course · Video 01 (Full)
 
-**Microsoft Word Complete Basics for Beginners** — about 17:16, 1920×1080, 30 fps, -16 LUFS.
+**Microsoft Word Complete Basics for Beginners** — about 17:48, 1920×1080, 30 fps, -16 LUFS.
 
 The video file `LearnVexa_MSWord_EP01_FULL.mp4` is in this folder.
 
@@ -34,3 +34,19 @@ What changed:
 - Voice and SFX are now limited separately and gently. Loudness is -16 LUFS, true peak -1.5 dBTP.
 
 Scripts are in `source/audio_fix/`.
+
+## v3: save as PDF with Save As
+
+In the final project, the PDF is no longer made with File → Export → Create PDF. The video now shows:
+
+1. File → Save As → Browse.
+2. In *Save as type*, choose **PDF (\*.pdf)**.
+3. *Optimize for*: Standard (good for both print and online).
+4. Tick *Open file after publishing*.
+5. Click Save. The PDF opens.
+
+A card at the end explains the difference: the Word file (.docx) stays the same and is where you make edits; the PDF is a separate file for sharing and printing. To change the PDF, edit the .docx and use Save As → PDF again.
+
+Six new or replaced voice lines (`pp11`, `pp11b`, `pp11c`, `pp11d`, `pp13`, `pp14`) were made with the same clone and cleaned the same way.
+
+Only the part from 16:20 onward was re-rendered. The earlier footage is unchanged.

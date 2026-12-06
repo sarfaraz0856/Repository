@@ -150,13 +150,14 @@ pr2|राइट साइड में प्रिंट प्रीव्य
 pr3|लेफ़्ट में प्रिंटर चूज़ कीजिए, कॉपीज़ की संख्या डालिए, पेजेज़ और ओरिएंटेशन चेक कीजिए, और प्रिंट बटन दबाइए।|Left mein *printer* choose kijiye, *copies* ki sankhya daaliye, pages aur orientation check kijiye, aur *Print* button dabaiye.
 pr4|हमेशा प्रिंट से पहले प्रीव्यू ज़रूर देखिए, इससे कागज़ और टाइम दोनों बचते हैं।|Hamesha print se pehle *preview* zaroor dekhiye, isse kaagaz aur time dono bachte hain.
 ks1|अब कुछ ज़रूरी कीबोर्ड शॉर्टकट्स, जो आपका काम बहुत फ़ास्ट कर देंगे।|Ab kuch zaroori *Keyboard Shortcuts*, jo aapka kaam bahut fast kar denge.
-ks2|कंट्रोल प्लस एन से नया डॉक्यूमेंट, कंट्रोल प्लस ओ से फ़ाइल ओपन, और कंट्रोल प्लस एस से सेव।|*Ctrl + N* se naya document, *Ctrl + O* se file open, aur *Ctrl + S* se save.
-ks3|कंट्रोल प्लस ए से पूरा टेक्स्ट सेलेक्ट, कंट्रोल प्लस सी से कॉपी, कंट्रोल प्लस एक्स से कट, और कंट्रोल प्लस वी से पेस्ट।|*Ctrl + A* se poora text select, *Ctrl + C* se copy, *Ctrl + X* se cut, aur *Ctrl + V* se paste.
-ks4|कंट्रोल प्लस ज़ेड से अनडू, और कंट्रोल प्लस वाई से रीडू।|*Ctrl + Z* se undo, aur *Ctrl + Y* se redo.
+ks2|नया डॉक्यूमेंट बनाने के लिए कंट्रोल एन, फ़ाइल ओपन करने के लिए कंट्रोल ओ, और सेव करने के लिए कंट्रोल एस।|Ctrl + N se naya document, Ctrl + O se file open, aur Ctrl + S se save.
+ks3|पूरा टेक्स्ट सेलेक्ट करने के लिए कंट्रोल ए, और कॉपी करने के लिए कंट्रोल सी।|Ctrl + A se poora text select, aur Ctrl + C se copy.
+ks3b|कट करने के लिए कंट्रोल एक्स, और पेस्ट करने के लिए कंट्रोल वी।|Ctrl + X se cut, aur Ctrl + V se paste.
+ks4|कंट्रोल ज़ेड से अनडू, और कंट्रोल वाई से रीडू।|Ctrl + Z se undo, aur Ctrl + Y se redo.
 ks5|कंट्रोल प्लस बी, आई, और यू से बोल्ड, इटैलिक, और अंडरलाइन। और कंट्रोल प्लस पी से प्रिंट।|*Ctrl + B*, *I*, aur *U* se bold, italic, aur underline. Aur *Ctrl + P* se print.
 ks6|इन शॉर्टकट्स का स्क्रीनशॉट ले लीजिए, और रोज़ प्रैक्टिस कीजिए।|In shortcuts ka *screenshot* le lijiye, aur roz practice kijiye.
 pp1|अब जो कुछ सीखा, उस सबको मिलाकर एक प्रोफेशनल ऑफ़िस एप्लिकेशन बनाते हैं।|Ab jo kuch seekha, us sabko milakar ek professional *office application* banate hain.
-pp2|कंट्रोल प्लस एन से नया ब्लैंक डॉक्यूमेंट खोलिए। पहले लेआउट टैब में मार्जिन्स नॉर्मल, और साइज़ ए फ़ोर चेक कर लेते हैं।|*Ctrl + N* se naya blank document kholiye. Pehle *Layout* tab mein *Margins Normal*, aur *Size A4* check kar lete hain.
+pp2|कंट्रोल एन से नया ब्लैंक डॉक्यूमेंट खोलिए। पहले लेआउट टैब में मार्जिन्स नॉर्मल, और साइज़ ए फ़ोर चेक कर लेते हैं।|Ctrl + N se naya blank document kholiye. Pehle Layout tab mein Margins Normal, aur Size A4 check kar lete hain.
 pp3|अब एप्लिकेशन टाइप करते हैं। सबसे ऊपर टू, फिर रिसीवर का डेज़िग्नेशन और कंपनी का नाम।|Ab application type karte hain. Sabse upar *To*, phir receiver ka *designation* aur *company ka naam*.
 pp4|फिर डेट, और सब्जेक्ट लाइन। सब्जेक्ट को सेलेक्ट करके बोल्ड और अंडरलाइन कर देते हैं, ताकि वो अलग से दिखे।|Phir *date*, aur *subject* line. Subject ko select karke *Bold* aur *Underline* kar dete hain, taaki wo alag se dikhe.
 pp5|अब रिस्पेक्टेड सर, और उसके बाद एप्लिकेशन की मेन बॉडी टाइप करते हैं।|Ab *Respected Sir*, aur uske baad application ki *main body* type karte hain.
@@ -164,9 +165,14 @@ pp6|बॉडी पैराग्राफ़ को सेलेक्ट क
 pp7|लास्ट में यॉर्स फ़ेथफ़ुली, और अपना नाम लिखते हैं।|Last mein *Yours faithfully*, aur apna *naam* likhte hain.
 pp8|अब इसे प्रोफेशनल टच देते हैं। ऊपर हेडिंग, लीव एप्लिकेशन, को सेंटर करके बोल्ड कर देते हैं।|Ab ise professional touch dete hain. Upar heading, *Leave Application*, ko *center* karke *bold* kar dete hain.
 pp9|इन्सर्ट टैब से हेडर में कंपनी का नाम, और फ़ुटर में पेज नंबर ऐड करते हैं।|Insert tab se *Header* mein company ka naam, aur *Footer* mein *Page Number* add karte hain.
-pp10|कंट्रोल प्लस एस दबाकर, इसे लीव एप्लिकेशन नाम से सेव कर देते हैं।|*Ctrl + S* dabakar, ise *Leave Application* naam se save kar dete hain.
-pp11|और अब पीडीएफ़ बनाते हैं। फ़ाइल में एक्सपोर्ट पर जाकर, क्रिएट पीडीएफ़ पर क्लिक कीजिए, और पब्लिश दबाइए।|Aur ab *PDF* banate hain. File mein *Export* par jaakar, *Create PDF* par click kijiye, aur *Publish* dabaiye.
+pp10|कंट्रोल एस दबाकर, इसे लीव एप्लिकेशन नाम से सेव कर देते हैं।|Ctrl + S dabakar, ise Leave Application naam se save kar dete hain.
+pp11|अब इसी एप्लिकेशन को पीडीएफ़ में सेव करते हैं। फ़ाइल में जाकर सेव ऐज़ पर क्लिक कीजिए, और ब्राउज़ दबाइए।|Ab isi application ko *PDF* mein save karte hain. *File* mein jaakar *Save As* par click kijiye, aur *Browse* dabaiye.
+pp11b|फ़ाइल का नाम वही रहने दीजिए। अब सेव ऐज़ टाइप की लिस्ट खोलिए, और इसमें पीडीएफ़ चुनिए।|File ka naam wahi rehne dijiye. Ab *Save as type* ki list kholiye, aur ismein *PDF* chuniye.
+pp11c|पीडीएफ़ चुनते ही नीचे कुछ नए ऑप्शन्स आ जाते हैं। ऑप्टिमाइज़ फ़ॉर में स्टैंडर्ड रहने दीजिए, ये प्रिंट और ऑनलाइन, दोनों के लिए सही है।|PDF chunte hi neeche kuch naye options aa jaate hain. *Optimize for* mein *Standard* rehne dijiye, ye print aur online, dono ke liye sahi hai.
+pp11d|और ओपन फ़ाइल आफ़्टर पब्लिशिंग पर टिक लगा दीजिए, ताकि सेव होते ही पीडीएफ़ खुल जाए। अब सेव दबाइए।|Aur *Open file after publishing* par tick laga dijiye, taaki save hote hi PDF khul jaaye. Ab *Save* dabaiye.
 pp12|देखिए, हमारी एप्लिकेशन पीडीएफ़ बन कर खुल गई। अब आप इसे ईमेल या व्हाट्सऐप पर किसी को भी भेज सकते हैं।|Dekhiye, hamari application *PDF* ban kar khul gayi. Ab aap ise *email* ya *WhatsApp* par kisi ko bhi bhej sakte hain.
+pp13|ध्यान रखिए, सेव ऐज़ से पीडीएफ़ बनाने पर आपकी वर्ड फ़ाइल वैसी ही रहती है, और उसी नाम से एक अलग पीडीएफ़ फ़ाइल बन जाती है।|Dhyan rakhiye, *Save As* se PDF banane par aapki *Word file* waisi hi rehti hai, aur usi naam se ek alag *PDF file* ban jaati hai.
+pp14|आगे कोई बदलाव करना हो, तो वर्ड वाली फ़ाइल में बदलाव कीजिए, और दोबारा पीडीएफ़ सेव कर लीजिए।|Aage koi badlav karna ho, toh *Word* wali file mein badlav kijiye, aur dobara *PDF* save kar lijiye.
 rc1|तो दोस्तो, आज हमने माइक्रोसॉफ्ट वर्ड की सारी बेसिक चीज़ें सीख लीं।|Toh dosto, aaj humne Microsoft Word ki saari *basic* cheezein seekh li.
 rc2|इंटरफ़ेस, फ़ॉर्मेटिंग, टेबल्स, पिक्चर्स, पेज लेआउट, हेडर फ़ुटर, फ़ाइंड रिप्लेस, सेव, पीडीएफ़, और प्रिंट।|*Interface*, *formatting*, *tables*, *pictures*, *page layout*, *header footer*, *find replace*, *save*, *PDF*, aur *print*.
 rc3|आज की प्रैक्टिस के लिए, आप अपने लिए एक लीव एप्लिकेशन खुद बनाइए।|Aaj ki practice ke liye, aap apne liye ek *leave application* khud banaiye.

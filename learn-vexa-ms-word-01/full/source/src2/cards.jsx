@@ -267,6 +267,37 @@ export const SaveVs = ({t, B}) => {
   );
 };
 
+export const PdfVsDocx = ({t, B}) => {
+  const b = B('pp13'), c = B('pp14');
+  const a = ramp(t, b.s, b.s + 0.35) * ramp(t, c.e + 0.1, c.e + 0.45, 1, 0);
+  const l = pop(t, b.at(0.15), 0.5), r = pop(t, b.at(0.62), 0.5), st = pop(t, c.s + 0.1, 0.5);
+  const RED = '#e5484d';
+  const Badge = ({txt, bg}) => <div style={{width: 74, height: 86, borderRadius: 10, background: bg, color: '#fff', fontFamily: UI, fontWeight: 900, fontSize: txt.length > 1 ? 26 : 44, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{txt}</div>;
+  const Panel = ({p, badge, bg, title, color, lines, file}) => (
+    <div style={{width: 640, height: 400, borderRadius: 22, background: 'rgba(255,255,255,0.06)', border: `3px solid ${color}`, padding: 34, boxSizing: 'border-box', opacity: Math.min(1, p), transform: `scale(${0.7 + 0.3 * p})`}}>
+      <div style={{display: 'flex', alignItems: 'center', gap: 22}}><Badge txt={badge} bg={bg} /><div style={{fontFamily: UI, fontWeight: 900, fontSize: 50, color}}>{title}</div></div>
+      <div style={{marginTop: 28, fontFamily: UI, fontSize: 30, color: '#e3ebfb', fontWeight: 600, lineHeight: 1.5}}>{lines}</div>
+      <div style={{marginTop: 22, display: 'inline-block', background: '#fff', borderRadius: 10, padding: '10px 16px', fontFamily: UI, fontWeight: 800, fontSize: 24, color: NAVY}}>{file}</div>
+    </div>
+  );
+  if (a <= 0) return null;
+  return (
+    <AbsoluteFill style={{opacity: a}}>
+      <AbsoluteFill style={{background: 'rgba(10,22,48,0.93)'}} />
+      <Title t={t} at={b.s} top={110} size={60}>Save As <Tag color={RED}>PDF</Tag> ke baad</Title>
+      <div style={{position: 'absolute', top: 250, width: '100%', display: 'flex', justifyContent: 'center', gap: 60}}>
+        <Panel p={l} badge="W" bg={WBLUE} title="WORD (.docx)" color={TEAL} lines={<>Waisi hi rehti hai.<br/><b style={{color: '#fff'}}>Edit</b> isi mein karein</>} file="Leave Application.docx" />
+        <Panel p={r} badge="PDF" bg={RED} title="PDF (.pdf)" color={RED} lines={<>Nayi alag file.<br/><b style={{color: '#fff'}}>Share</b> aur <b style={{color: '#fff'}}>Print</b> ke liye</>} file="Leave Application.pdf" />
+      </div>
+      <div style={{position: 'absolute', top: 720, width: '100%', display: 'flex', justifyContent: 'center', opacity: Math.min(1, st), transform: `translateY(${(1 - Math.min(1, st)) * 30}px)`}}>
+        <div style={{display: 'flex', alignItems: 'center', gap: 22, fontFamily: UI, fontWeight: 800, fontSize: 34, color: '#fff', background: 'rgba(255,255,255,0.08)', border: `2px solid ${AMBER}`, borderRadius: 16, padding: '18px 34px'}}>
+          <span style={{color: AMBER}}>Badlav?</span><span>.docx edit karein</span><span style={{color: AMBER}}>→</span><span>Save As</span><span style={{color: AMBER}}>→</span><span>PDF dobara</span>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 // ------------------------------------------------------------------ recap / next / outro
 const RECAP = ['Interface', 'Formatting', 'Tables', 'Pictures', 'Page Layout', 'Header & Footer', 'Find & Replace', 'Save', 'PDF', 'Print'];
 const Recap = ({t, B}) => {

@@ -1055,29 +1055,58 @@ export function buildStory(TL) {
   E.click(tFN2 + 0.3, 'dlg:dlgSave');
   set(tFN2 + 0.35, (S) => { S.dlg = null; S.title = 'Leave Application - Word'; });
   need('pp11', tFN2 + 0.8);
-  // pp11 export pdf
-  const tX = Math.max(tFN2 + 0.8, B('pp11').s);
-  E.click(tX, 'tab:File');
-  set(tX + 0.1, (S) => { S.backstage = 'export'; S.bsVals = {}; });
-  const tEx = Math.max(tX + 0.6, W('pp11', 'एक्सपोर्ट'));
-  E.click(tEx, 'bs:nav:Export');
-  const tCP = Math.max(tEx + 0.6, W('pp11', 'क्रिएट'));
-  E.click(tCP, 'bs:ex:pdf');
-  set(tCP + 0.05, (S) => { S.bsVals = {exSel: true}; });
-  E.click(tCP + 0.8, 'bs:ex:create');
-  set(tCP + 0.9, (S) => { S.backstage = null; S.dlg = 'publish'; S.dlgVals = {fname: 'Leave Application'}; });
-  call(tCP + 0.2, tCP + 0.85, 'CREATE PDF/XPS', 'bs:ex:pdf', {dir: 'right'});
-  const tPub = Math.max(tCP + 1.6, W('pp11', 'पब्लिश'));
-  cam(tCP + 1.0, R(1100, 760, 440, 120), 1.6);
-  E.click(tPub, 'dlg:dlgPublish');
-  set(tPub + 0.05, (S) => { S.dlg = null; S.publishing = {t0: tPub + 0.05}; });
-  full(tPub + 0.1);
-  need('pp12', tPub + 1.4);
+  // pp11 Save As -> PDF (File > Save As > Browse > Save as type: PDF)
+  const tF = Math.max(tFN2 + 0.8, W('pp11', 'फ़ाइल') - 0.1);
+  E.click(tF, 'tab:File');
+  set(tF + 0.1, (S) => { S.backstage = 'saveAs'; S.bsVals = {}; });
+  const tSA = Math.max(tF + 0.8, W('pp11', 'सेव ऐज़'));
+  E.click(tSA, 'bs:nav:Save As');
+  hl(tSA, tSA + 1.1, 'bs:nav:Save As');
+  const tBr2 = Math.max(tSA + 0.8, W('pp11', 'ब्राउज़'));
+  E.click(tBr2, 'bs:sa:browse');
+  set(tBr2 + 0.1, (S) => { S.backstage = null; S.dlg = 'saveAs'; S.dlgVals = {fname: 'Leave Application'}; S.dlgFolder = 'LEARN VEXA'; });
+  cam(tBr2 + 0.2, R(380, 150, 1160, 720), 1.15);
+  need('pp11b', tBr2 + 0.7);
+  // pp11b keep name, open Save as type, choose PDF
+  hl(Math.max(tBr2 + 0.3, B('pp11b').s), W('pp11b', 'अब'), 'dlg:fname');
+  const tLT = Math.max(tBr2 + 0.9, W('pp11b', 'लिस्ट'));
+  E.click(tLT, 'dlg:ftype');
+  set(tLT + 0.05, (S) => { S.dd = {name: 'saveType'}; });
+  cam(tLT, R(620, 640, 600, 380), 1.5);
+  const tPD = Math.max(tLT + 0.9, W('pp11b', 'पीडीएफ़'));
+  E.move(tPD - 0.6, 'dd:ft:4');
+  hl(tPD - 0.4, tPD + 0.3, 'dd:ft:4');
+  call(tPD - 0.4, tPD + 0.6, 'PDF (*.pdf)', 'dd:ft:4', {dir: 'right'});
+  E.click(tPD, 'dd:ft:4');
+  set(tPD + 0.05, (S) => { S.dd = null; S.dlgVals = {...S.dlgVals, ftype: 'pdf'}; });
+  need('pp11c', tPD + 0.7);
+  // pp11c new PDF options appear; Optimize for: Standard
+  const tO = Math.max(tPD + 0.7, B('pp11c').s);
+  cam(tO, R(600, 700, 920, 190), 1.75);
+  hl(tO + 0.2, W('pp11c', 'ऑप्टिमाइज़'), R(612, 722, 880, 140));
+  E.move(W('pp11c', 'ऑप्टिमाइज़'), 'dlg:optStd');
+  hl(W('pp11c', 'स्टैंडर्ड'), B('pp11c').e, 'dlg:optStd');
+  call(W('pp11c', 'स्टैंडर्ड'), B('pp11c').e + 0.2, 'STANDARD = PRINT + ONLINE', 'dlg:optStd', {dir: 'above'});
+  // pp11d tick "Open file after publishing", then Save
+  const tTk = Math.max(B('pp11c').e + 0.4, W('pp11d', 'टिक'));
+  E.click(tTk, 'dlg:openAfter');
+  set(tTk + 0.05, (S) => { S.dlgVals = {...S.dlgVals, openAfter: true}; });
+  hl(tTk, W('pp11d', 'अब'), 'dlg:openAfter');
+  const tSv2 = Math.max(tTk + 1.2, W('pp11d', 'सेव दबाइए'));
+  cam(tSv2 - 0.9, R(380, 150, 1160, 720), 1.15);
+  E.click(tSv2, 'dlg:dlgSave');
+  hl(tSv2 - 0.5, tSv2 + 0.1, 'dlg:dlgSave');
+  set(tSv2 + 0.05, (S) => { S.dlg = null; S.dd = null; S.publishing = {t0: tSv2 + 0.05}; });
+  full(tSv2 + 0.1);
+  need('pp12', tSv2 + 1.4);
   // pp12 pdf viewer
-  const tPdf = Math.max(tPub + 1.4, B('pp12').s);
+  const tPdf = Math.max(tSv2 + 1.4, B('pp12').s);
   set(tPdf, (S) => { S.screen = 'pdf'; S.pdfOpen = true; S.publishing = null; });
   call(tPdf + 0.5, B('pp12').e, 'Leave Application.pdf', {x: 960, y: 120}, {dir: 'below'});
   E.move(tPdf + 0.6, {x: 1300, y: 600});
+  // pp13 / pp14 docx vs pdf
+  set(B('pp13').s, (S) => { S.overlayCard = 'pdfVsDocx'; });
+  set(B('pp14').e + 0.45, (S) => { S.overlayCard = null; });
   // ===================================================================== 40. RECAP
   chip('rc1', 40, 'Recap and Next Video');
   card(B('rc1').s - 0.1, 'recap');

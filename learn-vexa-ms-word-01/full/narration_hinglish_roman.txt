@@ -164,8 +164,13 @@ pp7	Last mein Yours faithfully, aur apna naam likhte hain.
 pp8	Ab ise professional touch dete hain. Upar heading, Leave Application, ko center karke bold kar dete hain.
 pp9	Insert tab se Header mein company ka naam, aur Footer mein Page Number add karte hain.
 pp10	Ctrl + S dabakar, ise Leave Application naam se save kar dete hain.
-pp11	Aur ab PDF banate hain. File mein Export par jaakar, Create PDF par click kijiye, aur Publish dabaiye.
+pp11	Ab isi application ko PDF mein save karte hain. File mein jaakar Save As par click kijiye, aur Browse dabaiye.
+pp11b	File ka naam wahi rehne dijiye. Ab Save as type ki list kholiye, aur ismein PDF chuniye.
+pp11c	PDF chunte hi neeche kuch naye options aa jaate hain. Optimize for mein Standard rehne dijiye, ye print aur online, dono ke liye sahi hai.
+pp11d	Aur Open file after publishing par tick laga dijiye, taaki save hote hi PDF khul jaaye. Ab Save dabaiye.
 pp12	Dekhiye, hamari application PDF ban kar khul gayi. Ab aap ise email ya WhatsApp par kisi ko bhi bhej sakte hain.
+pp13	Dhyan rakhiye, Save As se PDF banane par aapki Word file waisi hi rehti hai, aur usi naam se ek alag PDF file ban jaati hai.
+pp14	Aage koi badlav karna ho, toh Word wali file mein badlav kijiye, aur dobara PDF save kar lijiye.
 rc1	Toh dosto, aaj humne Microsoft Word ki saari basic cheezein seekh li.
 rc2	Interface, formatting, tables, pictures, page layout, header footer, find replace, save, PDF, aur print.
 rc3	Aaj ki practice ke liye, aap apne liye ek leave application khud banaiye.

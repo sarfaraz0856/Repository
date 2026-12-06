@@ -194,12 +194,15 @@ export const DLG = {
   wordCount: {x: 760, y: 300, w: 400, h: 400, items: {'wcClose': box(1030, 650, 110, 32)}},
   saveAs: {x: 380, y: 150, w: 1160, h: 720, items: {
     fname: box(620, 676, 860, 30), ftype: box(620, 712, 860, 30), 'dlgSave': box(1280, 820, 110, 32), 'dlgCancel': box(1400, 820, 110, 32),
-    'sa:docs': box(400, 330, 200, 30), 'sa:folder': box(630, 300, 420, 30)}},
+    'sa:docs': box(400, 330, 200, 30), 'sa:folder': box(630, 300, 420, 30),
+    openAfter: box(616, 772, 270, 26), optStd: box(1000, 772, 470, 26), optMin: box(1000, 800, 470, 26), 'sa:options': box(1000, 830, 110, 28)}},
   publish: {x: 380, y: 150, w: 1160, h: 720, items: {
     fname: box(620, 676, 860, 30), ftype: box(620, 712, 860, 30), 'dlgPublish': box(1280, 820, 110, 32), 'dlgCancel': box(1400, 820, 110, 32), 'openAfter': box(620, 758, 240, 24)}},
 };
-const FileDlg = ({d, title, S, t, hover, pdf}) => {
+const FileDlg = ({d, title, S, t, hover, pdf: pub}) => {
   const ox = d.x, oy = d.y + 38;
+  const V = S.dlgVals || {};
+  const pdf = pub || V.ftype === 'pdf';
   const fn = typedVal(S.dlgVals && S.dlgVals.fname, t);
   return (
     <DlgFrame {...d} title={title}>
@@ -220,11 +223,20 @@ const FileDlg = ({d, title, S, t, hover, pdf}) => {
       <Field x={240} y={d.h - 214} w={860} value={fn} focus={S.dlgFocus === 'fname'} caret={S.dlgFocus === 'fname' && Math.floor(t * 2) % 2 === 0} />
       <div style={{position: 'absolute', left: 20, top: d.h - 174, fontSize: 14}}>Save as type:</div>
       <Field x={240} y={d.h - 178} w={860} value={(pdf ? 'PDF (*.pdf)' : 'Word Document (*.docx)') + '                                                                                                       ▾'} focus={hover === 'ftype'} />
-      {pdf && <div style={{position: 'absolute', left: 240, top: d.h - 132, display: 'flex', alignItems: 'center', gap: 8}}><span style={{width: 14, height: 14, border: '1.5px solid #666', background: WBLUE, color: '#fff', fontSize: 11, textAlign: 'center', lineHeight: '14px'}}>✓</span>Open file after publishing</div>}
-      {pdf && <div style={{position: 'absolute', left: 620, top: d.h - 132}}>Optimize for: <b>◉ Standard (publishing online and printing)</b></div>}
+      {pub && <div style={{position: 'absolute', left: 240, top: d.h - 132, display: 'flex', alignItems: 'center', gap: 8}}><span style={{width: 14, height: 14, border: '1.5px solid #666', background: WBLUE, color: '#fff', fontSize: 11, textAlign: 'center', lineHeight: '14px'}}>✓</span>Open file after publishing</div>}
+      {pub && <div style={{position: 'absolute', left: 620, top: d.h - 132}}>Optimize for: <b>◉ Standard (publishing online and printing)</b></div>}
+      {!pub && pdf && <>
+        <div style={{position: 'absolute', left: 240, top: d.h - 134, display: 'flex', alignItems: 'center', gap: 8, fontSize: 14, padding: '2px 4px', background: hover === 'openAfter' ? '#e5f1fb' : 'transparent'}}><span style={{width: 14, height: 14, border: '1.5px solid #666', background: V.openAfter ? WBLUE : '#fff', color: '#fff', fontSize: 11, textAlign: 'center', lineHeight: '14px'}}>{V.openAfter ? '✓' : ''}</span>Open file after publishing</div>
+        <div style={{position: 'absolute', left: 540, top: d.h - 134, fontSize: 14}}>Optimize for:</div>
+        <div style={{position: 'absolute', left: 624, top: d.h - 134, fontSize: 14, display: 'flex', flexDirection: 'column', gap: 9}}>
+          <div style={{display: 'flex', alignItems: 'center', gap: 8, padding: '0 4px', background: hover === 'optStd' ? '#e5f1fb' : 'transparent'}}><span style={{width: 13, height: 13, borderRadius: 7, border: '1.5px solid #333', display: 'inline-flex', alignItems: 'center', justifyContent: 'center'}}><span style={{width: 7, height: 7, borderRadius: 4, background: '#222'}} /></span>Standard (publishing online and printing)</div>
+          <div style={{display: 'flex', alignItems: 'center', gap: 8, padding: '0 4px'}}><span style={{width: 13, height: 13, borderRadius: 7, border: '1.5px solid #333'}} />Minimum size (publishing online)</div>
+          <div style={{marginTop: 2, width: 96, height: 24, border: '1px solid #adadad', background: '#e1e1e1', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>Options...</div>
+        </div>
+      </>}
       {!pdf && <div style={{position: 'absolute', left: 240, top: d.h - 132, color: '#555'}}>Authors: LEARN VEXA        Tags: Add a tag</div>}
       <div style={{position: 'absolute', left: 20, top: d.h - 84, color: '#333'}}>⌃ Hide Folders</div>
-      <Btn r={d.items[pdf ? 'dlgPublish' : 'dlgSave']} label={pdf ? 'Publish' : 'Save'} primary hover={hover === (pdf ? 'dlgPublish' : 'dlgSave')} ox={ox} oy={oy} />
+      <Btn r={d.items[pub ? 'dlgPublish' : 'dlgSave']} label={pub ? 'Publish' : 'Save'} primary hover={hover === (pub ? 'dlgPublish' : 'dlgSave')} ox={ox} oy={oy} />
       <Btn r={d.items.dlgCancel} label="Cancel" hover={hover === 'dlgCancel'} ox={ox} oy={oy} />
     </DlgFrame>
   );
