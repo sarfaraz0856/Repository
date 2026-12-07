@@ -89,9 +89,9 @@ const Details: React.FC<{f: number}> = ({f}) => {
     <div style={{position: 'absolute', inset: 0, background: U.bg, fontFamily: FONT_UI}}>
       <TitleBar title="Network · Connection Details" />
       <div style={{position: 'absolute', top: 76, left: 28, width: 420, height: 380, boxSizing: 'border-box', borderRadius: 24, background: '#fff', boxShadow: shadow, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', opacity: pop(f, b.km - 6)}}>
-        <div style={{fontFamily: DEV, fontSize: 21, color: C.sub}}>Video यहाँ से आ रहा है</div>
+        <div style={{fontFamily: DEV, fontSize: 21, color: C.sub}}>This video is coming from</div>
         <div style={{fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 84, color: C.blue, lineHeight: 1.2, letterSpacing: -2}}>{km.toLocaleString('en-IN')} km</div>
-        <div style={{fontFamily: DEV, fontSize: 21, color: C.sub}}>दूर · Server तक</div>
+        <div style={{fontFamily: DEV, fontSize: 21, color: C.sub}}>away · to the server</div>
       </div>
       <div style={{position: 'absolute', top: 484, left: 28, width: 420, boxSizing: 'border-box', padding: '24px 22px', borderRadius: 20, background: '#E7F6EC', color: '#1E8E3E', fontSize: 21, fontWeight: 600, opacity: pop(f, b.server + 16)}}>✓ Ping 62 ms · Quality 1080p</div>
       <div style={{position: 'absolute', top: 76, left: 476, width: 536, borderRadius: 24, background: '#fff', boxShadow: shadow, overflow: 'hidden'}}>
@@ -138,7 +138,7 @@ const NetMap: React.FC<{f: number}> = ({f}) => {
         </svg>
         <div style={{position: 'absolute', left: 296, top: 150, padding: '8px 16px', borderRadius: 18, background: '#fff', boxShadow: '0 4px 12px rgba(0,0,0,0.12)', color: C.ink, fontWeight: 700, fontSize: 20, opacity: pop(f, b.city)}}>Chennai · Landing Station</div>
         <div style={{position: 'absolute', left: 640, top: 540, padding: '8px 16px', borderRadius: 18, background: '#fff', boxShadow: '0 4px 12px rgba(0,0,0,0.12)', color: U.coral, fontWeight: 700, fontSize: 20}}>Server · Singapore</div>
-        <div style={{position: 'absolute', left: 24, top: 540, padding: '10px 18px', borderRadius: 18, background: '#fff', boxShadow: '0 4px 12px rgba(0,0,0,0.12)', color: C.ink, fontFamily: DEV, fontSize: 20, fontWeight: 500, opacity: full ? 0 : pop(f, b.cable)}}>Undersea Fiber Cable · समुद्र के नीचे</div>
+        <div style={{position: 'absolute', left: 24, top: 540, padding: '10px 18px', borderRadius: 18, background: '#fff', boxShadow: '0 4px 12px rgba(0,0,0,0.12)', color: C.ink, fontFamily: DEV, fontSize: 20, fontWeight: 500, opacity: full ? 0 : pop(f, b.cable)}}>Undersea Fiber Cable · under the sea</div>
       </div>
     </div>
   );
@@ -164,7 +164,7 @@ const WifiSettings: React.FC<{f: number}> = ({f}) => {
         </div>
         {conn && <span style={{width: 36, height: 36, borderRadius: 18, background: C.green, color: '#fff', fontWeight: 800, fontSize: 20, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>✓</span>}
       </div>
-      <div style={{position: 'absolute', top: 392, left: 28, width: 470, boxSizing: 'border-box', padding: '18px 22px', borderRadius: 20, background: '#E7F6EC', color: '#1E8E3E', fontFamily: DEV, fontSize: 21, fontWeight: 600, opacity: pop(f, b.device + 10)}}>✓ Internet चालू · Video चल रहा है</div>
+      <div style={{position: 'absolute', top: 392, left: 28, width: 470, boxSizing: 'border-box', padding: '18px 22px', borderRadius: 20, background: '#E7F6EC', color: '#1E8E3E', fontFamily: DEV, fontSize: 21, fontWeight: 600, opacity: pop(f, b.device + 10)}}>✓ Internet is on · Video is playing</div>
       <div style={{position: 'absolute', top: 484, left: 28, width: 470, boxSizing: 'border-box', padding: '20px 22px', borderRadius: 20, background: '#fff', display: 'flex', justifyContent: 'space-between', fontSize: 20, color: C.sub, opacity: pop(f, b.device + 20)}}><span>Signal: <b style={{color: C.ink}}>Excellent</b></span><span>Speed: <b style={{color: C.ink}}>300 Mbps</b></span></div>
       <div style={{position: 'absolute', top: 112, left: 530, fontSize: 15, fontWeight: 700, letterSpacing: 1.8, color: C.faint}}>OTHER NETWORKS</div>
       <div style={{position: 'absolute', top: 140, left: 526, width: 486, borderRadius: 22, background: '#fff', overflow: 'hidden'}}>
@@ -273,6 +273,14 @@ const Callout: React.FC<{x: number; y: number; t: number; color: string; big?: s
 
 export const WifiLensFullScene: React.FC<{f: number}> = ({f}) => {
   const D = TLD.durationInFrames;
+  // on-screen text is English only (creator's instruction); the voice stays Hinglish
+  const EN = [
+    'You press Play on a laptop or phone, and in under a second the video starts.',
+    'But that video is stored on a server, maybe thousands of kilometres away.',
+    'The data travels through undersea cables, at the speed of light, to your city.',
+    'Your Wi-Fi router turns it into radio waves and sends it through the air to your device.',
+    'Today we will follow this whole journey of the Internet, step by step.',
+  ];
   let cap: React.ReactNode = null;
   TLD.cues.forEach((c, i) => {
     const next = TLD.cues[i + 1];
@@ -280,11 +288,11 @@ export const WifiLensFullScene: React.FC<{f: number}> = ({f}) => {
     const t = Math.min(ip(f, [c.from - 6, c.from + 8], [0, 1]), ip(f, [end - 8, end], [1, 0]));
     if (t > 0.001) cap = (
       <div key={i} style={{position: 'absolute', left: 0, width: 1920, top: 972, display: 'flex', justifyContent: 'center', opacity: t, transform: `translateY(${(1 - t) * 12}px)`}}>
-        <div style={{padding: '16px 34px', fontFamily: DEV, fontSize: 30, fontWeight: 500, color: C.ink, whiteSpace: 'nowrap', ...glassCard, borderRadius: 40}}>{c.text}</div>
+        <div style={{padding: '16px 34px', fontFamily: FONT_UI, fontSize: 28, fontWeight: 500, color: C.ink, whiteSpace: 'nowrap', ...glassCard, borderRadius: 40}}>{EN[i] ?? c.text}</div>
       </div>
     );
   });
-  const steps: [string, string, string][] = [['1', 'Server', C.red], ['2', 'Undersea Cable', C.blue], ['3', 'Wi-Fi Router', C.yellow], ['4', 'आपका Device', C.green]];
+  const steps: [string, string, string][] = [['1', 'Server', C.red], ['2', 'Undersea Cable', C.blue], ['3', 'Wi-Fi Router', C.yellow], ['4', 'Your Device', C.green]];
   const tt = pop(f, b.title + 8);
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: U.bg}}>
@@ -293,16 +301,16 @@ export const WifiLensFullScene: React.FC<{f: number}> = ({f}) => {
         <div style={{position: 'absolute', left: 0, top: 44, width: FWU, height: 42, background: '#fff', borderBottom: `1px solid ${U.line}`, opacity: ip(f, [b.zoom, b.zoom + 16], [1, 0])}} />
         <div style={{position: 'absolute', left: FM, top: 0, width: LW, height: LH}}><FullCtx.Provider value={true}><Screen f={f} /></FullCtx.Provider></div>
       </div>
-      <Callout x={1210} y={610} t={pop(f, b.plays - 40, b.zoom + 4)} color={C.green} big="0.4" title="sec में Video शुरू" sub="एक Second से भी कम" />
-      <Callout x={1180} y={130} t={pop(f, b.light, b.router - 10)} color={C.yellow} title="Data = Light" sub="Fiber में ≈ 2 लाख km हर Second" />
-      <Callout x={1100} y={300} t={pop(f, b.city + 10, b.router - 10)} color={C.green} title="आपके शहर तक" sub="Landing Station → Internet Provider" />
-      <Callout x={1040} y={850} t={pop(f, b.waves, b.title)} color={C.blue} title="Cable का Data → Radio Waves" sub="Router हवा के रास्ते भेजता है · 2.4 / 5 GHz" />
+      <Callout x={1210} y={610} t={pop(f, b.plays - 40, b.zoom + 4)} color={C.green} big="0.4" title="sec · Video starts" sub="Less than one second" />
+      <Callout x={1180} y={130} t={pop(f, b.light, b.router - 10)} color={C.yellow} title="Data = Light" sub="≈ 200,000 km per second in fiber" />
+      <Callout x={1100} y={300} t={pop(f, b.city + 10, b.router - 10)} color={C.green} title="Reaches your city" sub="Landing Station → Internet Provider" />
+      <Callout x={1040} y={850} t={pop(f, b.waves, b.title)} color={C.blue} title="Cable data → Radio waves" sub="The router sends it through the air · 2.4 / 5 GHz" />
       {tt > 0.001 && (
         <div style={{position: 'absolute', inset: 0, background: `rgba(244,246,251,${0.72 * tt})`, backdropFilter: `blur(${10 * tt}px)`}}>
           <div style={{position: 'absolute', left: 0, width: 1920, top: 190, textAlign: 'center', opacity: tt, transform: `translateY(${(1 - tt) * 30}px)`}}>
             <div style={{fontFamily: FONT_UI, fontSize: 20, fontWeight: 600, letterSpacing: 3, color: C.sub}}>AN INTERNET DOCUMENTARY</div>
             <div style={{fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 104, letterSpacing: -2, color: C.ink, lineHeight: 1.15, marginTop: 10}}>HOW WI-FI &amp; INTERNET WORK</div>
-            <div style={{fontFamily: DEV, fontWeight: 600, fontSize: 46, color: C.blue, marginTop: 6}}>Wi-Fi और Internet कैसे काम करते हैं?</div>
+            <div style={{fontFamily: DEV, fontWeight: 600, fontSize: 46, color: C.blue, marginTop: 6}}>From a far-away server to your screen, step by step</div>
           </div>
           <div style={{position: 'absolute', left: 0, width: 1920, top: 590, display: 'flex', justifyContent: 'center', gap: 26}}>
             {steps.map(([n, t, c], i) => {

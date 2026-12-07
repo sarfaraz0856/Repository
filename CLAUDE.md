@@ -19,6 +19,7 @@ Code: `google-lens-video/` (Remotion). Finished outputs: `UPI_Documentary/`, `FA
 
 ## Video style & workflow
 - 30 s sample first → wait for approval → full video (target 8–10 min, ≥ 8 min for mid-roll ads).
+- **All on-screen text inside the video (headings, labels, cards, captions) in English** (creator's instruction, Wi-Fi video onward); the narration voice stays Hinglish.
 - 1920×1080, 30 fps, H.264 + AAC, -14 LUFS. No burned-in subtitles. Soft background music (no harsh ticks/hats/buzz),
   smooth ducking under the voice.
 
