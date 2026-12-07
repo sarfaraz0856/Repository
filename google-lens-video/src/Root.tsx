@@ -19,6 +19,7 @@ import {MapsFull} from './maps/full/MapsFull';
 import MFT from './maps/full_timeline.json';
 import {WifiSample} from './wifi/WifiSample';
 import {WifiUISample} from './wifi/WifiUISample';
+import {WifiPCSample} from './wifi/WifiPCSample';
 import WST from './wifi/timeline.json';
 import {OtpThumbA, OtpThumbB, OtpThumbC, OtpThumbEN} from './otp/thumb/OtpThumb';
 import {FT as OFT} from './otp/full/tl';
@@ -56,6 +57,7 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="OtpThumbEN" component={OtpThumbEN} durationInFrames={1} fps={FPS} width={1280} height={720} />
   <Composition id="OtpSample" component={OtpSample} durationInFrames={900} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="OtpShort" component={OtpShort} durationInFrames={OST.durationInFrames} fps={FPS} width={1080} height={1920} />
+  <Composition id="WifiPCSample" component={WifiPCSample} durationInFrames={WST.durationInFrames} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="WifiUISample" component={WifiUISample} durationInFrames={WST.durationInFrames} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="WifiSample" component={WifiSample} durationInFrames={WST.durationInFrames} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="MapsSample" component={MapsSample} durationInFrames={MST.durationInFrames} fps={FPS} width={WIDTH} height={HEIGHT} />
