@@ -32,4 +32,4 @@ Wi-Fi settings), different music (A minor e-piano + bells), different chapter st
 - **All on-screen text in English** (creator's instruction); **no subtitles / no caption strip** in the video (creator: "subtitle mat dena").
 - Chapters: intro journey · Wi-Fi vs Internet · packets · IP address & DNS · inside your home (ONT, router) · radio waves 2.4 / 5 GHz · undersea cables · data centers & CDN · mobile data vs Wi-Fi · speed test lab · myth or fact · Wi-Fi safety · 6 tips for faster Wi-Fi · recap + like / share / subscribe.
 - Music: A-minor e-piano + bells, soft, ducked under the voice (creator-approved quiet level), -14 LUFS.
-- File: `wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4` (over 100 MB, kept out of git, delivered directly).
+- File: `wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4`.

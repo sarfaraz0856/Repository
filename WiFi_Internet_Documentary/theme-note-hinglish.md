@@ -29,4 +29,4 @@ music alag (A minor e-piano + bells), chapter structure alag (Speed Test Lab, My
 - **Video ke andar ka saara text English mein** (creator ka instruction); video mein **koi subtitle / caption strip nahi** (creator: "subtitle mat dena").
 - Chapters: intro journey · Wi-Fi vs Internet · packets · IP address aur DNS · ghar ke andar (ONT, router) · radio waves 2.4 / 5 GHz · samundar ke neeche ki cables · data centers aur CDN · mobile data vs Wi-Fi · speed test lab · myth ya fact · Wi-Fi safety · tez Wi-Fi ke 6 tips · recap + like / share / subscribe.
 - Music: A-minor e-piano + bells, halka, aawaz ke neeche ducked (creator ka approved quiet level), -14 LUFS.
-- File: `wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4` (100 MB se badi, git se bahar, seedha deliver ki gayi).
+- File: `wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4`.
