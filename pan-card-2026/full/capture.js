@@ -9,7 +9,7 @@ const [SEG, TL, OUT] = process.argv.slice(2);
 const T = JSON.parse(fs.readFileSync(TL, 'utf8')).segments[SEG]; // {dur, lines:[{start,end}]}
 // v3: no fake address bar (bigger page), slightly smaller viewport so the site content appears larger,
 // captured at 2x so later zoom-ins stay sharp.
-const FPS = 30, VW = 1056, VH = 594, DSF = 2, ADDR = 0;
+const FPS = 30, VW = 1056, VH = 594, DSF = 2, ADDR = 42;
 const ease = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2);
 const lerp = (a, b, t) => a + (b - a) * t;
 
@@ -78,6 +78,10 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
   const box = async (sel) => { try { return await p.locator(sel).first().boundingBox({ timeout: 400 }); } catch { return null; } };
   const N = Math.round(T.dur * FPS);
   const zooms = []; const zdone = new Set();
+  let seed = [...SEG].reduce((q, ch) => q * 31 + ch.charCodeAt(0), 7) >>> 0;
+  const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+  const hm = { key: '', vx: 0, vy: 0, d0: 1, nx: 0, ny: 0, amp: 0, k: 150, c: 20, ox: 0, oy: 0 };
+  const disp = { x: 0, y: 0 };
   const clicks = [];
   const done = new Set();
   const jobs = (cfg.type || []).map((j) => ({ ...j, n: 0, started: false }));
@@ -140,7 +144,23 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
       let pt = null;
       if (tgt.sel) { const bx = await box(tgt.sel); if (bx) pt = { x: bx.x + (tgt.dx ?? bx.width / 2), y: bx.y + bx.height / 2 + (tgt.dy || 0) }; }
       else pt = { x: tgt.x, y: tgt.y };
-      if (pt) { cur.x += (pt.x - cur.x) * 0.15; cur.y += (pt.y - cur.y) * 0.15; }
+      if (pt) {
+        // human-like pointer: spring with a little overshoot, a curved path, speed that varies per move
+        const key = (tgt.sel || '') + '|' + (tgt.at ?? 'job') + '|' + (tgt.x ?? '');
+        if (key !== hm.key) {
+          hm.key = key; const dx = pt.x - cur.x, dy = pt.y - cur.y; hm.d0 = Math.hypot(dx, dy) || 1;
+          hm.nx = -dy / hm.d0; hm.ny = dx / hm.d0; hm.amp = (rnd() - 0.5) * 2 * Math.min(46, hm.d0 * 0.16);
+          hm.k = 120 + rnd() * 90; hm.c = 2 * Math.sqrt(hm.k) * (0.72 + rnd() * 0.16);
+          hm.ox = (rnd() - 0.5) * 6; hm.oy = (rnd() - 0.5) * 4;   // people rarely hit the exact centre
+        }
+        const tx = pt.x + hm.ox, ty = pt.y + hm.oy, dt = 1 / FPS;
+        hm.vx += (hm.k * (tx - cur.x) - hm.c * hm.vx) * dt; hm.vy += (hm.k * (ty - cur.y) - hm.c * hm.vy) * dt;
+        cur.x += hm.vx * dt; cur.y += hm.vy * dt;
+        const fr = Math.min(1, Math.hypot(tx - cur.x, ty - cur.y) / hm.d0);
+        const arc = hm.amp * Math.sin(Math.PI * fr);
+        disp.x = cur.x + hm.nx * arc + Math.sin(t * 1.3 + 1.7) * 0.6;   // + tiny idle hand tremor
+        disp.y = cur.y + hm.ny * arc + Math.cos(t * 1.7 + 0.4) * 0.6;
+      }
     }
     if (cfg.hover !== false && t > (coverOut || 0)) await p.mouse.move(cur.x, cur.y);
 
@@ -173,7 +193,7 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
       url: typeUrl && t < typeUrl.a ? '' : url.slice(0, nT),
       caret: typeUrl ? t < coverOut : false,
       cover: typeUrl ? (t < coverOut ? 1 : Math.max(0, 1 - (t - coverOut) / 0.35)) : Math.max(0, 1 - t / 0.35),
-      cx: cur.x - 3, cy: cur.y - 2, cur: t > (cfg.cursorFrom ?? 0.3) ? 1 : 0,
+      cx: (disp.x || cur.x) - 3, cy: (disp.y || cur.y) - 2, cur: t > (cfg.cursorFrom ?? 0.3) ? 1 : 0,
       rips: clicks.filter((c) => t >= c.at && t < c.at + 0.6).map((c) => { const q = (t - c.at) / 0.6; return { x: c.x, y: c.y, r: 6 + 28 * q, o: 1 - q }; }),
       hls, calls,
       step: (cfg.steps || []).filter((st) => t >= st.at).map((st) => st.v).pop() || null,

@@ -6,7 +6,9 @@
 module.exports = () => {
   const $ = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d; };
   const esc = (s) => String(s);
-  const B = (t) => `<span style="filter:blur(5px)">${t}</span>`;
+  // v3: fictional details are shown clearly; only email and mobile stay blurred (they could belong to a real person)
+  const B = (t) => t;
+  const BL = (t) => `<span style="filter:blur(5px)">${t}</span>`;
   const sec = (t) => `<div class="tab-sub-head"><h5 class="panel-title">${t}</h5></div>`;
   const box = (inner) => `<div class="light-bg"><div class="panel-body">${inner}</div></div>`;
   const row = (...cols) => `<div class="row">${cols.join('')}</div>`;
@@ -90,7 +92,7 @@ module.exports = () => {
     btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Submit', 'b_next']);
 
   P.preview = () => msg('Please verify the details entered by you. If everything is correct, click <b>Proceed</b>; to change anything, click <b>Edit</b>.', '#333') +
-    sec('Application summary') + box(tbl([['Application type', 'New PAN – Form No. 93 (Indian Citizen)'], ['Name', 'AMIT KUMAR VERMA'], ['Name as per Aadhaar', 'AMIT KUMAR VERMA'], ['Date of Birth', '12/04/1996'], ["Father's Name", B('RAJESH KUMAR VERMA')], ['Address', B('H NO 24, NEW COLONY, PATNA, BIHAR – 800001')], ['Mobile / Email', B('9876543210 / AMIT.VERMA1996@GMAIL.COM')], ['AO Code', B('BRP / W / 51 / 1')], ['Proof of Identity / Address', 'AADHAAR Card'], ['Proof of Date of Birth', 'Matriculation certificate'], ['Physical PAN Card', 'Yes']])) +
+    sec('Application summary') + box(tbl([['Application type', 'New PAN – Form No. 93 (Indian Citizen)'], ['Name', 'AMIT KUMAR VERMA'], ['Name as per Aadhaar', 'AMIT KUMAR VERMA'], ['Date of Birth', '12/04/1996'], ["Father's Name", B('RAJESH KUMAR VERMA')], ['Address', '24, SHANTI NIWAS, MAIN ROAD, RAJENDRA NAGAR, PATNA, BIHAR – 800016'], ['Mobile / Email', BL('9876543210 / AMIT.VERMA1996@GMAIL.COM')], ['AO Code', 'PTN / W / 24 / 1'], ['Proof of Identity / Address', 'AADHAAR Card'], ['Proof of Date of Birth', 'Matriculation certificate'], ['Physical PAN Card', 'Yes']])) +
     btns(['Edit', 'b_edit', 'background:#3a9d3a;border-color:#3a9d3a'], ['Proceed', 'b_next']);
 
   P.pay = () => sec('Mode of Payment') + box(
@@ -113,7 +115,7 @@ module.exports = () => {
     btns(['Authenticate', 'b_next']);
 
   P.otp = () => sec('OTP Verification') + box(
-    row(col(4, fld('Token Number', 'o1', '0047882193', { ro: 1, blur: 1 })), col(4, fld('Applicant Name', 'o2', 'AMIT KUMAR VERMA', { ro: 1 })), col(4, fld('Aadhaar', 'o3', 'XXXX XXXX 4521', { ro: 1, blur: 1 }))) +
+    row(col(4, fld('Token Number', 'o1', '0047882193', { ro: 1 })), col(4, fld('Applicant Name', 'o2', 'AMIT KUMAR VERMA', { ro: 1 })), col(4, fld('Aadhaar', 'o3', 'XXXX XXXX 4521', { ro: 1 }))) +
     row(col(4, fld('Enter OTP', 'otp', '', { req: 1, type: 'password' })), col(4, `<div style="padding-top:30px;font-size:13px"><a id="regen" style="color:#1565c0;text-decoration:underline">Regenerate OTP</a></div>`))) +
     btns(['Submit', 'b_next']);
 
@@ -122,7 +124,7 @@ module.exports = () => {
     `<div id="esdlg" style="display:none;max-width:560px;background:#fff;border:1px solid #ccc;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.2);padding:20px;margin:4px">
       <div style="font-size:16px;color:#222;margin-bottom:10px">Electronic Signature Service</div>
       <div style="line-height:1.6">${chk('es_ok', 'I hereby authorize the e-Sign service provider to use my Aadhaar / Virtual ID details for e-Sign of my PAN application.')}</div>
-      <div style="margin-top:12px">${fld('VID / Aadhaar', 'es_a', 'XXXX XXXX 4521', { ro: 1, blur: 1 })}</div>
+      <div style="margin-top:12px">${fld('VID / Aadhaar', 'es_a', 'XXXX XXXX 4521', { ro: 1 })}</div>
       <div id="es_otp" style="display:none">${fld('Enter OTP', 'es_o', '', { type: 'password' })}</div>
       <button class="btn" id="es_send" style="background:#F27A12;color:#fff;margin-right:8px">Send OTP</button><button class="btn" id="es_ver" style="background:#3a9d3a;color:#fff;display:none;margin-right:8px">Verify OTP</button><button class="btn btn-default" style="border:1px solid #bbb">Cancel</button></div>`;
 

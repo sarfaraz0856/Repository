@@ -16,10 +16,8 @@ const F93 = 'text=Application for allotment of New PAN (Form No. 93';
 
 module.exports = {
   B: ext('B', (L) => ({
-    typeUrl: undefined, cursorFrom: 0.3, steps: [{ at: 0.2, v: ['STEP 1', 'Official Website'] }],
     hl: [{ a: s(L, 4, 0.1), z: e(L, 4, 0.3), sel: F93 }],
     calls: [
-      { a: 0.6, z: e(L, 0, 0.2), x: 560, y: 150, cls: 'g', html: 'Official site<small>tinpan.proteantech.in</small>' },
       { a: s(L, 4, 0.3), z: e(L, 4, 0.3), sel: F93, pos: 'below', cls: 'b', html: 'Videsh mein rehne wale Indian citizen bhi Form 93' },
       { a: s(L, 5, 0.2), z: e(L, 5, 0.5), sel: F93, pos: 'below', html: 'Ek vyakti = sirf ek PAN<small>Ek se zyada PAN rakhna gairkanooni hai</small>' },
     ],

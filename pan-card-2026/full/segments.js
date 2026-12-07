@@ -174,7 +174,7 @@ module.exports = {
       { at: s(L, 1, 0.9), click: '[name=ST_SEARCH_TYPE]', fake: true, run: (p) => p.selectOption('[name=ST_SEARCH_TYPE]', { label: 'PAN - New / Change Request' }) },
       { at: s(L, 2, 0.2), click: '[name=ST_SEARCH_OPTION]' },
     ],
-    type: [{ at: s(L, 2, 0.8), sel: '[name=ST_ACK_NUM]', text: '881030219876543', gap: 0.06, blur: true }],
+    type: [{ at: s(L, 2, 0.8), sel: '[name=ST_ACK_NUM]', text: '881030219876543', gap: 0.06 }],
     hl: [
       { a: s(L, 0, 0.4), z: e(L, 0, 0.3), sel: 'text=Track your PAN/TAN Application Status' },
       { a: s(L, 1, 0.3), z: e(L, 1, 0.4), sel: '[name=ST_SEARCH_TYPE]' },

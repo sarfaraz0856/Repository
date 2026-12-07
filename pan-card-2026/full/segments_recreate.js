@@ -17,7 +17,7 @@ const NEXT = '#b_next';
 module.exports = {
   // Neutral search illustration (not any real search engine): where to apply from.
   S: (L) => ({
-    url: 'about:blank', hover: false,
+    url: 'about:blank', urlShown: 'search: NSDL PAN card apply online', hover: false,
     prep: (p) => p.evaluate(() => {
       document.body.style.cssText = 'margin:0;background:#fff;font-family:Inter,Arial,sans-serif';
       document.body.insertAdjacentHTML('afterbegin', `
@@ -99,7 +99,7 @@ module.exports = {
       { a: s(L, 6, 0), z: s(L, 6, 0.8), sel: '#pp1', frac: 0.5 },
     ],
     type: [
-      { at: s(L, 0, 0.7), sel: '#aad4', text: '4521', gap: 0.12, blur: true },
+      { at: s(L, 0, 0.7), sel: '#aad4', text: '4521', gap: 0.12 },
       { at: s(L, 0, 2.0), sel: '#aadname', text: 'AMIT KUMAR VERMA', gap: 0.07 },
       { at: s(L, 3, 1.0), sel: '#f_l', text: 'VERMA', gap: 0.09 },
       { at: s(L, 3, 2.0), sel: '#f_f', text: 'RAJESH', gap: 0.09 },
