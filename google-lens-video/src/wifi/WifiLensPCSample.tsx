@@ -296,7 +296,7 @@ export const WifiLensFullScene: React.FC<{f: number}> = ({f}) => {
       <Callout x={1210} y={610} t={pop(f, b.plays - 40, b.zoom + 4)} color={C.green} big="0.4" title="sec में Video शुरू" sub="एक Second से भी कम" />
       <Callout x={1180} y={130} t={pop(f, b.light, b.router - 10)} color={C.yellow} title="Data = Light" sub="Fiber में ≈ 2 लाख km हर Second" />
       <Callout x={1100} y={300} t={pop(f, b.city + 10, b.router - 10)} color={C.green} title="आपके शहर तक" sub="Landing Station → Internet Provider" />
-      <Callout x={110} y={830} t={pop(f, b.waves, b.title)} color={C.blue} title="Cable का Data → Radio Waves" sub="Router हवा के रास्ते भेजता है · 2.4 / 5 GHz" />
+      <Callout x={1040} y={850} t={pop(f, b.waves, b.title)} color={C.blue} title="Cable का Data → Radio Waves" sub="Router हवा के रास्ते भेजता है · 2.4 / 5 GHz" />
       {tt > 0.001 && (
         <div style={{position: 'absolute', inset: 0, background: `rgba(244,246,251,${0.72 * tt})`, backdropFilter: `blur(${10 * tt}px)`}}>
           <div style={{position: 'absolute', left: 0, width: 1920, top: 190, textAlign: 'center', opacity: tt, transform: `translateY(${(1 - tt) * 30}px)`}}>
