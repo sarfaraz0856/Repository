@@ -12,20 +12,23 @@ Official links:
 
 CHAPTERS
 0:00 Intro
-0:12 Official Protean website – Form 93 update
-0:32 Documents required (Aadhaar DOB proof nahi)
-0:55 PAN fees 2026
-1:20 Online form – Form 93, naam, DOB, email, mobile
-2:18 Token number
-2:27 Submission mode – e-KYC & e-Sign / scan upload / physical
-2:52 Personal details – Aadhaar naam, pita ka naam
-3:08 Source of income, address, PIN
-3:26 AO Code kaise chunein
-3:38 Documents, photo & signature upload
-4:03 Preview aur payment
-4:21 Aadhaar OTP, e-Sign, Acknowledgement
-4:46 PAN application status track
-5:00 Recap & outro
+0:23 Search karke official site kaise kholein (NSDL = Protean)
+0:39 Official Protean website – Form 93 update
+1:09 Documents required (Aadhaar DOB proof nahi)
+1:49 PAN fees 2026
+2:25 Online form – Form 93, naam, DOB, email, mobile
+3:33 Token number
+3:47 Submission mode – e-KYC & e-Sign / scan upload / physical
+4:25 Personal details – Aadhaar naam, pita ka naam (shaadishuda mahila bhi)
+4:57 Source of income, address, PIN
+5:25 AO Code – Area Code, AO Type, Range Code, AO Number (Patna example)
+6:17 Documents page – teeno dropdown ke saare option
+7:06 Photo, signature aur PDF ka size – kaise banayein
+7:43 Photo, signature, documents upload
+8:01 Preview aur payment
+8:36 Aadhaar OTP, e-Sign, Acknowledgement
+9:21 PAN application status track
+9:43 Recap & outro
 
 CHECKLIST
 ☐ Form No. 93 chunein (Indian citizen, pehli baar PAN)
@@ -35,7 +38,8 @@ CHECKLIST
 ☐ Token number save karein (Resume Application ke liye)
 ☐ Mode chunein: e-KYC & e-Sign (paperless) ya physical
 ☐ Physical PAN ya sirf e-PAN
-☐ Sahi AO Code
+☐ Sahi AO Code (apne shehar, income aur naam ke pehle akshar ke hisaab se)
+☐ Photo 3.5 x 2.5 cm JPEG, signature JPEG, documents PDF – size limit upload page par check karein
 ☐ Fees (taxes sahit): Physical PAN ₹107 (physical mode) / ₹101 (paperless); sirf e-PAN ₹72 / ₹66; e-Sign charge ₹5.90
 ☐ 15 ankon ka Acknowledgement Number save karein
 ☐ Physical mode: signed acknowledgement + photo + documents 15 din ke andar Protean, Pune
