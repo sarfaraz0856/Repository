@@ -67,13 +67,21 @@ module.exports = () => {
       `<div style="font-size:13px;color:#666;margin:4px 0 10px">For help in selecting AO Code, select from the following:</div>` +
       `<div style="display:flex;gap:26px;flex-wrap:wrap">${rad('aoc', 'aoc1', 'Indian Citizens')}${rad('aoc', 'aoc2', 'NRI &amp; Foreign Citizens')}${rad('aoc', 'aoc3', 'Defence Employees')}${rad('aoc', 'aoc4', 'Government Category')}</div>` +
       `<div id="aosel" style="display:none;margin-top:10px">${row(col(4, fld('State', 'aost', '----Please Select------', { opts: ['----Please Select------', 'BIHAR', 'DELHI', 'MAHARASHTRA', 'UTTAR PRADESH', 'WEST BENGAL'] })), col(4, fld('City', 'aocity', '----Please Select------', { opts: ['----Please Select------', 'PATNA', 'GAYA', 'MUZAFFARPUR', 'BHAGALPUR'] })))}</div>` +
-      `<div id="aotbl" style="display:none">${tbl([1, 2, 3, 4].map((i) => [`<input type="radio" name="aor" id="aor${i}" style="transform:scale(1.2)">`, B('WARD ' + i + ' (' + i + '), CITY AREA ' + i), B('BRP'), B('W'), B('5' + i), B(String(i))]), ['Select', 'Description / Additional Description', 'Area Code', 'AO Type', 'Range Code', 'AO Number'])}</div>`) +
+      `<div id="aotbl" style="display:none">${tbl([
+        ['aor1', 'DC/AC, CIRCLE 1, PATNA', 'Business / profession income', 'PTN', 'C', '21', '1'],
+        ['aor2', 'ITO WARD 1(1), PATNA', 'Profession income • below Rs. 10 lakh • first name A to M', 'PTN', 'W', '21', '1'],
+        ['aor3', 'DC/AC CIRCLE 4, PATNA', 'Other than business income • Rs. 10 lakh and above', 'PTN', 'C', '24', '1'],
+        ['aor4', 'ITO WARD 4(1), PATNA', 'Other than business income • below Rs. 10 lakh • District Patna • first name begins with A', 'PTN', 'W', '24', '1'],
+      ].map(([id, d, n, ...c]) => [`<input type="radio" name="aor" id="${id}" style="transform:scale(1.2)">`, `<b>${d}</b><div style="font-size:12px;color:#777">${n}</div>`, ...c.map((x, i) => `<span id="${id}_c${i}">${x}</span>`)]), ['Select', 'Description / Additional Description', 'Area Code', 'AO Type', 'Range Code', 'AO Number'])}</div>`) +
     btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Next', 'b_next']);
 
-  const DOCS = ['----Please Select------', 'AADHAAR Card issued by the Unique Identification Authority of India', 'Indian Passport', 'Driving licence', "Elector's photo identity card", 'Matriculation certificate or mark sheet of recognised board', 'Bank account statement'];
+  const PS = '----Please Select------';
+  const POI = [PS, 'AADHAAR Card issued by the Unique Identification Authority of India', 'Indian Passport', 'Driving licence', "Elector's photo identity card", 'Ration card having photograph of the applicant', 'Photo identity card issued by Central / State Government or PSU', 'Pensioner card having photograph of the applicant', 'CGHS / ECHS photo card', 'Transgender Identity Card', 'Certificate of identity signed by MP / MLA / Municipal Councillor / Gazetted Officer', 'Bank certificate with attested photograph'];
+  const POA = [PS, 'AADHAAR Card issued by the Unique Identification Authority of India', 'Indian Passport', 'Driving licence', "Elector's photo identity card", 'Post office passbook having address of the applicant', 'Domicile certificate issued by the Government', 'Electricity bill (not more than three months old)', 'Landline telephone or broadband bill (not more than three months old)', 'Water bill (not more than three months old)', 'Consumer gas connection card or piped gas bill', 'Bank account statement (not more than three months old)', 'Credit card statement (not more than three months old)', 'Property registration document', 'Latest property tax assessment order', 'Indian Passport of the spouse', 'Employer certificate'];
+  const PDOB = [PS, 'Indian Passport', 'Driving licence', "Elector's photo identity card", 'Matriculation certificate or mark sheet of recognised board', 'Birth certificate issued by municipal authority', 'Photo identity card issued by Central / State Government or PSU', 'Domicile certificate issued by the Government', 'Pension payment order', 'Marriage certificate issued by the Registrar of Marriages', 'CGHS / ECHS photo card', 'Affidavit sworn before a magistrate stating the date of birth'];
   P.docs = () => tabs(4) +
     sec('Documents submitted as proof of Identity (POI), Address (POA) and Date of Birth (DOB)') + box(
-      row(col(4, fld('Proof of Identity', 'poi', DOCS[0], { req: 1, opts: DOCS })), col(4, fld('Proof of Address', 'poa', DOCS[0], { req: 1, opts: DOCS })), col(4, fld('Proof of Date of Birth', 'pdob', DOCS[0], { req: 1, opts: DOCS.filter((d) => !/AADHAAR|Bank/.test(d)) })))) +
+      row(col(4, fld('Proof of Identity', 'poi', PS, { req: 1, opts: POI })), col(4, fld('Proof of Address', 'poa', PS, { req: 1, opts: POA })), col(4, fld('Proof of Date of Birth', 'pdob', PS, { req: 1, opts: PDOB })))) +
     sec('Declaration') + box(
       row(col(4, fld('I / We, the applicant, in the capacity of', 'decl', '----Please Select------', { req: 1, opts: ['----Please Select------', 'HIMSELF / HERSELF', 'REPRESENTATIVE ASSESSEE'] })), col(4, fld('Place', 'place', '', { req: 1 })), col(4, fld('Date', 'ddate', '07/12/2026', { ro: 1 })))) +
     sec('Upload Photo, Signature &amp; Supporting Documents') + box(
@@ -127,6 +135,7 @@ module.exports = () => {
   window.__rc = {
     show(name) {
       const host = document.querySelector('.tabbable') || document.querySelector('.panel-body-');
+      this.close();
       host.innerHTML = P[name]();
       host.style.fontFamily = 'Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif';
       document.querySelectorAll('.page-header-content center, .scroll-notice').forEach((e) => (e.style.display = 'none'));
@@ -148,6 +157,17 @@ module.exports = () => {
         document.body.appendChild(l);
       }
     },
+    open(id) {
+      this.close();
+      const sl = document.getElementById(id); const r = sl.getBoundingClientRect();
+      const d = document.createElement('div'); d.id = 'rc-list';
+      d.style.cssText = `position:absolute;left:${r.left + window.scrollX}px;top:${r.bottom + window.scrollY}px;min-width:${Math.max(r.width, 300)}px;background:#fff;border:1px solid #767676;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:2147483000;font:13px Roboto,Arial,sans-serif;color:#111`;
+      d.innerHTML = [...sl.options].map((o, i) => `<div id="${id}_o${i}" style="padding:4px 10px;white-space:nowrap;${i === sl.selectedIndex ? 'background:#1967d2;color:#fff' : ''}">${o.text}</div>`).join('');
+      document.body.appendChild(d);
+    },
+    hover(id, i) { const d = document.getElementById('rc-list'); if (!d) return; [...d.children].forEach((c, k) => { c.style.background = k === i ? '#1967d2' : ''; c.style.color = k === i ? '#fff' : ''; }); },
+    pick(id, i) { document.getElementById(id).selectedIndex = i; this.close(); },
+    close() { const d = document.getElementById('rc-list'); if (d) d.remove(); },
     file(id, name) { const n = document.getElementById(id + '_n'); n.innerHTML = name + ' <b style="color:#1a9a3a">✔ Uploaded</b>'; n.style.color = '#333'; },
     set(id, v) { const e = document.getElementById(id); e.value = v; },
     showEl(id, d = 'block') { document.getElementById(id).style.display = d; },

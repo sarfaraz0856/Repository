@@ -7,7 +7,9 @@ const fs = require('fs');
 
 const [SEG, TL, OUT] = process.argv.slice(2);
 const T = JSON.parse(fs.readFileSync(TL, 'utf8')).segments[SEG]; // {dur, lines:[{start,end}]}
-const FPS = 30, VW = 1152, VH = 648, DSF = 1920 / 1152, ADDR = 44;
+// v3: no fake address bar (bigger page), slightly smaller viewport so the site content appears larger,
+// captured at 2x so later zoom-ins stay sharp.
+const FPS = 30, VW = 1056, VH = 594, DSF = 2, ADDR = 0;
 const ease = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2);
 const lerp = (a, b, t) => a + (b - a) * t;
 
@@ -15,7 +17,7 @@ const OVERLAY = (ADDR) => {
   const st = document.createElement('style');
   st.textContent = `
    body{ margin-top:${ADDR}px !important; }
-   #ov-addr{position:fixed;left:0;top:0;right:0;height:${ADDR}px;background:#fff;border-bottom:1px solid #DADCE0;z-index:2147483600;display:flex;align-items:center;gap:12px;padding:0 12px;font-family:Inter,Arial,sans-serif}
+   #ov-addr{display:${ADDR ? 'flex' : 'none'} !important;position:fixed;left:0;top:0;right:0;height:${ADDR}px;background:#fff;border-bottom:1px solid #DADCE0;z-index:2147483600;display:flex;align-items:center;gap:12px;padding:0 12px;font-family:Inter,Arial,sans-serif}
    #ov-addr .nav{color:#777;font-size:16px;letter-spacing:6px}
    #ov-addr .bar{flex:1;height:30px;border-radius:15px;background:#F1F3F4;display:flex;align-items:center;padding:0 14px;font-size:14px;color:#202124;white-space:nowrap;overflow:hidden}
    #ov-cover{position:fixed;left:0;right:0;top:${ADDR}px;bottom:0;background:#fff;z-index:2147483500}
@@ -56,7 +58,7 @@ const OVERLAY = (ADDR) => {
   };
 };
 
-const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js') };
+const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js'), ...require('./segments_v3.js') };
 
 (async () => {
   const cfg = SEGMENTS[SEG](T.lines);
@@ -70,11 +72,12 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
   await p.waitForTimeout(300);
   const cdp = await ctx.newCDPSession(p);
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-    '-vf', 'scale=1920:1080:flags=lanczos', '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', OUT]);
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', OUT]);
   ff.stderr.on('data', (d) => process.stderr.write(d));
 
   const box = async (sel) => { try { return await p.locator(sel).first().boundingBox({ timeout: 400 }); } catch { return null; } };
   const N = Math.round(T.dur * FPS);
+  const zooms = []; const zdone = new Set();
   const clicks = [];
   const done = new Set();
   const jobs = (cfg.type || []).map((j) => ({ ...j, n: 0, started: false }));
@@ -86,6 +89,15 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
 
   for (let i = 0; i < N; i++) {
     const t = i / FPS;
+    // zoom windows: resolve the target centre once, when the window opens (applied later in ffmpeg)
+    for (const [k, zm] of (cfg.zoom || []).entries()) {
+      if (!zdone.has(k) && t >= zm.a) {
+        zdone.add(k); let cx = 0.5, cy = 0.5;
+        if (zm.sel) { const bx = await box(zm.sel); if (bx) { cx = (bx.x + bx.width / 2) / VW; cy = (bx.y + bx.height / 2) / VH; } }
+        else if (zm.x !== undefined) { cx = zm.x / VW; cy = zm.y / VH; }
+        zooms.push({ a: zm.a, z: zm.z, k: zm.k || 1.3, cx, cy });
+      }
+    }
     // one-shot actions
     for (const [k, act] of (cfg.actions || []).entries()) {
       if (!done.has(k) && t >= act.at) {
@@ -173,6 +185,7 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
   ff.stdin.end();
   await new Promise((r) => ff.on('close', r));
   fs.writeFileSync(OUT + '.clicks.json', JSON.stringify(clicks.map((c) => c.at)));
+  fs.writeFileSync(OUT + '.zoom.json', JSON.stringify(zooms));
   await b.close();
   console.log('done', SEG, N, 'frames');
 })();

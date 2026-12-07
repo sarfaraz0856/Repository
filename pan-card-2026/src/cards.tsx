@@ -241,3 +241,70 @@ export const CardI: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+/* ---------------- Photo / signature / PDF size guide ---------------- */
+export const CardPH: React.FC = () => {
+  const dur = segFrames("PH");
+  const b = (i: number, o = 0) => beat("PH", i, o);
+  const sPhoto = useOn(b(0), b(3));
+  const sMake = useOn(b(3), b(5));
+  const sSign = useOn(b(5), b(6));
+  const sPdf = useOn(b(6), dur);
+  const Chip: React.FC<{ t: string; c?: string }> = ({ t, c = O }) => (
+    <div style={{ background: c, color: "#fff", borderRadius: 14, padding: "14px 26px", fontSize: 40, fontWeight: 900, display: "inline-block" }}>{t}</div>
+  );
+  const Step: React.FC<{ n: number; t: string; s: string }> = ({ n, t, s }) => (
+    <div style={{ display: "flex", gap: 24, alignItems: "center", background: "#fff", border: "3px solid #F0E2D2", borderRadius: 22, padding: "26px 32px" }}>
+      <div style={{ width: 70, height: 70, borderRadius: 35, background: O, color: "#fff", fontSize: 38, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{n}</div>
+      <div>
+        <div style={{ fontSize: 42, fontWeight: 900 }}>{t}</div>
+        <div style={{ fontSize: 30, color: "#5B6676", marginTop: 4 }}>{s}</div>
+      </div>
+    </div>
+  );
+  return (
+    <Frame kicker="UPLOAD SE PEHLE" title="Photo, Signature aur PDF ka size" dur={dur}>
+      <div style={{ position: "absolute", inset: 0, opacity: sPhoto, display: "flex", gap: 70, alignItems: "center" }}>
+        <In at={b(1, 0.1)}>
+          <div style={{ position: "relative", width: 300, height: 420, background: "#DCE7F7", border: `5px solid ${INK}`, borderRadius: 10, display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <Icon.photo size={190} color="#5B7BB0" />
+            <div style={{ position: "absolute", left: -128, top: "44%", fontSize: 34, fontWeight: 900, color: O }}>3.5 cm</div>
+            <div style={{ position: "absolute", bottom: -58, left: 0, right: 0, textAlign: "center", fontSize: 34, fontWeight: 900, color: O }}>2.5 cm</div>
+          </div>
+        </In>
+        <div style={{ display: "flex", flexDirection: "column", gap: 26, marginLeft: 60 }}>
+          <In at={b(1, 0.3)}><div style={{ fontSize: 54, fontWeight: 900 }}>Passport size photo</div></In>
+          <In at={b(1, 1.2)}><Chip t="3.5 cm × 2.5 cm" /></In>
+          <In at={b(2, 0.2)}><Chip t="Format: JPEG" c="#0E7490" /></In>
+          <In at={b(2, 1.3)}><Chip t="Size: 50 KB se kam" c="#0B7A3E" /></In>
+        </div>
+      </div>
+      <div style={{ position: "absolute", inset: 0, opacity: sMake, display: "flex", flexDirection: "column", gap: 26, justifyContent: "center" }}>
+        <In at={b(3, 0.2)}><Step n={1} t="Mobile se saaf photo" s="Safed ya halka background, chehra seedha aur saaf" /></In>
+        <In at={b(4, 0.2)}><Step n={2} t="Crop kijiye" s="Kisi bhi photo resize app ya website mein – 3.5 × 2.5 cm" /></In>
+        <In at={b(4, 2.0)}><Step n={3} t="50 KB se kam kijiye" s="JPEG mein save karke upload kijiye" /></In>
+      </div>
+      <div style={{ position: "absolute", inset: 0, opacity: sSign, display: "flex", gap: 60, alignItems: "center" }}>
+        <In at={b(5, 0.2)}>
+          <div style={{ width: 560, height: 250, background: "#fff", border: `5px solid ${INK}`, borderRadius: 10, display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <Icon.sign size={300} color="#111" />
+          </div>
+        </In>
+        <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
+          <In at={b(5, 0.4)}><div style={{ fontSize: 54, fontWeight: 900 }}>Signature</div></In>
+          <In at={b(5, 1.2)}><div style={{ fontSize: 36, fontWeight: 700, color: "#5B6676" }}>Safed kaagaz + kaala pen</div></In>
+          <In at={b(5, 3.0)}><div style={{ fontSize: 36, fontWeight: 700, color: "#5B6676" }}>Photo lekar crop kijiye</div></In>
+          <In at={b(5, 4.6)}><Chip t="JPEG • 50 KB se kam" c="#0B7A3E" /></In>
+        </div>
+      </div>
+      <div style={{ position: "absolute", inset: 0, opacity: sPdf, display: "flex", gap: 60, alignItems: "center" }}>
+        <In at={b(6, 0.2)}><Icon.doc size={300} color={O} /></In>
+        <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
+          <In at={b(6, 0.3)}><div style={{ fontSize: 54, fontWeight: 900 }}>Documents ki PDF</div></In>
+          <In at={b(6, 1.4)}><Chip t="Har page 300 KB se kam" c="#0B7A3E" /></In>
+          <In at={b(7, 0.3)}><div style={{ fontSize: 34, fontWeight: 700, color: "#5B6676", maxWidth: 900 }}>Limit upload wale page par bhi likhi hoti hai – ek baar zaroor dekh lijiye</div></In>
+        </div>
+      </div>
+    </Frame>
+  );
+};

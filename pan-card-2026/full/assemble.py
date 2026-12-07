@@ -49,6 +49,10 @@ for name in TL["order"]:
         put(voice, load(f"{VOICE}/{ln['wav']}" if ln.get("wav") else f"{VOICE}/line_{ln['idx'] + 1:03d}.wav"), off + ln["start"])
     if name != "A":
         put(fx, wh, max(0, off - 0.2))
+    zj = f"{SEGD}/{name}.mp4.zoom.json"
+    if os.path.exists(zj):
+        for zm in json.load(open(zj)):
+            put(fx, wh * 0.55, off + zm["a"])
     cj = f"{SEGD}/{name}.mp4.clicks.json"
     if os.path.exists(cj):
         for c in json.load(open(cj)):
@@ -57,13 +61,20 @@ for name in TL["order"]:
 sf.write(f"{SEGD}/voice_full.wav", voice, SR)
 sf.write(f"{SEGD}/fx_full.wav", fx, SR)
 
+from zoomfx import zoom_chain as _zc
+
+
+def zoom_chain(name):
+    return _zc(SEGD, name)
+
+
 # concat video segments with the concat FILTER (each trimmed to its exact timeline length -> stays in sync)
 out = f"{OUTD}/{BASE}.mp4"
 vin, vf = [], []
 for k, name in enumerate(TL["order"]):
     vin += ["-i", f"{SEGD}/{name}.mp4"]
     d = TL["segments"][name]["dur"]
-    vf.append(f"[{k}:v]fps=30,format=yuv420p,setsar=1,tpad=stop_mode=clone:stop_duration=1,trim=0:{d},setpts=PTS-STARTPTS[s{k}]")
+    vf.append(f"[{k}:v]fps=30,format=yuv420p,setsar=1,{zoom_chain(name)},tpad=stop_mode=clone:stop_duration=1,trim=0:{d},setpts=PTS-STARTPTS[s{k}]")
 nv = len(TL["order"])
 vf.append("".join(f"[s{k}]" for k in range(nv)) + f"concat=n={nv}:v=1:a=0,fade=t=out:st={total - 0.7}:d=0.7,setpts=PTS/{SPEED}[v]")
 subprocess.run([

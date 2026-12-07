@@ -5,7 +5,7 @@ import { SCENES } from "./scenes";
 import { SiteS3 } from "./site";
 import { IntroCard } from "./Intro";
 import { Thumb } from "./Thumb";
-import { CardA, CardF, CardF2, CardI, segFrames } from "./cards";
+import { CardA, CardI, CardPH, segFrames } from "./cards";
 
 type Scene = { id: number; title: string; from: number; dur: number; beats: number[]; ends: number[]; en: string[] };
 const T = timeline as { fps: number; total: number; scenes: Scene[] };
@@ -28,7 +28,7 @@ export const SampleSite: React.FC = () => (
 export const MyComposition = () => {
   return (
     <>
-    {([["CardA", CardA, "A"], ["CardF", CardF, "F"], ["CardF2", CardF2, "F2"], ["CardI", CardI, "I"]] as const).map(([id, C, k]) => (
+    {([["CardA", CardA, "A"], ["CardPH", CardPH, "PH"], ["CardI", CardI, "I"]] as const).map(([id, C, k]) => (
       <Composition key={id} id={id} component={C} durationInFrames={segFrames(k)} fps={30} width={1920} height={1080} />
     ))}
     {[1, 2, 3].map((v) => (

@@ -1,0 +1,919 @@
+[
+ [
+  "A",
+  "पैन कार्ड ऑनलाइन अप्लाई करना है? तो चलिए, आज प्रोटियन की ऑफिशियल वेबसाइट से, पूरा प्रोसेस स्टेप बाय स्टेप सीखते हैं।",
+  "PAN card online apply karna hai? To chaliye, aaj Protean ki official website se, poora process step by step seekhte hain.",
+  "Want to apply for a PAN card online? Let's learn the full process step by step on Protean's official website.",
+  "voice_full/line_001.wav"
+ ],
+ [
+  "A",
+  "इस वीडियो में फॉर्म भरना, डॉक्यूमेंट्स, फीस, और स्टेटस चेक करना, सब कुछ बताऊंगा।",
+  "Is video mein form bharna, documents, fees, aur status check karna, sab kuch bataunga.",
+  "In this video I'll cover filling the form, documents, fees and checking the status.",
+  "voice_full/line_002.wav"
+ ],
+ [
+  "A",
+  "वीडियो को आखिर तक देखिए, क्योंकि फोटो का साइज़, डॉक्यूमेंट्स, ए ओ कोड, और पेमेंट, हर चीज़ डिटेल में बताई है।",
+  "Video ko aakhir tak dekhiye, kyunki photo ka size, documents, AO Code, aur payment, har cheez detail mein batayi hai.",
+  "Watch till the end: photo size, documents, AO Code and payment are all explained in detail.",
+  "voice_v3/line_001.wav"
+ ],
+ [
+  "A",
+  "और दो हज़ार छब्बीस के नए नियम भी, इसी वीडियो में समझाए हैं।",
+  "Aur 2026 ke naye niyam bhi, isi video mein samjhaye hain.",
+  "The new 2026 rules are also explained in this video.",
+  "voice_v3/line_002.wav"
+ ],
+ [
+  "S",
+  "सबसे पहले अपने ब्राउज़र में, एनएसडीएल पैन, या प्रोटियन पैन लिखकर सर्च कीजिए।",
+  "Sabse pehle apne browser mein, NSDL PAN, ya Protean PAN likhkar search kijiye.",
+  "First, search for NSDL PAN or Protean PAN in your browser.",
+  "voice_v3/line_003.wav"
+ ],
+ [
+  "S",
+  "एनएसडीएल का नया नाम अब प्रोटियन है, इसलिए घबराइए मत, दोनों एक ही हैं।",
+  "NSDL ka naya naam ab Protean hai, isliye ghabraiye mat, dono ek hi hain.",
+  "NSDL is now called Protean, so don't worry, both are the same.",
+  "voice_v3/line_004.wav"
+ ],
+ [
+  "S",
+  "सर्च रिज़ल्ट में, प्रोटियन टेक डॉट इन वाली ऑफिशियल साइट पर ही क्लिक कीजिए, किसी एजेंट या नकली साइट पर नहीं।",
+  "Search result mein, proteantech.in wali official site par hi click kijiye, kisi agent ya nakli site par nahi.",
+  "In the results, click only the official proteantech.in site, not an agent or fake site.",
+  "voice_v3/line_005.wav"
+ ],
+ [
+  "B",
+  "तो सबसे पहले ब्राउज़र में, प्रोटियन की ये ऑफिशियल वेबसाइट खोलिए।",
+  "To sabse pehle browser mein, Protean ki ye official website kholiye.",
+  "First, open this official Protean website in your browser.",
+  "voice_full/line_003.wav"
+ ],
+ [
+  "B",
+  "यहां साफ लिखा है, कि एक अप्रैल दो हज़ार छब्बीस से, नए पैन के लिए नए फॉर्म लागू हो गए हैं।",
+  "Yahan saaf likha hai, ki 1 April 2026 se, naye PAN ke liye naye form laagu ho gaye hain.",
+  "It clearly says that from 1 April 2026, new forms apply for a new PAN.",
+  "voice_full/line_004.wav"
+ ],
+ [
+  "B",
+  "इंडियन सिटिज़न के लिए, अब फॉर्म नंबर नाइंटी थ्री इस्तेमाल होता है।",
+  "Indian citizen ke liye, ab Form No. 93 istemaal hota hai.",
+  "For Indian citizens, Form No. 93 is now used.",
+  "voice_full/line_005.wav"
+ ],
+ [
+  "B",
+  "और ये फॉर्म तभी भरिए, जब आपने पहले कभी पैन के लिए अप्लाई ना किया हो।",
+  "Aur ye form tabhi bhariye, jab aapne pehle kabhi PAN ke liye apply na kiya ho.",
+  "Fill this form only if you have never applied for a PAN before.",
+  "voice_full/line_006.wav"
+ ],
+ [
+  "B",
+  "ये फॉर्म भारत के नागरिकों के लिए है, और जो नागरिक विदेश में रहते हैं, वो भी यही फॉर्म भरते हैं।",
+  "Ye form Bharat ke nagrikon ke liye hai, aur jo nagrik videsh mein rehte hain, wo bhi yahi form bharte hain.",
+  "This form is for Indian citizens; citizens living abroad also use this form.",
+  "voice_v3/line_006.wav"
+ ],
+ [
+  "B",
+  "और याद रखिए, एक व्यक्ति के पास एक से ज़्यादा पैन रखना गैरकानूनी है।",
+  "Aur yaad rakhiye, ek vyakti ke paas ek se zyada PAN rakhna gairkanooni hai.",
+  "Remember, holding more than one PAN is illegal.",
+  "voice_v3/line_007.wav"
+ ],
+ [
+  "C",
+  "अब अप्लाई करने से पहले, डॉक्यूमेंट्स की लिस्ट देख लीजिए।",
+  "Ab apply karne se pehle, documents ki list dekh lijiye.",
+  "Before applying, check the list of documents.",
+  "voice_full/line_007.wav"
+ ],
+ [
+  "C",
+  "यहां तीन तरह के प्रूफ चाहिए, आइडेंटिटी, एड्रेस, और डेट ऑफ बर्थ।",
+  "Yahan teen tarah ke proof chahiye, Identity, Address, aur Date of Birth.",
+  "You need three kinds of proof: Identity, Address and Date of Birth.",
+  "voice_full/line_008.wav"
+ ],
+ [
+  "C",
+  "अब ध्यान से देखिए, आधार कार्ड आइडेंटिटी और एड्रेस के लिए चलता है।",
+  "Ab dhyan se dekhiye, Aadhaar card Identity aur Address ke liye chalta hai.",
+  "Look carefully: Aadhaar works for Identity and Address.",
+  "voice_full/line_009.wav"
+ ],
+ [
+  "C",
+  "लेकिन डेट ऑफ बर्थ के आगे, यहां नो लिखा है।",
+  "Lekin Date of Birth ke aage, yahan No likha hai.",
+  "But for Date of Birth, it says No.",
+  "voice_full/line_010.wav"
+ ],
+ [
+  "C",
+  "तो डेट ऑफ बर्थ के लिए, पासपोर्ट, ड्राइविंग लाइसेंस, या वोटर आईडी जैसा कोई डॉक्यूमेंट रखिए।",
+  "To Date of Birth ke liye, passport, driving licence, ya voter ID jaisa koi document rakhiye.",
+  "So for Date of Birth, keep a document like a passport, driving licence or voter ID.",
+  "voice_full/line_011.wav"
+ ],
+ [
+  "C",
+  "दसवीं की मार्कशीट भी, डेट ऑफ बर्थ प्रूफ के लिए चलती है।",
+  "Dasvi ki marksheet bhi, Date of Birth proof ke liye chalti hai.",
+  "A Class 10 marksheet also works as Date of Birth proof.",
+  "voice_full/line_012.wav"
+ ],
+ [
+  "C",
+  "राशन कार्ड, जिस पर आपकी फोटो हो, सिर्फ आइडेंटिटी प्रूफ में चलता है।",
+  "Ration card, jis par aapki photo ho, sirf Identity proof mein chalta hai.",
+  "A ration card with your photo works only as Identity proof.",
+  "voice_v3/line_008.wav"
+ ],
+ [
+  "C",
+  "बिजली का बिल, पानी का बिल, या बैंक स्टेटमेंट, एड्रेस प्रूफ में चलते हैं, लेकिन ये तीन महीने से पुराने नहीं होने चाहिए।",
+  "Bijli ka bill, paani ka bill, ya bank statement, Address proof mein chalte hain, lekin ye teen mahine se purane nahi hone chahiye.",
+  "Electricity bill, water bill or bank statement work as Address proof, but must not be older than three months.",
+  "voice_v3/line_009.wav"
+ ],
+ [
+  "C",
+  "और जिनका जन्म एक अक्टूबर दो हज़ार तेईस या उसके बाद हुआ है, उनके लिए बर्थ सर्टिफिकेट ज़रूरी है।",
+  "Aur jinka janm 1 October 2023 ya uske baad hua hai, unke liye birth certificate zaroori hai.",
+  "For those born on or after 1 October 2023, a birth certificate is mandatory.",
+  "voice_v3/line_010.wav"
+ ],
+ [
+  "D",
+  "अब फीस देख लेते हैं।",
+  "Ab fees dekh lete hain.",
+  "Now let's look at the fees.",
+  "voice_full/line_013.wav"
+ ],
+ [
+  "D",
+  "अगर आप डॉक्यूमेंट्स कूरियर से भेजते हैं, यानी फिज़िकल मोड, तो पैन कार्ड की फीस एक सौ सात रुपये है।",
+  "Agar aap documents courier se bhejte hain, yaani physical mode, to PAN card ki fees ₹107 hai.",
+  "If you send documents by post (physical mode), the PAN card fee is ₹107.",
+  "voice_full/line_014.wav"
+ ],
+ [
+  "D",
+  "और पेपरलेस मोड, यानी ई केवाईसी और ई साइन में, ये फीस एक सौ एक रुपये है।",
+  "Aur paperless mode, yaani e-KYC aur e-Sign mein, ye fees ₹101 hai.",
+  "In paperless mode (e-KYC & e-Sign), the fee is ₹101.",
+  "voice_full/line_015.wav"
+ ],
+ [
+  "D",
+  "अगर आपको सिर्फ ई पैन चाहिए, तो फिज़िकल मोड में बहत्तर रुपये लगते हैं।",
+  "Agar aapko sirf e-PAN chahiye, to physical mode mein ₹72 lagte hain.",
+  "If you only need an e-PAN, it costs ₹72 in physical mode.",
+  "voice_full/line_016.wav"
+ ],
+ [
+  "D",
+  "और पेपरलेस मोड में, ये फीस छियासठ रुपये है।",
+  "Aur paperless mode mein, ye fees ₹66 hai.",
+  "And in paperless mode, this fee is ₹66.",
+  "voice_full/line_017.wav"
+ ],
+ [
+  "D",
+  "ई साइन चुनने पर, पांच रुपये नब्बे पैसे का चार्ज अलग से लगता है।",
+  "e-Sign chunne par, ₹5.90 ka charge alag se lagta hai.",
+  "Choosing e-Sign adds a separate charge of ₹5.90.",
+  "voice_full/line_018.wav"
+ ],
+ [
+  "D",
+  "अगर पैन कार्ड भारत के बाहर के पते पर मंगवाना है, तो फीस एक हज़ार रुपये से ज़्यादा लगती है।",
+  "Agar PAN card Bharat ke bahar ke pate par mangwana hai, to fees ₹1,000 se zyada lagti hai.",
+  "If the PAN card is to be sent to an address outside India, the fee is over ₹1,000.",
+  "voice_v3/line_011.wav"
+ ],
+ [
+  "D",
+  "ये सारी फीस टैक्स मिलाकर है, और अप्लाई करते समय साइट पर जो फीस दिखे, वही फाइनल मानिए।",
+  "Ye saari fees tax milakar hai, aur apply karte samay site par jo fees dikhe, wahi final maniye.",
+  "All these fees include taxes; treat the fee shown on the site while applying as final.",
+  "voice_v3/line_012.wav"
+ ],
+ [
+  "E",
+  "अब अप्लाई वाले लिंक पर क्लिक करते ही, ये ऑनलाइन पैन एप्लीकेशन का पेज खुलता है।",
+  "Ab Apply wale link par click karte hi, ye Online PAN Application ka page khulta hai.",
+  "Clicking the Apply link opens this Online PAN Application page.",
+  "voice_full/line_019.wav"
+ ],
+ [
+  "E",
+  "यहां सबसे पहले, पैन एप्लीकेशन टाइप वाले ड्रॉपडाउन पर क्लिक कीजिए।",
+  "Yahan sabse pehle, PAN Application Type wale dropdown par click kijiye.",
+  "First, click the PAN Application Type dropdown.",
+  "voice_full/line_020.wav"
+ ],
+ [
+  "E",
+  "फिर न्यू पैन, फॉर्म नंबर नाइंटी थ्री, इंडियन सिटिज़न चुनिए।",
+  "Phir New PAN, Form No. 93, Indian Citizen chuniye.",
+  "Then choose New PAN – Form No. 93 (Indian Citizen).",
+  "voice_full/line_021.wav"
+ ],
+ [
+  "E",
+  "अब देखिए, फॉर्म नाइंटी थ्री चुनते ही, एप्लीकेंट कैटेगरी वाला ड्रॉपडाउन हट जाता है।",
+  "Ab dekhiye, Form 93 chunte hi, Applicant Category wala dropdown hat jata hai.",
+  "Notice: once you choose Form 93, the Applicant Category dropdown disappears.",
+  "voice_full/line_022.wav"
+ ],
+ [
+  "E",
+  "अब अपना नाम भरिए, फर्स्ट नेम, मिडिल नेम, और लास्ट नेम।",
+  "Ab apna naam bhariye, First Name, Middle Name, aur Last Name.",
+  "Now fill in your name: First, Middle and Last Name.",
+  "voice_full/line_023.wav"
+ ],
+ [
+  "E",
+  "ऊपर लाल रंग वाला नोट ज़रूर पढ़िए।",
+  "Upar laal rang wala note zaroor padhiye.",
+  "Do read the red note at the top.",
+  "voice_full/line_024.wav"
+ ],
+ [
+  "E",
+  "अगर आधार में नाम के इनिशियल्स हैं, तो यहां पूरा नाम लिखना है।",
+  "Agar Aadhaar mein naam ke initials hain, to yahan poora naam likhna hai.",
+  "If your Aadhaar name has initials, write the full name here.",
+  "voice_full/line_025.wav"
+ ],
+ [
+  "E",
+  "और आधार वाला नाम आगे अलग से भरना होता है, वही नाम पैन कार्ड पर छपता है।",
+  "Aur Aadhaar wala naam aage alag se bharna hota hai, wahi naam PAN card par chhapta hai.",
+  "The name as per Aadhaar is filled separately later, and that name is printed on the PAN card.",
+  "voice_full/line_026.wav"
+ ],
+ [
+  "E",
+  "अब डेट ऑफ बर्थ, ईमेल आईडी, और मोबाइल नंबर डालिए।",
+  "Ab Date of Birth, Email ID, aur Mobile Number daliye.",
+  "Now enter Date of Birth, Email ID and Mobile Number.",
+  "voice_full/line_027.wav"
+ ],
+ [
+  "E",
+  "ईमेल और मोबाइल अपना ही डालिए, क्योंकि टोकन नंबर और अपडेट्स इन्हीं पर आते हैं।",
+  "Email aur mobile apna hi daliye, kyunki token number aur updates inhi par aate hain.",
+  "Use your own email and mobile, because the token number and updates come there.",
+  "voice_full/line_028.wav"
+ ],
+ [
+  "E",
+  "अब कंसेंट वाले बॉक्स पर टिक कीजिए।",
+  "Ab consent wale box par tick kijiye.",
+  "Now tick the consent box.",
+  "voice_full/line_029.wav"
+ ],
+ [
+  "E",
+  "फिर नीचे कैप्चा भरिए, और सबमिट पर क्लिक कीजिए।",
+  "Phir neeche captcha bhariye, aur Submit par click kijiye.",
+  "Then fill the captcha below and click Submit.",
+  "voice_full/line_030.wav"
+ ],
+ [
+  "E",
+  "सबमिट करते ही, एक टोकन नंबर बनता है, जो स्क्रीन पर दिखता है, और ईमेल पर भी आता है।",
+  "Submit karte hi, ek token number banta hai, jo screen par dikhta hai, aur email par bhi aata hai.",
+  "On submitting, a token number is generated, shown on screen and also sent by email.",
+  "voice_full/line_031.wav"
+ ],
+ [
+  "E",
+  "इस टोकन नंबर से, अधूरा फॉर्म बाद में, रिज़्यूम एप्लीकेशन से पूरा कर सकते हैं।",
+  "Is token number se, adhoora form baad mein, Resume Application se poora kar sakte hain.",
+  "With this token number you can finish an incomplete form later via Resume Application.",
+  "voice_full/line_032.wav"
+ ],
+ [
+  "E",
+  "ध्यान रखिए, फॉर्म सिर्फ इंग्लिश में भरना है, और स्टार वाले सारे बॉक्स भरना ज़रूरी है।",
+  "Dhyan rakhiye, form sirf English mein bharna hai, aur star wale saare box bharna zaroori hai.",
+  "Note: fill the form in English only, and all starred boxes are mandatory.",
+  "voice_v3/line_013.wav"
+ ],
+ [
+  "E",
+  "और नाम के आगे श्री, डॉक्टर, या कुमारी जैसा कोई टाइटल नहीं जोड़ना है।",
+  "Aur naam ke aage Shri, Doctor, ya Kumari jaisa koi title nahi jodna hai.",
+  "Do not add any title like Shri, Dr. or Kumari before the name.",
+  "voice_v3/line_014.wav"
+ ],
+ [
+  "T1",
+  "तो सबमिट के बाद, स्क्रीन पर ऐसा पेज आता है, जिसमें आपका टोकन नंबर होता है।",
+  "To submit ke baad, screen par aisa page aata hai, jisme aapka token number hota hai.",
+  "After submitting, a page like this appears with your token number.",
+  "voice_t/line_001.wav"
+ ],
+ [
+  "T1",
+  "ये टोकन नंबर ईमेल पर भी आता है, तो फॉर्म बीच में रुक जाए, तो घबराइए मत।",
+  "Ye token number email par bhi aata hai, to form beech mein ruk jaye, to ghabraiye mat.",
+  "The token number also comes by email, so don't worry if the form stops midway.",
+  "voice_v3/line_015.wav"
+ ],
+ [
+  "T1",
+  "इसे कहीं नोट कर लीजिए, फिर कंटिन्यू पर क्लिक कीजिए।",
+  "Ise kahin note kar lijiye, phir Continue par click kijiye.",
+  "Note it down somewhere, then click Continue.",
+  "voice_t/line_002.wav"
+ ],
+ [
+  "T2",
+  "अब यहां तीन ऑप्शन मिलते हैं, कि डॉक्यूमेंट्स कैसे जमा करने हैं।",
+  "Ab yahan teen option milte hain, ki documents kaise jama karne hain.",
+  "Here you get three options for how to submit your documents.",
+  "voice_t/line_003.wav"
+ ],
+ [
+  "T2",
+  "पहला है आधार बेस्ड, इसमें फोटो और डिटेल्स आधार से आ जाती हैं।",
+  "Pehla hai Aadhaar based, isme photo aur details Aadhaar se aa jaati hain.",
+  "The first is Aadhaar based: photo and details come from Aadhaar.",
+  "voice_t/line_004.wav"
+ ],
+ [
+  "T2",
+  "दूसरा है स्कैन, अपलोड और ई साइन, इसमें आप अपनी फोटो और सिग्नेचर खुद अपलोड करते हैं।",
+  "Doosra hai scan, upload aur e-Sign, isme aap apni photo aur signature khud upload karte hain.",
+  "The second is scan, upload and e-Sign: you upload your own photo and signature.",
+  "voice_t/line_005.wav"
+ ],
+ [
+  "T2",
+  "और तीसरे में, डॉक्यूमेंट्स पोस्ट से भेजने पड़ते हैं।",
+  "Aur teesre mein, documents post se bhejne padte hain.",
+  "In the third, documents have to be sent by post.",
+  "voice_t/line_006.wav"
+ ],
+ [
+  "T2",
+  "ध्यान रखिए, पहले दो ऑप्शन के लिए, आधार से मोबाइल नंबर लिंक होना ज़रूरी है, क्योंकि ओटीपी उसी पर आता है।",
+  "Dhyan rakhiye, pehle do option ke liye, Aadhaar se mobile number link hona zaroori hai, kyunki OTP usi par aata hai.",
+  "Note: for the first two options your mobile must be linked to Aadhaar, because the OTP comes there.",
+  "voice_v3/line_016.wav"
+ ],
+ [
+  "T2",
+  "तो हम यहां दूसरा ऑप्शन चुनते हैं।",
+  "To hum yahan doosra option chunte hain.",
+  "So here we choose the second option.",
+  "voice_t/line_007.wav"
+ ],
+ [
+  "T2",
+  "फिर नीचे चुनिए, कि फिज़िकल पैन कार्ड चाहिए, या सिर्फ सॉफ्ट कॉपी।",
+  "Phir neeche chuniye, ki physical PAN card chahiye, ya sirf soft copy.",
+  "Then choose below whether you want a physical PAN card or only a soft copy.",
+  "voice_t/line_008.wav"
+ ],
+ [
+  "T2",
+  "और अगर सिर्फ सॉफ्ट कॉपी चुनते हैं, तो ई पैन सिर्फ ईमेल पर आता है, इसलिए ईमेल आईडी सही होनी चाहिए।",
+  "Aur agar sirf soft copy chunte hain, to e-PAN sirf email par aata hai, isliye email ID sahi honi chahiye.",
+  "If you choose only the soft copy, the e-PAN comes only by email, so the email ID must be correct.",
+  "voice_v3/line_017.wav"
+ ],
+ [
+  "T3",
+  "अब आधार के आखिरी चार अंक, और आधार वाला नाम भरिए।",
+  "Ab Aadhaar ke aakhiri chaar ank, aur Aadhaar wala naam bhariye.",
+  "Now fill the last four digits of Aadhaar and the name as per Aadhaar.",
+  "voice_t/line_009.wav"
+ ],
+ [
+  "T3",
+  "आधार वाला नाम बिल्कुल वैसा ही लिखिए, जैसा आधार कार्ड पर छपा है, स्पेलिंग में एक भी फर्क नहीं होना चाहिए।",
+  "Aadhaar wala naam bilkul waisa hi likhiye, jaisa Aadhaar card par chhapa hai, spelling mein ek bhi fark nahi hona chahiye.",
+  "Write the name exactly as printed on the Aadhaar card, with no spelling difference.",
+  "voice_v3/line_018.wav"
+ ],
+ [
+  "T3",
+  "फिर टाइटल चुनिए, और जेंडर सेलेक्ट कीजिए।",
+  "Phir title chuniye, aur gender select kijiye.",
+  "Then choose the title and select gender.",
+  "voice_t/line_010.wav"
+ ],
+ [
+  "T3",
+  "अब नीचे अपने पिता का नाम भरिए।",
+  "Ab neeche apne pita ka naam bhariye.",
+  "Now fill your father's name below.",
+  "voice_t/line_011.wav"
+ ],
+ [
+  "T3",
+  "शादीशुदा महिलाओं को भी यहां पिता का ही नाम लिखना है, पति का नाम नहीं।",
+  "Shaadishuda mahilaon ko bhi yahan pita ka hi naam likhna hai, pati ka naam nahi.",
+  "Married women must also write the father's name here, not the husband's.",
+  "voice_v3/line_019.wav"
+ ],
+ [
+  "T3",
+  "माता का नाम भरना ऑप्शनल है, लेकिन अगर कार्ड पर माता का नाम छपवाना है, तो उसे भरना पड़ेगा।",
+  "Mata ka naam bharna optional hai, lekin agar card par mata ka naam chhapwana hai, to use bharna padega.",
+  "Mother's name is optional, but must be filled if you want it printed on the card.",
+  "voice_v3/line_020.wav"
+ ],
+ [
+  "T3",
+  "और चुनिए, कि पैन कार्ड पर किसका नाम छपेगा, फिर नेक्स्ट पर क्लिक कीजिए।",
+  "Aur chuniye, ki PAN card par kiska naam chhapega, phir Next par click kijiye.",
+  "And choose whose name will be printed on the PAN card, then click Next.",
+  "voice_t/line_012.wav"
+ ],
+ [
+  "T4",
+  "अब सोर्स ऑफ इनकम चुनिए, इनकम ना हो तो नो इनकम सेलेक्ट कीजिए।",
+  "Ab source of income chuniye, income na ho to No income select kijiye.",
+  "Now choose source of income; if there is none, select No income.",
+  "voice_t/line_013.wav"
+ ],
+ [
+  "T4",
+  "फिर एड्रेस फॉर कम्युनिकेशन में रेज़िडेंस चुनिए, पैन कार्ड इसी पते पर आएगा।",
+  "Phir Address for Communication mein Residence chuniye, PAN card isi pate par aayega.",
+  "Then choose Residence under Address for Communication; the PAN card comes to this address.",
+  "voice_v3/line_021.wav"
+ ],
+ [
+  "T4",
+  "फिर अपना पूरा पता भरिए, मकान नंबर, गांव या बिल्डिंग, पोस्ट ऑफिस, और शहर।",
+  "Phir apna poora pata bhariye, makaan number, gaon ya building, post office, aur shehar.",
+  "Then fill your full address: house number, village or building, post office and city.",
+  "voice_t/line_014.wav"
+ ],
+ [
+  "T4",
+  "पता वही लिखिए, जो आपके एड्रेस प्रूफ में लिखा है, वरना एप्लीकेशन अटक सकती है।",
+  "Pata wahi likhiye, jo aapke address proof mein likha hai, warna application atak sakti hai.",
+  "Write the same address as on your address proof, or the application may get stuck.",
+  "voice_v3/line_022.wav"
+ ],
+ [
+  "T4",
+  "अब स्टेट चुनिए, और पिन कोड डालिए।",
+  "Ab state chuniye, aur PIN code daliye.",
+  "Now choose the state and enter the PIN code.",
+  "voice_t/line_015.wav"
+ ],
+ [
+  "T4",
+  "फिर नीचे मोबाइल नंबर और ईमेल चेक करके, नेक्स्ट पर क्लिक कीजिए।",
+  "Phir neeche mobile number aur email check karke, Next par click kijiye.",
+  "Then check the mobile number and email below and click Next.",
+  "voice_t/line_016.wav"
+ ],
+ [
+  "T5",
+  "अब ए ओ कोड भरना है, ए ओ यानी असेसिंग ऑफिसर, मतलब आपके इलाके का इनकम टैक्स ऑफिस।",
+  "Ab AO Code bharna hai, AO yaani Assessing Officer, matlab aapke ilaake ka Income Tax office.",
+  "Now the AO Code: AO means Assessing Officer, i.e. the Income Tax office of your area.",
+  "voice_v3/line_023.wav"
+ ],
+ [
+  "T5",
+  "इसके चार हिस्से होते हैं, एरिया कोड, ए ओ टाइप, रेंज कोड, और ए ओ नंबर।",
+  "Iske chaar hisse hote hain, Area Code, AO Type, Range Code, aur AO Number.",
+  "It has four parts: Area Code, AO Type, Range Code and AO Number.",
+  "voice_v3/line_024.wav"
+ ],
+ [
+  "T5",
+  "अब ए ओ कोड भरना है, इसके लिए इंडियन सिटिज़न चुनिए।",
+  "Ab AO Code bharna hai, iske liye Indian Citizens chuniye.",
+  "Now fill the AO Code; for this choose Indian Citizens.",
+  "voice_t/line_017.wav"
+ ],
+ [
+  "T5",
+  "फिर अपना स्टेट और शहर सेलेक्ट कीजिए।",
+  "Phir apna state aur shehar select kijiye.",
+  "Then select your state and city.",
+  "voice_t/line_018.wav"
+ ],
+ [
+  "T5",
+  "अब नीचे उस शहर के सारे इनकम टैक्स ऑफिस की लिस्ट आ जाती है।",
+  "Ab neeche us shehar ke saare Income Tax office ki list aa jaati hai.",
+  "Now the list of all Income Tax offices of that city appears below.",
+  "voice_v3/line_025.wav"
+ ],
+ [
+  "T5",
+  "एरिया कोड तीन अक्षरों का होता है, जैसे पटना के लिए पी टी एन।",
+  "Area Code teen aksharon ka hota hai, jaise Patna ke liye PTN.",
+  "The Area Code has three letters, like PTN for Patna.",
+  "voice_v3/line_026.wav"
+ ],
+ [
+  "T5",
+  "ए ओ टाइप में डब्ल्यू का मतलब वार्ड, और सी का मतलब सर्कल होता है।",
+  "AO Type mein W ka matlab Ward, aur C ka matlab Circle hota hai.",
+  "In AO Type, W means Ward and C means Circle.",
+  "voice_v3/line_027.wav"
+ ],
+ [
+  "T5",
+  "हर ऑफिस के आगे लिखा होता है, कि वो किस इलाके, कितनी इनकम, और नाम के किस अक्षर वालों के लिए है।",
+  "Har office ke aage likha hota hai, ki wo kis ilaake, kitni income, aur naam ke kis akshar walon ke liye hai.",
+  "Each office shows which area, income level and first letter of name it covers.",
+  "voice_v3/line_028.wav"
+ ],
+ [
+  "T5",
+  "जैसे पटना ज़िले में, दस लाख से कम इनकम हो, और नाम ए से शुरू हो, तो वार्ड चार एक लगता है।",
+  "Jaise Patna zile mein, 10 lakh se kam income ho, aur naam A se shuru ho, to Ward 4(1) lagta hai.",
+  "For example, in Patna district, income below ₹10 lakh and name starting with A means Ward 4(1).",
+  "voice_v3/line_029.wav"
+ ],
+ [
+  "T5",
+  "तो अपना नाम जिस अक्षर से शुरू होता है, उसी वाला ऑफिस चुनिए।",
+  "To apna naam jis akshar se shuru hota hai, usi wala office chuniye.",
+  "So choose the office that covers the first letter of your name.",
+  "voice_v3/line_030.wav"
+ ],
+ [
+  "T5",
+  "अब लिस्ट में से अपने इलाके का ए ओ कोड चुनिए, तो ऊपर के बॉक्स अपने आप भर जाते हैं।",
+  "Ab list mein se apne ilaake ka AO Code chuniye, to upar ke box apne aap bhar jaate hain.",
+  "Now pick your area's AO Code from the list; the boxes above fill automatically.",
+  "voice_t/line_019.wav"
+ ],
+ [
+  "T5",
+  "अगर समझ ना आए, तो नज़दीकी इनकम टैक्स ऑफिस से पूछ लीजिए, गलत ए ओ कोड मत चुनिए।",
+  "Agar samajh na aaye, to nazdeeki Income Tax office se pooch lijiye, galat AO Code mat chuniye.",
+  "If unsure, ask your nearest Income Tax office; do not pick a wrong AO Code.",
+  "voice_v3/line_031.wav"
+ ],
+ [
+  "T6",
+  "अब डॉक्यूमेंट्स वाला पेज है, यहां तीन ड्रॉपडाउन हैं, आइडेंटिटी, एड्रेस, और डेट ऑफ बर्थ प्रूफ।",
+  "Ab documents wala page hai, yahan teen dropdown hain, Identity, Address, aur Date of Birth proof.",
+  "This is the documents page with three dropdowns: Identity, Address and Date of Birth proof.",
+  "voice_v3/line_032.wav"
+ ],
+ [
+  "T6",
+  "पहले ड्रॉपडाउन पर क्लिक कीजिए, तो यहां आधार कार्ड, पासपोर्ट, ड्राइविंग लाइसेंस, वोटर आईडी, और राशन कार्ड जैसे ऑप्शन दिखते हैं।",
+  "Pehle dropdown par click kijiye, to yahan Aadhaar card, passport, driving licence, voter ID, aur ration card jaise option dikhte hain.",
+  "Click the first dropdown to see options like Aadhaar card, passport, driving licence, voter ID and ration card.",
+  "voice_v3/line_033.wav"
+ ],
+ [
+  "T6",
+  "आपके पास जो डॉक्यूमेंट है, वही चुनिए, ज़्यादातर लोग यहां आधार कार्ड चुनते हैं।",
+  "Aapke paas jo document hai, wahi chuniye, zyadatar log yahan Aadhaar card chunte hain.",
+  "Choose the document you have; most people choose Aadhaar card here.",
+  "voice_v3/line_034.wav"
+ ],
+ [
+  "T6",
+  "अब एड्रेस प्रूफ वाला ड्रॉपडाउन खोलिए, इसमें आधार के अलावा, बिजली का बिल, बैंक स्टेटमेंट, और पोस्ट ऑफिस पासबुक भी हैं।",
+  "Ab Address proof wala dropdown kholiye, isme Aadhaar ke alawa, bijli ka bill, bank statement, aur post office passbook bhi hain.",
+  "Open the Address proof dropdown: besides Aadhaar it has electricity bill, bank statement and post office passbook.",
+  "voice_v3/line_035.wav"
+ ],
+ [
+  "T6",
+  "यहां भी हम आधार कार्ड चुन लेते हैं।",
+  "Yahan bhi hum Aadhaar card chun lete hain.",
+  "Here too we choose Aadhaar card.",
+  "voice_v3/line_036.wav"
+ ],
+ [
+  "T6",
+  "अब डेट ऑफ बर्थ प्रूफ खोलिए, और ध्यान से देखिए, इस लिस्ट में आधार कार्ड नहीं है।",
+  "Ab Date of Birth proof kholiye, aur dhyan se dekhiye, is list mein Aadhaar card nahi hai.",
+  "Now open Date of Birth proof and notice: Aadhaar card is not in this list.",
+  "voice_v3/line_037.wav"
+ ],
+ [
+  "T6",
+  "लेकिन डेट ऑफ बर्थ प्रूफ में, दसवीं की मार्कशीट या पासपोर्ट जैसा डॉक्यूमेंट चुनिए।",
+  "Lekin Date of Birth proof mein, 10th ki marksheet ya passport jaisa document chuniye.",
+  "But for Date of Birth proof, choose a document like a Class 10 marksheet or passport.",
+  "voice_t/line_021.wav"
+ ],
+ [
+  "T6",
+  "और याद रखिए, जो डॉक्यूमेंट यहां चुनेंगे, उसी की कॉपी आगे अपलोड करनी है।",
+  "Aur yaad rakhiye, jo document yahan chunenge, usi ki copy aage upload karni hai.",
+  "Remember, you must upload a copy of the same document you choose here.",
+  "voice_v3/line_038.wav"
+ ],
+ [
+  "T6",
+  "फिर डिक्लेरेशन में हिमसेल्फ या हरसेल्फ चुनिए, और अपनी जगह का नाम लिखिए।",
+  "Phir declaration mein Himself ya Herself chuniye, aur apni jagah ka naam likhiye.",
+  "Then choose Himself or Herself in the declaration and write your place.",
+  "voice_t/line_022.wav"
+ ],
+ [
+  "PH",
+  "अब फोटो और सिग्नेचर अपलोड करने हैं, पहले इनका साइज़ समझ लीजिए।",
+  "Ab photo aur signature upload karne hain, pehle inka size samajh lijiye.",
+  "Now upload photo and signature; first understand their size.",
+  "voice_v3/line_039.wav"
+ ],
+ [
+  "PH",
+  "फोटो पासपोर्ट साइज़ की होनी चाहिए, साढ़े तीन सेंटीमीटर लंबी, और ढाई सेंटीमीटर चौड़ी।",
+  "Photo passport size ki honi chahiye, 3.5 cm lambi, aur 2.5 cm chaudi.",
+  "The photo should be passport size: 3.5 cm tall and 2.5 cm wide.",
+  "voice_v3/line_040.wav"
+ ],
+ [
+  "PH",
+  "फॉर्मेट जेपीईजी हो, और फाइल का साइज़ पचास केबी से कम हो।",
+  "Format JPEG ho, aur file ka size 50 KB se kam ho.",
+  "Format JPEG, file size under 50 KB.",
+  "voice_v3/line_041.wav"
+ ],
+ [
+  "PH",
+  "फोटो बनाने के लिए, सफेद या हल्के बैकग्राउंड में, मोबाइल से साफ फोटो खींचिए।",
+  "Photo banane ke liye, safed ya halke background mein, mobile se saaf photo kheenchiye.",
+  "Take a clear photo with your phone against a white or light background.",
+  "voice_v3/line_042.wav"
+ ],
+ [
+  "PH",
+  "फिर किसी भी फोटो रिसाइज़ ऐप या वेबसाइट में, उसे क्रॉप करके, पचास केबी से कम कर लीजिए।",
+  "Phir kisi bhi photo resize app ya website mein, use crop karke, 50 KB se kam kar lijiye.",
+  "Then crop it in any photo resize app or website and bring it under 50 KB.",
+  "voice_v3/line_043.wav"
+ ],
+ [
+  "PH",
+  "सिग्नेचर के लिए, सफेद कागज़ पर काले पेन से साइन कीजिए, उसकी फोटो लेकर, उसी तरह क्रॉप और छोटा कर लीजिए।",
+  "Signature ke liye, safed kaagaz par kaale pen se sign kijiye, uski photo lekar, usi tarah crop aur chhota kar lijiye.",
+  "For the signature, sign with a black pen on white paper, photograph it, then crop and resize the same way.",
+  "voice_v3/line_044.wav"
+ ],
+ [
+  "PH",
+  "और डॉक्यूमेंट्स की एक पीडीएफ बनाइए, जिसका हर पेज तीन सौ केबी से कम हो।",
+  "Aur documents ki ek PDF banaiye, jiska har page 300 KB se kam ho.",
+  "Make one PDF of the documents with each page under 300 KB.",
+  "voice_v3/line_045.wav"
+ ],
+ [
+  "PH",
+  "साइज़ की लिमिट अपलोड वाले पेज पर भी लिखी होती है, उसे एक बार ज़रूर देख लीजिए।",
+  "Size ki limit upload wale page par bhi likhi hoti hai, use ek baar zaroor dekh lijiye.",
+  "The size limits are also written on the upload page; do check them once.",
+  "voice_v3/line_046.wav"
+ ],
+ [
+  "T6U",
+  "अब अपनी फोटो और सिग्नेचर अपलोड कीजिए, दोनों जेपीईजी फॉर्मेट में होने चाहिए।",
+  "Ab apni photo aur signature upload kijiye, dono JPEG format mein hone chahiye.",
+  "Now upload your photo and signature; both must be in JPEG format.",
+  "voice_t/line_023.wav"
+ ],
+ [
+  "T6U",
+  "अपलोड होते ही, यहां फाइल का नाम और हरा टिक दिख जाता है।",
+  "Upload hote hi, yahan file ka naam aur hara tick dikh jaata hai.",
+  "Once uploaded, the file name and a green tick appear here.",
+  "voice_v3/line_047.wav"
+ ],
+ [
+  "T6U",
+  "अगर फाइल बड़ी होगी, तो साइट एरर दिखाएगी, तब फाइल को और छोटा करके दोबारा अपलोड कीजिए।",
+  "Agar file badi hogi, to site error dikhayegi, tab file ko aur chhota karke dobara upload kijiye.",
+  "If the file is too big the site shows an error; make it smaller and upload again.",
+  "voice_v3/line_048.wav"
+ ],
+ [
+  "T6U",
+  "फिर डॉक्यूमेंट्स की पीडीएफ अपलोड करके, सबमिट पर क्लिक कीजिए।",
+  "Phir documents ki PDF upload karke, Submit par click kijiye.",
+  "Then upload the documents PDF and click Submit.",
+  "voice_t/line_024.wav"
+ ],
+ [
+  "T7",
+  "यहां नाम, डेट ऑफ बर्थ, और पता दोबारा मिला लीजिए, क्योंकि पेमेंट के बाद बदलाव मुश्किल होता है।",
+  "Yahan naam, date of birth, aur pata dobara mila lijiye, kyunki payment ke baad badlav mushkil hota hai.",
+  "Re-check name, date of birth and address here, because changes are difficult after payment.",
+  "voice_v3/line_049.wav"
+ ],
+ [
+  "T7",
+  "अब पूरा फॉर्म एक बार ध्यान से चेक कीजिए, फिर प्रोसीड पर क्लिक कीजिए।",
+  "Ab poora form ek baar dhyan se check kijiye, phir Proceed par click kijiye.",
+  "Now check the whole form carefully once, then click Proceed.",
+  "voice_t/line_025.wav"
+ ],
+ [
+  "T7",
+  "अब पेमेंट का तरीका चुनिए, और टर्म्स वाले बॉक्स पर टिक कीजिए।",
+  "Ab payment ka tareeka chuniye, aur Terms wale box par tick kijiye.",
+  "Now choose the payment mode and tick the Terms box.",
+  "voice_t/line_026.wav"
+ ],
+ [
+  "T7",
+  "फीस में एप्लीकेशन फीस, जीएसटी, और ई साइन चार्ज जुड़ते हैं।",
+  "Fees mein application fee, GST, aur e-Sign charge judte hain.",
+  "The fee includes application fee, GST and the e-Sign charge.",
+  "voice_v3/line_050.wav"
+ ],
+ [
+  "T7",
+  "यहां टोटल फीस दिखती है, फिर प्रोसीड टू पेमेंट पर क्लिक कीजिए।",
+  "Yahan total fees dikhti hai, phir Proceed to Payment par click kijiye.",
+  "The total fee is shown here; then click Proceed to Payment.",
+  "voice_t/line_027.wav"
+ ],
+ [
+  "T7",
+  "अब यूपीआई, कार्ड, या नेट बैंकिंग से पेमेंट कर दीजिए।",
+  "Ab UPI, card, ya net banking se payment kar dijiye.",
+  "Now pay by UPI, card or net banking.",
+  "voice_t/line_028.wav"
+ ],
+ [
+  "T7",
+  "पेमेंट के दौरान, पेज को बंद या रिफ्रेश मत कीजिए।",
+  "Payment ke dauraan, page ko band ya refresh mat kijiye.",
+  "Do not close or refresh the page during payment.",
+  "voice_v3/line_051.wav"
+ ],
+ [
+  "T7",
+  "पेमेंट सक्सेस होते ही, कंटिन्यू पर क्लिक कीजिए।",
+  "Payment success hote hi, Continue par click kijiye.",
+  "As soon as the payment succeeds, click Continue.",
+  "voice_t/line_029.wav"
+ ],
+ [
+  "T7",
+  "अगर पैसे कट जाएं, और पेज आगे ना बढ़े, तो साइट पर ट्रांज़ैक्शन स्टेटस वाला ऑप्शन चेक कीजिए।",
+  "Agar paise kat jayen, aur page aage na badhe, to site par transaction status wala option check kijiye.",
+  "If money is debited but the page does not move ahead, check the transaction status option on the site.",
+  "voice_v3/line_052.wav"
+ ],
+ [
+  "T8",
+  "अब आधार ऑथेंटिकेशन करना है, यहां टिक करके ऑथेंटिकेट पर क्लिक कीजिए।",
+  "Ab Aadhaar authentication karna hai, yahan tick karke Authenticate par click kijiye.",
+  "Now do Aadhaar authentication: tick here and click Authenticate.",
+  "voice_t/line_030.wav"
+ ],
+ [
+  "T8",
+  "इसके लिए भी, आधार से मोबाइल नंबर लिंक होना ज़रूरी है।",
+  "Iske liye bhi, Aadhaar se mobile number link hona zaroori hai.",
+  "For this too, your mobile number must be linked to Aadhaar.",
+  "voice_v3/line_053.wav"
+ ],
+ [
+  "T8",
+  "फिर आधार से जुड़े मोबाइल पर ओटीपी आएगा, उसे डालकर सबमिट कीजिए।",
+  "Phir Aadhaar se jude mobile par OTP aayega, use daalkar Submit kijiye.",
+  "Then an OTP comes on the Aadhaar-linked mobile; enter it and submit.",
+  "voice_t/line_031.wav"
+ ],
+ [
+  "T8",
+  "ये ओटीपी किसी के साथ शेयर मत कीजिए।",
+  "Ye OTP kisi ke saath share mat kijiye.",
+  "Do not share this OTP with anyone.",
+  "voice_v3/line_054.wav"
+ ],
+ [
+  "T8",
+  "अब ई साइन के लिए, दोबारा ओटीपी से वेरिफाई करना होता है।",
+  "Ab e-Sign ke liye, dobara OTP se verify karna hota hai.",
+  "Now for e-Sign, you verify with an OTP again.",
+  "voice_t/line_032.wav"
+ ],
+ [
+  "T8",
+  "और इसके बाद, आपकी एप्लीकेशन सबमिट हो जाती है, और एक्नॉलेजमेंट मिल जाता है।",
+  "Aur iske baad, aapki application submit ho jaati hai, aur acknowledgement mil jaata hai.",
+  "After this, your application is submitted and you get the acknowledgement.",
+  "voice_t/line_033.wav"
+ ],
+ [
+  "T8",
+  "इस पंद्रह अंकों के एक्नॉलेजमेंट नंबर को संभालकर रखिए, स्टेटस इसी से चेक होता है।",
+  "Is 15 ankon ke acknowledgement number ko sambhalkar rakhiye, status isi se check hota hai.",
+  "Keep this 15-digit acknowledgement number safe; status is checked with it.",
+  "voice_v3/line_055.wav"
+ ],
+ [
+  "T8",
+  "इसकी पीडीएफ का पासवर्ड, आपकी डेट ऑफ बर्थ होती है।",
+  "Iski PDF ka password, aapki date of birth hoti hai.",
+  "The password of its PDF is your date of birth.",
+  "voice_t/line_034.wav"
+ ],
+ [
+  "T8",
+  "जैसे जन्म दो जनवरी दो हज़ार दो को हुआ हो, तो पासवर्ड होगा, ज़ीरो दो, ज़ीरो एक, दो हज़ार दो।",
+  "Jaise janm 2 January 2002 ko hua ho, to password hoga, 02012002.",
+  "For example, if born on 2 January 2002, the password is 02012002.",
+  "voice_v3/line_056.wav"
+ ],
+ [
+  "T8",
+  "सब सही होने पर, पैन कार्ड आम तौर पर करीब दो हफ्ते में डिस्पैच हो जाता है।",
+  "Sab sahi hone par, PAN card aam taur par kareeb do hafte mein dispatch ho jata hai.",
+  "If everything is in order, the PAN card is normally dispatched in about two weeks.",
+  "voice_full/line_046.wav"
+ ],
+ [
+  "T8",
+  "और ई पैन, आपकी ईमेल आईडी पर पीडीएफ में आ जाता है।",
+  "Aur e-PAN, aapki email ID par PDF mein aa jaata hai.",
+  "And the e-PAN comes to your email ID as a PDF.",
+  "voice_v3/line_057.wav"
+ ],
+ [
+  "H",
+  "अब स्टेटस चेक करना सीखते हैं, अप्लाई करने के तीन दिन बाद, आप स्टेटस ट्रैक कर सकते हैं।",
+  "Ab status check karna seekhte hain, apply karne ke teen din baad, aap status track kar sakte hain.",
+  "Now, checking status: you can track it three days after applying.",
+  "voice_full/line_047.wav"
+ ],
+ [
+  "H",
+  "यहां एप्लीकेशन टाइप में, पैन न्यू या चेंज रिक्वेस्ट चुनिए।",
+  "Yahan Application Type mein, PAN – New / Change Request chuniye.",
+  "Here, in Application Type, choose PAN – New / Change Request.",
+  "voice_full/line_048.wav"
+ ],
+ [
+  "H",
+  "फिर एक्नॉलेजमेंट नंबर डालकर सबमिट कीजिए, आपका स्टेटस दिख जाएगा।",
+  "Phir acknowledgement number daalkar submit kijiye, aapka status dikh jayega.",
+  "Then enter the acknowledgement number and submit to see your status.",
+  "voice_full/line_049.wav"
+ ],
+ [
+  "H",
+  "स्टेटस में दिखता है, कि आपकी एप्लीकेशन कहां तक पहुंची है।",
+  "Status mein dikhta hai, ki aapki application kahan tak pahunchi hai.",
+  "The status shows how far your application has progressed.",
+  "voice_v3/line_058.wav"
+ ],
+ [
+  "H",
+  "और चाहें तो प्रोटियन के कॉल सेंटर पर कॉल करके भी स्टेटस पूछ सकते हैं, नंबर स्क्रीन पर है।",
+  "Aur chahen to Protean ke call centre par call karke bhi status pooch sakte hain, number screen par hai.",
+  "You can also call the Protean call centre to ask the status; the number is on screen.",
+  "voice_v3/line_059.wav"
+ ],
+ [
+  "I",
+  "तो दोस्तों, इस तरह आप प्रोटियन की वेबसाइट से, नया पैन कार्ड ऑनलाइन अप्लाई कर सकते हैं।",
+  "To doston, is tarah aap Protean ki website se, naya PAN card online apply kar sakte hain.",
+  "So friends, this is how you apply for a new PAN card online on Protean's website.",
+  "voice_full/line_050.wav"
+ ],
+ [
+  "I",
+  "पूरी चेकलिस्ट, डिस्क्रिप्शन में दी है।",
+  "Poori checklist, description mein di hai.",
+  "The full checklist is in the description.",
+  "voice_full/line_051.wav"
+ ],
+ [
+  "I",
+  "वीडियो अच्छा लगा हो, तो लाइक और शेयर कीजिए, और लर्न वेक्सा चैनल को सब्सक्राइब कीजिए। थैंक यू!",
+  "Video achha laga ho, to like aur share kijiye, aur Learn Vexa channel ko subscribe kijiye. Thank you!",
+  "If you liked the video, please like and share, and subscribe to Learn Vexa. Thank you!",
+  "voice_full/line_052.wav"
+ ]
+]
