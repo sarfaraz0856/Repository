@@ -14,3 +14,10 @@
 | Structure (full video) | 10–12 chapter pattern | journey format (server → sea cable → city → router → device), plus a "speed-test lab" segment, myth vs fact, and a home Wi-Fi tips checklist |
 
 All names illustrative (e.g. "SBK Fibernet", "Sharma General Store"). Not affiliated with any ISP, app or cable company.
+
+## Update – creator's choice of style
+After seeing the ocean, phone-UI and PC-desktop samples, the creator asked for the **Google Lens video's layout** ("Google Lens ke jaise bana do"):
+light backdrop, big phone in the centre, chapter tag + heading + narration text on the left, glass cards on the right
+(`src/wifi/WifiLensSample.tsx`, sample `…-sample-lens-style-30sec.mp4`). This is the creator's explicit choice and overrides the "new look" rows above.
+To still keep the video from looking identical to the Lens one: different phone screens (video app, connection details, network map,
+Wi-Fi settings), different music (A minor e-piano + bells), different chapter structure (Speed Test Lab, Myth vs Fact, tips checklist) and a different thumbnail style.

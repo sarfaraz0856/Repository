@@ -11,3 +11,10 @@
 - **Full video structure:** journey format + "Speed Test Lab" + Myth vs Fact + ghar ke Wi-Fi tips checklist.
 
 Saare naam illustrative hain. Kisi ISP / app / cable company se koi sambandh nahi.
+
+## Update – creator ne style chuna
+Ocean, Phone-UI aur PC-desktop sample dekhne ke baad creator ne kaha **"Google Lens ke jaise bana do"**:
+halka (light) background, beech mein bada Phone, left mein chapter tag + heading + narration text, right mein glass cards
+(`src/wifi/WifiLensSample.tsx`, sample `…-sample-lens-style-30sec.mp4`). Ye creator ki apni pasand hai, isliye upar wale "naya look" points ki jagah yahi chalega.
+Phir bhi video Lens wale jaisa hu-ba-hu na lage, isliye: Phone ki screens alag (video app, connection details, network map, Wi-Fi settings),
+music alag (A minor e-piano + bells), chapter structure alag (Speed Test Lab, Myth vs Fact, tips checklist) aur thumbnail style alag rahega.
