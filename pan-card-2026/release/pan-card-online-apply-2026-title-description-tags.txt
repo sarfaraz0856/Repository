@@ -14,13 +14,18 @@ CHAPTERS
 0:00 Intro
 0:12 Official Protean website – Form 93 update
 0:32 Documents required (Aadhaar DOB proof nahi)
-0:55 PAN fees 2026 (₹107 / ₹101 / ₹72 / ₹66)
-1:20 Online form – Form 93, naam, DOB, email, mobile, token
-2:18 Token ke baad – e-KYC & e-Sign, Physical/e-PAN, AO Code
-2:42 AO Code kaise dhundhein
-2:49 Payment, Acknowledgement, physical mode
-3:17 PAN application status track
-3:30 Recap & outro
+0:55 PAN fees 2026
+1:20 Online form – Form 93, naam, DOB, email, mobile
+2:18 Token number
+2:27 Submission mode – e-KYC & e-Sign / scan upload / physical
+2:52 Personal details – Aadhaar naam, pita ka naam
+3:08 Source of income, address, PIN
+3:26 AO Code kaise chunein
+3:38 Documents, photo & signature upload
+4:03 Preview aur payment
+4:21 Aadhaar OTP, e-Sign, Acknowledgement
+4:46 PAN application status track
+5:00 Recap & outro
 
 CHECKLIST
 ☐ Form No. 93 chunein (Indian citizen, pehli baar PAN)
@@ -36,7 +41,7 @@ CHECKLIST
 ☐ Physical mode: signed acknowledgement + photo + documents 15 din ke andar Protean, Pune
 ☐ Status: apply ke 3 din baad track karein; dispatch aam taur par ~2 hafte
 
-Note: Fees aur rules badal sakte hain – apply karne se pehle official website par check karein. Video mein dikhaye gaye naam/details udaharan ke liye hain; email aur mobile blur kiye gaye hain. Form submit nahi kiya gaya.
+Note: Fees aur rules badal sakte hain – apply karne se pehle official website par check karein. Video mein dikhaye gaye naam/details udaharan ke liye hain; email aur mobile blur kiye gaye hain. Form submit nahi kiya gaya. Token ke baad ke screens recreation hain (screen par likha hai) – asli site par aise hi pages milte hain, par layout thoda alag ho sakta hai; asli payment/OTP nahi kiya gaya.
 
 Altered or synthetic content: Yes – narration AI voice clone se banayi gayi hai (creator ki apni aawaz ka clone).
 Voice credit: Chatterbox Multilingual by Resemble AI (MIT License).

@@ -127,82 +127,166 @@ On submitting, a token number is generated, shown on screen and also sent by ema
 With this token number you can finish an incomplete form later via Resume Application.
 
 33
-00:02:18,796 --> 00:02:23,615
-After the token, the next form opens. Let me explain these steps simply.
+00:02:18,978 --> 00:02:23,315
+After submitting, a page like this appears with your token number.
 
 34
-00:02:23,996 --> 00:02:25,812
-There are four ways to submit the application.
+00:02:23,697 --> 00:02:27,195
+Note it down somewhere, then click Continue.
 
 35
-00:02:26,194 --> 00:02:30,315
-The easiest is e-KYC & e-Sign, where you don't have to send any papers.
+00:02:28,376 --> 00:02:33,197
+Here you get three options for how to submit your documents.
 
 36
-00:02:30,697 --> 00:02:33,710
-Then choose whether you want a physical PAN card or only an e-PAN.
+00:02:33,579 --> 00:02:36,579
+The first is Aadhaar based: photo and details come from Aadhaar.
 
 37
-00:02:34,092 --> 00:02:38,485
-Next, fill personal details, name as per Aadhaar, address and contact details.
+00:02:36,961 --> 00:02:41,769
+The second is scan, upload and e-Sign: you upload your own photo and signature.
 
 38
-00:02:38,867 --> 00:02:41,785
-Then fill the AO Code, which depends on your city.
+00:02:42,152 --> 00:02:45,961
+In the third, documents have to be sent by post.
 
 39
-00:02:42,967 --> 00:02:46,005
-The AO Code is found on this AO Codes page of the website.
+00:02:46,343 --> 00:02:47,777
+So here we choose the second option.
 
 40
-00:02:46,386 --> 00:02:48,610
-Open the list here and pick the right code for your city.
+00:02:48,343 --> 00:02:51,952
+Then choose below whether you want a physical PAN card or only a soft copy.
 
 41
-00:02:49,610 --> 00:02:51,376
-Now check the form and make the payment.
+00:02:53,234 --> 00:02:56,189
+Now fill the last four digits of Aadhaar and the name as per Aadhaar.
 
 42
-00:02:51,758 --> 00:02:56,777
-In paperless mode you pay by credit card, debit card or net banking.
+00:02:57,052 --> 00:02:59,115
+Then choose the title and select gender.
 
 43
-00:02:57,159 --> 00:03:00,561
-After payment you get an acknowledgement with a 15-digit number.
+00:03:00,143 --> 00:03:01,496
+Now fill your father's name below.
 
 44
-00:03:00,943 --> 00:03:02,884
-Its PDF also comes by email.
+00:03:04,325 --> 00:03:08,267
+And choose whose name will be printed on the PAN card, then click Next.
 
 45
-00:03:03,265 --> 00:03:12,524
-In physical mode, send the signed acknowledgement, photos and documents to Protean's Pune office within 15 days.
+00:03:09,449 --> 00:03:12,776
+Now choose source of income; if there is none, select No income.
 
 46
-00:03:12,905 --> 00:03:16,596
-If everything is in order, the PAN card is normally dispatched in about two weeks.
+00:03:13,158 --> 00:03:17,590
+Then fill your full address: house number, village or building, post office and city.
 
 47
-00:03:17,778 --> 00:03:23,020
-Now, checking status: you can track it three days after applying.
+00:03:19,158 --> 00:03:20,742
+Now choose the state and enter the PIN code.
 
 48
-00:03:23,402 --> 00:03:26,255
-Here, in Application Type, choose PAN – New / Change Request.
+00:03:22,249 --> 00:03:25,699
+Then check the mobile number and email below and click Next.
 
 49
-00:03:26,637 --> 00:03:29,944
-Then enter the acknowledgement number and submit to see your status.
+00:03:26,881 --> 00:03:29,409
+Now fill the AO Code; for this choose Indian Citizens.
 
 50
-00:03:30,944 --> 00:03:35,259
-So friends, this is how you apply for a new PAN card online on Protean's website.
+00:03:30,154 --> 00:03:32,024
+Then select your state and city.
 
 51
-00:03:35,641 --> 00:03:38,082
-The full checklist is in the description.
+00:03:33,245 --> 00:03:37,791
+Now pick your area's AO Code from the list; the boxes above fill automatically.
 
 52
-00:03:38,464 --> 00:03:44,587
+00:03:38,973 --> 00:03:44,068
+Now choose documents: select Aadhaar card for Identity and Address proof.
+
+53
+00:03:44,450 --> 00:03:49,435
+But for Date of Birth proof, choose a document like a Class 10 marksheet or passport.
+
+54
+00:03:49,817 --> 00:03:54,635
+Then choose Himself or Herself in the declaration and write your place.
+
+55
+00:03:55,017 --> 00:03:58,831
+Now upload your photo and signature; both must be in JPEG format.
+
+56
+00:03:59,213 --> 00:04:02,465
+Then upload the documents PDF and click Submit.
+
+57
+00:04:03,646 --> 00:04:07,082
+Now check the whole form carefully once, then click Proceed.
+
+58
+00:04:07,464 --> 00:04:10,471
+Now choose the payment mode and tick the Terms box.
+
+59
+00:04:10,918 --> 00:04:14,335
+The total fee is shown here; then click Proceed to Payment.
+
+60
+00:04:14,716 --> 00:04:16,964
+Now pay by UPI, card or net banking.
+
+61
+00:04:17,807 --> 00:04:20,025
+As soon as the payment succeeds, click Continue.
+
+62
+00:04:21,516 --> 00:04:25,669
+Now do Aadhaar authentication: tick here and click Authenticate.
+
+63
+00:04:26,051 --> 00:04:29,948
+Then an OTP comes on the Aadhaar-linked mobile; enter it and submit.
+
+64
+00:04:30,330 --> 00:04:32,893
+Now for e-Sign, you verify with an OTP again.
+
+65
+00:04:35,421 --> 00:04:39,051
+After this, your application is submitted and you get the acknowledgement.
+
+66
+00:04:39,433 --> 00:04:41,994
+The password of its PDF is your date of birth.
+
+67
+00:04:42,375 --> 00:04:46,066
+If everything is in order, the PAN card is normally dispatched in about two weeks.
+
+68
+00:04:47,248 --> 00:04:52,490
+Now, checking status: you can track it three days after applying.
+
+69
+00:04:52,872 --> 00:04:55,725
+Here, in Application Type, choose PAN – New / Change Request.
+
+70
+00:04:56,107 --> 00:04:59,414
+Then enter the acknowledgement number and submit to see your status.
+
+71
+00:05:00,414 --> 00:05:04,729
+So friends, this is how you apply for a new PAN card online on Protean's website.
+
+72
+00:05:05,111 --> 00:05:07,552
+The full checklist is in the description.
+
+73
+00:05:07,934 --> 00:05:14,057
 If you liked the video, please like and share, and subscribe to Learn Vexa. Thank you!
 

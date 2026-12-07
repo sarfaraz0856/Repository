@@ -8,7 +8,7 @@ import numpy as np, soundfile as sf
 TLF, VOICE, SEGD, MUSIC, OUTD, BASE = sys.argv[1:7]
 HERE = os.path.dirname(os.path.abspath(__file__))
 TL = json.load(open(TLF))
-script = json.load(open(f"{HERE}/script.json"))
+script = json.load(open(sys.argv[7] if len(sys.argv) > 7 else f"{HERE}/script.json"))
 SPEED = 1.1
 SR = 48000
 total = TL["total"]
@@ -46,7 +46,7 @@ for name in TL["order"]:
     sg = TL["segments"][name]
     off = sg["offset"]
     for ln in sg["lines"]:
-        put(voice, load(f"{VOICE}/line_{ln['idx'] + 1:03d}.wav"), off + ln["start"])
+        put(voice, load(f"{VOICE}/{ln['wav']}" if ln.get("wav") else f"{VOICE}/line_{ln['idx'] + 1:03d}.wav"), off + ln["start"])
     if name != "A":
         put(fx, wh, max(0, off - 0.2))
     cj = f"{SEGD}/{name}.mp4.clicks.json"

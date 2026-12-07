@@ -169,7 +169,7 @@ module.exports = {
 
   H: (L) => ({
     url: 'https://tin.tin.proteantech.in/pantan/StatusTrack.html',
-    steps: [{ at: 0.2, v: ['STEP 10', 'Track Status'] }],
+    steps: [{ at: 0.2, v: ['STEP 15', 'Track Status'] }],
     actions: [
       { at: s(L, 1, 0.9), click: '[name=ST_SEARCH_TYPE]', fake: true, run: (p) => p.selectOption('[name=ST_SEARCH_TYPE]', { label: 'PAN - New / Change Request' }) },
       { at: s(L, 2, 0.2), click: '[name=ST_SEARCH_OPTION]' },
