@@ -271,7 +271,7 @@ const Callout: React.FC<{x: number; y: number; t: number; color: string; big?: s
     </div>
   );
 
-export const WifiLensFullScene: React.FC<{f: number}> = ({f}) => {
+export const WifiLensFullScene: React.FC<{f: number; caps?: boolean; full?: boolean}> = ({f, caps = true, full}) => {
   const D = TLD.durationInFrames;
   // on-screen text is English only (creator's instruction); the voice stays Hinglish
   const EN = [
@@ -325,9 +325,9 @@ export const WifiLensFullScene: React.FC<{f: number}> = ({f}) => {
           </div>
         </div>
       )}
-      {cap}
+      {caps && cap}
       <AbsoluteFill style={{background: '#F8FAFD', opacity: ip(f, [0, 14], [1, 0])}} />
-      <AbsoluteFill style={{background: '#05070C', opacity: ip(f, [D - 30, D - 1], [0, 1], EIO)}} />
+      {!full && <AbsoluteFill style={{background: '#05070C', opacity: ip(f, [D - 30, D - 1], [0, 1], EIO)}} />}
     </AbsoluteFill>
   );
 };
