@@ -23,3 +23,5 @@ To still keep the video from looking identical to the Lens one: different phone 
 Wi-Fi settings), different music (A minor e-piano + bells), different chapter structure (Speed Test Lab, Myth vs Fact, tips checklist) and a different thumbnail style.
 
 **Latest (creator's pick):** Lens layout with a **laptop** in the centre instead of the phone (`src/wifi/WifiLensPCSample.tsx`, sample `…-sample-lens-style-laptop-30sec.mp4`) – browser, connection details, network map and Wi-Fi settings run on the laptop screen with a mouse cursor.
+
+**Full-screen variant (creator: "Full Screen mai dikhao"):** the same light laptop screens fill the whole 1920×1080 frame (`WifiLensFullSample`), narration text as a caption pill at the bottom, glass call-outs over the screen, title overlay at the end.

@@ -20,3 +20,5 @@ Phir bhi video Lens wale jaisa hu-ba-hu na lage, isliye: Phone ki screens alag (
 music alag (A minor e-piano + bells), chapter structure alag (Speed Test Lab, Myth vs Fact, tips checklist) aur thumbnail style alag rahega.
 
 **Sabse naya (creator ki pasand):** Lens wala layout, lekin beech mein Phone ki jagah **Laptop** (`src/wifi/WifiLensPCSample.tsx`, sample `…-sample-lens-style-laptop-30sec.mp4`) – Browser, Connection Details, Network map aur Wi-Fi Settings Laptop ki screen par mouse cursor ke saath chalte hain.
+
+**Full-screen version (creator: "Full Screen mai dikhao"):** wahi light Laptop screens poore 1920×1080 frame mein (`WifiLensFullSample`), narration ka text neeche caption pill mein, screen ke upar glass call-outs, end mein title overlay.

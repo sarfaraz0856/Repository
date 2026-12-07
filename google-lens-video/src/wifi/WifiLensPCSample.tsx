@@ -6,10 +6,11 @@ import {Backdrop, DEV, Left, pop, Side, U, useFonts, Wifi} from './WifiLensSampl
 import data from './timeline.json';
 
 /** Google Lens layout, but the device in the centre is a LAPTOP (creator's choice: "Lens style + Laptop/PC"). */
-type TL = {fps: number; durationInFrames: number; beats: Record<string, number>};
+type TL = {fps: number; durationInFrames: number; cues: {text: string; from: number; dur: number}[]; beats: Record<string, number>};
 const TLD = data as unknown as TL;
 const b = TLD.beats;
 const LW = 1040, LH = 650; // laptop screen design units
+const FullCtx = React.createContext(false);
 const shadow = '0 8px 24px rgba(30,45,90,0.08)';
 
 const TitleBar: React.FC<{title: string}> = ({title}) => (
@@ -117,6 +118,7 @@ const NetMap: React.FC<{f: number}> = ({f}) => {
   const draw = ip(f, [b.cable - 6, b.cable + 30], [0, 1], EIO);
   const lightOn = f > b.light - 4;
   const city = ip(f, [b.city - 6, b.city + 10], [0, 1]);
+  const full = React.useContext(FullCtx);
   return (
     <div style={{position: 'absolute', inset: 0, background: U.bg, fontFamily: FONT_UI}}>
       <TitleBar title="Network Path · Undersea Cable" />
@@ -136,7 +138,7 @@ const NetMap: React.FC<{f: number}> = ({f}) => {
         </svg>
         <div style={{position: 'absolute', left: 296, top: 150, padding: '8px 16px', borderRadius: 18, background: '#fff', boxShadow: '0 4px 12px rgba(0,0,0,0.12)', color: C.ink, fontWeight: 700, fontSize: 20, opacity: pop(f, b.city)}}>Chennai · Landing Station</div>
         <div style={{position: 'absolute', left: 640, top: 540, padding: '8px 16px', borderRadius: 18, background: '#fff', boxShadow: '0 4px 12px rgba(0,0,0,0.12)', color: U.coral, fontWeight: 700, fontSize: 20}}>Server · Singapore</div>
-        <div style={{position: 'absolute', left: 24, top: 540, padding: '10px 18px', borderRadius: 18, background: '#fff', boxShadow: '0 4px 12px rgba(0,0,0,0.12)', color: C.ink, fontFamily: DEV, fontSize: 20, fontWeight: 500, opacity: pop(f, b.cable)}}>Undersea Fiber Cable · समुद्र के नीचे</div>
+        <div style={{position: 'absolute', left: 24, top: 540, padding: '10px 18px', borderRadius: 18, background: '#fff', boxShadow: '0 4px 12px rgba(0,0,0,0.12)', color: C.ink, fontFamily: DEV, fontSize: 20, fontWeight: 500, opacity: full ? 0 : pop(f, b.cable)}}>Undersea Fiber Cable · समुद्र के नीचे</div>
       </div>
     </div>
   );
@@ -145,7 +147,8 @@ const NetMap: React.FC<{f: number}> = ({f}) => {
 /* ---------- 4: Wi-Fi settings */
 const WifiSettings: React.FC<{f: number}> = ({f}) => {
   const conn = f >= b.device;
-  const nets: [string, number][] = [['Kiran_Electronics', 2], ['SBK_Guest', 1], ['Gupta_Home', 2], ['Sharma_2.4G', 3], ['Verma_Fiber', 1]];
+  const full = React.useContext(FullCtx);
+  const nets = ([['Kiran_Electronics', 2], ['SBK_Guest', 1], ['Gupta_Home', 2], ['Sharma_2.4G', 3], ['Verma_Fiber', 1]] as [string, number][]).slice(0, full ? 4 : 5);
   return (
     <div style={{position: 'absolute', inset: 0, background: U.bg, fontFamily: FONT_UI}}>
       <TitleBar title="Settings › Network & Internet › Wi-Fi" />
@@ -249,6 +252,84 @@ export const WifiLensPCSample: React.FC = () => {
   return (
     <>
       <WifiLensPCScene f={f} />
+      <Audio src={staticFile('wifi/sample_soundtrack.wav')} />
+    </>
+  );
+};
+
+/* ================= FULL-SCREEN version: the laptop screen fills the whole frame (creator: "Full Screen mai dikhao") */
+const FS = 1080 / LH, FWU = 1920 / FS, FM = (FWU - LW) / 2; // scale, canvas width in units, side margin
+const glassCard: React.CSSProperties = {background: 'linear-gradient(135deg, rgba(255,255,255,0.94), rgba(255,255,255,0.84))', border: '1px solid rgba(255,255,255,0.95)', boxShadow: '0 24px 60px rgba(30,45,90,0.18), 0 4px 14px rgba(30,45,90,0.08)', borderRadius: 26};
+const Callout: React.FC<{x: number; y: number; t: number; color: string; big?: string; title: string; sub: string}> = ({x, y, t, color, big, title, sub}) =>
+  t <= 0.001 ? null : (
+    <div style={{position: 'absolute', left: x, top: y, padding: '22px 28px', display: 'flex', alignItems: 'center', gap: 20, opacity: t, transform: `translateY(${(1 - t) * 24}px)`, ...glassCard}}>
+      {big ? <span style={{fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 76, color, letterSpacing: -2, lineHeight: 1}}>{big}</span> : <span style={{width: 16, height: 64, borderRadius: 8, background: color}} />}
+      <div>
+        <div style={{fontFamily: DEV, fontSize: 32, fontWeight: 600, color: C.ink, lineHeight: 1.3, whiteSpace: 'nowrap'}}>{title}</div>
+        <div style={{fontFamily: DEV, fontSize: 23, color: C.sub, lineHeight: 1.45, whiteSpace: 'nowrap'}}>{sub}</div>
+      </div>
+    </div>
+  );
+
+export const WifiLensFullScene: React.FC<{f: number}> = ({f}) => {
+  const D = TLD.durationInFrames;
+  let cap: React.ReactNode = null;
+  TLD.cues.forEach((c, i) => {
+    const next = TLD.cues[i + 1];
+    const end = next ? next.from - 2 : c.from + c.dur + 60;
+    const t = Math.min(ip(f, [c.from - 6, c.from + 8], [0, 1]), ip(f, [end - 8, end], [1, 0]));
+    if (t > 0.001) cap = (
+      <div key={i} style={{position: 'absolute', left: 0, width: 1920, top: 972, display: 'flex', justifyContent: 'center', opacity: t, transform: `translateY(${(1 - t) * 12}px)`}}>
+        <div style={{padding: '16px 34px', fontFamily: DEV, fontSize: 30, fontWeight: 500, color: C.ink, whiteSpace: 'nowrap', ...glassCard, borderRadius: 40}}>{c.text}</div>
+      </div>
+    );
+  });
+  const steps: [string, string, string][] = [['1', 'Server', C.red], ['2', 'Undersea Cable', C.blue], ['3', 'Wi-Fi Router', C.yellow], ['4', 'आपका Device', C.green]];
+  const tt = pop(f, b.title + 8);
+  return (
+    <AbsoluteFill style={{overflow: 'hidden', background: U.bg}}>
+      <div style={{position: 'absolute', left: 0, top: 0, width: FWU, height: LH, transform: `scale(${FS})`, transformOrigin: '0 0', background: U.bg}}>
+        <div style={{position: 'absolute', left: 0, top: 0, width: FWU, height: 44, background: '#E6EAF2'}} />
+        <div style={{position: 'absolute', left: 0, top: 44, width: FWU, height: 42, background: '#fff', borderBottom: `1px solid ${U.line}`, opacity: ip(f, [b.zoom, b.zoom + 16], [1, 0])}} />
+        <div style={{position: 'absolute', left: FM, top: 0, width: LW, height: LH}}><FullCtx.Provider value={true}><Screen f={f} /></FullCtx.Provider></div>
+      </div>
+      <Callout x={1210} y={610} t={pop(f, b.plays - 40, b.zoom + 4)} color={C.green} big="0.4" title="sec में Video शुरू" sub="एक Second से भी कम" />
+      <Callout x={1180} y={130} t={pop(f, b.light, b.router - 10)} color={C.yellow} title="Data = Light" sub="Fiber में ≈ 2 लाख km हर Second" />
+      <Callout x={1100} y={300} t={pop(f, b.city + 10, b.router - 10)} color={C.green} title="आपके शहर तक" sub="Landing Station → Internet Provider" />
+      <Callout x={110} y={830} t={pop(f, b.waves, b.title)} color={C.blue} title="Cable का Data → Radio Waves" sub="Router हवा के रास्ते भेजता है · 2.4 / 5 GHz" />
+      {tt > 0.001 && (
+        <div style={{position: 'absolute', inset: 0, background: `rgba(244,246,251,${0.72 * tt})`, backdropFilter: `blur(${10 * tt}px)`}}>
+          <div style={{position: 'absolute', left: 0, width: 1920, top: 190, textAlign: 'center', opacity: tt, transform: `translateY(${(1 - tt) * 30}px)`}}>
+            <div style={{fontFamily: FONT_UI, fontSize: 20, fontWeight: 600, letterSpacing: 3, color: C.sub}}>AN INTERNET DOCUMENTARY</div>
+            <div style={{fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 104, letterSpacing: -2, color: C.ink, lineHeight: 1.15, marginTop: 10}}>HOW WI-FI &amp; INTERNET WORK</div>
+            <div style={{fontFamily: DEV, fontWeight: 600, fontSize: 46, color: C.blue, marginTop: 6}}>Wi-Fi और Internet कैसे काम करते हैं?</div>
+          </div>
+          <div style={{position: 'absolute', left: 0, width: 1920, top: 590, display: 'flex', justifyContent: 'center', gap: 26}}>
+            {steps.map(([n, t, c], i) => {
+              const v = ip(f, [b.title + 24 + i * 10, b.title + 38 + i * 10], [0, 1]);
+              return (
+                <div key={n} style={{display: 'flex', alignItems: 'center', gap: 16, padding: '20px 30px', opacity: v, transform: `translateY(${(1 - v) * 24}px)`, ...glassCard}}>
+                  <span style={{width: 50, height: 50, borderRadius: 25, background: c, color: '#fff', fontFamily: FONT_UI, fontWeight: 800, fontSize: 24, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{n}</span>
+                  <span style={{fontFamily: DEV, fontSize: 32, fontWeight: 600, color: C.ink, whiteSpace: 'nowrap'}}>{t}</span>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
+      {cap}
+      <AbsoluteFill style={{background: '#F8FAFD', opacity: ip(f, [0, 14], [1, 0])}} />
+      <AbsoluteFill style={{background: '#05070C', opacity: ip(f, [D - 30, D - 1], [0, 1], EIO)}} />
+    </AbsoluteFill>
+  );
+};
+
+export const WifiLensFullSample: React.FC = () => {
+  useFonts();
+  const f = useCurrentFrame();
+  return (
+    <>
+      <WifiLensFullScene f={f} />
       <Audio src={staticFile('wifi/sample_soundtrack.wav')} />
     </>
   );
