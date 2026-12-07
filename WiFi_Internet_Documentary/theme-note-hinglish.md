@@ -22,3 +22,11 @@ music alag (A minor e-piano + bells), chapter structure alag (Speed Test Lab, My
 **Sabse naya (creator ki pasand):** Lens wala layout, lekin beech mein Phone ki jagah **Laptop** (`src/wifi/WifiLensPCSample.tsx`, sample `…-sample-lens-style-laptop-30sec.mp4`) – Browser, Connection Details, Network map aur Wi-Fi Settings Laptop ki screen par mouse cursor ke saath chalte hain.
 
 **Full-screen version (creator: "Full Screen mai dikhao"):** wahi light Laptop screens poore 1920×1080 frame mein (`WifiLensFullSample`), narration ka text neeche caption pill mein, screen ke upar glass call-outs, end mein title overlay.
+
+## Full video (final)
+- Composition `WifiFull` (`src/wifi/full/`), 1920×1080, 30 fps, lagbhag 13.4 minute, 14 chapters, 133 narration lines creator ki cloned aawaz mein (Hinglish).
+- Look: full-screen light "Laptop screen" windows (title bar + chapter counter), Inter / Plus Jakarta Sans, blue / red / yellow / green accents; agla chapter right se slide hokar aata hai.
+- **Video ke andar ka saara text English mein** (creator ka instruction); video mein **koi subtitle / caption strip nahi** (creator: "subtitle mat dena").
+- Chapters: intro journey · Wi-Fi vs Internet · packets · IP address aur DNS · ghar ke andar (ONT, router) · radio waves 2.4 / 5 GHz · samundar ke neeche ki cables · data centers aur CDN · mobile data vs Wi-Fi · speed test lab · myth ya fact · Wi-Fi safety · tez Wi-Fi ke 6 tips · recap + like / share / subscribe.
+- Music: A-minor e-piano + bells, halka, aawaz ke neeche ducked (creator ka approved quiet level), -14 LUFS.
+- File: `wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4` (100 MB se badi, git se bahar, seedha deliver ki gayi).
