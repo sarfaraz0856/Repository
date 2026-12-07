@@ -1,0 +1,155 @@
+// RECREATION of the PAN application screens that appear AFTER the token number.
+// These screens only open after a real submission (captcha, Aadhaar OTP, payment), so they are rebuilt here
+// from the applicant-side flow (same fields, in the same order) using the site's own stylesheet.
+// Every recreated screen carries a visible "Recreation" label. Nothing is sent anywhere.
+// Runs inside the page: window.__rc.show(name)
+module.exports = () => {
+  const $ = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d; };
+  const esc = (s) => String(s);
+  const B = (t) => `<span style="filter:blur(5px)">${t}</span>`;
+  const sec = (t) => `<div class="tab-sub-head"><h5 class="panel-title">${t}</h5></div>`;
+  const box = (inner) => `<div class="light-bg"><div class="panel-body">${inner}</div></div>`;
+  const row = (...cols) => `<div class="row">${cols.join('')}</div>`;
+  const col = (n, inner) => `<div class="col-sm-${n}">${inner}</div>`;
+  const fld = (label, id, val = '', o = {}) => `<div class="form-group"><label class="mainlabel">${label}${o.req ? '<span class="text-danger">*</span>' : ''}</label>` +
+    (o.opts ? `<select id="${id}" class="form-control">${o.opts.map((x) => `<option${x === val ? ' selected' : ''}>${x}</option>`).join('')}</select>`
+      : `<input id="${id}" class="form-control" type="${o.type || 'text'}" value="${esc(val)}" autocomplete="off" ${o.ro ? 'readonly style="background:#f5f5f5' + (o.blur ? ';filter:blur(5px)' : '') + '"' : (o.blur ? 'style="filter:blur(5px)"' : '')}>`) + `</div>`;
+  const rad = (name, id, label, on) => `<div style="margin:7px 0"><label style="font-size:14px;color:#333;font-weight:400;cursor:pointer"><input type="radio" name="${name}" id="${id}" ${on ? 'checked' : ''} style="margin-right:8px;transform:scale(1.2)">${label}</label></div>`;
+  const chk = (id, label, on) => `<label style="font-size:14px;color:#333;font-weight:400;margin-right:26px;cursor:pointer"><input type="checkbox" id="${id}" ${on ? 'checked' : ''} style="margin-right:7px;transform:scale(1.2)">${label}</label>`;
+  const btns = (...b) => `<div class="tab-sub-head"><div class="text-left">${b.map(([t, id, c]) => `<button class="btn btn-primary" type="button" id="${id}" style="margin-right:8px;${c || ''}">${t}</button>`).join('')}</div></div>`;
+  const TABS = ['Guidelines', 'Personal Details', 'Contact & other details', 'AO Code', 'Document details'];
+  const tabs = (a) => `<div style="display:flex;gap:0;margin-bottom:14px;border-bottom:1px solid #ddd">${TABS.map((t, i) => `<div style="padding:13px 20px;font-size:14px;color:#fff;background:${i === a ? '#FFA200' : '#00728F'};${i === a ? 'color:#222;' : ''}">${t}</div>`).join('')}</div>`;
+  const msg = (t, c = '#0B7A3E') => `<div style="font-size:16px;color:${c};padding:14px 4px;line-height:1.6">${t}</div>`;
+  const tbl = (rows, head) => `<table class="table table-bordered" style="background:#fff;font-size:13px;margin:8px 0 4px"><tbody>${head ? `<tr>${head.map((h) => `<th style="background:#f3efe2">${h}</th>`).join('')}</tr>` : ''}${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+
+  const P = {};
+  P.token = () => msg(`Congratulations! Your token number <b>${B('0047 8821 93')}</b> has been successfully generated and it has been sent to the provided Email ID.`) +
+    `<div style="padding:6px 4px 20px"><button class="btn btn-primary" id="tok_continue">Continue with PAN Application Form</button></div>`;
+
+  P.mode = () => tabs(1) +
+    sec('How do you want to submit your PAN application documents?') + box(
+      rad('m', 'm1', '<b>Submit digitally through e-KYC &amp; e-Sign (Paperless)</b> — Aadhaar based; photo, date of birth, gender &amp; address are taken from Aadhaar') +
+      rad('m', 'm2', '<b>Submit scanned images through e-Sign</b> — scan &amp; upload photo, signature and supporting documents') +
+      rad('m', 'm3', '<b>Forward application documents physically</b> — send signed acknowledgement with documents by post')) +
+    sec('Whether Physical PAN Card is required?') + box(
+      rad('c', 'c1', 'Yes — Physical PAN card at your address + e-PAN on your email (Fees applicable)') +
+      rad('c', 'c2', 'No — only e-PAN on your email (Fees applicable)') +
+      `<div id="feebox" style="display:none">${tbl([['Physical PAN Card (paperless mode, Indian address)', '₹ 101'], ['e-PAN only (paperless mode)', '₹ 66']], ['Particulars', 'Fees (inclusive of taxes)'])}</div>`) +
+    sec('Applicant details') + box(
+      row(col(4, fld('Aadhaar Number (last 4 digits)', 'aad4', '', { req: 1 })), col(8, fld('Name as per Aadhaar', 'aadname', '', { req: 1 }))) +
+      row(col(3, fld('Title', 'title', '----Please Select------', { req: 1, opts: ['----Please Select------', 'Shri', 'Smt', 'Kumari'] })), col(3, fld('Last Name / Surname', 'p_l', 'VERMA', { req: 1, ro: 1 })), col(3, fld('First Name', 'p_f', 'AMIT', { ro: 1 })), col(3, fld('Middle Name', 'p_m', 'KUMAR', { ro: 1 }))) +
+      row(col(4, fld('Date of Birth (DD/MM/YYYY)', 'p_dob', '12/04/1996', { req: 1, ro: 1 })), col(8, `<div class="form-group"><label class="mainlabel">Gender<span class="text-danger">*</span></label><div style="display:flex;gap:26px">${rad('g', 'g1', 'Male')}${rad('g', 'g2', 'Female')}${rad('g', 'g3', 'Transgender')}</div></div>`)) +
+      `<div class="form-group"><label class="mainlabel">Have you ever been known by any other name?</label><div style="display:flex;gap:26px">${rad('on', 'on1', 'Yes')}${rad('on', 'on2', 'No', 1)}</div></div>`) +
+    sec('Details of Parents') + box(
+      `<div class="form-group"><label class="mainlabel">Whether mother is a single parent and you wish to apply for PAN by furnishing the name of your mother only?</label><div style="display:flex;gap:26px">${rad('sp', 'sp1', 'Yes')}${rad('sp', 'sp2', 'No', 1)}</div></div>` +
+      `<div style="font-size:14px;color:#00728F;margin:6px 0">Father's Name</div>` +
+      row(col(4, fld('Last Name / Surname', 'f_l', '', { req: 1 })), col(4, fld('First Name', 'f_f')), col(4, fld('Middle Name', 'f_m'))) +
+      `<div style="font-size:14px;color:#00728F;margin:6px 0">Mother's Name (optional)</div>` +
+      row(col(4, fld('Last Name / Surname', 'mo_l')), col(4, fld('First Name', 'mo_f')), col(4, fld('Middle Name', 'mo_m'))) +
+      `<div class="form-group"><label class="mainlabel">Select the name of either father or mother which you may like to be printed on PAN card<span class="text-danger">*</span></label><div style="display:flex;gap:26px">${rad('pp', 'pp1', "Father's Name")}${rad('pp', 'pp2', "Mother's Name")}</div></div>`) +
+    btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Next', 'b_next']);
+
+  P.contact = () => tabs(2) +
+    sec('Source of Income') + box(`<div style="line-height:2.4">${chk('si1', 'Salary')}${chk('si2', 'Income from Business / Profession')}${chk('si3', 'Income from House property')}${chk('si4', 'Capital Gains')}${chk('si5', 'Income from Other sources')}${chk('si6', 'No income')}</div>`) +
+    sec('Address for Communication') + box(`<div style="display:flex;gap:26px">${rad('ac', 'ac1', 'Residence', 1)}${rad('ac', 'ac2', 'Office')}</div>`) +
+    sec('Residence Address') + box(
+      row(col(4, fld('Flat / Room / Door / Block No.', 'a1')), col(4, fld('Name of Premises / Building / Village', 'a2')), col(4, fld('Road / Street / Lane / Post Office', 'a3'))) +
+      row(col(4, fld('Area / Locality / Taluka / Sub-Division', 'a4', '', { req: 1 })), col(4, fld('Town / City / District', 'a5', '', { req: 1 })), col(4, fld('Country', 'a6', 'INDIA', { req: 1, opts: ['INDIA'] }))) +
+      row(col(4, fld('State / Union Territory', 'st', '----Please Select------', { req: 1, opts: ['----Please Select------', 'BIHAR', 'DELHI', 'MAHARASHTRA', 'UTTAR PRADESH', 'WEST BENGAL'] })), col(4, fld('PIN Code', 'pin', '', { req: 1 })))) +
+    sec('Telephone Number &amp; Email ID details') + box(
+      row(col(3, fld('Country code', 'cc', 'India (+91)', { req: 1, opts: ['India (+91)'] })), col(4, fld('Telephone / Mobile number', 'mob', '9876543210', { req: 1, ro: 1, blur: 1 })), col(5, fld('Email ID', 'em', 'AMIT.VERMA1996@GMAIL.COM', { req: 1, ro: 1, blur: 1 }))) +
+      `<div class="form-group"><label class="mainlabel">Do you wish to appoint a Representative Assessee?</label><div style="display:flex;gap:26px">${rad('ra', 'ra1', 'Yes')}${rad('ra', 'ra2', 'No', 1)}</div></div>`) +
+    btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Next', 'b_next']);
+
+  P.ao = () => tabs(3) +
+    sec('Assessing Officer (AO Code)') + box(
+      row(col(3, fld('Area Code', 'ao1', '', { req: 1, ro: 1 })), col(3, fld('AO Type', 'ao2', '', { req: 1, ro: 1 })), col(3, fld('Range Code', 'ao3', '', { req: 1, ro: 1 })), col(3, fld('AO Number', 'ao4', '', { req: 1, ro: 1 }))) +
+      `<div style="font-size:13px;color:#666;margin:4px 0 10px">For help in selecting AO Code, select from the following:</div>` +
+      `<div style="display:flex;gap:26px;flex-wrap:wrap">${rad('aoc', 'aoc1', 'Indian Citizens')}${rad('aoc', 'aoc2', 'NRI &amp; Foreign Citizens')}${rad('aoc', 'aoc3', 'Defence Employees')}${rad('aoc', 'aoc4', 'Government Category')}</div>` +
+      `<div id="aosel" style="display:none;margin-top:10px">${row(col(4, fld('State', 'aost', '----Please Select------', { opts: ['----Please Select------', 'BIHAR', 'DELHI', 'MAHARASHTRA', 'UTTAR PRADESH', 'WEST BENGAL'] })), col(4, fld('City', 'aocity', '----Please Select------', { opts: ['----Please Select------', 'PATNA', 'GAYA', 'MUZAFFARPUR', 'BHAGALPUR'] })))}</div>` +
+      `<div id="aotbl" style="display:none">${tbl([1, 2, 3, 4].map((i) => [`<input type="radio" name="aor" id="aor${i}" style="transform:scale(1.2)">`, B('WARD ' + i + ' (' + i + '), CITY AREA ' + i), B('BRP'), B('W'), B('5' + i), B(String(i))]), ['Select', 'Description / Additional Description', 'Area Code', 'AO Type', 'Range Code', 'AO Number'])}</div>`) +
+    btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Next', 'b_next']);
+
+  const DOCS = ['----Please Select------', 'AADHAAR Card issued by the Unique Identification Authority of India', 'Indian Passport', 'Driving licence', "Elector's photo identity card", 'Matriculation certificate or mark sheet of recognised board', 'Bank account statement'];
+  P.docs = () => tabs(4) +
+    sec('Documents submitted as proof of Identity (POI), Address (POA) and Date of Birth (DOB)') + box(
+      row(col(4, fld('Proof of Identity', 'poi', DOCS[0], { req: 1, opts: DOCS })), col(4, fld('Proof of Address', 'poa', DOCS[0], { req: 1, opts: DOCS })), col(4, fld('Proof of Date of Birth', 'pdob', DOCS[0], { req: 1, opts: DOCS.filter((d) => !/AADHAAR|Bank/.test(d)) })))) +
+    sec('Declaration') + box(
+      row(col(4, fld('I / We, the applicant, in the capacity of', 'decl', '----Please Select------', { req: 1, opts: ['----Please Select------', 'HIMSELF / HERSELF', 'REPRESENTATIVE ASSESSEE'] })), col(4, fld('Place', 'place', '', { req: 1 })), col(4, fld('Date', 'ddate', '07/12/2026', { ro: 1 })))) +
+    sec('Upload Photo, Signature &amp; Supporting Documents') + box(
+      [['Photo', 'upP', 'JPEG, 200 DPI, 3.5 x 2.5 cm, max 50 KB'], ['Signature', 'upS', 'JPEG, 200 DPI, 2 x 4.5 cm, max 50 KB'], ['Supporting Documents', 'upD', 'PDF, max 300 KB per page']].map(([t, id, spec]) =>
+        `<div style="display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid #e3dfd0"><div style="width:190px;font-size:14px;color:#333">${t}</div><button type="button" class="btn btn-default" id="${id}" style="border:1px solid #bbb;background:#fff">Choose File</button><span id="${id}_n" style="font-size:13px;color:#888;width:210px">No file chosen</span><span style="font-size:12px;color:#888">${spec}</span></div>`).join('')) +
+    btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Submit', 'b_next']);
+
+  P.preview = () => msg('Please verify the details entered by you. If everything is correct, click <b>Proceed</b>; to change anything, click <b>Edit</b>.', '#333') +
+    sec('Application summary') + box(tbl([['Application type', 'New PAN – Form No. 93 (Indian Citizen)'], ['Name', 'AMIT KUMAR VERMA'], ['Name as per Aadhaar', 'AMIT KUMAR VERMA'], ['Date of Birth', '12/04/1996'], ["Father's Name", B('RAJESH KUMAR VERMA')], ['Address', B('H NO 24, NEW COLONY, PATNA, BIHAR – 800001')], ['Mobile / Email', B('9876543210 / AMIT.VERMA1996@GMAIL.COM')], ['AO Code', B('BRP / W / 51 / 1')], ['Proof of Identity / Address', 'AADHAAR Card'], ['Proof of Date of Birth', 'Matriculation certificate'], ['Physical PAN Card', 'Yes']])) +
+    btns(['Edit', 'b_edit', 'background:#3a9d3a;border-color:#3a9d3a'], ['Proceed', 'b_next']);
+
+  P.pay = () => sec('Mode of Payment') + box(
+    rad('pm', 'pm1', 'Demand Draft') + rad('pm', 'pm2', 'Online payment (Credit Card / Debit Card / Net Banking / UPI)') +
+    tbl([['Application fee', '₹ 86.00'], ['GST (18%)', '₹ 15.48'], ['e-Sign charges (incl. taxes)', '₹ 5.90'], ['<b>Total amount payable</b>', '<b>₹ 106.90</b>']], ['Particulars', 'Amount']) +
+    `<div style="margin-top:10px">${chk('terms', 'I agree to the Terms of Service')}</div>`) +
+    btns(['Proceed to Payment', 'b_next']);
+
+  P.gateway = () => `<div style="max-width:760px;margin:10px auto;background:#fff;border:1px solid #ddd;border-radius:8px;overflow:hidden">
+    <div style="background:#0f4c81;color:#fff;padding:14px 20px;font-size:17px;display:flex;justify-content:space-between"><span>Secure Online Payment</span><span>₹ 106.90</span></div>
+    <div style="display:flex">
+      <div style="flex:1;padding:8px 0">${[['UPI', 'Pay using any UPI app / QR', 'gw1'], ['Debit &amp; Credit Cards', 'Visa, Mastercard, RuPay', 'gw2'], ['Net Banking', 'All major banks', 'gw3']].map(([t, s, id]) => `<div id="${id}" style="padding:14px 20px;border-bottom:1px solid #eee"><div style="font-size:15px;color:#222">${t}</div><div style="font-size:12px;color:#888">${s}</div></div>`).join('')}</div>
+      <div style="width:250px;border-left:1px solid #eee;padding:18px;text-align:center"><div style="width:150px;height:150px;margin:0 auto;background:repeating-conic-gradient(#222 0 25%,#fff 0 50%) 0 0/18px 18px;filter:blur(4px)"></div><div style="font-size:12px;color:#888;margin-top:10px">Scan QR with any UPI app</div></div>
+    </div></div>`;
+
+  P.receipt = () => sec('Payment Receipt') + box(tbl([['Transaction Status', '<b style="color:#1a9a3a">SUCCESS</b>'], ['Transaction Reference Number', B('TXN2026120700481993')], ['Amount', '₹ 106.90'], ['Token Number', B('0047882193')]])) + btns(['Continue', 'b_next']);
+
+  P.auth = () => sec('Aadhaar Authentication') + box(
+    `<div style="font-size:14px;color:#333;margin-bottom:10px">Authenticate your Aadhaar to proceed further.</div><div style="line-height:1.7">${chk('ac_ok', 'I hereby give my consent to use my Aadhaar details for the purpose of PAN application and authentication with UIDAI.')}</div>`) +
+    btns(['Authenticate', 'b_next']);
+
+  P.otp = () => sec('OTP Verification') + box(
+    row(col(4, fld('Token Number', 'o1', '0047882193', { ro: 1, blur: 1 })), col(4, fld('Applicant Name', 'o2', 'AMIT KUMAR VERMA', { ro: 1 })), col(4, fld('Aadhaar', 'o3', 'XXXX XXXX 4521', { ro: 1, blur: 1 }))) +
+    row(col(4, fld('Enter OTP', 'otp', '', { req: 1, type: 'password' })), col(4, `<div style="padding-top:30px;font-size:13px"><a id="regen" style="color:#1565c0;text-decoration:underline">Regenerate OTP</a></div>`))) +
+    btns(['Submit', 'b_next']);
+
+  P.esign = () => msg('Aadhaar authentication successful. Please e-Sign your application to complete the submission.', '#333') +
+    `<div style="padding:4px 4px 16px"><button class="btn" id="b_esign" style="background:#FFC400;color:#222;font-weight:500">Continue with e-Sign</button></div>` +
+    `<div id="esdlg" style="display:none;max-width:560px;background:#fff;border:1px solid #ccc;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.2);padding:20px;margin:4px">
+      <div style="font-size:16px;color:#222;margin-bottom:10px">Electronic Signature Service</div>
+      <div style="line-height:1.6">${chk('es_ok', 'I hereby authorize the e-Sign service provider to use my Aadhaar / Virtual ID details for e-Sign of my PAN application.')}</div>
+      <div style="margin-top:12px">${fld('VID / Aadhaar', 'es_a', 'XXXX XXXX 4521', { ro: 1, blur: 1 })}</div>
+      <div id="es_otp" style="display:none">${fld('Enter OTP', 'es_o', '', { type: 'password' })}</div>
+      <button class="btn" id="es_send" style="background:#F27A12;color:#fff;margin-right:8px">Send OTP</button><button class="btn" id="es_ver" style="background:#3a9d3a;color:#fff;display:none;margin-right:8px">Verify OTP</button><button class="btn btn-default" style="border:1px solid #bbb">Cancel</button></div>`;
+
+  P.ack = () => sec('Acknowledgement') + box(
+    msg('Thank you for using the online facility for PAN application. Your application has been submitted successfully.') +
+    tbl([['Acknowledgement Number (15 digits)', B('881030219876543')], ['Applicant Name', 'AMIT KUMAR VERMA'], ['Mode', 'e-Sign (paperless) — no need to send physical documents']]) +
+    `<div style="font-size:13px;color:#555;margin:8px 0 12px">The acknowledgement PDF is password protected. Password = Date of Birth in <b>DDMMYYYY</b> format.</div><button class="btn btn-primary" id="b_dl">Download PDF</button>`);
+
+  const TITLES = { token: 'Online PAN application', gateway: 'Payment', receipt: 'Online PAN application' };
+  window.__rc = {
+    show(name) {
+      const host = document.querySelector('.tabbable') || document.querySelector('.panel-body-');
+      host.innerHTML = P[name]();
+      host.style.fontFamily = 'Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif';
+      document.querySelectorAll('.page-header-content center, .scroll-notice').forEach((e) => (e.style.display = 'none'));
+      // hide the registration-page notes that sit between the title and the form
+      const pc = document.querySelector('.panel.panel-flat');
+      if (pc) for (const k of [...pc.parentElement.children]) if (k !== pc) k.style.display = 'none';
+      // hide the registration-page notes (they belong to the first page only)
+      for (const el of document.querySelectorAll('p, font, div, center, span')) {
+        if (el.closest('.tabbable') || el.id === 'ov' || el.closest('#ov')) continue;
+        const t = (el.textContent || '').trim();
+        if ((t.startsWith('If Name as per Aadhaar contains initials') || t.startsWith('As per ITD guidelines')) && t.length < 700) el.style.display = 'none';
+      }
+      const h = document.querySelector('.page-title h1 span'); if (h) h.textContent = TITLES[name] || 'Online PAN application';
+      window.scrollTo(0, 0);
+      if (!document.getElementById('rc-label')) {
+        const l = document.createElement('div'); l.id = 'rc-label';
+        l.style.cssText = 'position:fixed;right:12px;top:54px;z-index:2147483647;background:rgba(10,26,51,.88);color:#fff;font:600 12.5px Inter,Arial,sans-serif;padding:5px 10px;border-radius:6px;letter-spacing:.4px';
+        l.textContent = 'RECREATION • asli site par aisa hi page milta hai';
+        document.body.appendChild(l);
+      }
+    },
+    file(id, name) { const n = document.getElementById(id + '_n'); n.innerHTML = name + ' <b style="color:#1a9a3a">✔ Uploaded</b>'; n.style.color = '#333'; },
+    set(id, v) { const e = document.getElementById(id); e.value = v; },
+    showEl(id, d = 'block') { document.getElementById(id).style.display = d; },
+  };
+};

@@ -2,13 +2,16 @@
 import json, os, sys, wave
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-script = json.load(open(f"{HERE}/script.json"))
-ORDER = ["A", "B", "C", "D", "E", "F", "G", "F2", "H", "I"]
+script = json.load(open(sys.argv[3] if len(sys.argv) > 3 else f"{HERE}/script.json"))
+ORDER = list(dict.fromkeys(x[0] for x in script))
 CARDS = {"A", "F", "F2", "I"}
 MIN_SLOT = {  # seconds from a line's start to the next line's start (room for on-screen actions)
     "B": {0: 2.8}, "C": {0: 1.8}, "D": {0: 1.5},
     "E": {1: 2.3, 2: 2.9, 4: 4.7, 5: 1.2, 8: 5.1, 10: 1.7, 11: 2.3, 13: 1.4},
     "G": {0: 1.5}, "H": {1: 1.6, 2: 3.0},
+    "T1": {1: 2.4}, "T2": {4: 2.2, 5: 4.5}, "T3": {0: 4.2, 1: 3.4, 2: 4.6, 3: 3.8}, "T4": {0: 3.6, 1: 6.6, 2: 3.4, 3: 4.0},
+    "T5": {0: 3.6, 1: 3.4, 2: 4.8}, "T6": {0: 4.6, 1: 3.4, 2: 3.8, 3: 4.0, 4: 3.2}, "T7": {0: 3.8, 1: 3.8, 2: 3.4, 3: 3.4, 4: 3.2},
+    "T8": {0: 4.0, 1: 4.4, 2: 5.6, 3: 2.5, 4: 2.5},
 }
 GAP, TAIL = 0.42, 0.75
 src = sys.argv[1]
@@ -22,12 +25,13 @@ for name in ORDER:
         if src == "--estimate":
             d = len(script[idx][1]) / 14.5
         else:
-            with wave.open(f"{src}/line_{idx + 1:03d}.wav") as w:
+            wp = f"{src}/{script[idx][4]}" if len(script[idx]) > 4 else f"{src}/line_{idx + 1:03d}.wav"
+            with wave.open(wp) as w:
                 d = w.getnframes() / w.getframerate()
-        lines.append({"start": round(t, 3), "end": round(t + d, 3), "idx": idx, "dur": round(d, 3)})
+        lines.append({"start": round(t, 3), "end": round(t + d, 3), "idx": idx, "dur": round(d, 3), "wav": script[idx][4] if len(script[idx]) > 4 else None})
         t += max(d + GAP, MIN_SLOT.get(name, {}).get(k, 0))
         idx += 1
-    dur = round(lines[-1]["end"] + TAIL, 3)
+    dur = round(max(lines[-1]["end"], t - GAP) + TAIL, 3)
     segs[name] = {"dur": dur, "lines": lines}
 off = 0.0
 for name in ORDER:

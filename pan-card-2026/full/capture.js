@@ -56,7 +56,7 @@ const OVERLAY = (ADDR) => {
   };
 };
 
-const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js') };
+const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js') };
 
 (async () => {
   const cfg = SEGMENTS[SEG](T.lines);
@@ -73,7 +73,7 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
     '-vf', 'scale=1920:1080:flags=lanczos', '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', OUT]);
   ff.stderr.on('data', (d) => process.stderr.write(d));
 
-  const box = async (sel) => { try { return await p.locator(sel).first().boundingBox({ timeout: 2000 }); } catch { return null; } };
+  const box = async (sel) => { try { return await p.locator(sel).first().boundingBox({ timeout: 400 }); } catch { return null; } };
   const N = Math.round(T.dur * FPS);
   const clicks = [];
   const done = new Set();
