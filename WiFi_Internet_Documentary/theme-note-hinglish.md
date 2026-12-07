@@ -1,7 +1,7 @@
 # Wi-Fi aur Internet video – theme note (pichhle videos se alag)
 
 - **Background:** Google Maps mein garam kaagaz (paper) tha, OTP mein dark graphite. Is baar **gehra samundar (deep ocean)** – navy se teal gradient, paani ki halki roshni (caustics), tairte particles.
-- **Layout:** Phone nahi – **Laptop mock-up**, samundar ka cross-section (upar paani, neeche cable), kinare par shehar, ghar ke andar Router, full-screen network diagram.
+- **Layout (creator ne UI video manga):** beech mein bada Phone jismein asli jaisi app screens chalti hain (Video app → Connection Details → Network Path map → Wi-Fi Settings), dono taraf samjhane wale cards, left mein Router se Phone tak radio waves.
 - **Fonts:** Rajdhani (headings) + Hind (body) – pehle kabhi use nahi hue.
 - **Rang:** aqua (#3EF0D8), coral (#FF7A59), peela (#FFD166) – navy par.
 - **Intro:** ek Play click → poori duniya zoom out → samundar mein dive → wapas ghar ke Router tak (journey style).
