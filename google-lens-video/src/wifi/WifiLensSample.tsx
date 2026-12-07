@@ -21,11 +21,11 @@ import data from './timeline.json';
 type TL = {fps: number; durationInFrames: number; cues: {file: string; text: string; from: number; dur: number}[]; beats: Record<string, number>};
 const TLD = data as TL;
 const b = TLD.beats;
-const DEV = "'Noto Sans Devanagari', 'Inter', sans-serif";
-const pop = (f: number, a: number, z = 1e9) => Math.min(ip(f, [a, a + 14], [0, 1]), ip(f, [z - 12, z], [1, 0], EIO));
-const U = {bg: '#F4F6FB', card: '#FFFFFF', line: '#E6EAF2', coral: '#FF6B4A', teal: '#12B5A6'};
+export const DEV = "'Noto Sans Devanagari', 'Inter', sans-serif";
+export const pop = (f: number, a: number, z = 1e9) => Math.min(ip(f, [a, a + 14], [0, 1]), ip(f, [z - 12, z], [1, 0], EIO));
+export const U = {bg: '#F4F6FB', card: '#FFFFFF', line: '#E6EAF2', coral: '#FF6B4A', teal: '#12B5A6'};
 
-const useFonts = () => {
+export const useFonts = () => {
   const [h] = useState(() => delayRender('wifi-lens-fonts'));
   useEffect(() => {
     const fam = ['400 20px Inter', '500 20px Inter', '600 20px Inter', '700 20px Inter', '800 20px Inter', '800 20px "Plus Jakarta Sans"', '700 20px "Plus Jakarta Sans"', '400 20px "Noto Sans Devanagari"', '500 20px "Noto Sans Devanagari"', '600 20px "Noto Sans Devanagari"'];
@@ -33,7 +33,7 @@ const useFonts = () => {
   }, [h]);
 };
 
-const Backdrop: React.FC = () => (
+export const Backdrop: React.FC = () => (
   <AbsoluteFill style={{background: 'linear-gradient(135deg, #F8FAFD 0%, #EEF2F9 48%, #F5F2FA 100%)'}}>
     {[[260, 180, 900, C.blue], [1700, 240, 760, C.green], [1600, 940, 820, C.yellow], [360, 980, 760, C.red]].map(([x, y, s, c], i) => (
       <div key={i} style={{position: 'absolute', left: (x as number) - (s as number) / 2, top: (y as number) - (s as number) / 2, width: s as number, height: s as number, borderRadius: '50%', background: `radial-gradient(circle, ${c} 0%, transparent 68%)`, opacity: 0.2}} />
@@ -43,7 +43,7 @@ const Backdrop: React.FC = () => (
   </AbsoluteFill>
 );
 
-const Wifi: React.FC<{size?: number; lit?: number; color?: string}> = ({size = 24, lit = 3, color = C.ink}) => (
+export const Wifi: React.FC<{size?: number; lit?: number; color?: string}> = ({size = 24, lit = 3, color = C.ink}) => (
   <svg width={size} height={size} viewBox="0 0 100 100">
     {[0, 1, 2].map((k) => (
       <path key={k} d={`M ${32 - k * 16} ${64 - k * 13} A ${26 + k * 22} ${26 + k * 22} 0 0 1 ${68 + k * 16} ${64 - k * 13}`} stroke={k < lit ? color : 'rgba(30,40,70,0.16)'} strokeWidth={9} fill="none" strokeLinecap="round" />
@@ -242,14 +242,14 @@ const Row: React.FC<{color: string; icon: React.ReactNode; title: string; sub: s
     </div>
   </div>
 );
-const Side: React.FC<{f: number}> = ({f}) => {
+export const Side: React.FC<{f: number; dev?: string}> = ({f, dev = 'Phone'}) => {
   const steps: [string, string, string, number][] = [['1', 'Server', C.red, b.title + 20], ['2', 'Undersea Cable', C.blue, b.title + 30], ['3', 'Wi-Fi Router', C.yellow, b.title + 40], ['4', 'आपका Device', C.green, b.title + 50]];
   return (
     <>
       {/* 1: video starts */}
       <Card x={RX} y={300} w={RW} t={pop(f, b.click + 4, b.zoom + 4)}>
         <Label>Tap → Play</Label>
-        <Row color={C.blue} icon={<svg width={26} height={26} viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#fff" /></svg>} title="Video Play किया" sub="Phone ने Internet से Video माँगा" />
+        <Row color={C.blue} icon={<svg width={26} height={26} viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#fff" /></svg>} title="Video Play किया" sub={`${dev} ने Internet से Video माँगा`} />
       </Card>
       <Card x={RX} y={490} w={RW} t={pop(f, b.plays - 40, b.zoom + 4)}>
         <div style={{display: 'flex', alignItems: 'baseline', gap: 14}}>
@@ -265,7 +265,7 @@ const Side: React.FC<{f: number}> = ({f}) => {
       </Card>
       <Card x={RX} y={490} w={RW} t={pop(f, b.server, b.dive + 4)}>
         <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontFamily: FONT_UI, fontWeight: 700, fontSize: 19, color: C.ink}}>
-          <span style={{display: 'flex', alignItems: 'center', gap: 8}}><Dot c={C.green} />आपका Phone</span>
+          <span style={{display: 'flex', alignItems: 'center', gap: 8}}><Dot c={C.green} />आपका {dev}</span>
           <span style={{flex: 1, height: 3, margin: '0 14px', background: `repeating-linear-gradient(90deg, ${C.blue} 0 10px, transparent 10px 18px)`, backgroundPositionX: -f * 1.2}} />
           <span style={{display: 'flex', alignItems: 'center', gap: 8}}><Dot c={C.red} />Server</span>
         </div>
@@ -321,14 +321,14 @@ const Side: React.FC<{f: number}> = ({f}) => {
 };
 
 /* ---------- left panel: tag, heading, narration text, progress bars */
-const Left: React.FC<{f: number}> = ({f}) => {
+export const Left: React.FC<{f: number; hs?: number; sw?: number; ss?: number}> = ({f, hs = 68, sw = 540, ss = 24}) => {
   const item = (d: number): React.CSSProperties => { const t = ip(f, [d, d + 18], [0, 1]); return {opacity: t, transform: `translateY(${(1 - t) * 30}px)`, filter: t < 1 ? `blur(${(1 - t) * 7}px)` : undefined}; };
   let sub: React.ReactNode = null;
   TLD.cues.forEach((c, i) => {
     const next = TLD.cues[i + 1];
     const end = next ? next.from - 2 : c.from + c.dur + 60;
     const t = Math.min(ip(f, [c.from - 6, c.from + 8], [0, 1]), ip(f, [end - 8, end], [1, 0]));
-    if (t > 0.001) sub = <div key={i} style={{position: 'absolute', top: 0, left: 0, width: 540, opacity: t, transform: `translateY(${(1 - t) * 10}px)`, fontFamily: DEV, fontSize: 24, fontWeight: 500, lineHeight: 1.62, color: C.sub}}>{c.text}</div>;
+    if (t > 0.001) sub = <div key={i} style={{position: 'absolute', top: 0, left: 0, width: sw, opacity: t, transform: `translateY(${(1 - t) * 10}px)`, fontFamily: DEV, fontSize: ss, fontWeight: 500, lineHeight: 1.62, color: C.sub}}>{c.text}</div>;
   });
   return (
     <div style={{position: 'absolute', left: 96, top: 0, width: 560, height: 1080}}>
@@ -337,9 +337,9 @@ const Left: React.FC<{f: number}> = ({f}) => {
         <span style={{fontFamily: FONT_UI, fontSize: 16, fontWeight: 600, letterSpacing: 2.4, textTransform: 'uppercase', color: C.sub}}>An Internet documentary</span>
       </div>
       <div style={{position: 'absolute', top: 246}}>
-        {['HOW WI-FI &', 'INTERNET WORK'].map((l, i) => <div key={i} style={{...item(8 + i * 4), fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 68, lineHeight: 1.05, letterSpacing: -1.2, color: C.ink, whiteSpace: 'nowrap'}}>{l}</div>)}
+        {['HOW WI-FI &', 'INTERNET WORK'].map((l, i) => <div key={i} style={{...item(8 + i * 4), fontFamily: FONT_HEAD, fontWeight: 800, fontSize: hs, lineHeight: 1.05, letterSpacing: -1.2, color: C.ink, whiteSpace: 'nowrap'}}>{l}</div>)}
       </div>
-      <div style={{position: 'absolute', top: 246 + 2 * 68 * 1.05 + 40}}>{sub}</div>
+      <div style={{position: 'absolute', top: 246 + 2 * hs * 1.05 + 40}}>{sub}</div>
       <div style={{position: 'absolute', top: 1000, display: 'flex', gap: 8, opacity: ip(f, [30, 60], [0, 1])}}>
         {Array.from({length: 12}).map((_, k) => (
           <div key={k} style={{width: 40, height: 5, borderRadius: 3, background: 'rgba(30,40,70,0.10)', overflow: 'hidden'}}>

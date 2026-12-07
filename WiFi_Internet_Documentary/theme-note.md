@@ -21,3 +21,5 @@ light backdrop, big phone in the centre, chapter tag + heading + narration text 
 (`src/wifi/WifiLensSample.tsx`, sample `…-sample-lens-style-30sec.mp4`). This is the creator's explicit choice and overrides the "new look" rows above.
 To still keep the video from looking identical to the Lens one: different phone screens (video app, connection details, network map,
 Wi-Fi settings), different music (A minor e-piano + bells), different chapter structure (Speed Test Lab, Myth vs Fact, tips checklist) and a different thumbnail style.
+
+**Latest (creator's pick):** Lens layout with a **laptop** in the centre instead of the phone (`src/wifi/WifiLensPCSample.tsx`, sample `…-sample-lens-style-laptop-30sec.mp4`) – browser, connection details, network map and Wi-Fi settings run on the laptop screen with a mouse cursor.
