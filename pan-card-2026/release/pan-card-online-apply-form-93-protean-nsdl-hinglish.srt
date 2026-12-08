@@ -83,442 +83,442 @@ Ration card, jis par aapki photo ho, bas identity proof mein chalta hai.
 Bijli ka bill, paani ka bill, ya bank statement, address proof mein chalte hain, par ye teen mahine se purane nahi hone chahiye.
 
 22
-00:01:41,729 --> 00:01:48,155
+00:01:41,729 --> 00:01:48,350
 Aur jinka birth 1 October 2023 ya uske baad hua hai, unke liye birth certificate compulsory hai.
 
 23
-00:01:49,337 --> 00:01:50,370
+00:01:49,532 --> 00:01:50,565
 Ab fees dekh lete hain.
 
 24
-00:01:50,752 --> 00:01:56,882
+00:01:50,946 --> 00:01:57,076
 Agar aap documents courier se bhejte hain, matlab physical mode, to PAN card ki fees 107 rupaye hai.
 
 25
-00:01:57,264 --> 00:02:02,079
+00:01:57,458 --> 00:02:02,274
 Aur paperless mode, matlab e-KYC aur e-Sign mein, ye fees 101 rupaye hai.
 
 26
-00:02:02,461 --> 00:02:06,969
+00:02:02,655 --> 00:02:07,164
 Agar aapko bas e-PAN chahiye, to physical mode mein 72 rupaye lagte hain.
 
 27
-00:02:07,351 --> 00:02:09,839
+00:02:07,545 --> 00:02:10,034
 Aur paperless mode mein, ye fees ₹66 hai.
 
 28
-00:02:10,221 --> 00:02:13,592
+00:02:10,415 --> 00:02:13,786
 e-Sign chunne par, 5 rupaye 90 paise ka extra charge lagta hai.
 
 29
-00:02:13,974 --> 00:02:19,264
+00:02:14,168 --> 00:02:19,458
 Agar PAN card India ke bahar ke address par mangwana hai, to fees 1000 rupaye se upar lagti hai.
 
 30
-00:02:19,645 --> 00:02:24,402
+00:02:19,840 --> 00:02:24,596
 Ye saari fees tax milakar hai, aur apply karte time site par jo fees dikhe, wahi final maniye.
 
 31
-00:02:25,584 --> 00:02:30,481
+00:02:25,778 --> 00:02:30,675
 Ab Apply wale link par click karte hi, ye Online PAN Application ka page khulta hai.
 
 32
-00:02:30,863 --> 00:02:34,315
+00:02:31,057 --> 00:02:34,509
 Yahan sabse pehle, PAN Application Type wale dropdown par click kijiye.
 
 33
-00:02:34,696 --> 00:02:38,038
-Phir New PAN, Form No. 93, Indian Citizen chuniye.
+00:02:34,891 --> 00:02:38,840
+Phir yahan se, Form Number 93, Indian Citizen wala option chuniye.
 
 34
-00:02:38,420 --> 00:02:42,361
+00:02:39,222 --> 00:02:43,163
 Ab dekhiye, Form 93 chunte hi, Applicant Category wala dropdown hat jata hai.
 
 35
-00:02:42,743 --> 00:02:45,766
+00:02:43,545 --> 00:02:46,568
 Ab apna naam bhariye, First Name, Middle Name, aur Last Name.
 
 36
-00:02:47,015 --> 00:02:50,303
-Upar laal rang wala note ek baar padh lijiye.
+00:02:47,817 --> 00:02:50,555
+Upar jo laal rang wala note hai, use ek baar padh lijiye.
 
 37
-00:02:50,685 --> 00:02:54,533
+00:02:50,936 --> 00:02:54,784
 Agar Aadhaar mein naam ke initials hain, to yahan poora naam likhna hai.
 
 38
-00:02:54,915 --> 00:02:59,763
+00:02:55,165 --> 00:03:00,015
 Aur Aadhaar wala naam aage ek aur box mein bharna hota hai, wahi naam PAN card par chhapta hai.
 
 39
-00:03:00,145 --> 00:03:03,028
+00:03:00,396 --> 00:03:03,245
 Ab Date of Birth, Email ID, aur Mobile Number daliye.
 
 40
-00:03:04,781 --> 00:03:09,584
+00:03:05,033 --> 00:03:09,835
 Email aur mobile apna hi daliye, kyunki token number aur updates inhi par aate hain.
 
 41
-00:03:09,965 --> 00:03:11,589
+00:03:10,217 --> 00:03:11,841
 Ab consent wale box par tick kijiye.
 
 42
-00:03:11,971 --> 00:03:14,279
+00:03:12,223 --> 00:03:14,531
 Phir neeche captcha bhariye, aur Submit par click kijiye.
 
 43
-00:03:14,661 --> 00:03:19,363
+00:03:14,913 --> 00:03:19,615
 Submit karte hi, ek token number banta hai, jo screen par dikhta hai, aur email par bhi aata hai.
 
 44
-00:03:19,745 --> 00:03:24,662
+00:03:19,996 --> 00:03:24,914
 Is token number se, bacha hua form baad mein, Resume Application se poora kar sakte hain.
 
 45
-00:03:25,044 --> 00:03:29,876
+00:03:25,295 --> 00:03:30,127
 Dhyan rakhiye, form bas English mein bharna hai, aur star wale saare box bharna compulsory hai.
 
 46
-00:03:30,258 --> 00:03:34,392
+00:03:30,509 --> 00:03:34,644
 Aur naam ke aage Shri, Doctor, ya Kumari jaisa koi title nahi jodna hai.
 
 47
-00:03:35,574 --> 00:03:39,911
+00:03:35,825 --> 00:03:40,163
 To submit ke baad, screen par aisa page aata hai, jisme aapka token number hota hai.
 
 48
-00:03:40,293 --> 00:03:44,855
+00:03:40,545 --> 00:03:45,106
 Ye token number email par bhi aata hai, to form beech mein ruk jaye, to tension mat lijiye.
 
 49
-00:03:45,236 --> 00:03:48,734
+00:03:45,488 --> 00:03:48,985
 Ise kahin note kar lijiye, phir Continue par click kijiye.
 
 50
-00:03:49,915 --> 00:03:53,618
+00:03:50,167 --> 00:03:53,870
 Ab yahan teen option milte hain, ki documents kaise submit karne hain.
 
 51
-00:03:54,000 --> 00:03:57,000
+00:03:54,252 --> 00:03:57,252
 Pehla hai Aadhaar based, isme photo aur details Aadhaar se aa jaati hain.
 
 52
-00:03:57,382 --> 00:04:02,421
+00:03:57,634 --> 00:04:02,673
 Doosra hai scan, upload aur e-Sign, isme aap apni photo aur signature apne aap upload karte hain.
 
 53
-00:04:02,803 --> 00:04:06,613
+00:04:03,055 --> 00:04:06,865
 Aur teesre mein, documents post se bhejne padte hain.
 
 54
-00:04:06,995 --> 00:04:13,415
+00:04:07,246 --> 00:04:13,666
 Dhyan rakhiye, pehle do option ke liye, Aadhaar se mobile number link hona chahiye, kyunki OTP usi par aata hai.
 
 55
-00:04:13,796 --> 00:04:15,232
+00:04:14,048 --> 00:04:15,484
 To hum yahan doosra option chunte hain.
 
 56
-00:04:15,796 --> 00:04:19,462
+00:04:16,048 --> 00:04:19,714
 Phir neeche chuniye, ki physical PAN card chahiye, ya bas soft copy.
 
 57
-00:04:19,887 --> 00:04:25,662
+00:04:20,139 --> 00:04:25,914
 Aur agar bas soft copy chunte hain, to e-PAN email par hi aata hai, isliye email ID sahi honi chahiye.
 
 58
-00:04:26,844 --> 00:04:29,736
+00:04:27,095 --> 00:04:29,905
 Ab Aadhaar ke last chaar digit, aur Aadhaar wala naam bhariye.
 
 59
-00:04:30,662 --> 00:04:36,124
+00:04:30,914 --> 00:04:36,375
 Aadhaar wala naam ekdum waisa hi likhiye, jaisa Aadhaar card par chhapa hai, spelling mein ek bhi mistake nahi honi chahiye.
 
 60
-00:04:36,505 --> 00:04:38,569
+00:04:36,757 --> 00:04:38,821
 Phir title chuniye, aur gender select kijiye.
 
 61
-00:04:39,960 --> 00:04:41,414
+00:04:40,212 --> 00:04:41,665
 Ab neeche apne father ka naam bhariye.
 
 62
-00:04:43,960 --> 00:04:47,885
+00:04:44,212 --> 00:04:48,136
 Married ladies ko bhi yahan father ka hi naam likhna hai, husband ka naam nahi.
 
 63
-00:04:48,266 --> 00:04:53,062
+00:04:48,518 --> 00:04:53,314
 Mother ka naam bharna optional hai, par agar card par mother ka naam chhapwana hai, to use bharna padega.
 
 64
-00:04:53,444 --> 00:04:57,386
+00:04:53,695 --> 00:04:57,638
 Aur chuniye, ki PAN card par kiska naam chhapega, phir Next par click kijiye.
 
 65
-00:04:58,568 --> 00:05:01,895
+00:04:58,820 --> 00:05:02,147
 Ab source of income chuniye, income na ho to No income select kijiye.
 
 66
-00:05:02,277 --> 00:05:06,954
-Phir Address for Communication mein Residence chuniye, PAN card isi address par aayega.
+00:05:02,529 --> 00:05:07,298
+Ab Address for Communication mein, Residence select kijiye, PAN card isi address par aayega.
 
 67
-00:05:07,335 --> 00:05:12,095
+00:05:07,680 --> 00:05:12,440
 Phir apna poora address bhariye, makaan number, gaon ya building, post office, aur city.
 
 68
-00:05:13,335 --> 00:05:17,664
+00:05:13,680 --> 00:05:18,008
 Address wahi likhiye, jo aapke address proof mein likha hai, nahi to application atak sakti hai.
 
 69
-00:05:18,045 --> 00:05:19,628
+00:05:18,390 --> 00:05:20,092
 Ab state chuniye, aur PIN code daliye.
 
 70
-00:05:21,500 --> 00:05:24,950
+00:05:21,845 --> 00:05:25,295
 Phir neeche mobile number aur email check karke, Next par click kijiye.
 
 71
-00:05:26,132 --> 00:05:30,899
+00:05:26,476 --> 00:05:31,244
 Ab AO code bharna hai, AO ka full form hai Assessing Officer, matlab aapke area ka Income Tax office.
 
 72
-00:05:31,281 --> 00:05:35,751
+00:05:31,625 --> 00:05:35,717
 Iske chaar part hote hain, Area Code, AO Type, Range Code, aur AO Number.
 
 73
-00:05:36,133 --> 00:05:38,662
+00:05:36,099 --> 00:05:38,627
 Ab AO Code bharna hai, iske liye Indian Citizens chuniye.
 
 74
-00:05:39,044 --> 00:05:40,955
+00:05:39,009 --> 00:05:40,922
 Phir apna state aur city select kijiye.
 
 75
-00:05:42,316 --> 00:05:44,984
+00:05:42,282 --> 00:05:44,950
 Ab neeche us city ke saare Income Tax office ki list aa jati hai.
 
 76
-00:05:45,365 --> 00:05:49,081
+00:05:45,332 --> 00:05:49,047
 Area Code teen letter ka hota hai, jaise Patna ke liye PTN.
 
 77
-00:05:49,463 --> 00:05:52,615
+00:05:49,429 --> 00:05:52,651
 AO Type mein W ka matlab Ward, aur C ka matlab Circle hota hai.
 
 78
-00:05:52,997 --> 00:05:58,548
+00:05:53,033 --> 00:05:58,584
 Har office ke aage likha hota hai, ki wo kis area, kitni income, aur naam ke kis letter walon ke liye hai.
 
 79
-00:05:58,930 --> 00:06:04,625
+00:05:58,965 --> 00:06:04,661
 Jaise Patna district mein, 10 lakh se kam income ho, aur naam A se start ho, to Ward 4(1) lagta hai.
 
 80
-00:06:05,007 --> 00:06:08,712
+00:06:05,043 --> 00:06:08,747
 To apna naam jis letter se start hota hai, usi wala office chuniye.
 
 81
-00:06:09,094 --> 00:06:13,822
+00:06:09,129 --> 00:06:13,858
 Ab list mein se apne area ka AO code chuniye, to upar ke box apne aap bhar jate hain.
 
 82
-00:06:14,204 --> 00:06:19,171
+00:06:14,240 --> 00:06:19,206
 Agar samajh na aaye, to paas ke Income Tax office se poochh lijiye, wrong AO code mat chuniye.
 
 83
-00:06:20,353 --> 00:06:25,761
+00:06:20,388 --> 00:06:25,796
 Ab documents wala page hai, yahan teen dropdown hain, Identity, Address, aur Date of Birth proof.
 
 84
-00:06:26,143 --> 00:06:33,555
+00:06:26,178 --> 00:06:33,590
 Pehle dropdown par click kijiye, to yahan Aadhaar card, passport, driving licence, voter ID, aur ration card jaise option dikhte hain.
 
 85
-00:06:33,936 --> 00:06:38,769
+00:06:33,972 --> 00:06:38,805
 Aapke paas jo document hai, wahi chuniye, maximum log yahan Aadhaar card chunte hain.
 
 86
-00:06:39,152 --> 00:06:46,616
+00:06:39,187 --> 00:06:46,652
 Ab address proof wala dropdown kholiye, isme Aadhaar ke saath saath, bijli ka bill, bank statement, aur post office passbook bhi hain.
 
 87
-00:06:46,998 --> 00:06:49,523
+00:06:47,034 --> 00:06:49,558
 Yahan bhi hum Aadhaar card chun lete hain.
 
 88
-00:06:49,905 --> 00:06:55,047
+00:06:49,940 --> 00:06:55,083
 Ab Date of Birth proof kholiye, aur dhyan se dekhiye, is list mein Aadhaar card nahi hai.
 
 89
-00:06:55,429 --> 00:06:58,896
+00:06:55,465 --> 00:06:58,932
 To date of birth proof mein, dasvin ki marksheet ya passport jaisa document chuniye.
 
 90
-00:06:59,278 --> 00:07:03,244
+00:06:59,314 --> 00:07:03,279
 Aur dhyan rakhiye, jo document yahan chunenge, usi ki copy aage upload karni hai.
 
 91
-00:07:03,625 --> 00:07:06,904
+00:07:03,661 --> 00:07:06,939
 Phir declaration mein Himself ya Herself chuniye, aur apne place ka naam likhiye.
 
 92
-00:07:08,062 --> 00:07:11,193
+00:07:08,097 --> 00:07:11,228
 Ab photo aur signature upload karne hain, pehle inka size samajh lijiye.
 
 93
-00:07:11,575 --> 00:07:15,994
+00:07:11,610 --> 00:07:16,029
 Photo passport size ki honi chahiye, 3.5 cm lambi, aur 2.5 cm chaudi.
 
 94
-00:07:16,375 --> 00:07:19,502
+00:07:16,411 --> 00:07:19,537
 Format JPEG ho, aur file ka size 50 KB se kam ho.
 
 95
-00:07:19,884 --> 00:07:24,166
+00:07:19,919 --> 00:07:24,202
 Photo banane ke liye, white ya light background mein, mobile se clear photo kheenchiye.
 
 96
-00:07:24,548 --> 00:07:29,059
+00:07:24,584 --> 00:07:29,095
 Phir kisi bhi photo resize app ya website mein, use crop karke, 50 KB se kam kar lijiye.
 
 97
-00:07:29,441 --> 00:07:35,368
+00:07:29,476 --> 00:07:35,404
 Signature ke liye, white paper par black pen se sign kijiye, uski photo lekar, waise hi crop aur chhota kar lijiye.
 
 98
-00:07:35,750 --> 00:07:39,723
+00:07:35,785 --> 00:07:39,758
 Aur documents ki ek PDF banaiye, jiska har page 300 KB se kam ho.
 
 99
-00:07:40,105 --> 00:07:44,585
+00:07:40,140 --> 00:07:44,620
 Size ki limit upload wale page par bhi likhi hoti hai, use ek baar check kar lijiye.
 
 100
-00:07:45,766 --> 00:07:49,579
+00:07:45,802 --> 00:07:49,615
 Ab apni photo aur signature upload kijiye, dono JPEG format mein hone chahiye.
 
 101
-00:07:49,961 --> 00:07:52,453
+00:07:49,996 --> 00:07:52,488
 Upload hote hi, yahan file ka naam aur hara tick dikh jaata hai.
 
 102
-00:07:52,835 --> 00:07:57,969
+00:07:52,870 --> 00:07:58,005
 Agar file badi hogi, to site error dikhayegi, tab file ko aur chhota karke phir se upload kijiye.
 
 103
-00:07:58,351 --> 00:08:01,603
+00:07:58,386 --> 00:08:01,638
 Phir documents ki PDF upload karke, Submit par click kijiye.
 
 104
-00:08:02,785 --> 00:08:08,039
+00:08:02,820 --> 00:08:08,075
 Yahan naam, date of birth, aur address phir se mila lijiye, kyunki payment ke baad change karna difficult hota hai.
 
 105
-00:08:08,421 --> 00:08:11,856
+00:08:08,456 --> 00:08:11,892
 Ab poora form ek baar dhyan se check kijiye, phir Proceed par click kijiye.
 
 106
-00:08:12,238 --> 00:08:15,828
+00:08:12,274 --> 00:08:15,864
 Ab payment ka mode chuniye, aur terms wale box par tick kijiye.
 
 107
-00:08:16,210 --> 00:08:19,649
+00:08:16,245 --> 00:08:19,685
 Fees mein application fee, GST, aur e-Sign charge judte hain.
 
 108
-00:08:20,031 --> 00:08:23,448
+00:08:20,066 --> 00:08:23,484
 Yahan total fees dikhti hai, phir Proceed to Payment par click kijiye.
 
 109
-00:08:23,830 --> 00:08:26,077
+00:08:23,865 --> 00:08:26,113
 Ab UPI, card, ya net banking se payment kar dijiye.
 
 110
-00:08:26,921 --> 00:08:29,705
+00:08:26,956 --> 00:08:29,740
 Payment ke time, page ko band ya refresh mat kijiye.
 
 111
-00:08:30,086 --> 00:08:32,305
+00:08:30,122 --> 00:08:32,241
 Payment success hote hi, Continue par click kijiye.
 
 112
-00:08:32,995 --> 00:08:38,280
+00:08:33,031 --> 00:08:38,315
 Agar paise kat jayen, aur page aage na badhe, to site par transaction status wala option check kijiye.
 
 113
-00:08:39,462 --> 00:08:43,615
+00:08:39,497 --> 00:08:43,650
 Ab Aadhaar authentication karna hai, yahan tick karke Authenticate par click kijiye.
 
 114
-00:08:43,996 --> 00:08:46,493
+00:08:44,032 --> 00:08:46,528
 Iske liye bhi, Aadhaar se mobile number link hona chahiye.
 
 115
-00:08:46,875 --> 00:08:50,772
+00:08:46,910 --> 00:08:50,807
 Phir Aadhaar se jude mobile par OTP aayega, use daalkar Submit kijiye.
 
 116
-00:08:51,154 --> 00:08:53,246
+00:08:51,189 --> 00:08:53,282
 Ye OTP kisi ke saath share mat kijiye.
 
 117
-00:08:53,628 --> 00:08:57,524
+00:08:53,664 --> 00:08:57,559
 Ab e-Sign ke liye, phir se OTP se verify karna hota hai.
 
 118
-00:08:58,719 --> 00:09:02,350
+00:08:58,755 --> 00:09:02,385
 Aur iske baad, aapki application submit ho jaati hai, aur acknowledgement mil jaata hai.
 
 119
-00:09:02,732 --> 00:09:06,976
+00:09:02,767 --> 00:09:07,012
 Is 15 digit ke acknowledgement number ko save karke rakhiye, status isi se check hota hai.
 
 120
-00:09:07,358 --> 00:09:09,919
+00:09:07,394 --> 00:09:09,955
 Iski PDF ka password, aapki date of birth hoti hai.
 
 121
-00:09:10,301 --> 00:09:15,676
+00:09:10,336 --> 00:09:15,712
 Jaise birth date 2 January 2002 ho, to password hoga, 02 01 2002.
 
 122
-00:09:16,058 --> 00:09:20,346
+00:09:16,094 --> 00:09:20,382
 Sab sahi hone par, PAN card normally lagbhag do week mein dispatch ho jata hai.
 
 123
-00:09:20,728 --> 00:09:23,002
+00:09:20,764 --> 00:09:23,037
 Aur e-PAN, aapki email ID par PDF mein aa jaata hai.
 
 124
-00:09:24,184 --> 00:09:29,425
+00:09:24,219 --> 00:09:29,461
 Ab status check karna seekhte hain, apply karne ke teen din baad, aap status track kar sakte hain.
 
 125
-00:09:29,807 --> 00:09:32,661
+00:09:29,843 --> 00:09:32,696
 Yahan Application Type mein, PAN – New / Change Request chuniye.
 
 126
-00:09:33,043 --> 00:09:36,349
+00:09:33,078 --> 00:09:36,385
 Phir acknowledgement number daalkar submit kijiye, aapka status dikh jayega.
 
 127
-00:09:36,731 --> 00:09:39,514
+00:09:36,766 --> 00:09:39,549
 Status mein dikhta hai, ki aapki application kahan tak pahunchi hai.
 
 128
-00:09:39,895 --> 00:09:44,979
+00:09:39,931 --> 00:09:45,015
 Aur chahen to Protean ke call centre par call karke bhi status pooch sakte hain, number screen par hai.
 
 129
-00:09:45,979 --> 00:09:50,537
+00:09:46,015 --> 00:09:50,573
 To doston, aise aap Protean ki website se, naya PAN card online apply kar sakte hain.
 
 130
-00:09:50,919 --> 00:09:53,360
+00:09:50,955 --> 00:09:53,395
 Poori checklist, description mein di hai.
 
 131
-00:09:53,742 --> 00:10:00,048
+00:09:53,777 --> 00:10:00,084
 Video achha laga ho, to like aur share kijiye, aur Service Queries channel ko subscribe kijiye. Thank you!
 
