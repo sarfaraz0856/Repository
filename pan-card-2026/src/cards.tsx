@@ -36,7 +36,7 @@ const Frame: React.FC<{ kicker: string; title: string; children: React.ReactNode
         <div style={{ fontSize: 28, fontWeight: 800, color: O, letterSpacing: 2 }}>{kicker}</div>
         <div style={{ fontSize: 66, fontWeight: 900, marginTop: 8, letterSpacing: -1 }}>{title}</div>
         <div style={{ marginTop: 44, flex: 1, position: "relative" }}>{children}</div>
-        <div style={{ position: "absolute", right: 60, bottom: 40, fontSize: 24, fontWeight: 800, color: "#9A6A3A" }}>Learn Vexa</div>
+        <div style={{ position: "absolute", right: 60, bottom: 40, fontSize: 24, fontWeight: 800, color: "#9A6A3A" }}>Service Queries</div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
@@ -66,14 +66,14 @@ export const CardA: React.FC = () => {
       <div style={{ opacity: a(10), translate: `0px ${(1 - a(10)) * 24}px`, fontSize: 124, fontWeight: 900, lineHeight: 1.02, marginTop: 28, letterSpacing: -2 }}>
         PAN Card Online
         <br />
-        Apply 2026
+        Apply
       </div>
       <div style={{ display: "flex", gap: 18, marginTop: 40 }}>
         {chips.map((c, i) => (
           <div key={c} style={{ opacity: a(beat("A", 1, 0.2) + i * 8), translate: `0px ${(1 - a(beat("A", 1, 0.2) + i * 8)) * 18}px`, background: "#fff", color: INK, fontWeight: 800, fontSize: 34, padding: "12px 26px", borderRadius: 14 }}>{c}</div>
         ))}
       </div>
-      <div style={{ position: "absolute", left: 140, bottom: 80, opacity: a(30), fontSize: 32, fontWeight: 800 }}>Learn Vexa • @learn_vexa</div>
+      <div style={{ position: "absolute", left: 140, bottom: 80, opacity: a(30), fontSize: 32, fontWeight: 800 }}>Service Queries</div>
     </AbsoluteFill>
   );
 };
@@ -237,7 +237,7 @@ export const CardI: React.FC = () => {
           </div>
         ))}
       </div>
-      <div style={{ position: "absolute", left: 120, bottom: 70, fontSize: 36, fontWeight: 900 }}>Learn Vexa • @learn_vexa</div>
+      <div style={{ position: "absolute", left: 120, bottom: 70, fontSize: 36, fontWeight: 900 }}>Service Queries</div>
     </AbsoluteFill>
   );
 };

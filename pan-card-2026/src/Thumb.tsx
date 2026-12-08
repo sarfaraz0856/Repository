@@ -5,8 +5,8 @@ import { FONT } from "./ui";
 /* 3 YouTube thumbnails (1280x720) on top of real Protean screenshots. */
 export const Thumb: React.FC<{ v: number }> = ({ v }) => {
   const bg = v === 2 ? "thumb_docs.jpg" : "thumb_form.jpg";
-  const big = v === 1 ? ["PAN CARD", "ONLINE APPLY"] : v === 2 ? ["AADHAAR", "DOB PROOF NAHI!"] : ["NAYA FORM 93", "PAN CARD 2026"];
-  const tag = v === 1 ? "2026 • FORM 93" : v === 2 ? "NEW RULES 2026" : "STEP BY STEP";
+  const big = v === 1 ? ["PAN CARD", "ONLINE APPLY"] : v === 2 ? ["AADHAAR", "DOB PROOF NAHI!"] : ["NAYA FORM 93", "PAN CARD APPLY"];
+  const tag = v === 1 ? "NAYA FORM 93" : v === 2 ? "NAYA NIYAM" : "STEP BY STEP";
   return (
     <AbsoluteFill style={{ fontFamily: FONT, background: "#111" }}>
       <Img src={staticFile(bg)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "brightness(0.55) blur(1.5px)", scale: "1.08" }} />

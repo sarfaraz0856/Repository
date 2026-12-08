@@ -16,7 +16,7 @@ module.exports = {
       { a: s(L, 3, 0.1), z: e(L, 3, 0.4), sel: 'p:has-text("This form should be used when the applicant has never applied")' },
     ],
     calls: [
-      { a: s(L, 1, 1.2), z: e(L, 1, 0.3), sel: 'p:has-text("With effect from April 01, 2026")', pos: 'below', html: '1 April 2026 se naye PAN forms' },
+      { a: s(L, 1, 1.2), z: e(L, 1, 0.3), sel: 'p:has-text("With effect from April 01, 2026")', pos: 'below', html: 'Naye PAN forms laagu ho gaye' },
       { a: s(L, 2, 0.4), z: e(L, 2, 0.3), sel: 'text=Application for allotment of New PAN (Form No. 93', pos: 'below', cls: 'g', html: 'Form No. 93 = Indian Citizen' },
       { a: s(L, 3, 0.4), z: e(L, 3, 0.4), sel: 'p:has-text("This form should be used when the applicant has never applied")', pos: 'below', html: 'Pehli baar PAN ke liye hi' },
     ],
