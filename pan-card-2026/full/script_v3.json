@@ -151,7 +151,7 @@
   "और जिनका बर्थ एक अक्टूबर दो हज़ार तेईस या उसके बाद हुआ है, उनके लिए बर्थ सर्टिफिकेट कंपलसरी है।",
   "Aur jinka birth 1 October 2023 ya uske baad hua hai, unke liye birth certificate compulsory hai.",
   "For those born on or after 1 October 2023, a birth certificate is mandatory.",
-  "voice_h/line_013.wav"
+  "voice_fx/line_001.wav"
  ],
  [
   "D",
@@ -225,10 +225,10 @@
  ],
  [
   "E",
-  "फिर न्यू पैन, फॉर्म नंबर नाइंटी थ्री, इंडियन सिटिज़न चुनिए।",
-  "Phir New PAN, Form No. 93, Indian Citizen chuniye.",
-  "Then choose New PAN – Form No. 93 (Indian Citizen).",
-  "voice_full/line_021.wav"
+  "फिर यहां से, फॉर्म नंबर नाइंटी थ्री, इंडियन सिटिज़न वाला ऑप्शन चुनिए।",
+  "Phir yahan se, Form Number 93, Indian Citizen wala option chuniye.",
+  "Then choose the Form No. 93, Indian Citizen option here.",
+  "voice_fy/line_001.wav"
  ],
  [
   "E",
@@ -246,10 +246,10 @@
  ],
  [
   "E",
-  "ऊपर लाल रंग वाला नोट एक बार पढ़ लीजिए।",
-  "Upar laal rang wala note ek baar padh lijiye.",
+  "ऊपर जो लाल रंग वाला नोट है, उसे एक बार पढ़ लीजिए।",
+  "Upar jo laal rang wala note hai, use ek baar padh lijiye.",
   "Do read the red note at the top.",
-  "voice_h/line_020.wav"
+  "voice_fz/line_002.wav"
  ],
  [
   "E",
@@ -270,7 +270,7 @@
   "अब डेट ऑफ बर्थ, ईमेल आईडी, और मोबाइल नंबर डालिए।",
   "Ab Date of Birth, Email ID, aur Mobile Number daliye.",
   "Now enter Date of Birth, Email ID and Mobile Number.",
-  "voice_full/line_027.wav"
+  "voice_fx/line_004.wav"
  ],
  [
   "E",
@@ -403,7 +403,7 @@
   "अब आधार के लास्ट चार डिजिट, और आधार वाला नाम भरिए।",
   "Ab Aadhaar ke last chaar digit, aur Aadhaar wala naam bhariye.",
   "Now fill the last four digits of Aadhaar and the name as per Aadhaar.",
-  "voice_h/line_030.wav"
+  "voice_fx/line_005.wav"
  ],
  [
   "T3",
@@ -456,10 +456,10 @@
  ],
  [
   "T4",
-  "फिर एड्रेस फॉर कम्युनिकेशन में रेज़िडेंस चुनिए, पैन कार्ड इसी एड्रेस पर आएगा।",
-  "Phir Address for Communication mein Residence chuniye, PAN card isi address par aayega.",
+  "अब एड्रेस फॉर कम्युनिकेशन में, रेज़िडेंस सेलेक्ट कीजिए, पैन कार्ड इसी एड्रेस पर आएगा।",
+  "Ab Address for Communication mein, Residence select kijiye, PAN card isi address par aayega.",
   "Then choose Residence under Address for Communication; the PAN card comes to this address.",
-  "voice_h/line_035.wav"
+  "voice_fz/line_001.wav"
  ],
  [
   "T4",
@@ -480,7 +480,7 @@
   "अब स्टेट चुनिए, और पिन कोड डालिए।",
   "Ab state chuniye, aur PIN code daliye.",
   "Now choose the state and enter the PIN code.",
-  "voice_t/line_015.wav"
+  "voice_fx/line_007.wav"
  ],
  [
   "T4",
@@ -501,7 +501,7 @@
   "इसके चार पार्ट होते हैं, एरिया कोड, ए ओ टाइप, रेंज कोड, और ए ओ नंबर।",
   "Iske chaar part hote hain, Area Code, AO Type, Range Code, aur AO Number.",
   "It has four parts: Area Code, AO Type, Range Code and AO Number.",
-  "voice_h/line_039.wav"
+  "voice_fx/line_008.wav"
  ],
  [
   "T5",
@@ -536,7 +536,7 @@
   "ए ओ टाइप में डब्ल्यू का मतलब वार्ड, और सी का मतलब सर्कल होता है।",
   "AO Type mein W ka matlab Ward, aur C ka matlab Circle hota hai.",
   "In AO Type, W means Ward and C means Circle.",
-  "voice_v3/line_027.wav"
+  "voice_fx/line_009.wav"
  ],
  [
   "T5",
@@ -774,7 +774,7 @@
   "पेमेंट सक्सेस होते ही, कंटिन्यू पर क्लिक कीजिए।",
   "Payment success hote hi, Continue par click kijiye.",
   "As soon as the payment succeeds, click Continue.",
-  "voice_t/line_029.wav"
+  "voice_fx/line_010.wav"
  ],
  [
   "T7",
