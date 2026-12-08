@@ -2,7 +2,7 @@ TITLE
 PAN Card Online Apply | Naya Form 93 | Protean (NSDL) Website Se Step by Step | Service Queries
 
 DESCRIPTION
-Is video mein Protean (NSDL) ki official website se naya PAN card online apply karna step by step dikhaya gaya hai – 1 April 2026 se laagu Form No. 93 ke saath.
+Is video mein Protean (NSDL) ki official website se naya PAN card online apply karna step by step dikhaya gaya hai – naye Form No. 93 ke saath.
 
 Official links:
 • PAN Apply Online: https://tinpan.proteantech.in/services/pan/pan-index.html
@@ -19,7 +19,7 @@ CHAPTERS
 2:24 Online form – Form 93, naam, DOB, email, mobile
 3:32 Token number
 3:46 Submission mode – e-KYC & e-Sign / scan upload / physical
-4:24 Personal details – Aadhaar naam, pita ka naam (shaadishuda mahila bhi)
+4:24 Personal details – Aadhaar naam, father ka naam (married ladies bhi)
 4:56 Source of income, address, PIN
 5:24 AO Code – Area Code, AO Type, Range Code, AO Number (Patna example)
 6:16 Documents page – teeno dropdown ke saare option
@@ -37,15 +37,15 @@ CHECKLIST
 ☐ Apna email aur mobile (token number yahin aata hai)
 ☐ Token number save karein (Resume Application ke liye)
 ☐ Mode chunein: e-KYC & e-Sign (paperless) ya physical
-☐ Physical PAN ya sirf e-PAN
-☐ Sahi AO Code (apne shehar, income aur naam ke pehle akshar ke hisaab se)
+☐ Physical PAN ya only e-PAN
+☐ Sahi AO Code (apni city, income aur naam ke pehle letter ke hisaab se)
 ☐ Photo 3.5 x 2.5 cm JPEG, signature JPEG, documents PDF – size limit upload page par check karein
-☐ Fees (taxes sahit): Physical PAN ₹107 (physical mode) / ₹101 (paperless); sirf e-PAN ₹72 / ₹66; e-Sign charge ₹5.90
+☐ Fees (taxes sahit): Physical PAN ₹107 (physical mode) / ₹101 (paperless); only e-PAN ₹72 / ₹66; e-Sign charge ₹5.90
 ☐ 15 ankon ka Acknowledgement Number save karein
 ☐ Physical mode: signed acknowledgement + photo + documents 15 din ke andar Protean, Pune
 ☐ Status: apply ke 3 din baad track karein; dispatch aam taur par ~2 hafte
 
-Note: Fees aur rules badal sakte hain – apply karne se pehle official website par check karein. Video mein dikhaye gaye naam/details udaharan ke liye hain; email aur mobile blur kiye gaye hain. Form submit nahi kiya gaya. Token ke baad ke screens recreation hain (screen par likha hai) – asli site par aise hi pages milte hain, par layout thoda alag ho sakta hai; asli payment/OTP nahi kiya gaya.
+Note: Fees aur rules change ho sakte hain – apply karne se pehle official website par check karein. Video mein dikhaye gaye naam/details example ke liye hain; email aur mobile blur kiye gaye hain. Form submit nahi kiya gaya. Token ke baad ke screens recreation hain (screen par likha hai) – asli site par aise hi pages milte hain, par layout thoda alag ho sakta hai; asli payment/OTP nahi kiya gaya.
 
 Altered or synthetic content: Yes – narration AI voice clone se banayi gayi hai (creator ki apni aawaz ka clone).
 Voice credit: Chatterbox Multilingual by Resemble AI (MIT License).
