@@ -46,7 +46,7 @@
   "सर्च रिज़ल्ट में, प्रोटियन टेक डॉट इन वाली ऑफिशियल साइट पर ही क्लिक कीजिए, किसी एजेंट या फेक साइट पर नहीं।",
   "Search result mein, proteantech.in wali official site par hi click kijiye, kisi agent ya fake site par nahi.",
   "In the results, click only the official proteantech.in site, not an agent or fake site.",
-  "voice_h/line_004.wav"
+  "voice_fix/line_006.wav"
  ],
  [
   "B",
@@ -88,7 +88,7 @@
   "और ध्यान रखिए, एक आदमी का एक ही पैन होता है, दो पैन रखना इल्लीगल है।",
   "Aur dhyan rakhiye, ek aadmi ka ek hi PAN hota hai, do PAN rakhna illegal hai.",
   "Remember, holding more than one PAN is illegal.",
-  "voice_h/line_008.wav"
+  "voice_fix/line_012.wav"
  ],
  [
   "C",
@@ -123,14 +123,14 @@
   "तो डेट ऑफ बर्थ के लिए, पासपोर्ट, ड्राइविंग लाइसेंस, या वोटर आईडी जैसा कोई डॉक्यूमेंट रखिए।",
   "To Date of Birth ke liye, passport, driving licence, ya voter ID jaisa koi document rakhiye.",
   "So for Date of Birth, keep a document like a passport, driving licence or voter ID.",
-  "voice_full/line_011.wav"
+  "voice_fix/line_017.wav"
  ],
  [
   "C",
   "दसवीं की मार्कशीट भी, डेट ऑफ बर्थ प्रूफ के लिए चलती है।",
   "Dasvi ki marksheet bhi, Date of Birth proof ke liye chalti hai.",
   "A Class 10 marksheet also works as Date of Birth proof.",
-  "voice_full/line_012.wav"
+  "voice_fix/line_018.wav"
  ],
  [
   "C",
@@ -144,14 +144,14 @@
   "बिजली का बिल, पानी का बिल, या बैंक स्टेटमेंट, एड्रेस प्रूफ में चलते हैं, पर ये तीन महीने से पुराने नहीं होने चाहिए।",
   "Bijli ka bill, paani ka bill, ya bank statement, address proof mein chalte hain, par ye teen mahine se purane nahi hone chahiye.",
   "Electricity bill, water bill or bank statement work as Address proof, but must not be older than three months.",
-  "voice_h/line_012.wav"
+  "voice_fix/line_020.wav"
  ],
  [
   "C",
   "और जिनका बर्थ एक अक्टूबर दो हज़ार तेईस या उसके बाद हुआ है, उनके लिए बर्थ सर्टिफिकेट कंपलसरी है।",
   "Aur jinka birth 1 October 2023 ya uske baad hua hai, unke liye birth certificate compulsory hai.",
   "For those born on or after 1 October 2023, a birth certificate is mandatory.",
-  "voice_fx/line_001.wav"
+  "voice_fix/line_021.wav"
  ],
  [
   "D",
@@ -172,7 +172,7 @@
   "और पेपरलेस मोड, मतलब ई केवाईसी और ई साइन में, ये फीस एक सौ एक रुपये है।",
   "Aur paperless mode, matlab e-KYC aur e-Sign mein, ye fees 101 rupaye hai.",
   "In paperless mode (e-KYC & e-Sign), the fee is ₹101.",
-  "voice_h/line_015.wav"
+  "voice_fix/line_024.wav"
  ],
  [
   "D",
@@ -193,7 +193,7 @@
   "ई साइन चुनने पर, पांच रुपये नब्बे पैसे का एक्स्ट्रा चार्ज लगता है।",
   "e-Sign chunne par, 5 rupaye 90 paise ka extra charge lagta hai.",
   "Choosing e-Sign adds a separate charge of ₹5.90.",
-  "voice_h/line_017.wav"
+  "voice_fix/line_027.wav"
  ],
  [
   "D",
@@ -214,14 +214,14 @@
   "अब अप्लाई वाले लिंक पर क्लिक करते ही, ये ऑनलाइन पैन एप्लीकेशन का पेज खुलता है।",
   "Ab Apply wale link par click karte hi, ye Online PAN Application ka page khulta hai.",
   "Clicking the Apply link opens this Online PAN Application page.",
-  "voice_full/line_019.wav"
+  "voice_fix/line_030.wav"
  ],
  [
   "E",
   "यहां सबसे पहले, पैन एप्लीकेशन टाइप वाले ड्रॉपडाउन पर क्लिक कीजिए।",
   "Yahan sabse pehle, PAN Application Type wale dropdown par click kijiye.",
   "First, click the PAN Application Type dropdown.",
-  "voice_full/line_020.wav"
+  "voice_fix/line_031.wav"
  ],
  [
   "E",
@@ -256,7 +256,7 @@
   "अगर आधार में नाम के इनिशियल्स हैं, तो यहां पूरा नाम लिखना है।",
   "Agar Aadhaar mein naam ke initials hain, to yahan poora naam likhna hai.",
   "If your Aadhaar name has initials, write the full name here.",
-  "voice_full/line_025.wav"
+  "voice_fix/line_036.wav"
  ],
  [
   "E",
@@ -312,7 +312,7 @@
   "ध्यान रखिए, फॉर्म बस इंग्लिश में भरना है, और स्टार वाले सारे बॉक्स भरना कंपलसरी है।",
   "Dhyan rakhiye, form bas English mein bharna hai, aur star wale saare box bharna compulsory hai.",
   "Note: fill the form in English only, and all starred boxes are mandatory.",
-  "voice_h/line_023.wav"
+  "voice_fix/line_044.wav"
  ],
  [
   "E",
@@ -333,7 +333,7 @@
   "ये टोकन नंबर ईमेल पर भी आता है, तो फॉर्म बीच में रुक जाए, तो टेंशन मत लीजिए।",
   "Ye token number email par bhi aata hai, to form beech mein ruk jaye, to tension mat lijiye.",
   "The token number also comes by email, so don't worry if the form stops midway.",
-  "voice_h/line_024.wav"
+  "voice_fix/line_047.wav"
  ],
  [
   "T1",
@@ -347,7 +347,7 @@
   "अब यहां तीन ऑप्शन मिलते हैं, कि डॉक्यूमेंट्स कैसे सबमिट करने हैं।",
   "Ab yahan teen option milte hain, ki documents kaise submit karne hain.",
   "Here you get three options for how to submit your documents.",
-  "voice_h/line_025.wav"
+  "voice_fix/line_049.wav"
  ],
  [
   "T2",
@@ -368,14 +368,14 @@
   "और तीसरे में, डॉक्यूमेंट्स पोस्ट से भेजने पड़ते हैं।",
   "Aur teesre mein, documents post se bhejne padte hain.",
   "In the third, documents have to be sent by post.",
-  "voice_t/line_006.wav"
+  "voice_fix/line_052.wav"
  ],
  [
   "T2",
   "ध्यान रखिए, पहले दो ऑप्शन के लिए, आधार से मोबाइल नंबर लिंक होना चाहिए, क्योंकि ओटीपी उसी पर आता है।",
   "Dhyan rakhiye, pehle do option ke liye, Aadhaar se mobile number link hona chahiye, kyunki OTP usi par aata hai.",
   "Note: for the first two options your mobile must be linked to Aadhaar, because the OTP comes there.",
-  "voice_h/line_027.wav"
+  "voice_fix/line_053.wav"
  ],
  [
   "T2",
@@ -396,7 +396,7 @@
   "और अगर बस सॉफ्ट कॉपी चुनते हैं, तो ई पैन ईमेल पर ही आता है, इसलिए ईमेल आईडी सही होनी चाहिए।",
   "Aur agar bas soft copy chunte hain, to e-PAN email par hi aata hai, isliye email ID sahi honi chahiye.",
   "If you choose only the soft copy, the e-PAN comes only by email, so the email ID must be correct.",
-  "voice_h/line_029.wav"
+  "voice_fix/line_056.wav"
  ],
  [
   "T3",
@@ -459,7 +459,7 @@
   "अब एड्रेस फॉर कम्युनिकेशन में, रेज़िडेंस सेलेक्ट कीजिए, पैन कार्ड इसी एड्रेस पर आएगा।",
   "Ab Address for Communication mein, Residence select kijiye, PAN card isi address par aayega.",
   "Then choose Residence under Address for Communication; the PAN card comes to this address.",
-  "voice_fz/line_001.wav"
+  "voice_fix/line_065.wav"
  ],
  [
   "T4",
@@ -543,7 +543,7 @@
   "हर ऑफिस के आगे लिखा होता है, कि वो किस एरिया, कितनी इनकम, और नाम के किस लेटर वालों के लिए है।",
   "Har office ke aage likha hota hai, ki wo kis area, kitni income, aur naam ke kis letter walon ke liye hai.",
   "Each office shows which area, income level and first letter of name it covers.",
-  "voice_h/line_043.wav"
+  "voice_fix/line_077.wav"
  ],
  [
   "T5",
@@ -564,7 +564,7 @@
   "अब लिस्ट में से अपने एरिया का ए ओ कोड चुनिए, तो ऊपर के बॉक्स अपने आप भर जाते हैं।",
   "Ab list mein se apne area ka AO code chuniye, to upar ke box apne aap bhar jate hain.",
   "Now pick your area's AO Code from the list; the boxes above fill automatically.",
-  "voice_h/line_046.wav"
+  "voice_fix/line_080.wav"
  ],
  [
   "T5",
@@ -585,7 +585,7 @@
   "पहले ड्रॉपडाउन पर क्लिक कीजिए, तो यहां आधार कार्ड, पासपोर्ट, ड्राइविंग लाइसेंस, वोटर आईडी, और राशन कार्ड जैसे ऑप्शन दिखते हैं।",
   "Pehle dropdown par click kijiye, to yahan Aadhaar card, passport, driving licence, voter ID, aur ration card jaise option dikhte hain.",
   "Click the first dropdown to see options like Aadhaar card, passport, driving licence, voter ID and ration card.",
-  "voice_v3/line_033.wav"
+  "voice_fix/line_083.wav"
  ],
  [
   "T6",
@@ -613,7 +613,7 @@
   "अब डेट ऑफ बर्थ प्रूफ खोलिए, और ध्यान से देखिए, इस लिस्ट में आधार कार्ड नहीं है।",
   "Ab Date of Birth proof kholiye, aur dhyan se dekhiye, is list mein Aadhaar card nahi hai.",
   "Now open Date of Birth proof and notice: Aadhaar card is not in this list.",
-  "voice_v3/line_037.wav"
+  "voice_fix/line_087.wav"
  ],
  [
   "T6",
@@ -683,7 +683,7 @@
   "और डॉक्यूमेंट्स की एक पीडीएफ बनाइए, जिसका हर पेज तीन सौ केबी से कम हो।",
   "Aur documents ki ek PDF banaiye, jiska har page 300 KB se kam ho.",
   "Make one PDF of the documents with each page under 300 KB.",
-  "voice_v3/line_045.wav"
+  "voice_fix/line_097.wav"
  ],
  [
   "PH",
@@ -711,7 +711,7 @@
   "अगर फाइल बड़ी होगी, तो साइट एरर दिखाएगी, तब फाइल को और छोटा करके फिर से अपलोड कीजिए।",
   "Agar file badi hogi, to site error dikhayegi, tab file ko aur chhota karke phir se upload kijiye.",
   "If the file is too big the site shows an error; make it smaller and upload again.",
-  "voice_h/line_056.wav"
+  "voice_fix/line_101.wav"
  ],
  [
   "T6U",
@@ -767,7 +767,7 @@
   "पेमेंट के टाइम, पेज को बंद या रिफ्रेश मत कीजिए।",
   "Payment ke time, page ko band ya refresh mat kijiye.",
   "Do not close or refresh the page during payment.",
-  "voice_h/line_059.wav"
+  "voice_fix/line_109.wav"
  ],
  [
   "T7",
@@ -781,7 +781,7 @@
   "अगर पैसे कट जाएं, और पेज आगे ना बढ़े, तो साइट पर ट्रांज़ैक्शन स्टेटस वाला ऑप्शन चेक कीजिए।",
   "Agar paise kat jayen, aur page aage na badhe, to site par transaction status wala option check kijiye.",
   "If money is debited but the page does not move ahead, check the transaction status option on the site.",
-  "voice_v3/line_052.wav"
+  "voice_fix/line_111.wav"
  ],
  [
   "T8",
@@ -851,7 +851,7 @@
   "सब सही होने पर, पैन कार्ड नॉर्मली लगभग दो वीक में डिस्पैच हो जाता है।",
   "Sab sahi hone par, PAN card normally lagbhag do week mein dispatch ho jata hai.",
   "If everything is in order, the PAN card is normally dispatched in about two weeks.",
-  "voice_h/line_064.wav"
+  "voice_fix/line_121.wav"
  ],
  [
   "T8",
@@ -865,7 +865,7 @@
   "अब स्टेटस चेक करना सीखते हैं, अप्लाई करने के तीन दिन बाद, आप स्टेटस ट्रैक कर सकते हैं।",
   "Ab status check karna seekhte hain, apply karne ke teen din baad, aap status track kar sakte hain.",
   "Now, checking status: you can track it three days after applying.",
-  "voice_full/line_047.wav"
+  "voice_fix/line_123.wav"
  ],
  [
   "H",
@@ -893,7 +893,7 @@
   "और चाहें तो प्रोटियन के कॉल सेंटर पर कॉल करके भी स्टेटस पूछ सकते हैं, नंबर स्क्रीन पर है।",
   "Aur chahen to Protean ke call centre par call karke bhi status pooch sakte hain, number screen par hai.",
   "You can also call the Protean call centre to ask the status; the number is on screen.",
-  "voice_v3/line_059.wav"
+  "voice_fix/line_127.wav"
  ],
  [
   "I",
@@ -907,7 +907,7 @@
   "पूरी चेकलिस्ट, डिस्क्रिप्शन में दी है।",
   "Poori checklist, description mein di hai.",
   "The full checklist is in the description.",
-  "voice_full/line_051.wav"
+  "voice_fix/line_129.wav"
  ],
  [
   "I",
