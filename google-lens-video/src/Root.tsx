@@ -30,6 +30,7 @@ import {FT as OFT} from './otp/full/tl';
 import {FastagFull} from './fastag/full/FastagFull';
 import {FastagThumbA, FastagThumbB, FastagThumbC, FastagThumbEN} from './fastag/thumb/FastagThumb';
 import {FT as FFT} from './fastag/full/tl';
+import {WifiThumbA, WifiThumbB, WifiThumbC} from './wifi/thumb/WifiThumb';
 import {UPIThumbA, UPIThumbB, UPIThumbC, UPIThumbEN} from './upi/thumb/UPIThumb';
 import {FPS, DURATION, WIDTH, HEIGHT} from './theme';
 
@@ -50,6 +51,9 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="UPISample" component={UPISample} durationInFrames={900} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="UPIFull" component={UPIFull} durationInFrames={FT.durationInFrames} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="FastagFull" component={FastagFull} durationInFrames={FFT.durationInFrames} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="WifiThumbA" component={WifiThumbA} durationInFrames={1} fps={FPS} width={1280} height={720} />
+  <Composition id="WifiThumbB" component={WifiThumbB} durationInFrames={1} fps={FPS} width={1280} height={720} />
+  <Composition id="WifiThumbC" component={WifiThumbC} durationInFrames={1} fps={FPS} width={1280} height={720} />
   <Composition id="FastagThumbA" component={FastagThumbA} durationInFrames={1} fps={FPS} width={1280} height={720} />
   <Composition id="FastagThumbB" component={FastagThumbB} durationInFrames={1} fps={FPS} width={1280} height={720} />
   <Composition id="FastagThumbC" component={FastagThumbC} durationInFrames={1} fps={FPS} width={1280} height={720} />

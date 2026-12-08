@@ -1,0 +1,654 @@
+1
+00:00:01,000 --> 00:00:07,033
+You play a video on your laptop or phone, and
+in less than a second, it starts playing.
+
+2
+00:00:07,333 --> 00:00:13,300
+But this video is probably stored on a server
+thousands of kilometres away.
+
+3
+00:00:13,433 --> 00:00:18,767
+From there, the data travels through cables laid under
+the sea, at the speed of light, to your city.
+
+4
+00:00:18,867 --> 00:00:24,867
+Then your Wi-Fi router turns it into radio waves and
+sends it through the air to your device.
+
+5
+00:00:25,867 --> 00:00:30,733
+Today, we'll understand this whole journey of the
+internet, step by step, in very simple words.
+
+6
+00:00:34,867 --> 00:00:39,500
+First, let's clear up a confusion. Wi-Fi and
+the internet are not the same thing.
+
+7
+00:00:39,667 --> 00:00:45,067
+The internet is a huge network of crores of computers
+all over the world, connected to each other.
+
+8
+00:00:45,233 --> 00:00:52,267
+It includes your phone, your laptop, and the
+giant servers that store websites and videos.
+
+9
+00:00:52,433 --> 00:00:59,133
+Most of them are connected by cables, laid
+under the ground and under the sea.
+
+10
+00:00:59,333 --> 00:01:06,367
+And Wi-Fi? Wi-Fi is just the last few metres without
+wires, from your router to your device.
+
+11
+00:01:06,533 --> 00:01:10,800
+So the internet is a big highway, and Wi-Fi is
+the lane to your house.
+
+12
+00:01:10,967 --> 00:01:15,200
+That's why sometimes the Wi-Fi signal is full,
+but the internet doesn't work.
+
+13
+00:01:15,367 --> 00:01:19,633
+Because the lane to your house is fine, but
+the connection to the highway is broken.
+
+14
+00:01:19,800 --> 00:01:25,567
+The company that gives you internet is called
+an Internet Service Provider, or ISP.
+
+15
+00:01:25,700 --> 00:01:28,833
+Now let's see how data actually moves on this
+network.
+
+16
+00:01:31,133 --> 00:01:34,200
+Suppose you want to send a photo to your
+friend.
+
+17
+00:01:34,367 --> 00:01:39,633
+The internet doesn't send this photo in one
+go. It cuts it into hundreds of small pieces.
+
+18
+00:01:39,767 --> 00:01:41,633
+These pieces are called packets.
+
+19
+00:01:41,800 --> 00:01:48,100
+Every packet carries three things: the sender's address,
+the receiver's address, and its own number.
+
+20
+00:01:48,267 --> 00:01:53,867
+It's just like posting the pages of a big book
+in separate envelopes.
+
+21
+00:01:54,033 --> 00:01:57,933
+The interesting part is that not all packets
+take the same route.
+
+22
+00:01:58,100 --> 00:02:03,600
+The routers along the way show each packet the
+emptiest route at that moment.
+
+23
+00:02:03,767 --> 00:02:10,400
+On the other side, your friend's phone joins the packets
+by their numbers, and the photo is rebuilt.
+
+24
+00:02:10,533 --> 00:02:14,367
+If a packet gets lost in between, the phone
+asks for it again.
+
+25
+00:02:14,533 --> 00:02:19,567
+That's why video stutters on a weak network:
+the packets are arriving late.
+
+26
+00:02:19,733 --> 00:02:23,233
+And all this happens in a tiny fraction of a
+second.
+
+27
+00:02:25,533 --> 00:02:30,133
+Now the question is: how does a packet know
+where to go?
+
+28
+00:02:30,300 --> 00:02:37,767
+Just like every house has an address, every device on the
+internet has an address. It's called an IP address.
+
+29
+00:02:37,933 --> 00:02:41,567
+It's made of a few numbers with dots between
+them.
+
+30
+00:02:41,733 --> 00:02:44,733
+Two kinds of IP addresses work in your home.
+
+31
+00:02:44,867 --> 00:02:51,633
+One is the public IP, which your internet company gives to your
+router. The whole world recognises your home by it.
+
+32
+00:02:51,800 --> 00:02:58,067
+The other is the private IP, which your router gives to every
+device at home. One for the phone, another for the laptop.
+
+33
+00:02:58,233 --> 00:03:04,467
+Think of it like this: the public IP is your building's
+address, and the private IP is your flat number.
+
+34
+00:03:04,633 --> 00:03:08,400
+But in the browser, we type a website's name,
+not numbers.
+
+35
+00:03:08,567 --> 00:03:12,567
+This is where DNS comes in. DNS is the phone
+book of the internet.
+
+36
+00:03:12,733 --> 00:03:18,733
+You type a website's name, and DNS instantly
+tells which IP address that name has.
+
+37
+00:03:18,867 --> 00:03:22,667
+After that, your browser talks directly to the
+server at that address.
+
+38
+00:03:22,833 --> 00:03:29,000
+If DNS ever stops working, websites won't open
+even though the internet is on.
+
+39
+00:03:31,333 --> 00:03:33,300
+Now let's go inside your home.
+
+40
+00:03:33,467 --> 00:03:37,333
+These days, in most homes, the internet comes
+through a thin fibre cable.
+
+41
+00:03:37,500 --> 00:03:43,467
+Inside this cable is a glass thread as thin as
+a hair, and data travels through it as light.
+
+42
+00:03:43,633 --> 00:03:47,967
+This cable first goes into a small box called
+the ONT.
+
+43
+00:03:48,133 --> 00:03:54,000
+The ONT turns the light signal into an electrical
+signal, so your devices can understand it.
+
+44
+00:03:54,133 --> 00:03:58,400
+In old copper-wire connections, the modem did
+this job.
+
+45
+00:03:58,567 --> 00:04:02,433
+Next comes the router. The router is the
+traffic police of your home.
+
+46
+00:04:02,600 --> 00:04:06,367
+It shares one internet connection among all
+the devices at home.
+
+47
+00:04:06,533 --> 00:04:13,533
+And it remembers which device asked for which packet, so your
+video comes to your phone and not someone else's.
+
+48
+00:04:13,667 --> 00:04:18,900
+These days, many companies give the ONT and
+the router together in one box.
+
+49
+00:04:21,200 --> 00:04:25,767
+Now comes the real magic of Wi-Fi. How does
+data travel through the air without wires?
+
+50
+00:04:25,933 --> 00:04:29,833
+Inside the router is a small antenna that
+sends out radio waves.
+
+51
+00:04:30,000 --> 00:04:35,700
+These are the same kind of waves as FM radio,
+just at a much higher frequency.
+
+52
+00:04:35,833 --> 00:04:40,367
+The router sends data's zeros and ones by
+making tiny changes in these waves.
+
+53
+00:04:40,533 --> 00:04:45,667
+Your phone's antenna catches these waves and
+turns them back into zeros and ones.
+
+54
+00:04:45,867 --> 00:04:51,067
+Wi-Fi runs on two main bands: 2.4 gigahertz
+and 5 gigahertz.
+
+55
+00:04:51,233 --> 00:04:58,900
+2.4 gigahertz waves travel far and pass through
+walls easily, but their speed is lower.
+
+56
+00:04:59,067 --> 00:05:05,267
+5 gigahertz is much faster, but it doesn't
+travel far and weakens quickly through walls.
+
+57
+00:05:05,433 --> 00:05:11,600
+That's why 5 gigahertz works well in the room near the
+router, and 2.4 gigahertz in a far room.
+
+58
+00:05:11,767 --> 00:05:19,367
+One more thing: 2.4 gigahertz is very crowded.
+Bluetooth and even microwave ovens work around it.
+
+59
+00:05:19,533 --> 00:05:23,233
+That's why Wi-Fi sometimes slows down as soon
+as the microwave is switched on.
+
+60
+00:05:25,567 --> 00:05:31,733
+Now let's step out of the house and see how
+data goes from one country to another.
+
+61
+00:05:31,900 --> 00:05:36,333
+Most people think the internet runs on
+satellites. But that's not true.
+
+62
+00:05:36,500 --> 00:05:42,233
+More than 95 percent of the world's international
+data travels through cables under the sea.
+
+63
+00:05:42,433 --> 00:05:47,267
+Right now, more than 500 such cables are laid
+across the world's oceans.
+
+64
+00:05:47,433 --> 00:05:50,733
+They're only about as thick as a garden hose.
+
+65
+00:05:50,900 --> 00:05:58,700
+Inside are a few thin glass fibres, and outside, many
+layers of steel and plastic to protect them.
+
+66
+00:05:58,867 --> 00:06:07,500
+Over thousands of kilometres, the light gets weaker. So repeaters
+are placed at intervals to boost the signal again.
+
+67
+00:06:07,633 --> 00:06:13,100
+The place where these cables come out of the sea onto
+land is called a cable landing station.
+
+68
+00:06:13,267 --> 00:06:17,667
+In India, such stations are in cities like
+Mumbai, Chennai and Kochi.
+
+69
+00:06:17,833 --> 00:06:24,367
+From there, the data travels through fibre cables under the
+ground to your city, and then to your street.
+
+70
+00:06:24,533 --> 00:06:31,300
+Sometimes ships' anchors cut these cables. Then special
+ships go out to sea and join them again.
+
+71
+00:06:33,600 --> 00:06:37,533
+Now let's go to the place the data comes from:
+the data center.
+
+72
+00:06:37,700 --> 00:06:42,900
+A data center is a huge building with
+thousands of servers lined up in rows.
+
+73
+00:06:43,067 --> 00:06:51,333
+A server is nothing but a powerful computer that runs
+24 hours a day and sends data when asked.
+
+74
+00:06:51,500 --> 00:06:56,300
+Your photos, your emails, and all those videos
+are stored on these servers.
+
+75
+00:06:56,433 --> 00:07:00,167
+What we call the cloud is really just someone
+else's computer.
+
+76
+00:07:00,333 --> 00:07:04,667
+But if every video came from thousands of
+kilometres away, it would keep buffering.
+
+77
+00:07:04,867 --> 00:07:12,667
+So companies use a trick: they keep copies of popular
+videos in advance on servers near your city.
+
+78
+00:07:12,833 --> 00:07:15,067
+This system is called a CDN.
+
+79
+00:07:15,233 --> 00:07:19,933
+That's why a popular video starts instantly,
+because it's stored somewhere close to you.
+
+80
+00:07:20,100 --> 00:07:26,133
+And a very old or rarely watched video can
+take a little longer to start.
+
+81
+00:07:28,433 --> 00:07:33,533
+Now a question: when there's no Wi-Fi outside the house,
+how does the internet work on your phone?
+
+82
+00:07:33,700 --> 00:07:41,733
+Then your phone connects to a nearby mobile tower, again
+with radio waves. We call this mobile data.
+
+83
+00:07:41,900 --> 00:07:45,333
+And that tower is connected onward to the same
+fibre-cable internet.
+
+84
+00:07:45,500 --> 00:07:51,833
+So whether it's Wi-Fi or mobile data, only the last part
+is wireless. The rest of the route is cable.
+
+85
+00:07:51,967 --> 00:07:57,833
+The only difference is distance: a Wi-Fi router works over a
+few metres, a mobile tower over several kilometres.
+
+86
+00:07:58,033 --> 00:08:04,233
+With Wi-Fi, the whole connection belongs to your home. But a
+tower is shared by hundreds of people nearby at once.
+
+87
+00:08:04,400 --> 00:08:07,933
+That's why mobile data often slows down in
+crowded places.
+
+88
+00:08:08,100 --> 00:08:13,100
+And when you turn on a hotspot, your phone
+itself becomes a small Wi-Fi router.
+
+89
+00:08:15,400 --> 00:08:19,567
+Now let's go to our Speed Test Lab and
+understand the speed numbers.
+
+90
+00:08:19,733 --> 00:08:23,933
+A speed test shows you three things: download,
+upload and ping.
+
+91
+00:08:24,100 --> 00:08:30,333
+Download speed tells how fast data is coming from the internet
+to your device. It matters for watching videos.
+
+92
+00:08:30,500 --> 00:08:36,933
+Upload speed tells how fast data is going from your device
+to the internet. It matters for video calls.
+
+93
+00:08:37,100 --> 00:08:43,533
+And ping tells how long a packet took to reach the
+server and come back. The lower, the better.
+
+94
+00:08:43,700 --> 00:08:49,033
+Now something that confuses a lot of people:
+megabit and megabyte are different.
+
+95
+00:08:49,200 --> 00:08:55,133
+Speed is measured in megabits, and file size
+in megabytes. One byte has 8 bits.
+
+96
+00:08:55,300 --> 00:09:03,133
+So if your plan is 100 megabits, at most a file of about
+12.5 megabytes will download in one second.
+
+97
+00:09:03,300 --> 00:09:09,000
+By the way, about 5 megabits is enough for HD
+video, and about 20 megabits for 4K video.
+
+98
+00:09:09,200 --> 00:09:17,600
+And remember, your plan's speed is shared across the whole
+home. The more devices, the smaller each one's share.
+
+99
+00:09:19,900 --> 00:09:23,533
+Now let's clear up some misconceptions. Myth
+or fact?
+
+100
+00:09:23,700 --> 00:09:26,833
+First: full Wi-Fi signal means fast internet.
+
+101
+00:09:27,000 --> 00:09:34,367
+That's a myth. The signal only tells how strong your connection to
+the router is. Internet speed depends on your plan.
+
+102
+00:09:34,533 --> 00:09:38,933
+Second: Wi-Fi stands for Wireless Fidelity.
+
+103
+00:09:39,100 --> 00:09:47,600
+That's a myth too. Wi-Fi is just a brand name, chosen
+because it's easy to remember. It has no full form.
+
+104
+00:09:47,767 --> 00:09:53,167
+Third: in incognito mode, nobody can see what
+you're opening.
+
+105
+00:09:53,333 --> 00:10:02,133
+That's also a myth. Incognito only stops your phone from saving history.
+Your internet company can still see which websites you visited.
+
+106
+00:10:02,300 --> 00:10:06,800
+Fourth: restarting the router now and then
+fixes the Wi-Fi.
+
+107
+00:10:06,967 --> 00:10:13,467
+That's a fact. A restart clears the router's memory,
+and it often picks a less crowded channel.
+
+108
+00:10:15,800 --> 00:10:22,067
+Now let's talk about safety, because your Wi-
+Fi is the digital door of your home.
+
+109
+00:10:22,233 --> 00:10:28,833
+First, keep a strong Wi-Fi password: at least 12
+characters, with letters, numbers and symbols.
+
+110
+00:10:29,000 --> 00:10:37,700
+In the router settings, choose WPA2 or WPA3 for
+security. WPA3 is the newest and the safest.
+
+111
+00:10:37,867 --> 00:10:44,533
+The router also has its own admin password,
+often a very easy one. Be sure to change it.
+
+112
+00:10:44,700 --> 00:10:51,367
+For guests at home, turn on a guest network. They'll
+get internet, but no access to your devices.
+
+113
+00:10:51,533 --> 00:10:57,000
+Now about public Wi-Fi, like the free Wi-Fi at
+a railway station, cafe or airport.
+
+114
+00:10:57,200 --> 00:11:00,267
+Avoid banking or payments on such networks.
+
+115
+00:11:00,433 --> 00:11:05,700
+Because anyone can create a fake Wi-Fi with a
+similar name and try to watch your data.
+
+116
+00:11:05,833 --> 00:11:11,633
+And always check for the lock sign in the website's
+address. It means your data is travelling locked.
+
+117
+00:11:11,800 --> 00:11:19,467
+Now and then, check in the router settings which devices are
+connected. If you see an unknown device, change the password.
+
+118
+00:11:21,800 --> 00:11:25,533
+And finally, some easy tips to make your home
+Wi-Fi faster.
+
+119
+00:11:25,700 --> 00:11:32,067
+First: keep the router in the middle of the house, a
+little high. Not in a corner or inside a cupboard.
+
+120
+00:11:32,233 --> 00:11:37,433
+Second: keep the router away from the
+microwave, thick walls and metal objects.
+
+121
+00:11:37,600 --> 00:11:43,633
+Third: near the router, choose 5 gigahertz,
+and in a far room, 2.4 gigahertz.
+
+122
+00:11:43,800 --> 00:11:52,300
+Fourth: connect devices that stay in one place, like a TV or computer,
+with a LAN cable. A cable is always more reliable than Wi-Fi.
+
+123
+00:11:52,467 --> 00:11:59,233
+Fifth: if your home is big, use mesh Wi-Fi. Two or three small
+routers work together to give an even signal across the home.
+
+124
+00:11:59,400 --> 00:12:03,633
+And sixth: keep updating the router's software
+from time to time.
+
+125
+00:12:05,967 --> 00:12:08,533
+So let's look at the whole journey once more.
+
+126
+00:12:08,700 --> 00:12:13,533
+You press play. Your phone sends a request to
+the router over radio waves.
+
+127
+00:12:13,700 --> 00:12:17,633
+The router takes it through the fibre cable to
+your internet company.
+
+128
+00:12:17,800 --> 00:12:25,267
+DNS gives the server's address, and the request travels through
+cables under the ground and the sea to the server.
+
+129
+00:12:25,433 --> 00:12:31,433
+The server cuts the video into packets and sends it back,
+and your phone joins them and plays the video.
+
+130
+00:12:31,600 --> 00:12:34,400
+And all of this in less than a second.
+
+131
+00:12:34,533 --> 00:12:39,967
+Next time a video plays instantly, remember
+how long a journey is hidden behind it.
+
+132
+00:12:40,167 --> 00:12:47,033
+If you liked this video, please like it, share it with
+your friends, and do subscribe to the channel.
+
+133
+00:12:47,200 --> 00:12:50,800
+Tell us in the comments which topic you want
+next. Thank you!

@@ -1,0 +1,660 @@
+1
+00:00:01,000 --> 00:00:07,033
+Aap laptop ya phone par ek video play karte hain, aur ek
+second se bhi kam mein, woh chalne lagta hai.
+
+2
+00:00:07,333 --> 00:00:13,300
+Lekin ye video, shayad hazaaron kilometre door,
+kisi server par rakha hota hai.
+
+3
+00:00:13,433 --> 00:00:18,767
+Wahan se data, samudra ke neeche bichhi cables se hokar,
+light ki speed se aapke shehar tak aata hai.
+
+4
+00:00:18,867 --> 00:00:24,867
+Phir aapka Wi-Fi router use radio waves mein badalkar, hawa
+ke raaste aapke device tak pahuncha deta hai.
+
+5
+00:00:25,867 --> 00:00:30,733
+Aaj hum internet ke is poore safar ko, ek-ek
+step mein, bilkul aasaan bhasha mein samjhenge.
+
+6
+00:00:34,867 --> 00:00:39,500
+Sabse pehle ek confusion door karte hain. Wi-Fi
+aur internet, dono ek cheez nahi hain.
+
+7
+00:00:39,667 --> 00:00:45,067
+Internet ka matlab hai, poori duniya ke karodon computers
+ka, aapas mein juda hua ek bahut bada network.
+
+8
+00:00:45,233 --> 00:00:52,267
+Ismein aapka phone bhi hai, aapka laptop bhi, aur woh bade-bade
+servers bhi, jin par websites aur videos rakhe hote hain.
+
+9
+00:00:52,433 --> 00:00:59,133
+Ye sab zyaadatar cables se jude hain, yaani zameen ke
+neeche, aur samudra ke neeche bichhe taaron se.
+
+10
+00:00:59,333 --> 00:01:06,367
+Aur Wi-Fi? Wi-Fi sirf aakhiri kuch metre ka bina taar wala
+raasta hai, aapke router se aapke device tak.
+
+11
+00:01:06,533 --> 00:01:10,800
+Yaani internet ek bada highway hai, aur Wi-Fi
+aapke ghar ki gali.
+
+12
+00:01:10,967 --> 00:01:15,200
+Isiliye kabhi-kabhi Wi-Fi ka signal poora hota
+hai, lekin internet nahi chalta.
+
+13
+00:01:15,367 --> 00:01:19,633
+Kyunki tab ghar ki gali toh theek hai, lekin
+aage highway se connection toota hua hai.
+
+14
+00:01:19,800 --> 00:01:25,567
+Aapko internet jo company deti hai, use Internet
+Service Provider, yaani ISP kehte hain.
+
+15
+00:01:25,700 --> 00:01:28,833
+Ab dekhte hain, ki is network par data asal mein
+chalta kaise hai.
+
+16
+00:01:31,133 --> 00:01:34,200
+Maan lijiye, aapko ek photo apne dost ko bhejni
+hai.
+
+17
+00:01:34,367 --> 00:01:39,633
+Internet is photo ko ek saath nahi bhejta. Woh ise
+saikdon chhote-chhote tukdon mein kaat deta hai.
+
+18
+00:01:39,767 --> 00:01:41,633
+In tukdon ko packets kehte hain.
+
+19
+00:01:41,800 --> 00:01:48,100
+Har packet par teen cheezein likhi hoti hain. Bhejne wale ka
+address, paane wale ka address, aur uska apna number.
+
+20
+00:01:48,267 --> 00:01:53,867
+Ye bilkul aisa hai, jaise aap ek badi kitaab ke panne,
+alag-alag lifaafon mein daalkar post kar dein.
+
+21
+00:01:54,033 --> 00:01:57,933
+Maze ki baat ye hai, ki saare packets ek hi
+raaste se nahi jaate.
+
+22
+00:01:58,100 --> 00:02:03,600
+Raaste mein jo routers hote hain, woh har packet ko, us
+waqt ka sabse khaali raasta dikha dete hain.
+
+23
+00:02:03,767 --> 00:02:10,400
+Doosri taraf pahunchkar, aapke dost ka phone in packets ko number ke
+hisaab se jod deta hai, aur photo phir se ban jaati hai.
+
+24
+00:02:10,533 --> 00:02:14,367
+Agar beech mein koi packet kho jaaye, toh phone
+use dobaara maang leta hai.
+
+25
+00:02:14,533 --> 00:02:19,567
+Isiliye kamzor network par video ruk-rukkar chalta hai.
+Kyunki packets der se pahunch rahe hote hain.
+
+26
+00:02:19,733 --> 00:02:23,233
+Aur ye sab, ek second ke bahut chhote hisse mein
+ho jaata hai.
+
+27
+00:02:25,533 --> 00:02:30,133
+Ab sawaal ye hai, ki packet ko pata kaise chalta
+hai, ki jaana kahan hai?
+
+28
+00:02:30,300 --> 00:02:37,767
+Jaise har ghar ka ek address hota hai, waise hi internet par har
+device ka ek address hota hai. Ise IP address kehte hain.
+
+29
+00:02:37,933 --> 00:02:41,567
+Ye kuch numbers se bana hota hai, jinke beech
+mein dot lage hote hain.
+
+30
+00:02:41,733 --> 00:02:44,733
+Aapke ghar mein do tarah ke IP address kaam
+karte hain.
+
+31
+00:02:44,867 --> 00:02:51,633
+Ek public IP, jo aapki internet company aapke router ko deti
+hai. Poori duniya aapke ghar ko isi se pehchaanti hai.
+
+32
+00:02:51,800 --> 00:02:58,067
+Aur doosra private IP, jo aapka router ghar ke har device
+ko deta hai. Phone ko ek, laptop ko doosra.
+
+33
+00:02:58,233 --> 00:03:04,467
+Ise aise samjhiye. Public IP aapki building ka address
+hai, aur private IP aapke flat ka number.
+
+34
+00:03:04,633 --> 00:03:08,400
+Lekin hum toh browser mein numbers nahi, website
+ka naam likhte hain.
+
+35
+00:03:08,567 --> 00:03:12,567
+Yahan kaam aata hai DNS. DNS, internet ki phone
+book hai.
+
+36
+00:03:12,733 --> 00:03:18,733
+Aap website ka naam likhte hain, aur DNS turant
+bata deta hai, ki is naam ka IP address kya hai.
+
+37
+00:03:18,867 --> 00:03:22,667
+Uske baad aapka browser, seedhe usi address wale
+server se baat karta hai.
+
+38
+00:03:22,833 --> 00:03:29,000
+Agar kabhi DNS kaam na kare, toh internet chaalu
+hote hue bhi, websites nahi khultin.
+
+39
+00:03:31,333 --> 00:03:33,300
+Ab chalte hain, aapke ghar ke andar.
+
+40
+00:03:33,467 --> 00:03:37,333
+Aajkal zyaadatar gharon mein, internet ek patli
+fibre cable se aata hai.
+
+41
+00:03:37,500 --> 00:03:43,467
+Is cable ke andar, kaanch ka ek baal jitna patla dhaaga hota
+hai, aur usmein data, roshni ki shakl mein chalta hai.
+
+42
+00:03:43,633 --> 00:03:47,967
+Ye cable sabse pehle ek chhote box mein jaati
+hai, jise ONT kehte hain.
+
+43
+00:03:48,133 --> 00:03:54,000
+ONT ka kaam hai, roshni ke signal ko bijli ke signal mein
+badalna, taaki aapke devices use samajh sakein.
+
+44
+00:03:54,133 --> 00:03:58,400
+Puraane taambe ke taar wale connection mein,
+yahi kaam modem karta tha.
+
+45
+00:03:58,567 --> 00:04:02,433
+Iske baad aata hai router. Router, ghar ka
+traffic police hai.
+
+46
+00:04:02,600 --> 00:04:06,367
+Woh ek internet connection ko, ghar ke saare
+devices mein baant deta hai.
+
+47
+00:04:06,533 --> 00:04:13,533
+Aur woh yaad rakhta hai, ki kaun sa packet kis device ne maanga tha. Taaki
+aapka video aapke phone par aaye, kisi aur ke phone par nahi.
+
+48
+00:04:13,667 --> 00:04:18,900
+Aajkal kai companies, ONT aur router, dono ek hi
+box mein de deti hain.
+
+49
+00:04:21,200 --> 00:04:25,767
+Ab aata hai Wi-Fi ka asli jaadu. Bina taar ke
+data, hawa mein kaise jaata hai?
+
+50
+00:04:25,933 --> 00:04:29,833
+Router ke andar ek chhota antenna hota hai, jo
+radio waves ko bhejta hai.
+
+51
+00:04:30,000 --> 00:04:35,700
+Ye waisi hi waves hain, jaisi FM radio mein hoti
+hain. Bas inki frequency bahut zyaada hoti hai.
+
+52
+00:04:35,833 --> 00:04:40,367
+Router, data ke zero aur one ko, in waves mein
+chhote-chhote badlaav karke bhejta hai.
+
+53
+00:04:40,533 --> 00:04:45,667
+Aapke phone ka antenna in waves ko pakadta hai, aur
+unhein phir se zero aur one mein badal deta hai.
+
+54
+00:04:45,867 --> 00:04:51,067
+Wi-Fi do mukhya bands par chalta hai. 2.4
+gigahertz, aur 5 gigahertz.
+
+55
+00:04:51,233 --> 00:04:58,900
+2.4 gigahertz ki waves door tak jaati hain, aur deewaron ko aasaani
+se paar kar leti hain. Lekin inki speed kam hoti hai.
+
+56
+00:04:59,067 --> 00:05:05,267
+5 gigahertz ki speed bahut zyaada hoti hai. Lekin ye door tak nahi
+jaati, aur deewaron mein jaldi kamzor ho jaati hai.
+
+57
+00:05:05,433 --> 00:05:11,600
+Isiliye router ke paas wale kamre mein 5 gigahertz achha
+chalta hai, aur door wale kamre mein 2.4 gigahertz.
+
+58
+00:05:11,767 --> 00:05:19,367
+Ek aur baat. 2.4 gigahertz par bheed bahut hoti hai. Bluetooth, aur yahan
+tak ki microwave oven bhi, isi ke aaspaas kaam karte hain.
+
+59
+00:05:19,533 --> 00:05:23,233
+Isiliye kai baar microwave chalaate hi, Wi-Fi
+dheema ho jaata hai.
+
+60
+00:05:25,567 --> 00:05:31,733
+Ab ghar se baahar nikalte hain, aur dekhte hain,
+ki data ek desh se doosre desh kaise jaata hai.
+
+61
+00:05:31,900 --> 00:05:36,333
+Zyaadatar log sochte hain, ki internet satellite
+se chalta hai. Lekin ye sach nahi hai.
+
+62
+00:05:36,500 --> 00:05:42,233
+Duniya ka 95 percent se zyaada international data,
+samudra ke neeche bichhi cables se jaata hai.
+
+63
+00:05:42,433 --> 00:05:47,267
+Is waqt duniya bhar ke samudron mein, aisi 500
+se zyaada cables bichhi hui hain.
+
+64
+00:05:47,433 --> 00:05:50,733
+Inki motaai, bas bageeche ke ek pipe jitni hoti
+hai.
+
+65
+00:05:50,900 --> 00:05:58,700
+Andar kaanch ke kuch patle fibre hote hain, aur baahar unhein
+bachaane ke liye, steel aur plastic ki kai partein.
+
+66
+00:05:58,867 --> 00:06:07,500
+Hazaaron kilometre chalte-chalte, roshni kamzor hone lagti hai. Isliye thodi-thodi
+doori par repeater lage hote hain, jo signal ko phir se tez kar dete hain.
+
+67
+00:06:07,633 --> 00:06:13,100
+Ye cables jahan samudra se nikalkar zameen par aati hain,
+us jagah ko cable landing station kehte hain.
+
+68
+00:06:13,267 --> 00:06:17,667
+Bharat mein aise stations, Mumbai, Chennai aur
+Kochi jaise shehron mein hain.
+
+69
+00:06:17,833 --> 00:06:24,367
+Wahan se ye data, zameen ke neeche bichhi fibre cables se,
+aapke shehar, aur phir aapki gali tak pahunchta hai.
+
+70
+00:06:24,533 --> 00:06:31,300
+Kabhi-kabhi jahaaz ke anchor se, ye cables kat bhi jaati hain. Tab
+khaas jahaaz samudra mein jaakar, inhein dobaara jodte hain.
+
+71
+00:06:33,600 --> 00:06:37,533
+Ab us jagah chalte hain, jahan se data aata hai.
+Yaani data center.
+
+72
+00:06:37,700 --> 00:06:42,900
+Data center ek bahut badi building hoti hai,
+jismein hazaaron servers line se lage hote hain.
+
+73
+00:06:43,067 --> 00:06:51,333
+Server kuch aur nahi, ek taaqatwar computer hai, jo 24 ghante
+chaalu rehta hai, aur maangne par data bhej deta hai.
+
+74
+00:06:51,500 --> 00:06:56,300
+Aapki photos, aapke emails, aur woh saare
+videos, inhi servers mein rakhe hain.
+
+75
+00:06:56,433 --> 00:07:00,167
+Jise hum cloud kehte hain, woh asal mein kisi
+aur ka computer hi hai.
+
+76
+00:07:00,333 --> 00:07:04,667
+Lekin agar har video hazaaron kilometre door se
+aaye, toh woh baar-baar rukega.
+
+77
+00:07:04,867 --> 00:07:12,667
+Isliye companies ek tarkeeb lagaati hain. Woh mashhoor videos ki copy,
+aapke shehar ke paas wale servers mein, pehle se rakh deti hain.
+
+78
+00:07:12,833 --> 00:07:15,067
+Is system ko CDN kehte hain.
+
+79
+00:07:15,233 --> 00:07:19,933
+Isiliye koi popular video turant chal jaata hai,
+kyunki woh aapke paas hi kahin rakha hota hai.
+
+80
+00:07:20,100 --> 00:07:26,133
+Aur koi bahut puraana, ya kam dekha gaya video,
+shuru hone mein thoda zyaada time le sakta hai.
+
+81
+00:07:28,433 --> 00:07:33,533
+Ab ek sawaal. Jab ghar se baahar Wi-Fi nahi
+hota, tab phone mein internet kaise chalta hai?
+
+82
+00:07:33,700 --> 00:07:41,733
+Tab aapka phone, radio waves se hi, paas ke mobile tower
+se judta hai. Ise hum mobile data kehte hain.
+
+83
+00:07:41,900 --> 00:07:45,333
+Aur woh tower, aage usi fibre cable wale
+internet se juda hota hai.
+
+84
+00:07:45,500 --> 00:07:51,833
+Yaani Wi-Fi ho ya mobile data, dono mein sirf aakhiri hissa
+bina taar ka hai. Baaki poora raasta cable ka hi hai.
+
+85
+00:07:51,967 --> 00:07:57,833
+Farq bas doori ka hai. Wi-Fi router kuch metre tak kaam
+karta hai, aur mobile tower kai kilometre tak.
+
+86
+00:07:58,033 --> 00:08:04,233
+Wi-Fi mein poora connection aapke ghar ka hota hai. Lekin tower ko,
+aaspaas ke saikdon log ek saath istemaal karte hain.
+
+87
+00:08:04,400 --> 00:08:07,933
+Isiliye bheed wali jagah par, mobile data aksar
+dheema ho jaata hai.
+
+88
+00:08:08,100 --> 00:08:13,100
+Aur jab aap hotspot chaalu karte hain, tab aapka
+phone khud ek chhota Wi-Fi router ban jaata hai.
+
+89
+00:08:15,400 --> 00:08:19,567
+Ab chalte hain hamari Speed Test Lab mein, aur
+speed ke numbers ko samajhte hain.
+
+90
+00:08:19,733 --> 00:08:23,933
+Speed test mein aapko teen cheezein dikhti hain.
+Download, upload, aur ping.
+
+91
+00:08:24,100 --> 00:08:30,333
+Download speed batati hai, ki internet se aapke device tak data kitni
+tezi se aa raha hai. Video dekhne mein yahi kaam aati hai.
+
+92
+00:08:30,500 --> 00:08:36,933
+Upload speed batati hai, ki aapke device se internet par data kitni
+tezi se ja raha hai. Video call mein ye kaam aati hai.
+
+93
+00:08:37,100 --> 00:08:43,533
+Aur ping batata hai, ki ek packet ko server tak jaakar waapas
+aane mein kitna time laga. Ye jitna kam ho, utna achha.
+
+94
+00:08:43,700 --> 00:08:49,033
+Ab ek baat, jo bahut logon ko confuse karti hai.
+Megabit, aur megabyte, dono alag hain.
+
+95
+00:08:49,200 --> 00:08:55,133
+Speed, megabits mein naapi jaati hai, aur file ka size,
+megabytes mein. Ek byte mein 8 bits hote hain.
+
+96
+00:08:55,300 --> 00:09:03,133
+Yaani agar aapka plan 100 megabit ka hai, toh ek second mein zyaada se
+zyaada, lagbhag saadhe 12 megabyte ki file download hogi.
+
+97
+00:09:03,300 --> 00:09:09,000
+Waise HD video ke liye lagbhag 5 megabit kaafi
+hai, aur 4K video ke liye lagbhag 20 megabit.
+
+98
+00:09:09,200 --> 00:09:17,600
+Aur yaad rakhiye, plan ki speed poore ghar mein share hoti hai.
+Jitne zyaada devices, utna chhota hissa har ek ko.
+
+99
+00:09:19,900 --> 00:09:23,533
+Ab kuch galatfehmiyan door karte hain. Myth, ya
+fact?
+
+100
+00:09:23,700 --> 00:09:26,833
+Pehla. Wi-Fi ke poore signal ka matlab hai, tez
+internet.
+
+101
+00:09:27,000 --> 00:09:34,367
+Ye myth hai. Signal sirf ye batata hai, ki router se connection kitna
+mazboot hai. Internet ki speed, aapke plan par nirbhar karti hai.
+
+102
+00:09:34,533 --> 00:09:38,933
+Doosra. Wi-Fi ka poora naam, Wireless Fidelity
+hai.
+
+103
+00:09:39,100 --> 00:09:47,600
+Ye bhi myth hai. Wi-Fi sirf ek brand name hai, jo isliye rakha gaya, ki
+yaad rakhne mein aasaan ho. Iska koi full form nahi hai.
+
+104
+00:09:47,767 --> 00:09:53,167
+Teesra. Incognito mode mein koi nahi dekh sakta,
+ki aap kya khol rahe hain.
+
+105
+00:09:53,333 --> 00:10:02,133
+Ye bhi myth hai. Incognito sirf aapke phone mein history save nahi karta. Aapki
+internet company phir bhi dekh sakti hai, ki aap kis website par gaye.
+
+106
+00:10:02,300 --> 00:10:06,800
+Chautha. Router ko kabhi-kabhi restart karne se,
+Wi-Fi theek ho jaata hai.
+
+107
+00:10:06,967 --> 00:10:13,467
+Ye fact hai. Restart karne se router ki memory saaf ho jaati hai,
+aur woh aksar ek kam bheed wala channel chun leta hai.
+
+108
+00:10:15,800 --> 00:10:22,067
+Ab baat karte hain safety ki. Kyunki aapka Wi-
+Fi, aapke ghar ka digital darwaaza hai.
+
+109
+00:10:22,233 --> 00:10:28,833
+Sabse pehle, Wi-Fi ka password mazboot rakhiye. Kam se kam 12
+characters, jismein letters, numbers aur symbols hon.
+
+110
+00:10:29,000 --> 00:10:37,700
+Router ki settings mein security ke liye, WPA2 ya WPA3
+chuniye. WPA3 sabse naya, aur sabse surakshit hai.
+
+111
+00:10:37,867 --> 00:10:44,533
+Router ka apna ek admin password bhi hota hai, jo aksar bahut
+aasaan rakha hota hai. Use zaroor badal dijiye.
+
+112
+00:10:44,700 --> 00:10:51,367
+Ghar aaye mehmaanon ke liye, guest network chaalu kar dijiye. Isse
+unhein internet milega, lekin aapke devices tak pahunch nahi.
+
+113
+00:10:51,533 --> 00:10:57,000
+Ab public Wi-Fi ki baat. Jaise railway station,
+cafe ya airport ka free Wi-Fi.
+
+114
+00:10:57,200 --> 00:11:00,267
+Aise network par, banking ya payment karne se
+bachiye.
+
+115
+00:11:00,433 --> 00:11:05,700
+Kyunki koi bhi, milte-julte naam ka naqli Wi-Fi banaakar,
+aapka data dekhne ki koshish kar sakta hai.
+
+116
+00:11:05,833 --> 00:11:11,633
+Aur hamesha dekhiye, ki website ke address mein taale ka nishaan ho.
+Iska matlab hai, ki aapka data lock hokar ja raha hai.
+
+117
+00:11:11,800 --> 00:11:19,467
+Beech-beech mein router ki settings mein ye bhi dekh lijiye, ki kaun-kaun se
+devices jude hain. Koi anjaan device dikhe, toh password badal dijiye.
+
+118
+00:11:21,800 --> 00:11:25,533
+Aur aakhir mein, ghar ka Wi-Fi tez karne ke kuch
+aasaan tips.
+
+119
+00:11:25,700 --> 00:11:32,067
+Pehla. Router ko ghar ke beech mein, aur thodi oonchaai par
+rakhiye. Kone mein, ya almaari ke andar nahi.
+
+120
+00:11:32,233 --> 00:11:37,433
+Doosra. Router ko microwave, moti deewaron, aur
+lohe ki cheezon se door rakhiye.
+
+121
+00:11:37,600 --> 00:11:43,633
+Teesra. Router ke paas hon, toh 5 gigahertz
+chuniye, aur door wale kamre mein 2.4 gigahertz.
+
+122
+00:11:43,800 --> 00:11:52,300
+Chautha. TV ya computer jaise devices, jo ek jagah rehte hain, unhein LAN cable
+se jod dijiye. Cable hamesha Wi-Fi se zyaada bharosemand hoti hai.
+
+123
+00:11:52,467 --> 00:11:59,233
+Paanchvaan. Ghar bada hai, toh mesh Wi-Fi lagaiye. Ismein do-teen chhote
+routers milkar, poore ghar mein ek jaisa signal dete hain.
+
+124
+00:11:59,400 --> 00:12:03,633
+Aur chhatha. Router ka software, samay-samay par
+update karte rahiye.
+
+125
+00:12:05,967 --> 00:12:08,533
+Toh chaliye, poora safar ek baar phir dekh lete
+hain.
+
+126
+00:12:08,700 --> 00:12:13,533
+Aap play dabaate hain. Aapka phone, radio waves
+se router ko request bhejta hai.
+
+127
+00:12:13,700 --> 00:12:17,633
+Router use fibre cable se, aapki internet
+company tak pahunchaata hai.
+
+128
+00:12:17,800 --> 00:12:25,267
+DNS, server ka address batata hai. Aur request, zameen aur samudra
+ke neeche ki cables se hokar, server tak pahunchti hai.
+
+129
+00:12:25,433 --> 00:12:31,433
+Server, video ko packets mein kaatkar waapas bhejta hai, aur
+aapka phone unhein jodkar, video chala deta hai.
+
+130
+00:12:31,600 --> 00:12:34,400
+Aur ye sab, ek second se bhi kam mein.
+
+131
+00:12:34,533 --> 00:12:39,967
+Agli baar jab koi video turant chal jaaye, toh yaad
+kijiyega, ki uske peeche kitna lamba safar chhupa hai.
+
+132
+00:12:40,167 --> 00:12:47,033
+Agar aapko ye video achha laga ho, toh ise like kijiye, apne doston ke
+saath share kijiye, aur channel ko subscribe zaroor kijiye.
+
+133
+00:12:47,200 --> 00:12:50,800
+Comment mein bataiye, ki agla video kis topic
+par chahiye. Thank you!

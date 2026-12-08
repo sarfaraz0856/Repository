@@ -1,0 +1,29 @@
+Wi-Fi aur Internet kaise kaam karta hai – YouTube Upload Kit
+=============================================================
+
+01-upload-wifi-internet-video/  (ye sab YouTube par upload karna hai)
+  • wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4
+      – final video (12:57, 1920×1080, 30 fps, -14 LUFS, video mein subtitle burn nahi hain)
+  • 3 thumbnails (A, B, C) – YouTube Studio → "Test & Compare" mein teeno daaliye
+  • wifi-internet-kaise-kaam-karta-hai-youtube-title-description-tags.txt
+      – 3 titles (har thumbnail ke saath jodi), description, chapters, FAQ, tags
+        (Hindi main + Hinglish + English)
+  • Subtitles (SRT):
+      – ...-hindi-subtitles.srt     → language "Hindi"
+      – ...-hinglish-subtitles.srt  → language "Hindi (Latin)"
+      – ...-english-subtitles.srt   → language "English"
+
+Upload ke steps:
+  1. Video upload kijiye, language = Hindi.
+  2. Title [A] aur description copy-paste kijiye, tags daaliye.
+  3. Thumbnail A lagaiye, phir "Test & Compare" mein A, B, C teeno daaliye.
+  4. Subtitles → teeno SRT upload kijiye (upar wali languages ke saath).
+  5. Languages → English title/description daaliye (txt file ka Part 3).
+  6. Video lagbhag 13 minute ka hai, isliye mid-roll ads laga sakte hain.
+
+03-extra-files-upload-nahi-karna/  (sirf aapke record ke liye)
+  • voiceover script (Hindi / Hinglish / English)
+  • theme note (is video ka look, aur pichhle videos se kya alag hai)
+
+Note: Saare naam aur numbers (jaise SBK Fibernet, IP address, speed) kaalpanik examples hain.
+Is channel ka kisi internet company, telecom company, router brand ya app se koi sambandh nahi hai.

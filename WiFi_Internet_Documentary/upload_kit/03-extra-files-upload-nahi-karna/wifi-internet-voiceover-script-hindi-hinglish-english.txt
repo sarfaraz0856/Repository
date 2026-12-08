@@ -1,0 +1,576 @@
+Wi-Fi और Internet कैसे काम करता है – Voiceover Script (Hindi / Hinglish / English)
+======================================================================
+
+
+### COLD OPEN
+
+1. HI: आप Laptop या Phone पर एक Video Play करते हैं, और एक Second से भी कम में, वो चलने लगता है।
+   HG: Aap laptop ya phone par ek video play karte hain, aur ek second se bhi kam mein, woh chalne lagta hai.
+   EN: You play a video on your laptop or phone, and in less than a second, it starts playing.
+
+2. HI: लेकिन ये Video, शायद हज़ारों किलोमीटर दूर, किसी Server पर रखा होता है।
+   HG: Lekin ye video, shayad hazaaron kilometre door, kisi server par rakha hota hai.
+   EN: But this video is probably stored on a server thousands of kilometres away.
+
+3. HI: वहाँ से Data, समुद्र के नीचे बिछी Cables से होकर, Light की Speed से आपके शहर तक आता है।
+   HG: Wahan se data, samudra ke neeche bichhi cables se hokar, light ki speed se aapke shehar tak aata hai.
+   EN: From there, the data travels through cables laid under the sea, at the speed of light, to your city.
+
+4. HI: फिर आपका Wi-Fi Router उसे Radio Waves में बदलकर, हवा के रास्ते आपके Device तक पहुँचा देता है।
+   HG: Phir aapka Wi-Fi router use radio waves mein badalkar, hawa ke raaste aapke device tak pahuncha deta hai.
+   EN: Then your Wi-Fi router turns it into radio waves and sends it through the air to your device.
+
+5. HI: आज हम Internet के इस पूरे सफ़र को, एक-एक Step में, बिल्कुल आसान भाषा में समझेंगे।
+   HG: Aaj hum internet ke is poore safar ko, ek-ek step mein, bilkul aasaan bhasha mein samjhenge.
+   EN: Today, we'll understand this whole journey of the internet, step by step, in very simple words.
+
+
+### WI-FI VS INTERNET
+
+6. HI: सबसे पहले एक Confusion दूर करते हैं। Wi-Fi और Internet, दोनों एक चीज़ नहीं हैं।
+   HG: Sabse pehle ek confusion door karte hain. Wi-Fi aur internet, dono ek cheez nahi hain.
+   EN: First, let's clear up a confusion. Wi-Fi and the internet are not the same thing.
+
+7. HI: Internet का मतलब है, पूरी दुनिया के करोड़ों Computers का, आपस में जुड़ा हुआ एक बहुत बड़ा Network।
+   HG: Internet ka matlab hai, poori duniya ke karodon computers ka, aapas mein juda hua ek bahut bada network.
+   EN: The internet is a huge network of crores of computers all over the world, connected to each other.
+
+8. HI: इसमें आपका Phone भी है, आपका Laptop भी, और वो बड़े-बड़े Servers भी, जिन पर Websites और Videos रखे होते हैं।
+   HG: Ismein aapka phone bhi hai, aapka laptop bhi, aur woh bade-bade servers bhi, jin par websites aur videos rakhe hote hain.
+   EN: It includes your phone, your laptop, and the giant servers that store websites and videos.
+
+9. HI: ये सब ज़्यादातर Cables से जुड़े हैं, यानी ज़मीन के नीचे, और समुद्र के नीचे बिछे तारों से।
+   HG: Ye sab zyaadatar cables se jude hain, yaani zameen ke neeche, aur samudra ke neeche bichhe taaron se.
+   EN: Most of them are connected by cables, laid under the ground and under the sea.
+
+10. HI: और Wi-Fi? Wi-Fi सिर्फ़ आख़िरी कुछ Meter का बिना तार वाला रास्ता है, आपके Router से आपके Device तक।
+   HG: Aur Wi-Fi? Wi-Fi sirf aakhiri kuch metre ka bina taar wala raasta hai, aapke router se aapke device tak.
+   EN: And Wi-Fi? Wi-Fi is just the last few metres without wires, from your router to your device.
+
+11. HI: यानी Internet एक बड़ा Highway है, और Wi-Fi आपके घर की गली।
+   HG: Yaani internet ek bada highway hai, aur Wi-Fi aapke ghar ki gali.
+   EN: So the internet is a big highway, and Wi-Fi is the lane to your house.
+
+12. HI: इसीलिए कभी-कभी Wi-Fi का Signal पूरा होता है, लेकिन Internet नहीं चलता।
+   HG: Isiliye kabhi-kabhi Wi-Fi ka signal poora hota hai, lekin internet nahi chalta.
+   EN: That's why sometimes the Wi-Fi signal is full, but the internet doesn't work.
+
+13. HI: क्योंकि तब घर की गली तो ठीक है, लेकिन आगे Highway से Connection टूटा हुआ है।
+   HG: Kyunki tab ghar ki gali toh theek hai, lekin aage highway se connection toota hua hai.
+   EN: Because the lane to your house is fine, but the connection to the highway is broken.
+
+14. HI: आपको Internet जो Company देती है, उसे Internet Service Provider, यानी ISP कहते हैं।
+   HG: Aapko internet jo company deti hai, use Internet Service Provider, yaani ISP kehte hain.
+   EN: The company that gives you internet is called an Internet Service Provider, or ISP.
+
+15. HI: अब देखते हैं, कि इस Network पर Data असल में चलता कैसे है।
+   HG: Ab dekhte hain, ki is network par data asal mein chalta kaise hai.
+   EN: Now let's see how data actually moves on this network.
+
+
+### DATA TRAVELS IN PACKETS
+
+16. HI: मान लीजिए, आपको एक Photo अपने दोस्त को भेजनी है।
+   HG: Maan lijiye, aapko ek photo apne dost ko bhejni hai.
+   EN: Suppose you want to send a photo to your friend.
+
+17. HI: Internet इस Photo को एक साथ नहीं भेजता। वो इसे सैकड़ों छोटे-छोटे टुकड़ों में काट देता है।
+   HG: Internet is photo ko ek saath nahi bhejta. Woh ise saikdon chhote-chhote tukdon mein kaat deta hai.
+   EN: The internet doesn't send this photo in one go. It cuts it into hundreds of small pieces.
+
+18. HI: इन टुकड़ों को Packets कहते हैं।
+   HG: In tukdon ko packets kehte hain.
+   EN: These pieces are called packets.
+
+19. HI: हर Packet पर तीन चीज़ें लिखी होती हैं। भेजने वाले का Address, पाने वाले का Address, और उसका अपना Number।
+   HG: Har packet par teen cheezein likhi hoti hain. Bhejne wale ka address, paane wale ka address, aur uska apna number.
+   EN: Every packet carries three things: the sender's address, the receiver's address, and its own number.
+
+20. HI: ये बिल्कुल ऐसा है, जैसे आप एक बड़ी किताब के पन्ने, अलग-अलग लिफ़ाफ़ों में डालकर Post कर दें।
+   HG: Ye bilkul aisa hai, jaise aap ek badi kitaab ke panne, alag-alag lifaafon mein daalkar post kar dein.
+   EN: It's just like posting the pages of a big book in separate envelopes.
+
+21. HI: मज़े की बात ये है, कि सारे Packets एक ही रास्ते से नहीं जाते।
+   HG: Maze ki baat ye hai, ki saare packets ek hi raaste se nahi jaate.
+   EN: The interesting part is that not all packets take the same route.
+
+22. HI: रास्ते में जो Routers होते हैं, वो हर Packet को, उस वक़्त का सबसे खाली रास्ता दिखा देते हैं।
+   HG: Raaste mein jo routers hote hain, woh har packet ko, us waqt ka sabse khaali raasta dikha dete hain.
+   EN: The routers along the way show each packet the emptiest route at that moment.
+
+23. HI: दूसरी तरफ़ पहुँचकर, आपके दोस्त का Phone इन Packets को Number के हिसाब से जोड़ देता है, और Photo फिर से बन जाती है।
+   HG: Doosri taraf pahunchkar, aapke dost ka phone in packets ko number ke hisaab se jod deta hai, aur photo phir se ban jaati hai.
+   EN: On the other side, your friend's phone joins the packets by their numbers, and the photo is rebuilt.
+
+24. HI: अगर बीच में कोई Packet खो जाए, तो Phone उसे दोबारा माँग लेता है।
+   HG: Agar beech mein koi packet kho jaaye, toh phone use dobaara maang leta hai.
+   EN: If a packet gets lost in between, the phone asks for it again.
+
+25. HI: इसीलिए कमज़ोर Network पर Video रुक-रुककर चलता है। क्योंकि Packets देर से पहुँच रहे होते हैं।
+   HG: Isiliye kamzor network par video ruk-rukkar chalta hai. Kyunki packets der se pahunch rahe hote hain.
+   EN: That's why video stutters on a weak network: the packets are arriving late.
+
+26. HI: और ये सब, एक Second के बहुत छोटे हिस्से में हो जाता है।
+   HG: Aur ye sab, ek second ke bahut chhote hisse mein ho jaata hai.
+   EN: And all this happens in a tiny fraction of a second.
+
+
+### IP ADDRESS & DNS
+
+27. HI: अब सवाल ये है, कि Packet को पता कैसे चलता है, कि जाना कहाँ है?
+   HG: Ab sawaal ye hai, ki packet ko pata kaise chalta hai, ki jaana kahan hai?
+   EN: Now the question is: how does a packet know where to go?
+
+28. HI: जैसे हर घर का एक Address होता है, वैसे ही Internet पर हर Device का एक Address होता है। इसे IP Address कहते हैं।
+   HG: Jaise har ghar ka ek address hota hai, waise hi internet par har device ka ek address hota hai. Ise IP address kehte hain.
+   EN: Just like every house has an address, every device on the internet has an address. It's called an IP address.
+
+29. HI: ये कुछ Numbers से बना होता है, जिनके बीच में Dot लगे होते हैं।
+   HG: Ye kuch numbers se bana hota hai, jinke beech mein dot lage hote hain.
+   EN: It's made of a few numbers with dots between them.
+
+30. HI: आपके घर में दो तरह के IP Address काम करते हैं।
+   HG: Aapke ghar mein do tarah ke IP address kaam karte hain.
+   EN: Two kinds of IP addresses work in your home.
+
+31. HI: एक Public IP, जो आपकी Internet Company आपके Router को देती है। पूरी दुनिया आपके घर को इसी से पहचानती है।
+   HG: Ek public IP, jo aapki internet company aapke router ko deti hai. Poori duniya aapke ghar ko isi se pehchaanti hai.
+   EN: One is the public IP, which your internet company gives to your router. The whole world recognises your home by it.
+
+32. HI: और दूसरा Private IP, जो आपका Router घर के हर Device को देता है। Phone को एक, Laptop को दूसरा।
+   HG: Aur doosra private IP, jo aapka router ghar ke har device ko deta hai. Phone ko ek, laptop ko doosra.
+   EN: The other is the private IP, which your router gives to every device at home. One for the phone, another for the laptop.
+
+33. HI: इसे ऐसे समझिए। Public IP आपकी Building का Address है, और Private IP आपके Flat का Number।
+   HG: Ise aise samjhiye. Public IP aapki building ka address hai, aur private IP aapke flat ka number.
+   EN: Think of it like this: the public IP is your building's address, and the private IP is your flat number.
+
+34. HI: लेकिन हम तो Browser में Numbers नहीं, Website का नाम लिखते हैं।
+   HG: Lekin hum toh browser mein numbers nahi, website ka naam likhte hain.
+   EN: But in the browser, we type a website's name, not numbers.
+
+35. HI: यहाँ काम आता है DNS। DNS, Internet की Phone Book है।
+   HG: Yahan kaam aata hai DNS. DNS, internet ki phone book hai.
+   EN: This is where DNS comes in. DNS is the phone book of the internet.
+
+36. HI: आप Website का नाम लिखते हैं, और DNS तुरंत बता देता है, कि इस नाम का IP Address क्या है।
+   HG: Aap website ka naam likhte hain, aur DNS turant bata deta hai, ki is naam ka IP address kya hai.
+   EN: You type a website's name, and DNS instantly tells which IP address that name has.
+
+37. HI: उसके बाद आपका Browser, सीधे उसी Address वाले Server से बात करता है।
+   HG: Uske baad aapka browser, seedhe usi address wale server se baat karta hai.
+   EN: After that, your browser talks directly to the server at that address.
+
+38. HI: अगर कभी DNS काम न करे, तो Internet चालू होते हुए भी, Websites नहीं खुलतीं।
+   HG: Agar kabhi DNS kaam na kare, toh internet chaalu hote hue bhi, websites nahi khultin.
+   EN: If DNS ever stops working, websites won't open even though the internet is on.
+
+
+### INSIDE YOUR HOME
+
+39. HI: अब चलते हैं, आपके घर के अंदर।
+   HG: Ab chalte hain, aapke ghar ke andar.
+   EN: Now let's go inside your home.
+
+40. HI: आजकल ज़्यादातर घरों में, Internet एक पतली Fiber Cable से आता है।
+   HG: Aajkal zyaadatar gharon mein, internet ek patli fibre cable se aata hai.
+   EN: These days, in most homes, the internet comes through a thin fibre cable.
+
+41. HI: इस Cable के अंदर, काँच का एक बाल जितना पतला धागा होता है, और उसमें Data, रोशनी की शक्ल में चलता है।
+   HG: Is cable ke andar, kaanch ka ek baal jitna patla dhaaga hota hai, aur usmein data, roshni ki shakl mein chalta hai.
+   EN: Inside this cable is a glass thread as thin as a hair, and data travels through it as light.
+
+42. HI: ये Cable सबसे पहले एक छोटे Box में जाती है, जिसे ONT कहते हैं।
+   HG: Ye cable sabse pehle ek chhote box mein jaati hai, jise ONT kehte hain.
+   EN: This cable first goes into a small box called the ONT.
+
+43. HI: ONT का काम है, रोशनी के Signal को बिजली के Signal में बदलना, ताकि आपके Devices उसे समझ सकें।
+   HG: ONT ka kaam hai, roshni ke signal ko bijli ke signal mein badalna, taaki aapke devices use samajh sakein.
+   EN: The ONT turns the light signal into an electrical signal, so your devices can understand it.
+
+44. HI: पुराने तांबे के तार वाले Connection में, यही काम Modem करता था।
+   HG: Puraane taambe ke taar wale connection mein, yahi kaam modem karta tha.
+   EN: In old copper-wire connections, the modem did this job.
+
+45. HI: इसके बाद आता है Router। Router, घर का Traffic Police है।
+   HG: Iske baad aata hai router. Router, ghar ka traffic police hai.
+   EN: Next comes the router. The router is the traffic police of your home.
+
+46. HI: वो एक Internet Connection को, घर के सारे Devices में बाँट देता है।
+   HG: Woh ek internet connection ko, ghar ke saare devices mein baant deta hai.
+   EN: It shares one internet connection among all the devices at home.
+
+47. HI: और वो याद रखता है, कि कौन सा Packet किस Device ने माँगा था। ताकि आपका Video आपके Phone पर आए, किसी और के Phone पर नहीं।
+   HG: Aur woh yaad rakhta hai, ki kaun sa packet kis device ne maanga tha. Taaki aapka video aapke phone par aaye, kisi aur ke phone par nahi.
+   EN: And it remembers which device asked for which packet, so your video comes to your phone and not someone else's.
+
+48. HI: आजकल कई Companies, ONT और Router, दोनों एक ही Box में दे देती हैं।
+   HG: Aajkal kai companies, ONT aur router, dono ek hi box mein de deti hain.
+   EN: These days, many companies give the ONT and the router together in one box.
+
+
+### HOW WI-FI TRAVELS THROUGH AIR
+
+49. HI: अब आता है Wi-Fi का असली जादू। बिना तार के Data, हवा में कैसे जाता है?
+   HG: Ab aata hai Wi-Fi ka asli jaadu. Bina taar ke data, hawa mein kaise jaata hai?
+   EN: Now comes the real magic of Wi-Fi. How does data travel through the air without wires?
+
+50. HI: Router के अंदर एक छोटा Antenna होता है, जो Radio Waves को भेजता है।
+   HG: Router ke andar ek chhota antenna hota hai, jo radio waves ko bhejta hai.
+   EN: Inside the router is a small antenna that sends out radio waves.
+
+51. HI: ये वैसी ही Waves हैं, जैसी FM Radio में होती हैं। बस इनकी Frequency बहुत ज़्यादा होती है।
+   HG: Ye waisi hi waves hain, jaisi FM radio mein hoti hain. Bas inki frequency bahut zyaada hoti hai.
+   EN: These are the same kind of waves as FM radio, just at a much higher frequency.
+
+52. HI: Router, Data के Zero और One को, इन Waves में छोटे-छोटे बदलाव करके भेजता है।
+   HG: Router, data ke zero aur one ko, in waves mein chhote-chhote badlaav karke bhejta hai.
+   EN: The router sends data's zeros and ones by making tiny changes in these waves.
+
+53. HI: आपके Phone का Antenna इन Waves को पकड़ता है, और उन्हें फिर से Zero और One में बदल देता है।
+   HG: Aapke phone ka antenna in waves ko pakadta hai, aur unhein phir se zero aur one mein badal deta hai.
+   EN: Your phone's antenna catches these waves and turns them back into zeros and ones.
+
+54. HI: Wi-Fi दो मुख्य Bands पर चलता है। 2.4 Gigahertz, और 5 Gigahertz।
+   HG: Wi-Fi do mukhya bands par chalta hai. 2.4 gigahertz, aur 5 gigahertz.
+   EN: Wi-Fi runs on two main bands: 2.4 gigahertz and 5 gigahertz.
+
+55. HI: 2.4 Gigahertz की Waves दूर तक जाती हैं, और दीवारों को आसानी से पार कर लेती हैं। लेकिन इनकी Speed कम होती है।
+   HG: 2.4 gigahertz ki waves door tak jaati hain, aur deewaron ko aasaani se paar kar leti hain. Lekin inki speed kam hoti hai.
+   EN: 2.4 gigahertz waves travel far and pass through walls easily, but their speed is lower.
+
+56. HI: 5 Gigahertz की Speed बहुत ज़्यादा होती है। लेकिन ये दूर तक नहीं जाती, और दीवारों में जल्दी कमज़ोर हो जाती है।
+   HG: 5 gigahertz ki speed bahut zyaada hoti hai. Lekin ye door tak nahi jaati, aur deewaron mein jaldi kamzor ho jaati hai.
+   EN: 5 gigahertz is much faster, but it doesn't travel far and weakens quickly through walls.
+
+57. HI: इसीलिए Router के पास वाले कमरे में 5 Gigahertz अच्छा चलता है, और दूर वाले कमरे में 2.4 Gigahertz।
+   HG: Isiliye router ke paas wale kamre mein 5 gigahertz achha chalta hai, aur door wale kamre mein 2.4 gigahertz.
+   EN: That's why 5 gigahertz works well in the room near the router, and 2.4 gigahertz in a far room.
+
+58. HI: एक और बात। 2.4 Gigahertz पर भीड़ बहुत होती है। Bluetooth, और यहाँ तक कि Microwave Oven भी, इसी के आसपास काम करते हैं।
+   HG: Ek aur baat. 2.4 gigahertz par bheed bahut hoti hai. Bluetooth, aur yahan tak ki microwave oven bhi, isi ke aaspaas kaam karte hain.
+   EN: One more thing: 2.4 gigahertz is very crowded. Bluetooth and even microwave ovens work around it.
+
+59. HI: इसीलिए कई बार Microwave चलाते ही, Wi-Fi धीमा हो जाता है।
+   HG: Isiliye kai baar microwave chalaate hi, Wi-Fi dheema ho jaata hai.
+   EN: That's why Wi-Fi sometimes slows down as soon as the microwave is switched on.
+
+
+### CABLES UNDER THE SEA
+
+60. HI: अब घर से बाहर निकलते हैं, और देखते हैं, कि Data एक देश से दूसरे देश कैसे जाता है।
+   HG: Ab ghar se baahar nikalte hain, aur dekhte hain, ki data ek desh se doosre desh kaise jaata hai.
+   EN: Now let's step out of the house and see how data goes from one country to another.
+
+61. HI: ज़्यादातर लोग सोचते हैं, कि Internet Satellite से चलता है। लेकिन ये सच नहीं है।
+   HG: Zyaadatar log sochte hain, ki internet satellite se chalta hai. Lekin ye sach nahi hai.
+   EN: Most people think the internet runs on satellites. But that's not true.
+
+62. HI: दुनिया का पंचानवे Percent से ज़्यादा International Data, समुद्र के नीचे बिछी Cables से जाता है।
+   HG: Duniya ka 95 percent se zyaada international data, samudra ke neeche bichhi cables se jaata hai.
+   EN: More than 95 percent of the world's international data travels through cables under the sea.
+
+63. HI: इस वक़्त दुनिया भर के समुद्रों में, ऐसी पाँच सौ से ज़्यादा Cables बिछी हुई हैं।
+   HG: Is waqt duniya bhar ke samudron mein, aisi 500 se zyaada cables bichhi hui hain.
+   EN: Right now, more than 500 such cables are laid across the world's oceans.
+
+64. HI: इनकी मोटाई, बस बगीचे के एक Pipe जितनी होती है।
+   HG: Inki motaai, bas bageeche ke ek pipe jitni hoti hai.
+   EN: They're only about as thick as a garden hose.
+
+65. HI: अंदर काँच के कुछ पतले Fiber होते हैं, और बाहर उन्हें बचाने के लिए, Steel और Plastic की कई परतें।
+   HG: Andar kaanch ke kuch patle fibre hote hain, aur baahar unhein bachaane ke liye, steel aur plastic ki kai partein.
+   EN: Inside are a few thin glass fibres, and outside, many layers of steel and plastic to protect them.
+
+66. HI: हज़ारों किलोमीटर चलते-चलते, रोशनी कमज़ोर होने लगती है। इसलिए थोड़ी-थोड़ी दूरी पर Repeater लगे होते हैं, जो Signal को फिर से तेज़ कर देते हैं।
+   HG: Hazaaron kilometre chalte-chalte, roshni kamzor hone lagti hai. Isliye thodi-thodi doori par repeater lage hote hain, jo signal ko phir se tez kar dete hain.
+   EN: Over thousands of kilometres, the light gets weaker. So repeaters are placed at intervals to boost the signal again.
+
+67. HI: ये Cables जहाँ समुद्र से निकलकर ज़मीन पर आती हैं, उस जगह को Cable Landing Station कहते हैं।
+   HG: Ye cables jahan samudra se nikalkar zameen par aati hain, us jagah ko cable landing station kehte hain.
+   EN: The place where these cables come out of the sea onto land is called a cable landing station.
+
+68. HI: भारत में ऐसे Stations, Mumbai, Chennai और Kochi जैसे शहरों में हैं।
+   HG: Bharat mein aise stations, Mumbai, Chennai aur Kochi jaise shehron mein hain.
+   EN: In India, such stations are in cities like Mumbai, Chennai and Kochi.
+
+69. HI: वहाँ से ये Data, ज़मीन के नीचे बिछी Fiber Cables से, आपके शहर, और फिर आपकी गली तक पहुँचता है।
+   HG: Wahan se ye data, zameen ke neeche bichhi fibre cables se, aapke shehar, aur phir aapki gali tak pahunchta hai.
+   EN: From there, the data travels through fibre cables under the ground to your city, and then to your street.
+
+70. HI: कभी-कभी जहाज़ के Anchor से, ये Cables कट भी जाती हैं। तब ख़ास जहाज़ समुद्र में जाकर, इन्हें दोबारा जोड़ते हैं।
+   HG: Kabhi-kabhi jahaaz ke anchor se, ye cables kat bhi jaati hain. Tab khaas jahaaz samudra mein jaakar, inhein dobaara jodte hain.
+   EN: Sometimes ships' anchors cut these cables. Then special ships go out to sea and join them again.
+
+
+### DATA CENTERS & CDN
+
+71. HI: अब उस जगह चलते हैं, जहाँ से Data आता है। यानी Data Center।
+   HG: Ab us jagah chalte hain, jahan se data aata hai. Yaani data center.
+   EN: Now let's go to the place the data comes from: the data center.
+
+72. HI: Data Center एक बहुत बड़ी Building होती है, जिसमें हज़ारों Servers लाइन से लगे होते हैं।
+   HG: Data center ek bahut badi building hoti hai, jismein hazaaron servers line se lage hote hain.
+   EN: A data center is a huge building with thousands of servers lined up in rows.
+
+73. HI: Server कुछ और नहीं, एक ताक़तवर Computer है, जो चौबीस घंटे चालू रहता है, और माँगने पर Data भेज देता है।
+   HG: Server kuch aur nahi, ek taaqatwar computer hai, jo 24 ghante chaalu rehta hai, aur maangne par data bhej deta hai.
+   EN: A server is nothing but a powerful computer that runs 24 hours a day and sends data when asked.
+
+74. HI: आपकी Photos, आपके Emails, और वो सारे Videos, इन्हीं Servers में रखे हैं।
+   HG: Aapki photos, aapke emails, aur woh saare videos, inhi servers mein rakhe hain.
+   EN: Your photos, your emails, and all those videos are stored on these servers.
+
+75. HI: जिसे हम Cloud कहते हैं, वो असल में किसी और का Computer ही है।
+   HG: Jise hum cloud kehte hain, woh asal mein kisi aur ka computer hi hai.
+   EN: What we call the cloud is really just someone else's computer.
+
+76. HI: लेकिन अगर हर Video हज़ारों किलोमीटर दूर से आए, तो वो बार-बार रुकेगा।
+   HG: Lekin agar har video hazaaron kilometre door se aaye, toh woh baar-baar rukega.
+   EN: But if every video came from thousands of kilometres away, it would keep buffering.
+
+77. HI: इसलिए Companies एक तरकीब लगाती हैं। वो मशहूर Videos की Copy, आपके शहर के पास वाले Servers में, पहले से रख देती हैं।
+   HG: Isliye companies ek tarkeeb lagaati hain. Woh mashhoor videos ki copy, aapke shehar ke paas wale servers mein, pehle se rakh deti hain.
+   EN: So companies use a trick: they keep copies of popular videos in advance on servers near your city.
+
+78. HI: इस System को CDN कहते हैं।
+   HG: Is system ko CDN kehte hain.
+   EN: This system is called a CDN.
+
+79. HI: इसीलिए कोई Popular Video तुरंत चल जाता है, क्योंकि वो आपके पास ही कहीं रखा होता है।
+   HG: Isiliye koi popular video turant chal jaata hai, kyunki woh aapke paas hi kahin rakha hota hai.
+   EN: That's why a popular video starts instantly, because it's stored somewhere close to you.
+
+80. HI: और कोई बहुत पुराना, या कम देखा गया Video, शुरू होने में थोड़ा ज़्यादा Time ले सकता है।
+   HG: Aur koi bahut puraana, ya kam dekha gaya video, shuru hone mein thoda zyaada time le sakta hai.
+   EN: And a very old or rarely watched video can take a little longer to start.
+
+
+### MOBILE DATA VS WI-FI
+
+81. HI: अब एक सवाल। जब घर से बाहर Wi-Fi नहीं होता, तब Phone में Internet कैसे चलता है?
+   HG: Ab ek sawaal. Jab ghar se baahar Wi-Fi nahi hota, tab phone mein internet kaise chalta hai?
+   EN: Now a question: when there's no Wi-Fi outside the house, how does the internet work on your phone?
+
+82. HI: तब आपका Phone, Radio Waves से ही, पास के Mobile Tower से जुड़ता है। इसे हम Mobile Data कहते हैं।
+   HG: Tab aapka phone, radio waves se hi, paas ke mobile tower se judta hai. Ise hum mobile data kehte hain.
+   EN: Then your phone connects to a nearby mobile tower, again with radio waves. We call this mobile data.
+
+83. HI: और वो Tower, आगे उसी Fiber Cable वाले Internet से जुड़ा होता है।
+   HG: Aur woh tower, aage usi fibre cable wale internet se juda hota hai.
+   EN: And that tower is connected onward to the same fibre-cable internet.
+
+84. HI: यानी Wi-Fi हो या Mobile Data, दोनों में सिर्फ़ आख़िरी हिस्सा बिना तार का है। बाक़ी पूरा रास्ता Cable का ही है।
+   HG: Yaani Wi-Fi ho ya mobile data, dono mein sirf aakhiri hissa bina taar ka hai. Baaki poora raasta cable ka hi hai.
+   EN: So whether it's Wi-Fi or mobile data, only the last part is wireless. The rest of the route is cable.
+
+85. HI: फ़र्क़ बस दूरी का है। Wi-Fi Router कुछ Meter तक काम करता है, और Mobile Tower कई किलोमीटर तक।
+   HG: Farq bas doori ka hai. Wi-Fi router kuch metre tak kaam karta hai, aur mobile tower kai kilometre tak.
+   EN: The only difference is distance: a Wi-Fi router works over a few metres, a mobile tower over several kilometres.
+
+86. HI: Wi-Fi में पूरा Connection आपके घर का होता है। लेकिन Tower को, आसपास के सैकड़ों लोग एक साथ इस्तेमाल करते हैं।
+   HG: Wi-Fi mein poora connection aapke ghar ka hota hai. Lekin tower ko, aaspaas ke saikdon log ek saath istemaal karte hain.
+   EN: With Wi-Fi, the whole connection belongs to your home. But a tower is shared by hundreds of people nearby at once.
+
+87. HI: इसीलिए भीड़ वाली जगह पर, Mobile Data अक्सर धीमा हो जाता है।
+   HG: Isiliye bheed wali jagah par, mobile data aksar dheema ho jaata hai.
+   EN: That's why mobile data often slows down in crowded places.
+
+88. HI: और जब आप Hotspot चालू करते हैं, तब आपका Phone ख़ुद एक छोटा Wi-Fi Router बन जाता है।
+   HG: Aur jab aap hotspot chaalu karte hain, tab aapka phone khud ek chhota Wi-Fi router ban jaata hai.
+   EN: And when you turn on a hotspot, your phone itself becomes a small Wi-Fi router.
+
+
+### SPEED TEST LAB
+
+89. HI: अब चलते हैं हमारी Speed Test Lab में, और Speed के Numbers को समझते हैं।
+   HG: Ab chalte hain hamari Speed Test Lab mein, aur speed ke numbers ko samajhte hain.
+   EN: Now let's go to our Speed Test Lab and understand the speed numbers.
+
+90. HI: Speed Test में आपको तीन चीज़ें दिखती हैं। Download, Upload, और Ping।
+   HG: Speed test mein aapko teen cheezein dikhti hain. Download, upload, aur ping.
+   EN: A speed test shows you three things: download, upload and ping.
+
+91. HI: Download Speed बताती है, कि Internet से आपके Device तक Data कितनी तेज़ी से आ रहा है। Video देखने में यही काम आती है।
+   HG: Download speed batati hai, ki internet se aapke device tak data kitni tezi se aa raha hai. Video dekhne mein yahi kaam aati hai.
+   EN: Download speed tells how fast data is coming from the internet to your device. It matters for watching videos.
+
+92. HI: Upload Speed बताती है, कि आपके Device से Internet पर Data कितनी तेज़ी से जा रहा है। Video Call में ये काम आती है।
+   HG: Upload speed batati hai, ki aapke device se internet par data kitni tezi se ja raha hai. Video call mein ye kaam aati hai.
+   EN: Upload speed tells how fast data is going from your device to the internet. It matters for video calls.
+
+93. HI: और Ping बताता है, कि एक Packet को Server तक जाकर वापस आने में कितना Time लगा। ये जितना कम हो, उतना अच्छा।
+   HG: Aur ping batata hai, ki ek packet ko server tak jaakar waapas aane mein kitna time laga. Ye jitna kam ho, utna achha.
+   EN: And ping tells how long a packet took to reach the server and come back. The lower, the better.
+
+94. HI: अब एक बात, जो बहुत लोगों को Confuse करती है। Megabit, और Megabyte, दोनों अलग हैं।
+   HG: Ab ek baat, jo bahut logon ko confuse karti hai. Megabit, aur megabyte, dono alag hain.
+   EN: Now something that confuses a lot of people: megabit and megabyte are different.
+
+95. HI: Speed, Megabits में नापी जाती है, और File का Size, Megabytes में। एक Byte में आठ Bits होते हैं।
+   HG: Speed, megabits mein naapi jaati hai, aur file ka size, megabytes mein. Ek byte mein 8 bits hote hain.
+   EN: Speed is measured in megabits, and file size in megabytes. One byte has 8 bits.
+
+96. HI: यानी अगर आपका Plan सौ Megabit का है, तो एक Second में ज़्यादा से ज़्यादा, लगभग साढ़े बारह Megabyte की File Download होगी।
+   HG: Yaani agar aapka plan 100 megabit ka hai, toh ek second mein zyaada se zyaada, lagbhag saadhe 12 megabyte ki file download hogi.
+   EN: So if your plan is 100 megabits, at most a file of about 12.5 megabytes will download in one second.
+
+97. HI: वैसे HD Video के लिए लगभग पाँच Megabit काफ़ी है, और 4K Video के लिए लगभग बीस Megabit।
+   HG: Waise HD video ke liye lagbhag 5 megabit kaafi hai, aur 4K video ke liye lagbhag 20 megabit.
+   EN: By the way, about 5 megabits is enough for HD video, and about 20 megabits for 4K video.
+
+98. HI: और याद रखिए, Plan की Speed पूरे घर में Share होती है। जितने ज़्यादा Devices, उतना छोटा हिस्सा हर एक को।
+   HG: Aur yaad rakhiye, plan ki speed poore ghar mein share hoti hai. Jitne zyaada devices, utna chhota hissa har ek ko.
+   EN: And remember, your plan's speed is shared across the whole home. The more devices, the smaller each one's share.
+
+
+### MYTH OR FACT?
+
+99. HI: अब कुछ ग़लतफ़हमियाँ दूर करते हैं। Myth, या Fact?
+   HG: Ab kuch galatfehmiyan door karte hain. Myth, ya fact?
+   EN: Now let's clear up some misconceptions. Myth or fact?
+
+100. HI: पहला। Wi-Fi के पूरे Signal का मतलब है, तेज़ Internet।
+   HG: Pehla. Wi-Fi ke poore signal ka matlab hai, tez internet.
+   EN: First: full Wi-Fi signal means fast internet.
+
+101. HI: ये Myth है। Signal सिर्फ़ ये बताता है, कि Router से Connection कितना मज़बूत है। Internet की Speed, आपके Plan पर निर्भर करती है।
+   HG: Ye myth hai. Signal sirf ye batata hai, ki router se connection kitna mazboot hai. Internet ki speed, aapke plan par nirbhar karti hai.
+   EN: That's a myth. The signal only tells how strong your connection to the router is. Internet speed depends on your plan.
+
+102. HI: दूसरा। Wi-Fi का पूरा नाम, Wireless Fidelity है।
+   HG: Doosra. Wi-Fi ka poora naam, Wireless Fidelity hai.
+   EN: Second: Wi-Fi stands for Wireless Fidelity.
+
+103. HI: ये भी Myth है। Wi-Fi सिर्फ़ एक Brand Name है, जो इसलिए रखा गया, कि याद रखने में आसान हो। इसका कोई Full Form नहीं है।
+   HG: Ye bhi myth hai. Wi-Fi sirf ek brand name hai, jo isliye rakha gaya, ki yaad rakhne mein aasaan ho. Iska koi full form nahi hai.
+   EN: That's a myth too. Wi-Fi is just a brand name, chosen because it's easy to remember. It has no full form.
+
+104. HI: तीसरा। Incognito Mode में कोई नहीं देख सकता, कि आप क्या खोल रहे हैं।
+   HG: Teesra. Incognito mode mein koi nahi dekh sakta, ki aap kya khol rahe hain.
+   EN: Third: in incognito mode, nobody can see what you're opening.
+
+105. HI: ये भी Myth है। Incognito सिर्फ़ आपके Phone में History Save नहीं करता। आपकी Internet Company फिर भी देख सकती है, कि आप किस Website पर गए।
+   HG: Ye bhi myth hai. Incognito sirf aapke phone mein history save nahi karta. Aapki internet company phir bhi dekh sakti hai, ki aap kis website par gaye.
+   EN: That's also a myth. Incognito only stops your phone from saving history. Your internet company can still see which websites you visited.
+
+106. HI: चौथा। Router को कभी-कभी Restart करने से, Wi-Fi ठीक हो जाता है।
+   HG: Chautha. Router ko kabhi-kabhi restart karne se, Wi-Fi theek ho jaata hai.
+   EN: Fourth: restarting the router now and then fixes the Wi-Fi.
+
+107. HI: ये Fact है। Restart करने से Router की Memory साफ़ हो जाती है, और वो अक्सर एक कम भीड़ वाला Channel चुन लेता है।
+   HG: Ye fact hai. Restart karne se router ki memory saaf ho jaati hai, aur woh aksar ek kam bheed wala channel chun leta hai.
+   EN: That's a fact. A restart clears the router's memory, and it often picks a less crowded channel.
+
+
+### KEEP YOUR WI-FI SAFE
+
+108. HI: अब बात करते हैं Safety की। क्योंकि आपका Wi-Fi, आपके घर का Digital दरवाज़ा है।
+   HG: Ab baat karte hain safety ki. Kyunki aapka Wi-Fi, aapke ghar ka digital darwaaza hai.
+   EN: Now let's talk about safety, because your Wi-Fi is the digital door of your home.
+
+109. HI: सबसे पहले, Wi-Fi का Password मज़बूत रखिए। कम से कम बारह Characters, जिसमें Letters, Numbers और Symbols हों।
+   HG: Sabse pehle, Wi-Fi ka password mazboot rakhiye. Kam se kam 12 characters, jismein letters, numbers aur symbols hon.
+   EN: First, keep a strong Wi-Fi password: at least 12 characters, with letters, numbers and symbols.
+
+110. HI: Router की Settings में Security के लिए, WPA2 या WPA3 चुनिए। WPA3 सबसे नया, और सबसे सुरक्षित है।
+   HG: Router ki settings mein security ke liye, WPA2 ya WPA3 chuniye. WPA3 sabse naya, aur sabse surakshit hai.
+   EN: In the router settings, choose WPA2 or WPA3 for security. WPA3 is the newest and the safest.
+
+111. HI: Router का अपना एक Admin Password भी होता है, जो अक्सर बहुत आसान रखा होता है। उसे ज़रूर बदल दीजिए।
+   HG: Router ka apna ek admin password bhi hota hai, jo aksar bahut aasaan rakha hota hai. Use zaroor badal dijiye.
+   EN: The router also has its own admin password, often a very easy one. Be sure to change it.
+
+112. HI: घर आए मेहमानों के लिए, Guest Network चालू कर दीजिए। इससे उन्हें Internet मिलेगा, लेकिन आपके Devices तक पहुँच नहीं।
+   HG: Ghar aaye mehmaanon ke liye, guest network chaalu kar dijiye. Isse unhein internet milega, lekin aapke devices tak pahunch nahi.
+   EN: For guests at home, turn on a guest network. They'll get internet, but no access to your devices.
+
+113. HI: अब Public Wi-Fi की बात। जैसे Railway Station, Cafe या Airport का Free Wi-Fi।
+   HG: Ab public Wi-Fi ki baat. Jaise railway station, cafe ya airport ka free Wi-Fi.
+   EN: Now about public Wi-Fi, like the free Wi-Fi at a railway station, cafe or airport.
+
+114. HI: ऐसे Network पर, Banking या Payment करने से बचिए।
+   HG: Aise network par, banking ya payment karne se bachiye.
+   EN: Avoid banking or payments on such networks.
+
+115. HI: क्योंकि कोई भी, मिलते-जुलते नाम का नक़ली Wi-Fi बनाकर, आपका Data देखने की कोशिश कर सकता है।
+   HG: Kyunki koi bhi, milte-julte naam ka naqli Wi-Fi banaakar, aapka data dekhne ki koshish kar sakta hai.
+   EN: Because anyone can create a fake Wi-Fi with a similar name and try to watch your data.
+
+116. HI: और हमेशा देखिए, कि Website के Address में ताले का निशान हो। इसका मतलब है, कि आपका Data Lock होकर जा रहा है।
+   HG: Aur hamesha dekhiye, ki website ke address mein taale ka nishaan ho. Iska matlab hai, ki aapka data lock hokar ja raha hai.
+   EN: And always check for the lock sign in the website's address. It means your data is travelling locked.
+
+117. HI: बीच-बीच में Router की Settings में ये भी देख लीजिए, कि कौन-कौन से Devices जुड़े हैं। कोई अनजान Device दिखे, तो Password बदल दीजिए।
+   HG: Beech-beech mein router ki settings mein ye bhi dekh lijiye, ki kaun-kaun se devices jude hain. Koi anjaan device dikhe, toh password badal dijiye.
+   EN: Now and then, check in the router settings which devices are connected. If you see an unknown device, change the password.
+
+
+### FASTER WI-FI AT HOME
+
+118. HI: और आख़िर में, घर का Wi-Fi तेज़ करने के कुछ आसान Tips।
+   HG: Aur aakhir mein, ghar ka Wi-Fi tez karne ke kuch aasaan tips.
+   EN: And finally, some easy tips to make your home Wi-Fi faster.
+
+119. HI: पहला। Router को घर के बीच में, और थोड़ी ऊँचाई पर रखिए। कोने में, या अलमारी के अंदर नहीं।
+   HG: Pehla. Router ko ghar ke beech mein, aur thodi oonchaai par rakhiye. Kone mein, ya almaari ke andar nahi.
+   EN: First: keep the router in the middle of the house, a little high. Not in a corner or inside a cupboard.
+
+120. HI: दूसरा। Router को Microwave, मोटी दीवारों, और लोहे की चीज़ों से दूर रखिए।
+   HG: Doosra. Router ko microwave, moti deewaron, aur lohe ki cheezon se door rakhiye.
+   EN: Second: keep the router away from the microwave, thick walls and metal objects.
+
+121. HI: तीसरा। Router के पास हों, तो 5 Gigahertz चुनिए, और दूर वाले कमरे में 2.4 Gigahertz।
+   HG: Teesra. Router ke paas hon, toh 5 gigahertz chuniye, aur door wale kamre mein 2.4 gigahertz.
+   EN: Third: near the router, choose 5 gigahertz, and in a far room, 2.4 gigahertz.
+
+122. HI: चौथा। TV या Computer जैसे Devices, जो एक जगह रहते हैं, उन्हें LAN Cable से जोड़ दीजिए। Cable हमेशा Wi-Fi से ज़्यादा भरोसेमंद होती है।
+   HG: Chautha. TV ya computer jaise devices, jo ek jagah rehte hain, unhein LAN cable se jod dijiye. Cable hamesha Wi-Fi se zyaada bharosemand hoti hai.
+   EN: Fourth: connect devices that stay in one place, like a TV or computer, with a LAN cable. A cable is always more reliable than Wi-Fi.
+
+123. HI: पाँचवाँ। घर बड़ा है, तो Mesh Wi-Fi लगाइए। इसमें दो-तीन छोटे Routers मिलकर, पूरे घर में एक जैसा Signal देते हैं।
+   HG: Paanchvaan. Ghar bada hai, toh mesh Wi-Fi lagaiye. Ismein do-teen chhote routers milkar, poore ghar mein ek jaisa signal dete hain.
+   EN: Fifth: if your home is big, use mesh Wi-Fi. Two or three small routers work together to give an even signal across the home.
+
+124. HI: और छठा। Router का Software, समय-समय पर Update करते रहिए।
+   HG: Aur chhatha. Router ka software, samay-samay par update karte rahiye.
+   EN: And sixth: keep updating the router's software from time to time.
+
+
+### THE WHOLE JOURNEY
+
+125. HI: तो चलिए, पूरा सफ़र एक बार फिर देख लेते हैं।
+   HG: Toh chaliye, poora safar ek baar phir dekh lete hain.
+   EN: So let's look at the whole journey once more.
+
+126. HI: आप Play दबाते हैं। आपका Phone, Radio Waves से Router को Request भेजता है।
+   HG: Aap play dabaate hain. Aapka phone, radio waves se router ko request bhejta hai.
+   EN: You press play. Your phone sends a request to the router over radio waves.
+
+127. HI: Router उसे Fiber Cable से, आपकी Internet Company तक पहुँचाता है।
+   HG: Router use fibre cable se, aapki internet company tak pahunchaata hai.
+   EN: The router takes it through the fibre cable to your internet company.
+
+128. HI: DNS, Server का Address बताता है। और Request, ज़मीन और समुद्र के नीचे की Cables से होकर, Server तक पहुँचती है।
+   HG: DNS, server ka address batata hai. Aur request, zameen aur samudra ke neeche ki cables se hokar, server tak pahunchti hai.
+   EN: DNS gives the server's address, and the request travels through cables under the ground and the sea to the server.
+
+129. HI: Server, Video को Packets में काटकर वापस भेजता है, और आपका Phone उन्हें जोड़कर, Video चला देता है।
+   HG: Server, video ko packets mein kaatkar waapas bhejta hai, aur aapka phone unhein jodkar, video chala deta hai.
+   EN: The server cuts the video into packets and sends it back, and your phone joins them and plays the video.
+
+130. HI: और ये सब, एक Second से भी कम में।
+   HG: Aur ye sab, ek second se bhi kam mein.
+   EN: And all of this in less than a second.
+
+131. HI: अगली बार जब कोई Video तुरंत चल जाए, तो याद कीजिएगा, कि उसके पीछे कितना लंबा सफ़र छुपा है।
+   HG: Agli baar jab koi video turant chal jaaye, toh yaad kijiyega, ki uske peeche kitna lamba safar chhupa hai.
+   EN: Next time a video plays instantly, remember how long a journey is hidden behind it.
+
+132. HI: अगर आपको ये Video अच्छा लगा हो, तो इसे Like कीजिए, अपने दोस्तों के साथ Share कीजिए, और Channel को Subscribe ज़रूर कीजिए।
+   HG: Agar aapko ye video achha laga ho, toh ise like kijiye, apne doston ke saath share kijiye, aur channel ko subscribe zaroor kijiye.
+   EN: If you liked this video, please like it, share it with your friends, and do subscribe to the channel.
+
+133. HI: Comment में बताइए, कि अगला Video किस Topic पर चाहिए। Thank you!
+   HG: Comment mein bataiye, ki agla video kis topic par chahiye. Thank you!
+   EN: Tell us in the comments which topic you want next. Thank you!

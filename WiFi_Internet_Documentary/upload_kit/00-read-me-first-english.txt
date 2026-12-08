@@ -1,0 +1,29 @@
+How Wi-Fi & the Internet Work – YouTube Upload Kit
+==================================================
+
+01-upload-wifi-internet-video/  (everything here goes to YouTube)
+  • wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4
+      – final video (12:57, 1920×1080, 30 fps, -14 LUFS, no burned-in subtitles)
+  • 3 thumbnails (A, B, C) – add all three in YouTube Studio → "Test & Compare"
+  • wifi-internet-kaise-kaam-karta-hai-youtube-title-description-tags.txt
+      – 3 titles (one per thumbnail), description, chapters, FAQ, tags
+        (Hindi main + Hinglish + English)
+  • Subtitles (SRT):
+      – ...-hindi-subtitles.srt     → language "Hindi"
+      – ...-hinglish-subtitles.srt  → language "Hindi (Latin)"
+      – ...-english-subtitles.srt   → language "English"
+
+Upload steps:
+  1. Upload the video, language = Hindi.
+  2. Paste title [A] and the description, add the tags.
+  3. Set thumbnail A, then add A, B and C in "Test & Compare".
+  4. Subtitles → upload all three SRT files with the languages above.
+  5. Languages → add the English title/description (Part 3 of the txt file).
+  6. The video is about 13 minutes long, so mid-roll ads can be placed.
+
+03-extra-files-upload-nahi-karna/  (for your records only – do not upload)
+  • voiceover script (Hindi / Hinglish / English)
+  • theme note (this video's look and how it differs from earlier videos)
+
+Note: All names and numbers (e.g. SBK Fibernet, IP addresses, speeds) are illustrative.
+This channel is not affiliated with any internet provider, telecom company, router brand or app.
