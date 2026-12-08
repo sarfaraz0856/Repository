@@ -23,502 +23,494 @@ First, search for NSDL PAN or Protean PAN in your browser.
 NSDL is now called Protean, so don't worry, both are the same.
 
 7
-00:00:31,752 --> 00:00:37,787
+00:00:31,752 --> 00:00:37,006
 In the results, click only the official proteantech.in site, not an agent or fake site.
 
 8
-00:00:38,742 --> 00:00:42,746
+00:00:37,961 --> 00:00:41,965
 First, open this official Protean website in your browser.
 
 9
-00:00:43,128 --> 00:00:47,967
+00:00:42,347 --> 00:00:47,186
 It clearly says that from 1 April 2026, new forms apply for a new PAN.
 
 10
-00:00:48,349 --> 00:00:51,528
+00:00:47,568 --> 00:00:50,747
 For Indian citizens, Form No. 93 is now used.
 
 11
-00:00:51,910 --> 00:00:55,491
+00:00:51,129 --> 00:00:54,710
 Fill this form only if you have never applied for a PAN before.
 
 12
-00:00:55,873 --> 00:01:00,643
+00:00:55,092 --> 00:00:59,862
 This form is for Indian citizens; citizens living abroad also use this form.
 
 13
-00:01:01,025 --> 00:01:05,526
+00:01:00,244 --> 00:01:04,091
 Remember, holding more than one PAN is illegal.
 
 14
-00:01:06,708 --> 00:01:09,487
+00:01:05,273 --> 00:01:08,052
 Before applying, check the list of documents.
 
 15
-00:01:09,869 --> 00:01:14,180
+00:01:08,434 --> 00:01:12,745
 You need three kinds of proof: Identity, Address and Date of Birth.
 
 16
-00:01:14,562 --> 00:01:17,958
+00:01:13,126 --> 00:01:16,523
 Look carefully: Aadhaar works for Identity and Address.
 
 17
-00:01:18,340 --> 00:01:20,354
+00:01:16,905 --> 00:01:18,918
 But for Date of Birth, it says No.
 
 18
-00:01:20,735 --> 00:01:26,090
-So for Date of Birth, keep a document like a passport, driving licence or voter ID.
+00:01:19,300 --> 00:01:24,796
+So for date of birth, keep a document like a birth certificate, passport, driving licence or voter ID.
 
 19
-00:01:26,472 --> 00:01:29,716
+00:01:25,178 --> 00:01:27,978
 A Class 10 marksheet also works as Date of Birth proof.
 
 20
-00:01:30,098 --> 00:01:33,799
+00:01:28,360 --> 00:01:32,061
 A ration card with your photo works only as Identity proof.
 
 21
-00:01:34,181 --> 00:01:41,347
+00:01:32,443 --> 00:01:38,687
 Electricity bill, water bill or bank statement work as Address proof, but must not be older than three months.
 
 22
-00:01:41,729 --> 00:01:48,350
+00:01:39,069 --> 00:01:43,879
 For those born on or after 1 October 2023, a birth certificate is mandatory.
 
 23
-00:01:49,532 --> 00:01:50,565
+00:01:45,061 --> 00:01:46,094
 Now let's look at the fees.
 
 24
-00:01:50,946 --> 00:01:57,076
-If you send documents by post (physical mode), the PAN card fee is ₹107.
+00:01:46,475 --> 00:01:50,625
+If you want the physical PAN card delivered home, the fee is up to Rs. 107.
 
 25
-00:01:57,458 --> 00:02:02,274
-In paperless mode (e-KYC & e-Sign), the fee is ₹101.
+00:01:51,006 --> 00:01:54,751
+And if you only need the e-PAN, the fee in paperless mode is Rs. 66.
 
 26
-00:02:02,655 --> 00:02:07,164
-If you only need an e-PAN, it costs ₹72 in physical mode.
+00:01:55,133 --> 00:01:59,659
+If the PAN card is to be sent to an address outside India, the fee is up to Rs. 1,017.
 
 27
-00:02:07,545 --> 00:02:10,034
-And in paperless mode, this fee is ₹66.
-
-28
-00:02:10,415 --> 00:02:13,786
-Choosing e-Sign adds a separate charge of ₹5.90.
-
-29
-00:02:14,168 --> 00:02:19,458
-If the PAN card is to be sent to an address outside India, the fee is over ₹1,000.
-
-30
-00:02:19,840 --> 00:02:24,596
+00:02:00,041 --> 00:02:04,797
 All these fees include taxes; treat the fee shown on the site while applying as final.
 
-31
-00:02:25,778 --> 00:02:30,675
+28
+00:02:05,979 --> 00:02:10,304
 Clicking the Apply link opens this Online PAN Application page.
 
-32
-00:02:31,057 --> 00:02:34,509
+29
+00:02:10,685 --> 00:02:13,767
 First, click the PAN Application Type dropdown.
 
-33
-00:02:34,891 --> 00:02:38,840
+30
+00:02:14,149 --> 00:02:18,098
 Then choose the Form No. 93, Indian Citizen option here.
 
-34
-00:02:39,222 --> 00:02:43,163
+31
+00:02:18,480 --> 00:02:22,421
 Notice: once you choose Form 93, the Applicant Category dropdown disappears.
 
-35
-00:02:43,545 --> 00:02:46,568
-Now fill in your name: First, Middle and Last Name.
+32
+00:02:22,803 --> 00:02:29,945
+Now fill your name: first name here, like Amit; middle name here, like Kumar; and last name or surname here, like Verma.
 
-36
-00:02:47,817 --> 00:02:50,555
+33
+00:02:30,326 --> 00:02:33,064
 Do read the red note at the top.
 
-37
-00:02:50,936 --> 00:02:54,784
+34
+00:02:33,445 --> 00:02:36,411
 If your Aadhaar name has initials, write the full name here.
 
-38
-00:02:55,165 --> 00:03:00,015
-The name as per Aadhaar is filled separately later, and that name is printed on the PAN card.
+35
+00:02:36,793 --> 00:02:41,498
+The name as per Aadhaar is entered again in another box later; that name is printed on the PAN card.
 
-39
-00:03:00,396 --> 00:03:03,245
+36
+00:02:41,880 --> 00:02:44,729
 Now enter Date of Birth, Email ID and Mobile Number.
 
-40
-00:03:05,033 --> 00:03:09,835
+37
+00:02:46,516 --> 00:02:51,319
 Use your own email and mobile, because the token number and updates come there.
 
-41
-00:03:10,217 --> 00:03:11,841
+38
+00:02:51,701 --> 00:02:53,325
 Now tick the consent box.
 
-42
-00:03:12,223 --> 00:03:14,531
+39
+00:02:53,706 --> 00:02:56,014
 Then fill the captcha below and click Submit.
 
-43
-00:03:14,913 --> 00:03:19,615
+40
+00:02:56,395 --> 00:03:01,097
 On submitting, a token number is generated, shown on screen and also sent by email.
 
-44
-00:03:19,996 --> 00:03:24,914
+41
+00:03:01,479 --> 00:03:06,396
 With this token number you can finish an incomplete form later via Resume Application.
 
-45
-00:03:25,295 --> 00:03:30,127
+42
+00:03:06,778 --> 00:03:11,126
 Note: fill the form in English only, and all starred boxes are mandatory.
 
-46
-00:03:30,509 --> 00:03:34,644
+43
+00:03:11,508 --> 00:03:15,642
 Do not add any title like Shri, Dr. or Kumari before the name.
 
-47
-00:03:35,825 --> 00:03:40,163
+44
+00:03:16,824 --> 00:03:21,161
 After submitting, a page like this appears with your token number.
 
-48
-00:03:40,545 --> 00:03:45,106
+45
+00:03:21,543 --> 00:03:25,675
 The token number also comes by email, so don't worry if the form stops midway.
 
-49
-00:03:45,488 --> 00:03:48,985
+46
+00:03:26,057 --> 00:03:29,555
 Note it down somewhere, then click Continue.
 
-50
-00:03:50,167 --> 00:03:53,870
+47
+00:03:30,736 --> 00:03:33,905
 Here you get three options for how to submit your documents.
 
-51
-00:03:54,252 --> 00:03:57,252
+48
+00:03:34,286 --> 00:03:37,286
 The first is Aadhaar based: photo and details come from Aadhaar.
 
-52
-00:03:57,634 --> 00:04:02,673
+49
+00:03:37,668 --> 00:03:42,707
 The second is scan, upload and e-Sign: you upload your own photo and signature.
 
-53
-00:04:03,055 --> 00:04:06,865
+50
+00:03:43,089 --> 00:03:46,025
 In the third, documents have to be sent by post.
 
-54
-00:04:07,246 --> 00:04:13,666
+51
+00:03:46,407 --> 00:03:52,181
 Note: for the first two options your mobile must be linked to Aadhaar, because the OTP comes there.
 
-55
-00:04:14,048 --> 00:04:15,484
+52
+00:03:52,563 --> 00:03:53,998
 So here we choose the second option.
 
-56
-00:04:16,048 --> 00:04:19,714
+53
+00:03:54,563 --> 00:03:58,228
 Then choose below whether you want a physical PAN card or only a soft copy.
 
-57
-00:04:20,139 --> 00:04:25,914
+54
+00:03:58,654 --> 00:04:03,743
 If you choose only the soft copy, the e-PAN comes only by email, so the email ID must be correct.
 
-58
-00:04:27,095 --> 00:04:29,905
+55
+00:04:04,925 --> 00:04:07,734
 Now fill the last four digits of Aadhaar and the name as per Aadhaar.
 
-59
-00:04:30,914 --> 00:04:36,375
-Write the name exactly as printed on the Aadhaar card, with no spelling difference.
+56
+00:04:08,743 --> 00:04:14,296
+Write the name exactly as it is written on the Aadhaar card, with no spelling difference.
 
-60
-00:04:36,757 --> 00:04:38,821
+57
+00:04:14,678 --> 00:04:16,742
 Then choose the title and select gender.
 
-61
-00:04:40,212 --> 00:04:41,665
-Now fill your father's name below.
+58
+00:04:18,133 --> 00:04:23,237
+Now fill your father's name the same way: last name here, first name here, and middle name here.
 
-62
-00:04:44,212 --> 00:04:48,136
+59
+00:04:23,619 --> 00:04:27,543
 Married women must also write the father's name here, not the husband's.
 
-63
-00:04:48,518 --> 00:04:53,314
-Mother's name is optional, but must be filled if you want it printed on the card.
+60
+00:04:27,925 --> 00:04:32,875
+Mother's name is optional, but fill it if you want her name printed on the PAN card.
 
-64
-00:04:53,695 --> 00:04:57,638
-And choose whose name will be printed on the PAN card, then click Next.
+61
+00:04:33,257 --> 00:04:38,130
+Then choose whether the father's or the mother's name will be printed on the PAN card, and click Next.
 
-65
-00:04:58,820 --> 00:05:02,147
+62
+00:04:39,312 --> 00:04:42,639
 Now choose source of income; if there is none, select No income.
 
-66
-00:05:02,529 --> 00:05:07,298
+63
+00:04:43,021 --> 00:04:47,201
 Then choose Residence under Address for Communication; the PAN card comes to this address.
 
-67
-00:05:07,680 --> 00:05:12,440
+64
+00:04:47,583 --> 00:04:52,343
 Then fill your full address: house number, village or building, post office and city.
 
-68
-00:05:13,680 --> 00:05:18,008
+65
+00:04:53,583 --> 00:04:57,911
 Write the same address as on your address proof, or the application may get stuck.
 
-69
-00:05:18,390 --> 00:05:20,092
+66
+00:04:58,293 --> 00:04:59,995
 Now choose the state and enter the PIN code.
 
-70
-00:05:21,845 --> 00:05:25,295
+67
+00:05:01,747 --> 00:05:05,197
 Then check the mobile number and email below and click Next.
 
-71
-00:05:26,476 --> 00:05:31,244
+68
+00:05:06,379 --> 00:05:11,146
 Now the AO Code: AO means Assessing Officer, i.e. the Income Tax office of your area.
 
-72
-00:05:31,625 --> 00:05:35,717
+69
+00:05:11,528 --> 00:05:15,620
 It has four parts: Area Code, AO Type, Range Code and AO Number.
 
-73
-00:05:36,099 --> 00:05:38,627
+70
+00:05:16,002 --> 00:05:18,530
 Now fill the AO Code; for this choose Indian Citizens.
 
-74
-00:05:39,009 --> 00:05:40,922
+71
+00:05:19,275 --> 00:05:21,186
 Then select your state and city.
 
-75
-00:05:42,282 --> 00:05:44,950
+72
+00:05:22,547 --> 00:05:25,215
 Now the list of all Income Tax offices of that city appears below.
 
-76
-00:05:45,332 --> 00:05:49,047
+73
+00:05:25,597 --> 00:05:29,312
 The Area Code has three letters, like PTN for Patna.
 
-77
-00:05:49,429 --> 00:05:52,651
+74
+00:05:29,694 --> 00:05:32,916
 In AO Type, W means Ward and C means Circle.
 
+75
+00:05:33,298 --> 00:05:36,592
+Next to every office it says which city or area it covers.
+
+76
+00:05:36,974 --> 00:05:41,102
+So find the name of your city or area in this list, and read the detail written with it.
+
+77
+00:05:41,484 --> 00:05:44,357
+For example, the Patna district line here belongs to Ward 4(1).
+
 78
-00:05:53,033 --> 00:05:58,584
-Each office shows which area, income level and first letter of name it covers.
-
-79
-00:05:58,965 --> 00:06:04,661
-For example, in Patna district, income below ₹10 lakh and name starting with A means Ward 4(1).
-
-80
-00:06:05,043 --> 00:06:08,747
-So choose the office that covers the first letter of your name.
-
-81
-00:06:09,129 --> 00:06:13,858
+00:05:44,739 --> 00:05:49,133
 Now pick your area's AO Code from the list; the boxes above fill automatically.
 
-82
-00:06:14,240 --> 00:06:19,206
-If unsure, ask your nearest Income Tax office; do not pick a wrong AO Code.
+79
+00:05:49,515 --> 00:05:50,678
+Then click Next.
 
-83
-00:06:20,388 --> 00:06:25,796
+80
+00:05:52,496 --> 00:05:57,905
 This is the documents page with three dropdowns: Identity, Address and Date of Birth proof.
 
-84
-00:06:26,178 --> 00:06:33,590
+81
+00:05:58,286 --> 00:06:05,106
 Click the first dropdown to see options like Aadhaar card, passport, driving licence, voter ID and ration card.
 
-85
-00:06:33,972 --> 00:06:38,805
+82
+00:06:05,488 --> 00:06:10,322
 Choose the document you have; most people choose Aadhaar card here.
 
-86
-00:06:39,187 --> 00:06:46,652
+83
+00:06:10,704 --> 00:06:18,168
 Open the Address proof dropdown: besides Aadhaar it has electricity bill, bank statement and post office passbook.
 
-87
-00:06:47,034 --> 00:06:49,558
+84
+00:06:18,550 --> 00:06:21,075
 Here too we choose Aadhaar card.
 
-88
-00:06:49,940 --> 00:06:55,083
+85
+00:06:21,456 --> 00:06:25,482
 Now open Date of Birth proof and notice: Aadhaar card is not in this list.
 
-89
-00:06:55,465 --> 00:06:58,932
-But for Date of Birth proof, choose a document like a Class 10 marksheet or passport.
+86
+00:06:25,864 --> 00:06:30,695
+So for date of birth proof, choose a document like a birth certificate, class 10 marksheet or passport.
 
-90
-00:06:59,314 --> 00:07:03,279
+87
+00:06:31,076 --> 00:06:35,043
 Remember, you must upload a copy of the same document you choose here.
 
-91
-00:07:03,661 --> 00:07:06,939
+88
+00:06:35,425 --> 00:06:38,702
 Then choose Himself or Herself in the declaration and write your place.
 
-92
-00:07:08,097 --> 00:07:11,228
+89
+00:06:39,861 --> 00:06:42,992
 Now upload photo and signature; first understand their size.
 
-93
-00:07:11,610 --> 00:07:16,029
+90
+00:06:43,374 --> 00:06:47,793
 The photo should be passport size: 3.5 cm tall and 2.5 cm wide.
 
-94
-00:07:16,411 --> 00:07:19,537
+91
+00:06:48,175 --> 00:06:51,301
 Format JPEG, file size under 50 KB.
 
-95
-00:07:19,919 --> 00:07:24,202
+92
+00:06:51,683 --> 00:06:55,965
 Take a clear photo with your phone against a white or light background.
 
-96
-00:07:24,584 --> 00:07:29,095
+93
+00:06:56,347 --> 00:07:00,858
 Then crop it in any photo resize app or website and bring it under 50 KB.
 
-97
-00:07:29,476 --> 00:07:35,404
+94
+00:07:01,240 --> 00:07:07,167
 For the signature, sign with a black pen on white paper, photograph it, then crop and resize the same way.
 
-98
-00:07:35,785 --> 00:07:39,758
+95
+00:07:07,549 --> 00:07:11,272
 Make one PDF of the documents with each page under 300 KB.
 
-99
-00:07:40,140 --> 00:07:44,620
+96
+00:07:11,654 --> 00:07:16,134
 The size limits are also written on the upload page; do check them once.
 
-100
-00:07:45,802 --> 00:07:49,615
+97
+00:07:17,315 --> 00:07:21,128
 Now upload your photo and signature; both must be in JPEG format.
 
-101
-00:07:49,996 --> 00:07:52,488
+98
+00:07:21,510 --> 00:07:24,002
 Once uploaded, the file name and a green tick appear here.
 
-102
-00:07:52,870 --> 00:07:58,005
+99
+00:07:24,384 --> 00:07:28,932
 If the file is too big the site shows an error; make it smaller and upload again.
 
-103
-00:07:58,386 --> 00:08:01,638
+100
+00:07:29,314 --> 00:07:32,565
 Then upload the documents PDF and click Submit.
 
-104
-00:08:02,820 --> 00:08:08,075
+101
+00:07:33,747 --> 00:07:39,002
 Re-check name, date of birth and address here, because changes are difficult after payment.
 
-105
-00:08:08,456 --> 00:08:11,892
+102
+00:07:39,384 --> 00:07:42,819
 Now check the whole form carefully once, then click Proceed.
 
-106
-00:08:12,274 --> 00:08:15,864
+103
+00:07:43,201 --> 00:07:46,791
 Now choose the payment mode and tick the Terms box.
 
-107
-00:08:16,245 --> 00:08:19,685
+104
+00:07:47,173 --> 00:07:50,612
 The fee includes application fee, GST and the e-Sign charge.
 
-108
-00:08:20,066 --> 00:08:23,484
+105
+00:07:50,994 --> 00:07:54,411
 The total fee is shown here; then click Proceed to Payment.
 
-109
-00:08:23,865 --> 00:08:26,113
+106
+00:07:54,793 --> 00:07:57,040
 Now pay by UPI, card or net banking.
 
-110
-00:08:26,956 --> 00:08:29,740
+107
+00:07:57,884 --> 00:08:00,156
 Do not close or refresh the page during payment.
 
-111
-00:08:30,122 --> 00:08:32,241
+108
+00:08:00,538 --> 00:08:02,656
 As soon as the payment succeeds, click Continue.
 
-112
-00:08:33,031 --> 00:08:38,315
+109
+00:08:03,447 --> 00:08:08,122
 If money is debited but the page does not move ahead, check the transaction status option on the site.
 
-113
-00:08:39,497 --> 00:08:43,650
+110
+00:08:09,304 --> 00:08:13,456
 Now do Aadhaar authentication: tick here and click Authenticate.
 
-114
-00:08:44,032 --> 00:08:46,528
+111
+00:08:13,838 --> 00:08:16,335
 For this too, your mobile number must be linked to Aadhaar.
 
-115
-00:08:46,910 --> 00:08:50,807
+112
+00:08:16,716 --> 00:08:20,614
 Then an OTP comes on the Aadhaar-linked mobile; enter it and submit.
 
-116
-00:08:51,189 --> 00:08:53,282
+113
+00:08:20,995 --> 00:08:23,088
 Do not share this OTP with anyone.
 
-117
-00:08:53,664 --> 00:08:57,559
+114
+00:08:23,470 --> 00:08:27,365
 Now for e-Sign, you verify with an OTP again.
 
-118
-00:08:58,755 --> 00:09:02,385
+115
+00:08:28,561 --> 00:08:32,192
 After this, your application is submitted and you get the acknowledgement.
 
-119
-00:09:02,767 --> 00:09:07,012
+116
+00:08:32,574 --> 00:08:36,818
 Keep this 15-digit acknowledgement number safe; status is checked with it.
 
-120
-00:09:07,394 --> 00:09:09,955
+117
+00:08:37,200 --> 00:08:41,702
+Download the acknowledgement PDF from here, save it, and take a printout too.
+
+118
+00:08:42,084 --> 00:08:44,645
 The password of its PDF is your date of birth.
 
-121
-00:09:10,336 --> 00:09:15,712
+119
+00:08:45,026 --> 00:08:50,402
 For example, if born on 2 January 2002, the password is 02012002.
 
-122
-00:09:16,094 --> 00:09:20,382
+120
+00:08:50,784 --> 00:08:54,175
 If everything is in order, the PAN card is normally dispatched in about two weeks.
 
-123
-00:09:20,764 --> 00:09:23,037
+121
+00:08:54,556 --> 00:08:56,830
 And the e-PAN comes to your email ID as a PDF.
 
-124
-00:09:24,219 --> 00:09:29,461
+122
+00:08:58,012 --> 00:09:02,998
 Now, checking status: you can track it three days after applying.
 
-125
-00:09:29,843 --> 00:09:32,696
+123
+00:09:03,380 --> 00:09:06,234
 Here, in Application Type, choose PAN – New / Change Request.
 
-126
-00:09:33,078 --> 00:09:36,385
+124
+00:09:06,615 --> 00:09:09,922
 Then enter the acknowledgement number and submit to see your status.
 
-127
-00:09:36,766 --> 00:09:39,549
+125
+00:09:10,304 --> 00:09:13,086
 The status shows how far your application has progressed.
 
-128
-00:09:39,931 --> 00:09:45,015
+126
+00:09:13,468 --> 00:09:17,911
 You can also call the Protean call centre to ask the status; the number is on screen.
 
-129
-00:09:46,015 --> 00:09:50,573
+127
+00:09:18,911 --> 00:09:23,469
 So friends, this is how you apply for a new PAN card online on Protean's website.
 
-130
-00:09:50,955 --> 00:09:53,395
+128
+00:09:23,851 --> 00:09:25,442
 The full checklist is in the description.
 
-131
-00:09:53,777 --> 00:10:00,084
+129
+00:09:25,824 --> 00:09:32,130
 If you liked the video, please like and share, and subscribe to Service Queries. Thank you!
 

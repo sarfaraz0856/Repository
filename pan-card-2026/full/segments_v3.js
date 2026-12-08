@@ -50,14 +50,14 @@ module.exports = {
   })),
 
   D: ext('D', (L) => ({
-    scrolls: [{ a: s(L, 6, 0), z: s(L, 6, 0.9), sel: 'tr:has(td:text-is("1,017")) >> nth=0', frac: 0.45 }],
-    hl: [{ a: s(L, 6, 1.0), z: e(L, 6, 0.3), sel: 'tr:has(td:text-is("1,017")) >> nth=0' }],
+    scrolls: [{ a: s(L, 3, 0), z: s(L, 3, 0.9), sel: 'tr:has(td:text-is("1,017")) >> nth=0', frac: 0.45 }],
+    hl: [{ a: s(L, 3, 1.0), z: e(L, 3, 0.3), sel: 'tr:has(td:text-is("1,017")) >> nth=0' }],
     calls: [
-      { a: s(L, 6, 1.2), z: e(L, 6, 0.3), sel: 'tr:has(td:text-is("1,017")) >> nth=0', pos: 'below', ox: 200, cls: 'b', html: 'India ke bahar ka address: ₹1,000 se upar' },
-      { a: s(L, 7, 0.2), z: e(L, 7, 0.5), x: 380, y: 260, cls: 'g', html: 'Saari fees taxes ke saath<small>Final fees wahi, jo apply karte time site dikhaye</small>' },
+      { a: s(L, 3, 1.2), z: e(L, 3, 0.3), sel: 'tr:has(td:text-is("1,017")) >> nth=0', pos: 'below', ox: 200, cls: 'b', html: 'India ke bahar ka address: ₹1,017<small>Paperless mode mein ₹1,011</small>' },
+      { a: s(L, 4, 0.2), z: e(L, 4, 0.5), x: 380, y: 260, cls: 'g', html: 'Saari fees taxes ke saath<small>Final fees wahi, jo apply karte time site dikhaye</small>' },
     ],
-    zoom: [{ a: s(L, 1, 0.3), z: e(L, 1, 0.1), sel: 'tr:has(td:text-is("107")) >> nth=1', k: 1.3 }, { a: s(L, 3, 1.1), z: e(L, 4, 0.1), sel: 'tr:has(td:text-is("72")) >> nth=1', k: 1.25 }],
-    cursor: [{ at: s(L, 6, 1.0), sel: 'tr:has(td:text-is("1,017")) >> nth=0 >> td >> nth=3' }],
+    zoom: [{ a: s(L, 1, 0.3), z: e(L, 1, 0.1), sel: 'tr:has(td:text-is("107")) >> nth=1', k: 1.3 }, { a: s(L, 2, 1.1), z: e(L, 2, 0.1), sel: 'tr:has(td:text-is("66")) >> nth=0', k: 1.25 }],
+    cursor: [{ at: s(L, 3, 1.0), sel: 'tr:has(td:text-is("1,017")) >> nth=0 >> td >> nth=3' }],
   })),
 
   E: ext('E', (L) => ({

@@ -1,5 +1,18 @@
 """Segment timeline from voice line durations.  python build_timeline.py <voice_dir|--estimate> <out.json>"""
 import json, os, sys, wave
+import numpy as np
+
+
+def chunk_starts(wp):
+    """Start times (s) of the comma-chunks inside a line: chunks are joined by >=0.11 s of digital silence."""
+    with wave.open(wp) as w:
+        sr = w.getframerate(); a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16)
+        if w.getnchannels() > 1: a = a[::w.getnchannels()]
+    z = np.abs(a) <= 1; out = [0.0]; i = 0; n = len(a); g = int(0.11 * sr)
+    edges = np.flatnonzero(np.diff(np.concatenate([[0], z.astype(np.int8), [0]])))
+    for st, en in zip(edges[::2], edges[1::2]):
+        if en - st >= g and st > 0 and en < n: out.append(round(en / sr, 3))
+    return out
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 script = json.load(open(sys.argv[3] if len(sys.argv) > 3 else f"{HERE}/script.json"))
@@ -11,9 +24,9 @@ MIN_SLOT = {  # seconds from a line's start to the next line's start (room for o
     "G": {0: 1.5}, "H": {1: 1.6, 2: 3.0},
     "S": {0: 4.6},
     "T1": {2: 2.4}, "T2": {5: 2.2, 6: 4.5}, "T3": {0: 4.2, 2: 3.8, 3: 4.4, 6: 3.8}, "T4": {0: 3.6, 1: 2.6, 2: 6.6, 4: 3.8, 5: 4.0},
-    "T5": {2: 3.0, 3: 3.6, 10: 4.6, 11: 3.2}, "T6": {1: 7.2, 3: 6.8, 5: 3.0, 6: 3.2, 8: 4.2},
+    "T5": {2: 3.6, 3: 3.6, 10: 4.6, 11: 2.4}, "T6": {1: 7.2, 3: 6.8, 5: 3.0, 6: 4.4, 8: 4.2},
     "T6U": {0: 4.2, 3: 3.2}, "T7": {1: 3.4, 2: 3.8, 4: 3.4, 5: 3.4, 7: 3.2},
-    "T8": {0: 4.0, 2: 4.4, 4: 5.6},
+    "T8": {0: 4.0, 2: 4.4, 4: 5.6, 7: 3.6},
 }
 GAP, TAIL = 0.42, 0.75
 src = sys.argv[1]
@@ -31,6 +44,7 @@ for name in ORDER:
             with wave.open(wp) as w:
                 d = w.getnframes() / w.getframerate()
         lines.append({"start": round(t, 3), "end": round(t + d, 3), "idx": idx, "dur": round(d, 3), "wav": script[idx][4] if len(script[idx]) > 4 else None})
+        if src != "--estimate": lines[-1]["cs"] = chunk_starts(wp)
         t += max(d + GAP, MIN_SLOT.get(name, {}).get(k, 0))
         idx += 1
     dur = round(max(lines[-1]["end"], t - GAP) + TAIL, 3)

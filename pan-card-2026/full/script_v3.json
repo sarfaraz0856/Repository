@@ -120,10 +120,10 @@
  ],
  [
   "C",
-  "तो डेट ऑफ बर्थ के लिए, पासपोर्ट, ड्राइविंग लाइसेंस, या वोटर आईडी जैसा कोई डॉक्यूमेंट रखिए।",
-  "To Date of Birth ke liye, passport, driving licence, ya voter ID jaisa koi document rakhiye.",
-  "So for Date of Birth, keep a document like a passport, driving licence or voter ID.",
-  "voice_fix/line_017.wav"
+  "तो डेट ऑफ बर्थ के लिए, बर्थ सर्टिफिकेट, पासपोर्ट, ड्राइविंग लाइसेंस, या वोटर आईडी जैसा कोई डॉक्यूमेंट रखिए।",
+  "To date of birth ke liye, birth certificate, passport, driving licence, ya voter ID jaisa koi document rakhiye.",
+  "So for date of birth, keep a document like a birth certificate, passport, driving licence or voter ID.",
+  "voice_r2/line_001.wav"
  ],
  [
   "C",
@@ -162,45 +162,24 @@
  ],
  [
   "D",
-  "अगर आप डॉक्यूमेंट्स कूरियर से भेजते हैं, मतलब फिज़िकल मोड, तो पैन कार्ड की फीस एक सौ सात रुपये है।",
-  "Agar aap documents courier se bhejte hain, matlab physical mode, to PAN card ki fees 107 rupaye hai.",
-  "If you send documents by post (physical mode), the PAN card fee is ₹107.",
-  "voice_h/line_014.wav"
+  "अगर फिज़िकल पैन कार्ड घर पर मंगवाना है, तो फीस एक सौ सात रुपये तक लगती है।",
+  "Agar physical PAN card ghar par mangwana hai, to fees 107 rupaye tak lagti hai.",
+  "If you want the physical PAN card delivered home, the fee is up to Rs. 107.",
+  "voice_r2/line_002.wav"
  ],
  [
   "D",
-  "और पेपरलेस मोड, मतलब ई केवाईसी और ई साइन में, ये फीस एक सौ एक रुपये है।",
-  "Aur paperless mode, matlab e-KYC aur e-Sign mein, ye fees 101 rupaye hai.",
-  "In paperless mode (e-KYC & e-Sign), the fee is ₹101.",
-  "voice_fix/line_024.wav"
+  "और अगर आपको बस ई पैन चाहिए, तो पेपरलेस मोड में फीस छियासठ रुपये है।",
+  "Aur agar aapko bas e-PAN chahiye, to paperless mode mein fees 66 rupaye hai.",
+  "And if you only need the e-PAN, the fee in paperless mode is Rs. 66.",
+  "voice_r2/line_003.wav"
  ],
  [
   "D",
-  "अगर आपको बस ई पैन चाहिए, तो फिज़िकल मोड में बहत्तर रुपये लगते हैं।",
-  "Agar aapko bas e-PAN chahiye, to physical mode mein 72 rupaye lagte hain.",
-  "If you only need an e-PAN, it costs ₹72 in physical mode.",
-  "voice_h/line_016.wav"
- ],
- [
-  "D",
-  "और पेपरलेस मोड में, ये फीस छियासठ रुपये है।",
-  "Aur paperless mode mein, ye fees ₹66 hai.",
-  "And in paperless mode, this fee is ₹66.",
-  "voice_full/line_017.wav"
- ],
- [
-  "D",
-  "ई साइन चुनने पर, पांच रुपये नब्बे पैसे का एक्स्ट्रा चार्ज लगता है।",
-  "e-Sign chunne par, 5 rupaye 90 paise ka extra charge lagta hai.",
-  "Choosing e-Sign adds a separate charge of ₹5.90.",
-  "voice_fix/line_027.wav"
- ],
- [
-  "D",
-  "अगर पैन कार्ड इंडिया के बाहर के एड्रेस पर मंगवाना है, तो फीस एक हज़ार रुपये से ऊपर लगती है।",
-  "Agar PAN card India ke bahar ke address par mangwana hai, to fees 1000 rupaye se upar lagti hai.",
-  "If the PAN card is to be sent to an address outside India, the fee is over ₹1,000.",
-  "voice_h/line_018.wav"
+  "अगर पैन कार्ड इंडिया के बाहर के एड्रेस पर मंगवाना है, तो फीस एक हज़ार सत्रह रुपये तक लगती है।",
+  "Agar PAN card India ke bahar ke address par mangwana hai, to fees 1,017 rupaye tak lagti hai.",
+  "If the PAN card is to be sent to an address outside India, the fee is up to Rs. 1,017.",
+  "voice_r2/line_004.wav"
  ],
  [
   "D",
@@ -239,10 +218,10 @@
  ],
  [
   "E",
-  "अब अपना नाम भरिए, फर्स्ट नेम, मिडिल नेम, और लास्ट नेम।",
-  "Ab apna naam bhariye, First Name, Middle Name, aur Last Name.",
-  "Now fill in your name: First, Middle and Last Name.",
-  "voice_full/line_023.wav"
+  "अब अपना नाम भरिए, यहां फर्स्ट नेम, जैसे अमित, यहां मिडिल नेम, जैसे कुमार, और यहां लास्ट नेम यानी सरनेम, जैसे वर्मा।",
+  "Ab apna naam bhariye, yahan first name, jaise Amit, yahan middle name, jaise Kumar, aur yahan last name yaani surname, jaise Verma.",
+  "Now fill your name: first name here, like Amit; middle name here, like Kumar; and last name or surname here, like Verma.",
+  "voice_r2/line_005.wav"
  ],
  [
   "E",
@@ -260,10 +239,10 @@
  ],
  [
   "E",
-  "और आधार वाला नाम आगे एक और बॉक्स में भरना होता है, वही नाम पैन कार्ड पर छपता है।",
-  "Aur Aadhaar wala naam aage ek aur box mein bharna hota hai, wahi naam PAN card par chhapta hai.",
-  "The name as per Aadhaar is filled separately later, and that name is printed on the PAN card.",
-  "voice_h/line_021.wav"
+  "और आधार वाला नाम आगे एक और बॉक्स में भरना होता है, वही नाम पैन कार्ड पर प्रिंट होता है।",
+  "Aur Aadhaar wala naam aage ek aur box mein bharna hota hai, wahi naam PAN card par print hota hai.",
+  "The name as per Aadhaar is entered again in another box later; that name is printed on the PAN card.",
+  "voice_r2/line_006.wav"
  ],
  [
   "E",
@@ -407,10 +386,10 @@
  ],
  [
   "T3",
-  "आधार वाला नाम एकदम वैसा ही लिखिए, जैसा आधार कार्ड पर छपा है, स्पेलिंग में एक भी मिस्टेक नहीं होनी चाहिए।",
-  "Aadhaar wala naam ekdum waisa hi likhiye, jaisa Aadhaar card par chhapa hai, spelling mein ek bhi mistake nahi honi chahiye.",
-  "Write the name exactly as printed on the Aadhaar card, with no spelling difference.",
-  "voice_h/line_031.wav"
+  "आधार वाला नाम एकदम वैसा ही लिखिए, जैसा आधार कार्ड पर लिखा है, स्पेलिंग में एक भी मिस्टेक नहीं होनी चाहिए।",
+  "Aadhaar wala naam ekdum waisa hi likhiye, jaisa Aadhaar card par likha hai, spelling mein ek bhi mistake nahi honi chahiye.",
+  "Write the name exactly as it is written on the Aadhaar card, with no spelling difference.",
+  "voice_r2/line_007.wav"
  ],
  [
   "T3",
@@ -421,10 +400,10 @@
  ],
  [
   "T3",
-  "अब नीचे अपने फादर का नाम भरिए।",
-  "Ab neeche apne father ka naam bhariye.",
-  "Now fill your father's name below.",
-  "voice_h/line_032.wav"
+  "अब नीचे फादर का नाम भी ऐसे ही भरिए, यहां लास्ट नेम, यहां फर्स्ट नेम, और यहां मिडिल नेम।",
+  "Ab neeche father ka naam bhi aise hi bhariye, yahan last name, yahan first name, aur yahan middle name.",
+  "Now fill your father's name the same way: last name here, first name here, and middle name here.",
+  "voice_r2/line_008.wav"
  ],
  [
   "T3",
@@ -435,17 +414,17 @@
  ],
  [
   "T3",
-  "मदर का नाम भरना ऑप्शनल है, पर अगर कार्ड पर मदर का नाम छपवाना है, तो उसे भरना पड़ेगा।",
-  "Mother ka naam bharna optional hai, par agar card par mother ka naam chhapwana hai, to use bharna padega.",
-  "Mother's name is optional, but must be filled if you want it printed on the card.",
-  "voice_h/line_034.wav"
+  "मदर का नाम भरना ऑप्शनल है, पर अगर पैन कार्ड पर मदर का नाम प्रिंट करवाना है, तो उसे भरना पड़ेगा।",
+  "Mother ka naam bharna optional hai, par agar PAN card par mother ka naam print karwana hai, to use bharna padega.",
+  "Mother's name is optional, but fill it if you want her name printed on the PAN card.",
+  "voice_r2/line_009.wav"
  ],
  [
   "T3",
-  "और चुनिए, कि पैन कार्ड पर किसका नाम छपेगा, फिर नेक्स्ट पर क्लिक कीजिए।",
-  "Aur chuniye, ki PAN card par kiska naam chhapega, phir Next par click kijiye.",
-  "And choose whose name will be printed on the PAN card, then click Next.",
-  "voice_t/line_012.wav"
+  "और यहां चुनिए, कि पैन कार्ड पर फादर का नाम प्रिंट होकर आएगा, या मदर का, फिर नेक्स्ट पर क्लिक कीजिए।",
+  "Aur yahan chuniye, ki PAN card par father ka naam print hokar aayega, ya mother ka, phir Next par click kijiye.",
+  "Then choose whether the father's or the mother's name will be printed on the PAN card, and click Next.",
+  "voice_r2/line_010.wav"
  ],
  [
   "T4",
@@ -540,24 +519,24 @@
  ],
  [
   "T5",
-  "हर ऑफिस के आगे लिखा होता है, कि वो किस एरिया, कितनी इनकम, और नाम के किस लेटर वालों के लिए है।",
-  "Har office ke aage likha hota hai, ki wo kis area, kitni income, aur naam ke kis letter walon ke liye hai.",
-  "Each office shows which area, income level and first letter of name it covers.",
-  "voice_fix/line_077.wav"
+  "हर ऑफिस के आगे लिखा होता है, कि वो किस सिटी या एरिया के लिए है।",
+  "Har office ke aage likha hota hai, ki wo kis city ya area ke liye hai.",
+  "Next to every office it says which city or area it covers.",
+  "voice_r2/line_011.wav"
  ],
  [
   "T5",
-  "जैसे पटना डिस्ट्रिक्ट में, दस लाख से कम इनकम हो, और नाम ए से स्टार्ट हो, तो वार्ड चार एक लगता है।",
-  "Jaise Patna district mein, 10 lakh se kam income ho, aur naam A se start ho, to Ward 4(1) lagta hai.",
-  "For example, in Patna district, income below ₹10 lakh and name starting with A means Ward 4(1).",
-  "voice_h/line_044.wav"
+  "तो इस लिस्ट में, अपनी सिटी या एरिया का नाम ढूंढिए, और साथ में लिखी डिटेल पढ़ लीजिए।",
+  "To is list mein, apni city ya area ka naam dhoondhiye, aur saath mein likhi detail padh lijiye.",
+  "So find the name of your city or area in this list, and read the detail written with it.",
+  "voice_r2/line_012.wav"
  ],
  [
   "T5",
-  "तो अपना नाम जिस लेटर से स्टार्ट होता है, उसी वाला ऑफिस चुनिए।",
-  "To apna naam jis letter se start hota hai, usi wala office chuniye.",
-  "So choose the office that covers the first letter of your name.",
-  "voice_h/line_045.wav"
+  "जैसे यहां, पटना डिस्ट्रिक्ट वाली लाइन, वार्ड चार एक की है।",
+  "Jaise yahan, Patna district wali line, Ward 4(1) ki hai.",
+  "For example, the Patna district line here belongs to Ward 4(1).",
+  "voice_r2/line_013.wav"
  ],
  [
   "T5",
@@ -568,10 +547,10 @@
  ],
  [
   "T5",
-  "अगर समझ ना आए, तो पास के इनकम टैक्स ऑफिस से पूछ लीजिए, रॉन्ग ए ओ कोड मत चुनिए।",
-  "Agar samajh na aaye, to paas ke Income Tax office se poochh lijiye, wrong AO code mat chuniye.",
-  "If unsure, ask your nearest Income Tax office; do not pick a wrong AO Code.",
-  "voice_h/line_047.wav"
+  "फिर नेक्स्ट पर क्लिक कीजिए।",
+  "Phir Next par click kijiye.",
+  "Then click Next.",
+  "voice_r2/line_014.wav"
  ],
  [
   "T6",
@@ -617,10 +596,10 @@
  ],
  [
   "T6",
-  "तो डेट ऑफ बर्थ प्रूफ में, दसवीं की मार्कशीट या पासपोर्ट जैसा डॉक्यूमेंट चुनिए।",
-  "To date of birth proof mein, dasvin ki marksheet ya passport jaisa document chuniye.",
-  "But for Date of Birth proof, choose a document like a Class 10 marksheet or passport.",
-  "voice_h/line_050.wav"
+  "तो डेट ऑफ बर्थ प्रूफ में, बर्थ सर्टिफिकेट, दसवीं की मार्कशीट, या पासपोर्ट जैसा डॉक्यूमेंट चुनिए।",
+  "To date of birth proof mein, birth certificate, dasvi ki marksheet, ya passport jaisa document chuniye.",
+  "So for date of birth proof, choose a document like a birth certificate, class 10 marksheet or passport.",
+  "voice_r2/line_015.wav"
  ],
  [
   "T6",
@@ -831,6 +810,13 @@
   "Is 15 digit ke acknowledgement number ko save karke rakhiye, status isi se check hota hai.",
   "Keep this 15-digit acknowledgement number safe; status is checked with it.",
   "voice_h/line_062.wav"
+ ],
+ [
+  "T8",
+  "यहां से एक्नॉलेजमेंट की पीडीएफ डाउनलोड कीजिए, इसे सेव कर लीजिए, और प्रिंट भी निकाल लीजिए।",
+  "Yahan se acknowledgement ki PDF download kijiye, ise save kar lijiye, aur print bhi nikaal lijiye.",
+  "Download the acknowledgement PDF from here, save it, and take a printout too.",
+  "voice_r2/line_016.wav"
  ],
  [
   "T8",

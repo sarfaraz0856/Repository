@@ -2,6 +2,7 @@
 // Personal details used are fictional; email & mobile are blurred after typing. The form is never submitted.
 const s = (L, i, off = 0) => L[i].start + off;
 const e = (L, i, off = 0) => L[i].end + off;
+const c = (L, i, k, off = 0) => L[i].start + ((L[i].cs || [])[k] || 0) + off; // start of comma-chunk k of line i
 
 module.exports = {
   B: (L) => ({
@@ -61,30 +62,20 @@ module.exports = {
     steps: [{ at: 0.2, v: ['STEP 3', 'Processing Fee'] }],
     scrolls: [
       { a: s(L, 0, 0.2), z: s(L, 0, 1.2), sel: 'text=If Physical PAN Card is required', frac: 0.1 },
-      { a: s(L, 2, 0), z: s(L, 2, 0.8), sel: 'tr:has(td:text-is("101")) >> nth=0', frac: 0.45 },
-      { a: s(L, 3, 0), z: s(L, 3, 0.9), sel: 'text=If Physical PAN Card is not required', frac: 0.1 },
-      { a: s(L, 5, 0), z: s(L, 5, 0.8), sel: 'text=eSign charges Rs. 5.90 >> nth=0', frac: 0.5 },
+      { a: s(L, 1, 0), z: s(L, 1, 0.7), sel: 'tr:has(td:text-is("107")) >> nth=1', frac: 0.42 },
+      { a: s(L, 2, 0), z: s(L, 2, 0.9), sel: 'tr:has(td:text-is("66")) >> nth=0', frac: 0.45 },
     ],
     hl: [
       { a: s(L, 1, 0.2), z: e(L, 1, 0.3), sel: 'tr:has(td:text-is("107")) >> nth=1' },
-      { a: s(L, 2, 0.2), z: e(L, 2, 0.3), sel: 'tr:has(td:text-is("101")) >> nth=0' },
-      { a: s(L, 3, 1.0), z: e(L, 3, 0.3), sel: 'tr:has(td:text-is("72")) >> nth=1' },
-      { a: s(L, 4, 0.1), z: e(L, 4, 0.3), sel: 'tr:has(td:text-is("66")) >> nth=0' },
-      { a: s(L, 5, 0.8), z: e(L, 5, 0.4), sel: 'text=eSign charges Rs. 5.90 >> nth=0' },
+      { a: s(L, 2, 1.0), z: e(L, 2, 0.3), sel: 'tr:has(td:text-is("66")) >> nth=0' },
     ],
     calls: [
-      { a: s(L, 1, 0.5), z: e(L, 1, 0.3), sel: 'tr:has(td:text-is("107")) >> nth=1', pos: 'below', ox: 250, cls: 'g', html: '₹107 – Physical mode<small>Physical PAN card (India)</small>' },
-      { a: s(L, 2, 0.5), z: e(L, 2, 0.3), sel: 'tr:has(td:text-is("101")) >> nth=0', pos: 'below', ox: 250, cls: 'g', html: '₹101 – Paperless (e-KYC & e-Sign)' },
-      { a: s(L, 3, 1.2), z: e(L, 3, 0.3), sel: 'tr:has(td:text-is("72")) >> nth=1', pos: 'below', ox: 250, cls: 'g', html: '₹72 – Only e-PAN (Physical mode)' },
-      { a: s(L, 4, 0.3), z: e(L, 4, 0.3), sel: 'tr:has(td:text-is("66")) >> nth=0', pos: 'below', ox: 250, cls: 'g', html: '₹66 – Only e-PAN (Paperless)' },
-      { a: s(L, 5, 1.0), z: e(L, 5, 0.4), sel: 'text=eSign charges Rs. 5.90 >> nth=0', pos: 'below', html: '+ ₹5.90 e-Sign charge' },
+      { a: s(L, 1, 0.5), z: e(L, 1, 0.3), sel: 'tr:has(td:text-is("107")) >> nth=1', pos: 'below', ox: 250, cls: 'g', html: '₹107 – Physical PAN card (India)<small>Paperless mode mein ₹101</small>' },
+      { a: s(L, 2, 1.2), z: e(L, 2, 0.3), sel: 'tr:has(td:text-is("66")) >> nth=0', pos: 'below', ox: 250, cls: 'g', html: '₹66 – Only e-PAN (Paperless)<small>Physical mode mein ₹72</small>' },
     ],
     cursor: [
       { at: s(L, 1, 0), sel: 'tr:has(td:text-is("107")) >> nth=1 >> td >> nth=3' },
-      { at: s(L, 2, 0), sel: 'tr:has(td:text-is("101")) >> nth=0 >> td >> nth=3' },
-      { at: s(L, 3, 1.0), sel: 'tr:has(td:text-is("72")) >> nth=1 >> td >> nth=3' },
-      { at: s(L, 4, 0), sel: 'tr:has(td:text-is("66")) >> nth=0 >> td >> nth=3' },
-      { at: s(L, 5, 0.8), sel: 'text=eSign charges Rs. 5.90 >> nth=0', dx: 160 },
+      { at: s(L, 2, 1.0), sel: 'tr:has(td:text-is("66")) >> nth=0 >> td >> nth=3' },
     ],
   }),
 
@@ -110,9 +101,9 @@ module.exports = {
         { a: s(L, 13, 0), z: s(L, 13, 0.9), sel: 'text=Resume Application', frac: 0.35 },
       ],
       type: [
-        { at: s(L, 4, 0.9), sel: '#f_name_end', text: 'AMIT', gap: 0.12 },
-        { at: s(L, 4, 2.0), sel: '#m_name_end', text: 'KUMAR', gap: 0.11 },
-        { at: s(L, 4, 3.2), sel: '#l_name_end', text: 'VERMA', gap: 0.11 },
+        { at: c(L, 4, 1, 0.1), sel: '#f_name_end', text: 'AMIT', gap: 0.12 },
+        { at: c(L, 4, 2, 0.1), sel: '#m_name_end', text: 'KUMAR', gap: 0.11 },
+        { at: e(L, 4, -1.1), sel: '#l_name_end', text: 'VERMA', gap: 0.11 },
         { at: s(L, 8, 0.9), sel: '#date_of_birth_reg', text: '12/04/1996', gap: 0.08, esc: true },
         { at: s(L, 8, 2.2), sel: '#email_id2', text: 'amit.verma1996@gmail.com', gap: 0.04, blur: true },
         { at: s(L, 8, 3.7), sel: '#rvContactNo', text: '9876543210', gap: 0.06, blur: true },
@@ -121,6 +112,9 @@ module.exports = {
         { a: 0.4, z: s(L, 1, 0), sel: 'text=Online PAN application' },
         { a: s(L, 2, 0.1), z: e(L, 2, -0.1), sel: '.select2-results__option:has-text("Form No. 93")', pad: 2 },
         { a: s(L, 3, 0.1), z: e(L, 3, 0.3), sel: '.select2-selection' },
+        { a: s(L, 4, 1.0), z: c(L, 4, 1, 1.0), sel: '#f_name_end', color: '#0B7A3E' },
+        { a: c(L, 4, 1, 1.0), z: c(L, 4, 2, 1.0), sel: '#m_name_end', color: '#0B7A3E' },
+        { a: c(L, 4, 2, 1.0), z: e(L, 4, 0.3), sel: '#l_name_end', color: '#0B7A3E' },
         { a: s(L, 5, 0.9), z: e(L, 7, 0.3), sel: 'p:has-text("If Name as per Aadhaar contains initials"), div:has-text("If Name as per Aadhaar contains initials") >> nth=-1' },
         { a: s(L, 9, 0.1), z: e(L, 9, 0.3), sel: ['#email_id2', '#rvContactNo'] },
         { a: s(L, 11, 0.1), z: s(L, 11, 1.6), sel: 'text=Validate reCAPTCHA' },
@@ -130,7 +124,7 @@ module.exports = {
       calls: [
         { a: s(L, 3, 0.6), z: e(L, 3, 0.3), sel: '.select2-selection', pos: 'right', html: '"Applicant Category" hat gaya<small>Form 93 Indian individual ke liye hi hai</small>' },
         { a: s(L, 6, 0), z: e(L, 6, 0.2), sel: 'text=Online PAN application', pos: 'below', ox: 420, html: 'Aadhaar mein initials? Poora naam likhein' },
-        { a: s(L, 7, 0), z: e(L, 7, 0.3), sel: 'text=Online PAN application', pos: 'below', ox: 420, cls: 'g', html: 'Name as per Aadhaar → PAN card par chhapta hai' },
+        { a: s(L, 7, 0), z: e(L, 7, 0.3), sel: 'text=Online PAN application', pos: 'below', ox: 420, cls: 'g', html: 'Name as per Aadhaar → PAN card par print hota hai' },
         { a: s(L, 9, 0.3), z: e(L, 9, 0.3), sel: '#rvContactNo', pos: 'below', ox: -60, cls: 'b', html: 'Apna hi Email & Mobile<small>Token number aur updates yahin aate hain</small>' },
         { a: s(L, 11, 0.3), z: s(L, 11, 1.6), sel: 'text=Validate reCAPTCHA', pos: 'right', html: 'Yahan Captcha bhariye' },
         { a: s(L, 12, 0.1), z: e(L, 12, 0.4), sel: SUBMIT, pos: 'right', cls: 'g', html: 'Submit → Token Number<small>Screen par + email par</small>' },

@@ -3,6 +3,7 @@
 const RC = require('./recreate.js');
 const s = (L, i, off = 0) => L[i].start + off;
 const e = (L, i, off = 0) => L[i].end + off;
+const c = (L, i, k, off = 0) => L[i].start + ((L[i].cs || [])[k] || 0) + off; // start of comma-chunk k of line i
 const URL = 'https://onlineservices.proteantech.in/paam/endUserRegisterContact.html';
 const show = (name, extra) => async (p) => { await p.evaluate((n) => window.__rc.show(n), name); if (extra) await p.evaluate(extra); };
 const prepFor = (name, extra) => async (p) => { await p.evaluate(RC); await show(name, extra)(p); };
@@ -113,29 +114,33 @@ module.exports = {
     type: [
       { at: s(L, 0, 0.7), sel: '#aad4', text: '4521', gap: 0.12 },
       { at: s(L, 0, 2.0), sel: '#aadname', text: 'AMIT KUMAR VERMA', gap: 0.07 },
-      { at: s(L, 3, 1.0), sel: '#f_l', text: 'VERMA', gap: 0.09 },
-      { at: s(L, 3, 2.0), sel: '#f_f', text: 'RAJESH', gap: 0.09 },
-      { at: s(L, 3, 3.0), sel: '#f_m', text: 'KUMAR', gap: 0.09 },
+      { at: c(L, 3, 1, 0.1), sel: '#f_l', text: 'VERMA', gap: 0.09 },
+      { at: (c(L, 3, 1) + c(L, 3, 2)) / 2, sel: '#f_f', text: 'RAJESH', gap: 0.09 },
+      { at: c(L, 3, 2, 0.4), sel: '#f_m', text: 'KUMAR', gap: 0.09 },
     ],
     actions: [
       ...dd('title', 1, s(L, 2, 0.5), s(L, 2, 1.5)),
       { at: s(L, 2, 2.6), click: '#g1' },
-      { at: s(L, 6, 1.4), click: '#pp1' },
+      { at: s(L, 6, 3.2), click: '#pp1' },
       { at: e(L, 6, 0.1), click: NEXT },
     ],
     hl: [
       { a: s(L, 1, 0.1), z: e(L, 1, 0.3), sel: '#aadname', color: '#0B7A3E' },
+      { a: c(L, 3, 1, 0.0), z: (c(L, 3, 1) + c(L, 3, 2)) / 2, sel: '#f_l', color: '#0B7A3E' },
+      { a: (c(L, 3, 1) + c(L, 3, 2)) / 2, z: c(L, 3, 2, 0.3), sel: '#f_f', color: '#0B7A3E' },
+      { a: c(L, 3, 2, 0.3), z: e(L, 3, 0.3), sel: '#f_m', color: '#0B7A3E' },
       { a: s(L, 4, 0.1), z: e(L, 4, 0.3), sel: ['#f_l', '#f_f', '#f_m'] },
       { a: s(L, 5, 0.1), z: e(L, 5, 0.3), sel: ['#mo_l', '#mo_f', '#mo_m'] },
-      { a: s(L, 6, 0.9), z: s(L, 6, 2.6), sel: ['label:has(#pp1)', 'label:has(#pp2)'] }, { a: s(L, 6, 2.8), z: e(L, 6, 0.5), sel: NEXT },
+      { a: s(L, 6, 0.9), z: e(L, 6, -1.9), sel: ['label:has(#pp1)', 'label:has(#pp2)'] }, { a: e(L, 6, -1.7), z: e(L, 6, 0.5), sel: NEXT },
     ],
     calls: [
       { a: s(L, 1, 0.3), z: e(L, 1, 0.3), sel: '#aadname', pos: 'below', cls: 'g', html: 'Ekdum Aadhaar jaisa naam<small>Spelling mein ek bhi mistake nahi</small>' },
       { a: s(L, 4, 0.3), z: e(L, 4, 0.3), sel: '#f_m', pos: 'below', ox: -260, html: 'Married ladies bhi father ka naam likhein' },
       { a: s(L, 5, 0.3), z: e(L, 5, 0.3), sel: '#mo_m', pos: 'below', ox: -200, cls: 'b', html: "Mother's name optional hai" },
+      { a: s(L, 6, 1.1), z: e(L, 6, -1.9), sel: 'label:has(#pp2)', pos: 'right', cls: 'b', html: 'Yahi naam PAN card par print hoga' },
     ],
     zoom: [{ a: s(L, 0, 0.5), z: e(L, 1, 0.1), sel: '#aadname', k: 1.3 }, { a: s(L, 3, 0.9), z: e(L, 5, 0.1), sel: '#f_f', k: 1.25 }],
-    cursor: [{ at: 0.3, sel: '#aad4' }, { at: s(L, 1, 0.1), sel: '#aadname', dx: 260 }, { at: s(L, 2, 0.1), sel: '#title' }, { at: s(L, 2, 2.0), sel: '#g1' }, { at: s(L, 4, 0.1), sel: '#f_f', dx: 150 }, { at: s(L, 5, 0.1), sel: '#mo_f', dx: 100 }, { at: s(L, 6, 0.8), sel: '#pp1' }, { at: s(L, 6, 2.6), sel: NEXT }],
+    cursor: [{ at: 0.3, sel: '#aad4' }, { at: s(L, 1, 0.1), sel: '#aadname', dx: 260 }, { at: s(L, 2, 0.1), sel: '#title' }, { at: s(L, 2, 2.0), sel: '#g1' }, { at: s(L, 4, 0.1), sel: '#f_f', dx: 150 }, { at: s(L, 5, 0.1), sel: '#mo_f', dx: 100 }, { at: s(L, 6, 0.8), sel: '#pp1' }, { at: e(L, 6, -1.9), sel: NEXT }],
   }),
 
   T4: (L) => ({
@@ -184,30 +189,31 @@ module.exports = {
       { at: s(L, 10, 1.6), click: '#aor4', run: ev(() => { [['ao1', 'PTN'], ['ao2', 'W'], ['ao3', '24'], ['ao4', '1']].forEach(([i, v]) => { document.getElementById(i).value = v; }); }) },
       { at: e(L, 11, 0.1), click: NEXT },
     ],
-    scrolls: [{ a: s(L, 4, 0), z: s(L, 4, 0.8), sel: '#aotbl', frac: 0.3 }, { a: s(L, 10, 2.4), z: s(L, 10, 3.0), y: 0 }],
+    scrolls: [{ a: s(L, 2, 2.1), z: s(L, 2, 2.9), sel: '#aost', frac: 0.42 }, { a: s(L, 4, 0), z: s(L, 4, 0.8), sel: '#aotbl', frac: 0.3 }, { a: s(L, 10, 2.4), z: s(L, 10, 3.0), y: 0 }, { a: s(L, 11, 0), z: s(L, 11, 0.6), sel: NEXT, frac: 0.75 }],
     hl: [
       { a: s(L, 1, 0.1), z: e(L, 1, 0.3), sel: ['#ao1', '#ao2', '#ao3', '#ao4'] },
+      { a: s(L, 2, 3.0), z: s(L, 3, 0.25), sel: ['#aost', '#aocity'] },
       { a: s(L, 4, 0.9), z: e(L, 4, 0.2), sel: '#aotbl' },
       { a: s(L, 5, 0.1), z: e(L, 5, 0.2), sel: ['#aor1_c0', '#aor2_c0', '#aor3_c0', '#aor4_c0'], pad: 6 },
       { a: s(L, 6, 0.1), z: e(L, 6, 0.2), sel: ['#aor1_c1', '#aor2_c1', '#aor3_c1', '#aor4_c1'], pad: 6 },
-      { a: s(L, 7, 0.1), z: e(L, 7, 0.2), sel: ['tr:has(#aor2) >> td >> nth=1', 'tr:has(#aor4) >> td >> nth=1'], color: '#0B7A3E' },
-      { a: s(L, 8, 0.1), z: e(L, 9, 0.2), sel: 'tr:has(#aor4)', color: '#0B7A3E' },
+      { a: s(L, 7, 0.1), z: e(L, 8, 0.2), sel: [1, 2, 3, 4].map((n) => `tr:has(#aor${n}) >> td >> nth=1`), pad: 3 },
+      { a: s(L, 9, 0.1), z: e(L, 9, 0.3), sel: 'tr:has(#aor4)', color: '#0B7A3E' },
       { a: s(L, 10, 3.1), z: e(L, 10, 0.4), sel: ['#ao1', '#ao2', '#ao3', '#ao4'], color: '#0B7A3E' },
-      { a: s(L, 11, 2.2), z: e(L, 11, 0.5), sel: NEXT },
+      { a: s(L, 11, 0.2), z: e(L, 11, 0.5), sel: NEXT },
     ],
     calls: [
       { a: s(L, 0, 0.6), z: e(L, 0, 0.3), sel: '#ao2', pos: 'below', cls: 'b', html: 'AO = Assessing Officer<small>Aapke area ka Income Tax office</small>' },
       { a: s(L, 5, 0.3), z: e(L, 5, 0.2), sel: '#aotbl', pos: 'above', ox: 380, cls: 'b', html: 'Area Code: PTN = Patna' },
       { a: s(L, 6, 0.3), z: e(L, 6, 0.2), sel: '#aotbl', pos: 'above', ox: 380, cls: 'b', html: 'AO Type: W = Ward • C = Circle' },
-      { a: s(L, 8, 0.3), z: e(L, 8, 0.2), sel: '#aotbl', pos: 'above', ox: 300, cls: 'g', html: 'Ward 4(1): income 10 lakh se kam<small>Naam "A" se start → PTN / W / 24 / 1</small>' },
+      { a: s(L, 8, 0.3), z: e(L, 8, 0.2), sel: '#aotbl', pos: 'above', ox: 300, cls: 'b', html: 'Apni city / area ka naam dhoondhiye' },
+      { a: s(L, 9, 0.3), z: e(L, 9, 0.3), sel: '#aotbl', pos: 'above', ox: 300, cls: 'g', html: 'District Patna → Ward 4(1)<small>AO Code: PTN / W / 24 / 1</small>' },
       { a: s(L, 10, 3.3), z: e(L, 10, 0.4), sel: '#ao4', pos: 'below', ox: -260, cls: 'g', html: 'AO Code apne aap bhar gaya' },
-      { a: s(L, 11, 0.3), z: s(L, 11, 2.2), sel: '#ao2', pos: 'below', html: 'Wrong AO Code mat chuniye' },
     ],
     zoom: [{ a: s(L, 1, 0.1), z: e(L, 1, 0.1), sel: '.row:has(#ao1)', k: 1.18 }, { a: s(L, 5, 0.0), z: e(L, 9, 0.1), sel: 'tr:has(#aor1)', k: 1.22 }],
     cursor: [
       { at: 0.4, sel: '#ao1' }, { at: s(L, 1, 0.1), sel: '#ao3' }, { at: s(L, 2, 1.0), sel: '#aoc1' }, { at: s(L, 3, 0.0), sel: '#aost' }, { at: s(L, 3, 1.3), sel: '#aocity' },
-      { at: s(L, 4, 0.9), sel: '#aotbl', dx: 300 }, { at: s(L, 5, 0.1), sel: '#aor2_c0' }, { at: s(L, 6, 0.1), sel: '#aor2_c1' }, { at: s(L, 7, 0.1), sel: 'tr:has(#aor2) >> td >> nth=1', dx: 160 },
-      { at: s(L, 8, 0.1), sel: 'tr:has(#aor4) >> td >> nth=1', dx: 160 }, { at: s(L, 10, 0.8), sel: '#aor4' }, { at: s(L, 11, 2.0), sel: NEXT },
+      { at: s(L, 4, 0.9), sel: '#aotbl', dx: 300 }, { at: s(L, 5, 0.1), sel: '#aor2_c0' }, { at: s(L, 6, 0.1), sel: '#aor2_c1' }, { at: s(L, 7, 0.1), sel: 'tr:has(#aor1) >> td >> nth=1', dx: 160 },
+      { at: s(L, 8, 0.3), sel: 'tr:has(#aor3) >> td >> nth=1', dx: 160 }, { at: s(L, 9, 0.1), sel: 'tr:has(#aor4) >> td >> nth=1', dx: 160 }, { at: s(L, 10, 0.8), sel: '#aor4' }, { at: e(L, 10, 0.1), sel: NEXT },
     ],
   }),
 
@@ -227,7 +233,7 @@ module.exports = {
       { at: s(L, 4, 0.6), run: ev(() => window.__rc.hover('poa', 1)) },
       { at: e(L, 4, -0.2), click: '#poa_o1', dx: 70, fake: true, run: ev(() => window.__rc.pick('poa', 1)) },
       { at: s(L, 5, 0.9), click: '#pdob', fake: true, run: ev(() => window.__rc.open('pdob')) },
-      { at: s(L, 6, 1.6), run: ev(() => window.__rc.hover('pdob', 4)) },
+      { at: s(L, 6, 1.5), run: ev(() => window.__rc.hover('pdob', 5)) }, { at: s(L, 6, 3.2), run: ev(() => window.__rc.hover('pdob', 4)) },
       { at: e(L, 6, -0.3), click: '#pdob_o4', dx: 70, fake: true, run: ev(() => window.__rc.pick('pdob', 4)) },
       ...dd('decl', 1, s(L, 8, 0.6), s(L, 8, 1.5)),
     ],
@@ -246,7 +252,7 @@ module.exports = {
     cursor: [
       { at: 0.4, sel: '#poi' }, { at: s(L, 1, 2.0), sel: '#poi_o1', dx: 70 }, { at: s(L, 1, 3.0), sel: '#poi_o2', dx: 70 }, { at: s(L, 1, 3.8), sel: '#poi_o3', dx: 70 }, { at: s(L, 1, 4.8), sel: '#poi_o4', dx: 70 }, { at: s(L, 1, 5.7), sel: '#poi_o5', dx: 70 },
       { at: s(L, 2, 2.0), sel: '#poi_o1', dx: 70 }, { at: s(L, 3, 0.2), sel: '#poa' }, { at: s(L, 3, 3.0), sel: '#poa_o7', dx: 70 }, { at: s(L, 3, 4.2), sel: '#poa_o11', dx: 70 }, { at: s(L, 3, 5.3), sel: '#poa_o5', dx: 70 },
-      { at: s(L, 4, 0.4), sel: '#poa_o1', dx: 70 }, { at: s(L, 5, 0.2), sel: '#pdob' }, { at: s(L, 6, 1.4), sel: '#pdob_o4', dx: 70 }, { at: s(L, 7, 0.2), sel: '#poa' }, { at: s(L, 8, 0.1), sel: '#decl' },
+      { at: s(L, 4, 0.4), sel: '#poa_o1', dx: 70 }, { at: s(L, 5, 0.2), sel: '#pdob' }, { at: s(L, 6, 1.3), sel: '#pdob_o5', dx: 70 }, { at: s(L, 6, 3.0), sel: '#pdob_o4', dx: 70 }, { at: s(L, 7, 0.2), sel: '#poa' }, { at: s(L, 8, 0.1), sel: '#decl' },
     ],
   }),
 
@@ -316,7 +322,7 @@ module.exports = {
   T8: (L) => ({
     url: URL, prep: prepFor('auth'), hover: false,
     steps: [{ at: 0.2, v: ['STEP 14', 'Aadhaar OTP, e-Sign & Acknowledgement'] }],
-    scrolls: [{ a: s(L, 4, 0.8), z: s(L, 4, 1.4), sel: '#esdlg', frac: 0.3 }],
+    scrolls: [{ a: s(L, 4, 0.8), z: s(L, 4, 1.4), sel: '#esdlg', frac: 0.3 }, { a: s(L, 5, 0.1), z: s(L, 5, 0.7), sel: '#b_dl', frac: 0.74 }],
     actions: [
       { at: s(L, 0, 2.6), click: '#ac_ok' },
       { at: e(L, 1, 0.05), click: NEXT },
@@ -328,6 +334,7 @@ module.exports = {
       { at: s(L, 4, 2.6), click: '#es_send', run: ev(() => { window.__rc.showEl('es_otp'); window.__rc.showEl('es_ver', 'inline-block'); document.getElementById('es_send').style.display = 'none'; }) },
       { at: s(L, 4, 4.6), click: '#es_ver' },
       { at: s(L, 5, -0.2), run: show('ack') },
+      { at: s(L, 7, 1.9), click: '#b_dl', fake: true },
     ],
     type: [
       { at: s(L, 2, 2.2), sel: '#otp', text: '482913', gap: 0.12 },
@@ -337,17 +344,19 @@ module.exports = {
       { a: s(L, 0, 3.0), z: e(L, 1, 0.0), sel: NEXT },
       { a: s(L, 2, 0.4), z: e(L, 3, 0.0), sel: '#otp' },
       { a: s(L, 5, 1.0), z: e(L, 6, 0.3), sel: 'tr:has-text("Acknowledgement Number")', color: '#0B7A3E' },
-      { a: s(L, 7, 0.2), z: e(L, 8, 0.3), sel: 'div:has-text("password protected") >> nth=-1' },
+      { a: s(L, 7, 0.2), z: e(L, 7, 0.3), sel: '#b_dl', color: '#0B7A3E' },
+      { a: s(L, 8, 0.2), z: e(L, 9, 0.3), sel: 'div:has-text("password protected") >> nth=-1' },
     ],
     calls: [
       { a: s(L, 1, 0.2), z: e(L, 1, 0.0), sel: NEXT, pos: 'right', cls: 'b', html: 'Aadhaar se mobile link hona chahiye' },
       { a: s(L, 3, 0.1), z: e(L, 3, 0.0), sel: '#otp', pos: 'right', html: 'OTP kisi ko na batayein' },
       { a: s(L, 6, 0.3), z: e(L, 6, 0.3), sel: '#b_dl', pos: 'right', cls: 'g', html: '15 digit number save karke rakhein' },
-      { a: s(L, 8, 0.3), z: e(L, 8, 0.3), sel: '#b_dl', pos: 'right', cls: 'b', html: 'DOB 02/01/2002 → Password 02012002' },
-      { a: s(L, 9, 0.4), z: e(L, 9, 0.3), sel: '#b_dl', pos: 'right', cls: 'g', html: 'PAN card: normally ~2 week mein dispatch' },
-      { a: s(L, 10, 0.3), z: e(L, 10, 0.6), sel: '#b_dl', pos: 'right', cls: 'b', html: 'e-PAN (PDF) email par aata hai' },
+      { a: s(L, 7, 0.4), z: e(L, 7, 0.3), sel: '#b_dl', pos: 'right', cls: 'g', html: 'PDF download kijiye<small>Save + print karke rakhiye</small>' },
+      { a: s(L, 9, 0.3), z: e(L, 9, 0.3), sel: '#b_dl', pos: 'right', cls: 'b', html: 'DOB 02/01/2002 → Password 02012002' },
+      { a: s(L, 10, 0.4), z: e(L, 10, 0.3), sel: '#b_dl', pos: 'right', cls: 'g', html: 'PAN card: normally ~2 week mein dispatch' },
+      { a: s(L, 11, 0.3), z: e(L, 11, 0.6), sel: '#b_dl', pos: 'right', cls: 'b', html: 'e-PAN (PDF) email par aata hai' },
     ],
-    zoom: [{ a: s(L, 2, 0.5), z: e(L, 3, -0.2), sel: '#otp', k: 1.3 }, { a: s(L, 5, 1.0), z: e(L, 8, 0.1), sel: 'tr:has-text("Applicant Name")', k: 1.25 }],
+    zoom: [{ a: s(L, 2, 0.5), z: e(L, 3, -0.2), sel: '#otp', k: 1.3 }, { a: s(L, 5, 1.0), z: e(L, 6, 0.1), sel: 'tr:has-text("Applicant Name")', k: 1.25 }, { a: s(L, 7, 0.3), z: e(L, 9, 0.1), sel: '#b_dl', k: 1.18 }],
     cursor: [
       { at: 0.4, sel: '#ac_ok' }, { at: s(L, 0, 3.0), sel: NEXT },
       { at: s(L, 2, -0.2), sel: '#otp' }, { at: s(L, 3, 1.0), sel: NEXT },
