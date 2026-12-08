@@ -14,21 +14,21 @@ CHAPTERS
 0:00 Intro
 0:22 Search karke official site kaise kholein (NSDL = Protean)
 0:38 Official Protean website – Form 93 update
-1:08 Documents required (Aadhaar DOB proof nahi)
+1:06 Documents required (Aadhaar DOB proof nahi)
 1:48 PAN fees
-2:24 Online form – Form 93, naam, DOB, email, mobile
-3:32 Token number
-3:46 Submission mode – e-KYC & e-Sign / scan upload / physical
-4:24 Personal details – Aadhaar naam, father ka naam (married ladies bhi)
-4:56 Source of income, address, PIN
-5:24 AO Code – Area Code, AO Type, Range Code, AO Number (Patna example)
-6:16 Documents page – teeno dropdown ke saare option
-7:05 Photo, signature aur PDF ka size – kaise banayein
-7:42 Photo, signature, documents upload
-8:00 Preview aur payment
-8:35 Aadhaar OTP, e-Sign, Acknowledgement
-9:20 PAN application status track
-9:42 Recap & outro
+2:25 Online form – Form 93, naam, DOB, email, mobile
+3:35 Token number
+3:49 Submission mode – e-KYC & e-Sign / scan upload / physical
+4:26 Personal details – Aadhaar naam, father ka naam (married ladies bhi)
+4:58 Source of income, address, PIN
+5:25 AO Code – Area Code, AO Type, Range Code, AO Number (Patna example)
+6:19 Documents page – teeno dropdown ke saare option
+7:07 Photo, signature aur PDF ka size – kaise banayein
+7:45 Photo, signature, documents upload
+8:02 Preview aur payment
+8:38 Aadhaar OTP, e-Sign, Acknowledgement
+9:23 PAN application status track
+9:45 Recap & outro
 
 CHECKLIST
 ☐ Form No. 93 chunein (Indian citizen, pehli baar PAN)
@@ -41,9 +41,9 @@ CHECKLIST
 ☐ Sahi AO Code (apni city, income aur naam ke pehle letter ke hisaab se)
 ☐ Photo 3.5 x 2.5 cm JPEG, signature JPEG, documents PDF – size limit upload page par check karein
 ☐ Fees (taxes sahit): Physical PAN ₹107 (physical mode) / ₹101 (paperless); only e-PAN ₹72 / ₹66; e-Sign charge ₹5.90
-☐ 15 ankon ka Acknowledgement Number save karein
+☐ 15 digit ka Acknowledgement Number save karein
 ☐ Physical mode: signed acknowledgement + photo + documents 15 din ke andar Protean, Pune
-☐ Status: apply ke 3 din baad track karein; dispatch aam taur par ~2 hafte
+☐ Status: apply ke 3 din baad track karein; dispatch normally ~2 week
 
 Note: Fees aur rules change ho sakte hain – apply karne se pehle official website par check karein. Video mein dikhaye gaye naam/details example ke liye hain; email aur mobile blur kiye gaye hain. Form submit nahi kiya gaya. Token ke baad ke screens recreation hain (screen par likha hai) – asli site par aise hi pages milte hain, par layout thoda alag ho sakta hai; asli payment/OTP nahi kiya gaya.
 
