@@ -16,7 +16,7 @@ module.exports = {
       { a: s(L, 3, 0.1), z: e(L, 3, 0.4), sel: 'p:has-text("This form should be used when the applicant has never applied")' },
     ],
     calls: [
-      { a: s(L, 1, 1.2), z: e(L, 1, 0.3), sel: 'p:has-text("With effect from April 01, 2026")', pos: 'below', html: 'Naye PAN forms laagu ho gaye' },
+      { a: s(L, 1, 1.2), z: e(L, 1, 0.3), sel: 'p:has-text("With effect from April 01, 2026")', pos: 'below', html: 'Naye PAN forms start ho gaye' },
       { a: s(L, 2, 0.4), z: e(L, 2, 0.3), sel: 'text=Application for allotment of New PAN (Form No. 93', pos: 'below', cls: 'g', html: 'Form No. 93 = Indian Citizen' },
       { a: s(L, 3, 0.4), z: e(L, 3, 0.4), sel: 'p:has-text("This form should be used when the applicant has never applied")', pos: 'below', html: 'Pehli baar PAN ke liye hi' },
     ],
@@ -75,8 +75,8 @@ module.exports = {
     calls: [
       { a: s(L, 1, 0.5), z: e(L, 1, 0.3), sel: 'tr:has(td:text-is("107")) >> nth=1', pos: 'below', ox: 250, cls: 'g', html: '₹107 – Physical mode<small>Physical PAN card (India)</small>' },
       { a: s(L, 2, 0.5), z: e(L, 2, 0.3), sel: 'tr:has(td:text-is("101")) >> nth=0', pos: 'below', ox: 250, cls: 'g', html: '₹101 – Paperless (e-KYC & e-Sign)' },
-      { a: s(L, 3, 1.2), z: e(L, 3, 0.3), sel: 'tr:has(td:text-is("72")) >> nth=1', pos: 'below', ox: 250, cls: 'g', html: '₹72 – Sirf e-PAN (Physical mode)' },
-      { a: s(L, 4, 0.3), z: e(L, 4, 0.3), sel: 'tr:has(td:text-is("66")) >> nth=0', pos: 'below', ox: 250, cls: 'g', html: '₹66 – Sirf e-PAN (Paperless)' },
+      { a: s(L, 3, 1.2), z: e(L, 3, 0.3), sel: 'tr:has(td:text-is("72")) >> nth=1', pos: 'below', ox: 250, cls: 'g', html: '₹72 – Only e-PAN (Physical mode)' },
+      { a: s(L, 4, 0.3), z: e(L, 4, 0.3), sel: 'tr:has(td:text-is("66")) >> nth=0', pos: 'below', ox: 250, cls: 'g', html: '₹66 – Only e-PAN (Paperless)' },
       { a: s(L, 5, 1.0), z: e(L, 5, 0.4), sel: 'text=eSign charges Rs. 5.90 >> nth=0', pos: 'below', html: '+ ₹5.90 e-Sign charge' },
     ],
     cursor: [
@@ -128,7 +128,7 @@ module.exports = {
         { a: s(L, 13, 0.9), z: e(L, 13, 0.4), sel: 'text=Resume Application' },
       ],
       calls: [
-        { a: s(L, 3, 0.6), z: e(L, 3, 0.3), sel: '.select2-selection', pos: 'right', html: '"Applicant Category" hat gaya<small>Form 93 sirf Indian individual ke liye</small>' },
+        { a: s(L, 3, 0.6), z: e(L, 3, 0.3), sel: '.select2-selection', pos: 'right', html: '"Applicant Category" hat gaya<small>Form 93 Indian individual ke liye hi hai</small>' },
         { a: s(L, 6, 0), z: e(L, 6, 0.2), sel: 'text=Online PAN application', pos: 'below', ox: 420, html: 'Aadhaar mein initials? Poora naam likhein' },
         { a: s(L, 7, 0), z: e(L, 7, 0.3), sel: 'text=Online PAN application', pos: 'below', ox: 420, cls: 'g', html: 'Name as per Aadhaar → PAN card par chhapta hai' },
         { a: s(L, 9, 0.3), z: e(L, 9, 0.3), sel: '#rvContactNo', pos: 'below', ox: -60, cls: 'b', html: 'Apna hi Email & Mobile<small>Token number aur updates yahin aate hain</small>' },
@@ -160,7 +160,7 @@ module.exports = {
       { a: s(L, 0, 1.0), z: e(L, 0, 0.3), sel: 'text=Search Your AO Code' },
       { a: s(L, 1, 0.1), z: e(L, 1, 0.5), sel: 'ul:has(a:has-text("PAN AO Codes- International Taxation Charge"))', color: '#0B7A3E' },
     ],
-    calls: [{ a: s(L, 1, 0.4), z: e(L, 1, 0.5), sel: 'ul:has(a:has-text("PAN AO Codes- International Taxation Charge"))', pos: 'below', cls: 'g', html: 'Apne shehar ki list kholiye' }],
+    calls: [{ a: s(L, 1, 0.4), z: e(L, 1, 0.5), sel: 'ul:has(a:has-text("PAN AO Codes- International Taxation Charge"))', pos: 'below', cls: 'g', html: 'Apni city ki list kholiye' }],
     cursor: [
       { at: s(L, 0, 1.0), sel: 'text=Search Your AO Code', dx: 200 },
       { at: s(L, 1, 0.3), sel: 'a:has-text("Other than International Taxation Charge (other than Mumbai")', dx: 120 },

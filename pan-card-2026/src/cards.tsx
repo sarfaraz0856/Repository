@@ -280,7 +280,7 @@ export const CardPH: React.FC = () => {
         </div>
       </div>
       <div style={{ position: "absolute", inset: 0, opacity: sMake, display: "flex", flexDirection: "column", gap: 26, justifyContent: "center" }}>
-        <In at={b(3, 0.2)}><Step n={1} t="Mobile se saaf photo" s="Safed ya halka background, chehra seedha aur saaf" /></In>
+        <In at={b(3, 0.2)}><Step n={1} t="Mobile se clear photo" s="White ya light background, face seedha aur clear" /></In>
         <In at={b(4, 0.2)}><Step n={2} t="Crop kijiye" s="Kisi bhi photo resize app ya website mein – 3.5 × 2.5 cm" /></In>
         <In at={b(4, 2.0)}><Step n={3} t="50 KB se kam kijiye" s="JPEG mein save karke upload kijiye" /></In>
       </div>
@@ -292,7 +292,7 @@ export const CardPH: React.FC = () => {
         </In>
         <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
           <In at={b(5, 0.4)}><div style={{ fontSize: 54, fontWeight: 900 }}>Signature</div></In>
-          <In at={b(5, 1.2)}><div style={{ fontSize: 36, fontWeight: 700, color: "#5B6676" }}>Safed kaagaz + kaala pen</div></In>
+          <In at={b(5, 1.2)}><div style={{ fontSize: 36, fontWeight: 700, color: "#5B6676" }}>White paper + black pen</div></In>
           <In at={b(5, 3.0)}><div style={{ fontSize: 36, fontWeight: 700, color: "#5B6676" }}>Photo lekar crop kijiye</div></In>
           <In at={b(5, 4.6)}><Chip t="JPEG • 50 KB se kam" c="#0B7A3E" /></In>
         </div>
@@ -302,7 +302,7 @@ export const CardPH: React.FC = () => {
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
           <In at={b(6, 0.3)}><div style={{ fontSize: 54, fontWeight: 900 }}>Documents ki PDF</div></In>
           <In at={b(6, 1.4)}><Chip t="Har page 300 KB se kam" c="#0B7A3E" /></In>
-          <In at={b(7, 0.3)}><div style={{ fontSize: 34, fontWeight: 700, color: "#5B6676", maxWidth: 900 }}>Limit upload wale page par bhi likhi hoti hai – ek baar zaroor dekh lijiye</div></In>
+          <In at={b(7, 0.3)}><div style={{ fontSize: 34, fontWeight: 700, color: "#5B6676", maxWidth: 900 }}>Limit upload wale page par bhi likhi hoti hai – ek baar check kar lijiye</div></In>
         </div>
       </div>
     </Frame>

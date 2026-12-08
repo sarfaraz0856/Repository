@@ -18,8 +18,8 @@ module.exports = {
   B: ext('B', (L) => ({
     hl: [{ a: s(L, 4, 0.1), z: e(L, 4, 0.3), sel: F93 }],
     calls: [
-      { a: s(L, 4, 0.3), z: e(L, 4, 0.3), sel: F93, pos: 'below', cls: 'b', html: 'Videsh mein rehne wale Indian citizen bhi Form 93' },
-      { a: s(L, 5, 0.2), z: e(L, 5, 0.5), sel: F93, pos: 'below', html: 'Ek vyakti = sirf ek PAN<small>Ek se zyada PAN rakhna gairkanooni hai</small>' },
+      { a: s(L, 4, 0.3), z: e(L, 4, 0.3), sel: F93, pos: 'below', cls: 'b', html: 'India ke bahar rehne wale Indian citizen bhi Form 93' },
+      { a: s(L, 5, 0.2), z: e(L, 5, 0.5), sel: F93, pos: 'below', html: 'Ek aadmi = ek hi PAN<small>Do PAN rakhna illegal hai</small>' },
     ],
     zoom: [{ a: s(L, 1, 1.0), z: e(L, 1, 0.1), sel: 'p:has-text("With effect from April 01, 2026")', k: 1.3 }, { a: s(L, 2, 0.2), z: e(L, 3, 0.1), sel: F93, k: 1.25 }],
     cursor: [{ at: s(L, 4, 0.1), sel: F93, dx: 200 }],
@@ -37,9 +37,9 @@ module.exports = {
       { a: s(L, 8, 1.0), z: e(L, 8, 0.4), sel: 'tr:has-text("born on and after 01.10.2023")' },
     ],
     calls: [
-      { a: s(L, 6, 1.2), z: e(L, 6, 0.3), sel: 'tr:has-text("Ration card having photograph")', pos: 'below', ox: 300, cls: 'b', html: 'Ration card (photo wala): sirf Identity proof' },
+      { a: s(L, 6, 1.2), z: e(L, 6, 0.3), sel: 'tr:has-text("Ration card having photograph")', pos: 'below', ox: 300, cls: 'b', html: 'Ration card (photo wala): only Identity proof' },
       { a: s(L, 7, 1.2), z: e(L, 7, 0.3), sel: 'tr:has-text("Bank account statement")', pos: 'below', ox: 300, cls: 'g', html: 'Address proof • 3 mahine se purane nahi' },
-      { a: s(L, 8, 1.2), z: e(L, 8, 0.4), sel: 'tr:has-text("born on and after 01.10.2023")', pos: 'below', ox: 300, html: '1 Oct 2023 ya baad janm: Birth certificate zaroori' },
+      { a: s(L, 8, 1.2), z: e(L, 8, 0.4), sel: 'tr:has-text("born on and after 01.10.2023")', pos: 'below', ox: 300, html: '1 Oct 2023 ya baad birth: Birth certificate compulsory' },
     ],
     zoom: [{ a: s(L, 2, 0.2), z: e(L, 3, 0.1), sel: 'tr:has-text("AADHAAR Card issued")', k: 1.35 }, { a: s(L, 7, 1.0), z: e(L, 7, 0.1), sel: 'tr:has-text("Water bill")', k: 1.25 }],
     cursor: [
@@ -53,8 +53,8 @@ module.exports = {
     scrolls: [{ a: s(L, 6, 0), z: s(L, 6, 0.9), sel: 'tr:has(td:text-is("1,017")) >> nth=0', frac: 0.45 }],
     hl: [{ a: s(L, 6, 1.0), z: e(L, 6, 0.3), sel: 'tr:has(td:text-is("1,017")) >> nth=0' }],
     calls: [
-      { a: s(L, 6, 1.2), z: e(L, 6, 0.3), sel: 'tr:has(td:text-is("1,017")) >> nth=0', pos: 'below', ox: 200, cls: 'b', html: 'Bharat ke bahar ka pata: ₹1,000 se zyada' },
-      { a: s(L, 7, 0.2), z: e(L, 7, 0.5), x: 380, y: 260, cls: 'g', html: 'Saari fees taxes ke saath<small>Final fees wahi, jo apply karte samay site dikhaye</small>' },
+      { a: s(L, 6, 1.2), z: e(L, 6, 0.3), sel: 'tr:has(td:text-is("1,017")) >> nth=0', pos: 'below', ox: 200, cls: 'b', html: 'India ke bahar ka address: ₹1,000 se upar' },
+      { a: s(L, 7, 0.2), z: e(L, 7, 0.5), x: 380, y: 260, cls: 'g', html: 'Saari fees taxes ke saath<small>Final fees wahi, jo apply karte time site dikhaye</small>' },
     ],
     zoom: [{ a: s(L, 1, 0.3), z: e(L, 1, 0.1), sel: 'tr:has(td:text-is("107")) >> nth=1', k: 1.3 }, { a: s(L, 3, 1.1), z: e(L, 4, 0.1), sel: 'tr:has(td:text-is("72")) >> nth=1', k: 1.25 }],
     cursor: [{ at: s(L, 6, 1.0), sel: 'tr:has(td:text-is("1,017")) >> nth=0 >> td >> nth=3' }],
@@ -64,7 +64,7 @@ module.exports = {
     scrolls: [{ a: s(L, 14, 0), z: s(L, 14, 0.9), sel: '#f_name_end', frac: 0.45 }],
     hl: [{ a: s(L, 14, 1.0), z: e(L, 15, 0.4), sel: ['#f_name_end', '#m_name_end', '#l_name_end'], color: '#0B7A3E' }],
     calls: [
-      { a: s(L, 14, 1.2), z: e(L, 14, 0.2), sel: '#m_name_end', pos: 'below', ox: -120, cls: 'b', html: 'Sirf English mein bharein<small>* wale saare box zaroori hain</small>' },
+      { a: s(L, 14, 1.2), z: e(L, 14, 0.2), sel: '#m_name_end', pos: 'below', ox: -120, cls: 'b', html: 'Only English mein bharein<small>* wale saare box compulsory hain</small>' },
       { a: s(L, 15, 0.2), z: e(L, 15, 0.4), sel: '#m_name_end', pos: 'below', ox: -120, html: 'Naam ke aage Shri / Dr. / Kumari nahi' },
     ],
     zoom: [
