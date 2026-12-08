@@ -126,7 +126,12 @@ for q in CUES:
     with wave.open(p, 'rb') as wv:
         x = np.frombuffer(wv.readframes(wv.getnframes()), np.int16).astype(float) / 32768
         if wv.getframerate() != SR: x = np.interp(np.arange(int(len(x) * SR / wv.getframerate())) * wv.getframerate() / SR, np.arange(len(x)), x)
-    x /= np.abs(x).max() + 1e-9; i = int(fr(q['from']) * SR); m = min(len(x), N - i); voice[i:i + m] += x[:m]
+    # level-match every line on its speech loudness (median of voiced 10 ms frames), not on its peak,
+    # so no line sounds louder or softer than its neighbours; then a soft knee keeps rare peaks below 1
+    h = SR // 100; fdb = 20 * np.log10(np.sqrt((x[:len(x) // h * h].reshape(-1, h) ** 2).mean(1)) + 1e-9)
+    x *= 10 ** ((-15.0 - np.median(fdb[fdb > fdb.max() - 25])) / 20)
+    ax = np.abs(x); x = np.where(ax < 0.8, x, np.sign(x) * (0.8 + 0.2 * np.tanh((ax - 0.8) / 0.2)))
+    i = int(fr(q['from']) * SR); m = min(len(x), N - i); voice[i:i + m] += x[:m]
 hop = SR // 100; nf = N // hop
 rms = np.sqrt((voice[:nf * hop] ** 2).reshape(nf, hop).mean(1))
 gate = (np.convolve(rms, np.ones(5) / 5, 'same') > 0.02).astype(float)
