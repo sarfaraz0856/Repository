@@ -17,7 +17,7 @@ const NEXT = '#b_next';
 module.exports = {
   // Neutral search illustration (not any real search engine): where to apply from.
   S: (L) => ({
-    url: 'about:blank', urlShown: 'search: NSDL PAN card apply online', hover: false,
+    url: 'about:blank', urlShown: 'NSDL PAN card apply online', typeUrl: { a: s(L, 0, 1.0), z: s(L, 0, 3.2) }, hover: false,
     prep: (p) => p.evaluate(() => {
       document.body.style.cssText = 'margin:0;background:#fff;font-family:Inter,Arial,sans-serif';
       document.body.insertAdjacentHTML('afterbegin', `
@@ -30,11 +30,23 @@ module.exports = {
             <div id="r3" style="padding:12px 14px;border-radius:10px;margin-top:8px"><div style="font-size:13px;color:#202124">incometax.gov.in</div><div style="font-size:20px;color:#1a0dab;margin:3px 0">Income Tax Department – e-Filing Portal</div><div style="font-size:14px;color:#4d5156">Official portal of the Income Tax Department, Government of India.</div></div>
           </div>
         </div>
-        <div style="position:fixed;right:12px;top:10px;background:rgba(10,26,51,.88);color:#fff;font:600 12.5px Inter,Arial;padding:5px 10px;border-radius:6px">ILLUSTRATION • search ka udaharan</div>`);
+        <div style="position:fixed;right:12px;top:10px;background:rgba(10,26,51,.88);color:#fff;font:600 12.5px Inter,Arial;padding:5px 10px;border-radius:6px">ILLUSTRATION • search ka example</div>`);
+      document.getElementById('q').value = 'NSDL PAN card apply online';
+      document.getElementById('res').style.display = 'block';
+      // new-tab look while the query is typed in the address bar (like Chrome's omnibox)
+      const nt = () => {
+        const c = document.getElementById('ov-cover'), lk = document.querySelector('#ov-addr .bar > span');
+        if (!c || !lk) return setTimeout(nt, 40);
+        lk.textContent = '🔍';
+        c.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;padding-top:120px;font-family:Inter,Arial,sans-serif">
+          <div style="font-size:34px;font-weight:700;color:#5f6368;margin-bottom:26px">New Tab</div>
+          <div style="width:560px;height:46px;border-radius:24px;background:#f1f3f4;display:flex;align-items:center;padding:0 20px;color:#80868b;font-size:16px">Search or type a URL</div>
+          <div style="display:flex;gap:34px;margin-top:38px">${[0, 1, 2, 3].map(() => '<div style="width:52px;height:52px;border-radius:50%;background:#f1f3f4"></div>').join('')}</div></div>`;
+      };
+      nt();
     }),
     steps: [{ at: 0.2, v: ['START', 'Kahan se apply karein'] }],
-    type: [{ at: s(L, 0, 0.9), sel: '#q', text: 'NSDL PAN card apply online', gap: 0.07 }],
-    actions: [{ at: s(L, 0, 3.6), click: '#go', run: ev(() => { document.getElementById('res').style.display = 'block'; }) }, { at: e(L, 2, 0.15), click: '#r1', fake: true, dx: 200 }],
+    actions: [{ at: e(L, 2, 0.15), click: '#r1', fake: true, dx: 200 }],
     hl: [
       { a: s(L, 1, 0.2), z: e(L, 1, 0.2), sel: '#r1', color: '#0B7A3E' },
       { a: s(L, 2, 0.2), z: s(L, 2, 3.4), sel: '#r1', color: '#0B7A3E' },
@@ -46,7 +58,7 @@ module.exports = {
       { a: s(L, 2, 3.6), z: e(L, 2, 0.1), sel: '#r2', pos: 'right', html: 'Agent / fake site se bachein' },
     ],
     zoom: [{ a: s(L, 2, 0.3), z: e(L, 2, 0.0), sel: '#r2', k: 1.25 }],
-    cursor: [{ at: 0.3, sel: '#q' }, { at: s(L, 0, 3.0), sel: '#go' }, { at: s(L, 1, 0.2), sel: '#r1', dx: 200 }, { at: s(L, 2, 3.4), sel: '#r2', dx: 200 }, { at: e(L, 2, -0.6), sel: '#r1', dx: 200 }],
+    cursorStart: { x: 620, y: 330 }, cursor: [{ at: 0.3, x: 330, y: 24 }, { at: s(L, 1, 0.2), sel: '#r1', dx: 200 }, { at: s(L, 2, 3.4), sel: '#r2', dx: 200 }, { at: e(L, 2, -0.6), sel: '#r1', dx: 200 }],
   }),
 
   T1: (L) => ({
