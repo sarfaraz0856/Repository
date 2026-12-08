@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 24189,
+ "durationInFrames": 23322,
  "scenes": [
   {
    "id": "s1",
@@ -44,66 +44,66 @@
    "id": "s2",
    "title": "WI-FI VS INTERNET",
    "from": 1001,
-   "dur": 1781,
+   "dur": 1688,
    "cues": [
     {
      "file": "wifi/vo/s2_1.wav",
      "text": "सबसे पहले एक Confusion दूर करते हैं। Wi-Fi और Internet, दोनों एक चीज़ नहीं हैं।",
      "from": 1046,
-     "dur": 138
+     "dur": 128
     },
     {
      "file": "wifi/vo/s2_2.wav",
      "text": "Internet का मतलब है, पूरी दुनिया के करोड़ों Computers का, आपस में जुड़ा हुआ एक बहुत बड़ा Network।",
-     "from": 1200,
+     "from": 1190,
      "dur": 151
     },
     {
      "file": "wifi/vo/s2_3.wav",
      "text": "इसमें आपका Phone भी है, आपका Laptop भी, और वो बड़े-बड़े Servers भी, जिन पर Websites और Videos रखे होते हैं।",
-     "from": 1367,
+     "from": 1357,
      "dur": 200
     },
     {
      "file": "wifi/vo/s2_4.wav",
      "text": "ये सब ज़्यादातर Cables से जुड़े हैं, यानी ज़मीन के नीचे, और समुद्र के नीचे बिछे तारों से।",
-     "from": 1584,
+     "from": 1573,
      "dur": 190
     },
     {
      "file": "wifi/vo/s2_5.wav",
      "text": "और Wi-Fi? Wi-Fi सिर्फ़ आख़िरी कुछ Meter का बिना तार वाला रास्ता है, आपके Router से आपके Device तक।",
-     "from": 1790,
-     "dur": 207
+     "from": 1780,
+     "dur": 200
     },
     {
      "file": "wifi/vo/s2_6.wav",
      "text": "यानी Internet एक बड़ा Highway है, और Wi-Fi आपके घर की गली।",
-     "from": 2013,
-     "dur": 135
+     "from": 1996,
+     "dur": 117
     },
     {
      "file": "wifi/vo/s2_7.wav",
      "text": "इसीलिए कभी-कभी Wi-Fi का Signal पूरा होता है, लेकिन Internet नहीं चलता।",
-     "from": 2164,
+     "from": 2129,
      "dur": 116
     },
     {
      "file": "wifi/vo/s2_8.wav",
      "text": "क्योंकि तब घर की गली तो ठीक है, लेकिन आगे Highway से Connection टूटा हुआ है।",
-     "from": 2296,
-     "dur": 169
+     "from": 2261,
+     "dur": 117
     },
     {
      "file": "wifi/vo/s2_9.wav",
      "text": "आपको Internet जो Company देती है, उसे Internet Service Provider, यानी ISP कहते हैं।",
-     "from": 2481,
-     "dur": 167
+     "from": 2394,
+     "dur": 162
     },
     {
      "file": "wifi/vo/s2_10.wav",
      "text": "अब देखते हैं, कि इस Network पर Data असल में चलता कैसे है।",
-     "from": 2664,
+     "from": 2571,
      "dur": 83
     }
    ]
@@ -111,73 +111,73 @@
   {
    "id": "s3",
    "title": "DATA TRAVELS IN PACKETS",
-   "from": 2782,
-   "dur": 1667,
+   "from": 2689,
+   "dur": 1632,
    "cues": [
     {
      "file": "wifi/vo/s3_1.wav",
      "text": "मान लीजिए, आपको एक Photo अपने दोस्त को भेजनी है।",
-     "from": 2827,
+     "from": 2734,
      "dur": 81
     },
     {
      "file": "wifi/vo/s3_2.wav",
      "text": "Internet इस Photo को एक साथ नहीं भेजता। वो इसे सैकड़ों छोटे-छोटे टुकड़ों में काट देता है।",
-     "from": 2924,
+     "from": 2831,
      "dur": 147
     },
     {
      "file": "wifi/vo/s3_3.wav",
      "text": "इन टुकड़ों को Packets कहते हैं।",
-     "from": 3086,
-     "dur": 47
+     "from": 2993,
+     "dur": 45
     },
     {
      "file": "wifi/vo/s3_4.wav",
      "text": "हर Packet पर तीन चीज़ें लिखी होती हैं। भेजने वाले का Address, पाने वाले का Address, और उसका अपना Number।",
-     "from": 3149,
+     "from": 3054,
      "dur": 178
     },
     {
      "file": "wifi/vo/s3_5.wav",
      "text": "ये बिल्कुल ऐसा है, जैसे आप एक बड़ी किताब के पन्ने, अलग-अलग लिफ़ाफ़ों में डालकर Post कर दें।",
-     "from": 3343,
+     "from": 3248,
      "dur": 156
     },
     {
      "file": "wifi/vo/s3_6.wav",
      "text": "मज़े की बात ये है, कि सारे Packets एक ही रास्ते से नहीं जाते।",
-     "from": 3516,
+     "from": 3421,
      "dur": 106
     },
     {
      "file": "wifi/vo/s3_7.wav",
      "text": "रास्ते में जो Routers होते हैं, वो हर Packet को, उस वक़्त का सबसे खाली रास्ता दिखा देते हैं।",
-     "from": 3638,
+     "from": 3543,
      "dur": 153
     },
     {
      "file": "wifi/vo/s3_8.wav",
      "text": "दूसरी तरफ़ पहुँचकर, आपके दोस्त का Phone इन Packets को Number के हिसाब से जोड़ देता है, और Photo फिर से बन जाती है।",
-     "from": 3808,
-     "dur": 203
+     "from": 3713,
+     "dur": 188
     },
     {
      "file": "wifi/vo/s3_9.wav",
      "text": "अगर बीच में कोई Packet खो जाए, तो Phone उसे दोबारा माँग लेता है।",
-     "from": 4027,
+     "from": 3916,
      "dur": 104
     },
     {
      "file": "wifi/vo/s3_10.wav",
      "text": "इसीलिए कमज़ोर Network पर Video रुक-रुककर चलता है। क्योंकि Packets देर से पहुँच रहे होते हैं।",
-     "from": 4147,
-     "dur": 157
+     "from": 4036,
+     "dur": 140
     },
     {
      "file": "wifi/vo/s3_11.wav",
      "text": "और ये सब, एक Second के बहुत छोटे हिस्से में हो जाता है।",
-     "from": 4320,
+     "from": 4192,
      "dur": 93
     }
    ]
@@ -185,221 +185,221 @@
   {
    "id": "s4",
    "title": "IP ADDRESS & DNS",
-   "from": 4449,
-   "dur": 2025,
+   "from": 4321,
+   "dur": 1974,
    "cues": [
     {
      "file": "wifi/vo/s4_1.wav",
      "text": "अब सवाल ये है, कि Packet को पता कैसे चलता है, कि जाना कहाँ है?",
-     "from": 4494,
-     "dur": 134
+     "from": 4366,
+     "dur": 127
     },
     {
      "file": "wifi/vo/s4_2.wav",
      "text": "जैसे हर घर का एक Address होता है, वैसे ही Internet पर हर Device का एक Address होता है। इसे IP Address कहते हैं।",
-     "from": 4644,
-     "dur": 218
+     "from": 4509,
+     "dur": 213
     },
     {
      "file": "wifi/vo/s4_3.wav",
      "text": "ये कुछ Numbers से बना होता है, जिनके बीच में Dot लगे होते हैं।",
-     "from": 4878,
+     "from": 4738,
      "dur": 98
     },
     {
      "file": "wifi/vo/s4_4.wav",
      "text": "आपके घर में दो तरह के IP Address काम करते हैं।",
-     "from": 4992,
+     "from": 4852,
      "dur": 79
     },
     {
      "file": "wifi/vo/s4_5.wav",
      "text": "एक Public IP, जो आपकी Internet Company आपके Router को देती है। पूरी दुनिया आपके घर को इसी से पहचानती है।",
-     "from": 5086,
+     "from": 4946,
      "dur": 192
     },
     {
      "file": "wifi/vo/s4_6.wav",
      "text": "और दूसरा Private IP, जो आपका Router घर के हर Device को देता है। Phone को एक, Laptop को दूसरा।",
-     "from": 5294,
+     "from": 5154,
      "dur": 177
     },
     {
      "file": "wifi/vo/s4_7.wav",
      "text": "इसे ऐसे समझिए। Public IP आपकी Building का Address है, और Private IP आपके Flat का Number।",
-     "from": 5487,
+     "from": 5347,
      "dur": 176
     },
     {
      "file": "wifi/vo/s4_8.wav",
      "text": "लेकिन हम तो Browser में Numbers नहीं, Website का नाम लिखते हैं।",
-     "from": 5679,
-     "dur": 120
+     "from": 5539,
+     "dur": 102
     },
     {
      "file": "wifi/vo/s4_9.wav",
      "text": "यहाँ काम आता है DNS। DNS, Internet की Phone Book है।",
-     "from": 5815,
-     "dur": 123
+     "from": 5657,
+     "dur": 109
     },
     {
      "file": "wifi/vo/s4_10.wav",
      "text": "आप Website का नाम लिखते हैं, और DNS तुरंत बता देता है, कि इस नाम का IP Address क्या है।",
-     "from": 5954,
+     "from": 5782,
      "dur": 168
     },
     {
      "file": "wifi/vo/s4_11.wav",
      "text": "उसके बाद आपका Browser, सीधे उसी Address वाले Server से बात करता है।",
-     "from": 6138,
+     "from": 5966,
      "dur": 103
     },
     {
      "file": "wifi/vo/s4_12.wav",
      "text": "अगर कभी DNS काम न करे, तो Internet चालू होते हुए भी, Websites नहीं खुलतीं।",
-     "from": 6257,
-     "dur": 182
+     "from": 6085,
+     "dur": 174
     }
    ]
   },
   {
    "id": "s5",
    "title": "INSIDE YOUR HOME",
-   "from": 6474,
-   "dur": 1498,
+   "from": 6295,
+   "dur": 1496,
    "cues": [
     {
      "file": "wifi/vo/s5_1.wav",
      "text": "अब चलते हैं, आपके घर के अंदर।",
-     "from": 6519,
+     "from": 6340,
      "dur": 48
     },
     {
      "file": "wifi/vo/s5_2.wav",
      "text": "आजकल ज़्यादातर घरों में, Internet एक पतली Fiber Cable से आता है।",
-     "from": 6583,
+     "from": 6404,
      "dur": 105
     },
     {
      "file": "wifi/vo/s5_3.wav",
      "text": "इस Cable के अंदर, काँच का एक बाल जितना पतला धागा होता है, और उसमें Data, रोशनी की शक्ल में चलता है।",
-     "from": 6704,
+     "from": 6525,
      "dur": 168
     },
     {
      "file": "wifi/vo/s5_4.wav",
      "text": "ये Cable सबसे पहले एक छोटे Box में जाती है, जिसे ONT कहते हैं।",
-     "from": 6888,
+     "from": 6709,
      "dur": 119
     },
     {
      "file": "wifi/vo/s5_5.wav",
      "text": "ONT का काम है, रोशनी के Signal को बिजली के Signal में बदलना, ताकि आपके Devices उसे समझ सकें।",
-     "from": 7023,
+     "from": 6844,
      "dur": 165
     },
     {
      "file": "wifi/vo/s5_6.wav",
      "text": "पुराने तांबे के तार वाले Connection में, यही काम Modem करता था।",
-     "from": 7203,
+     "from": 7024,
      "dur": 117
     },
     {
      "file": "wifi/vo/s5_7.wav",
      "text": "इसके बाद आता है Router। Router, घर का Traffic Police है।",
-     "from": 7336,
+     "from": 7157,
      "dur": 105
     },
     {
      "file": "wifi/vo/s5_8.wav",
      "text": "वो एक Internet Connection को, घर के सारे Devices में बाँट देता है।",
-     "from": 7457,
+     "from": 7278,
      "dur": 102
     },
     {
      "file": "wifi/vo/s5_9.wav",
      "text": "और वो याद रखता है, कि कौन सा Packet किस Device ने माँगा था। ताकि आपका Video आपके Phone पर आए, किसी और के Phone पर नहीं।",
-     "from": 7575,
+     "from": 7396,
      "dur": 199
     },
     {
      "file": "wifi/vo/s5_10.wav",
      "text": "आजकल कई Companies, ONT और Router, दोनों एक ही Box में दे देती हैं।",
-     "from": 7789,
-     "dur": 147
+     "from": 7610,
+     "dur": 146
     }
    ]
   },
   {
    "id": "s6",
    "title": "HOW WI-FI TRAVELS THROUGH AIR",
-   "from": 7972,
-   "dur": 1998,
+   "from": 7791,
+   "dur": 1931,
    "cues": [
     {
      "file": "wifi/vo/s6_1.wav",
      "text": "अब आता है Wi-Fi का असली जादू। बिना तार के Data, हवा में कैसे जाता है?",
-     "from": 8017,
+     "from": 7836,
      "dur": 126
     },
     {
      "file": "wifi/vo/s6_2.wav",
-     "text": "Router के अंदर एक छोटा Antenna होता है, जो Radio Waves भेजता है।",
-     "from": 8159,
-     "dur": 119
+     "text": "Router के अंदर एक छोटा Antenna होता है, जो Radio Waves को भेजता है।",
+     "from": 7978,
+     "dur": 106
     },
     {
      "file": "wifi/vo/s6_3.wav",
      "text": "ये वैसी ही Waves हैं, जैसी FM Radio में होती हैं। बस इनकी Frequency बहुत ज़्यादा होती है।",
-     "from": 8294,
+     "from": 8100,
      "dur": 159
     },
     {
      "file": "wifi/vo/s6_4.wav",
      "text": "Router, Data के Zero और One को, इन Waves में छोटे-छोटे बदलाव करके भेजता है।",
-     "from": 8469,
+     "from": 8275,
      "dur": 125
     },
     {
      "file": "wifi/vo/s6_5.wav",
      "text": "आपके Phone का Antenna इन Waves को पकड़ता है, और उन्हें फिर से Zero और One में बदल देता है।",
-     "from": 8610,
-     "dur": 159
+     "from": 8416,
+     "dur": 143
     },
     {
      "file": "wifi/vo/s6_6.wav",
      "text": "Wi-Fi दो मुख्य Bands पर चलता है। 2.4 Gigahertz, और 5 Gigahertz।",
-     "from": 8785,
-     "dur": 156
+     "from": 8576,
+     "dur": 145
     },
     {
      "file": "wifi/vo/s6_7.wav",
      "text": "2.4 Gigahertz की Waves दूर तक जाती हैं, और दीवारों को आसानी से पार कर लेती हैं। लेकिन इनकी Speed कम होती है।",
-     "from": 8957,
-     "dur": 246
+     "from": 8737,
+     "dur": 219
     },
     {
      "file": "wifi/vo/s6_8.wav",
      "text": "5 Gigahertz की Speed बहुत ज़्यादा होती है। लेकिन ये दूर तक नहीं जाती, और दीवारों में जल्दी कमज़ोर हो जाती है।",
-     "from": 9220,
+     "from": 8972,
      "dur": 175
     },
     {
      "file": "wifi/vo/s6_9.wav",
      "text": "इसीलिए Router के पास वाले कमरे में 5 Gigahertz अच्छा चलता है, और दूर वाले कमरे में 2.4 Gigahertz।",
-     "from": 9411,
+     "from": 9163,
      "dur": 174
     },
     {
      "file": "wifi/vo/s6_10.wav",
      "text": "एक और बात। 2.4 Gigahertz पर भीड़ बहुत होती है। Bluetooth, और यहाँ तक कि Microwave Oven भी, इसी के आसपास काम करते हैं।",
-     "from": 9600,
+     "from": 9353,
      "dur": 217
     },
     {
      "file": "wifi/vo/s6_11.wav",
      "text": "इसीलिए कई बार Microwave चलाते ही, Wi-Fi धीमा हो जाता है।",
-     "from": 9834,
+     "from": 9586,
      "dur": 100
     }
    ]
@@ -407,141 +407,141 @@
   {
    "id": "s7",
    "title": "CABLES UNDER THE SEA",
-   "from": 9970,
-   "dur": 2145,
+   "from": 9722,
+   "dur": 2041,
    "cues": [
     {
      "file": "wifi/vo/s7_1.wav",
      "text": "अब घर से बाहर निकलते हैं, और देखते हैं, कि Data एक देश से दूसरे देश कैसे जाता है।",
-     "from": 10015,
+     "from": 9767,
      "dur": 174
     },
     {
      "file": "wifi/vo/s7_2.wav",
      "text": "ज़्यादातर लोग सोचते हैं, कि Internet Satellite से चलता है। लेकिन ये सच नहीं है।",
-     "from": 10205,
+     "from": 9957,
      "dur": 122
     },
     {
      "file": "wifi/vo/s7_3.wav",
      "text": "दुनिया का पंचानवे Percent से ज़्यादा International Data, समुद्र के नीचे बिछी Cables से जाता है।",
-     "from": 10343,
+     "from": 10095,
      "dur": 161
     },
     {
      "file": "wifi/vo/s7_4.wav",
      "text": "इस वक़्त दुनिया भर के समुद्रों में, ऐसी पाँच सौ से ज़्यादा Cables बिछी हुई हैं।",
-     "from": 10521,
+     "from": 10273,
      "dur": 134
     },
     {
      "file": "wifi/vo/s7_5.wav",
      "text": "इनकी मोटाई, बस बगीचे के एक Pipe जितनी होती है।",
-     "from": 10671,
+     "from": 10423,
      "dur": 88
     },
     {
      "file": "wifi/vo/s7_6.wav",
      "text": "अंदर काँच के कुछ पतले Fiber होते हैं, और बाहर उन्हें बचाने के लिए, Steel और Plastic की कई परतें।",
-     "from": 10775,
-     "dur": 195
+     "from": 10527,
+     "dur": 223
     },
     {
      "file": "wifi/vo/s7_7.wav",
      "text": "हज़ारों किलोमीटर चलते-चलते, रोशनी कमज़ोर होने लगती है। इसलिए थोड़ी-थोड़ी दूरी पर Repeater लगे होते हैं, जो Signal को फिर से तेज़ कर देते हैं।",
-     "from": 10985,
-     "dur": 257
+     "from": 10766,
+     "dur": 248
     },
     {
      "file": "wifi/vo/s7_8.wav",
      "text": "ये Cables जहाँ समुद्र से निकलकर ज़मीन पर आती हैं, उस जगह को Cable Landing Station कहते हैं।",
-     "from": 11259,
+     "from": 11029,
      "dur": 153
     },
     {
      "file": "wifi/vo/s7_9.wav",
      "text": "भारत में ऐसे Stations, Mumbai, Chennai और Kochi जैसे शहरों में हैं।",
-     "from": 11428,
-     "dur": 134
+     "from": 11198,
+     "dur": 121
     },
     {
      "file": "wifi/vo/s7_10.wav",
      "text": "वहाँ से ये Data, ज़मीन के नीचे बिछी Fiber Cables से, आपके शहर, और फिर आपकी गली तक पहुँचता है।",
-     "from": 11577,
-     "dur": 187
+     "from": 11335,
+     "dur": 185
     },
     {
      "file": "wifi/vo/s7_11.wav",
      "text": "कभी-कभी जहाज़ के Anchor से, ये Cables कट भी जाती हैं। तब ख़ास जहाज़ समुद्र में जाकर, इन्हें दोबारा जोड़ते हैं।",
-     "from": 11780,
-     "dur": 300
+     "from": 11536,
+     "dur": 192
     }
    ]
   },
   {
    "id": "s8",
    "title": "DATA CENTERS & CDN",
-   "from": 12115,
-   "dur": 1653,
+   "from": 11763,
+   "dur": 1645,
    "cues": [
     {
      "file": "wifi/vo/s8_1.wav",
      "text": "अब उस जगह चलते हैं, जहाँ से Data आता है। यानी Data Center।",
-     "from": 12160,
-     "dur": 116
+     "from": 11808,
+     "dur": 107
     },
     {
      "file": "wifi/vo/s8_2.wav",
      "text": "Data Center एक बहुत बड़ी Building होती है, जिसमें हज़ारों Servers लाइन से लगे होते हैं।",
-     "from": 12292,
+     "from": 11931,
      "dur": 145
     },
     {
      "file": "wifi/vo/s8_3.wav",
      "text": "Server कुछ और नहीं, एक ताक़तवर Computer है, जो चौबीस घंटे चालू रहता है, और माँगने पर Data भेज देता है।",
-     "from": 12453,
+     "from": 12092,
      "dur": 237
     },
     {
      "file": "wifi/vo/s8_4.wav",
      "text": "आपकी Photos, आपके Emails, और वो सारे Videos, इन्हीं Servers में रखे हैं।",
-     "from": 12706,
+     "from": 12345,
      "dur": 132
     },
     {
      "file": "wifi/vo/s8_5.wav",
      "text": "जिसे हम Cloud कहते हैं, वो असल में किसी और का Computer ही है।",
-     "from": 12854,
+     "from": 12493,
      "dur": 101
     },
     {
      "file": "wifi/vo/s8_6.wav",
      "text": "लेकिन अगर हर Video हज़ारों किलोमीटर दूर से आए, तो वो बार-बार रुकेगा।",
-     "from": 12971,
+     "from": 12610,
      "dur": 119
     },
     {
      "file": "wifi/vo/s8_7.wav",
      "text": "इसलिए Companies एक तरकीब लगाती हैं। वो मशहूर Videos की Copy, आपके शहर के पास वाले Servers में, पहले से रख देती हैं।",
-     "from": 13106,
+     "from": 12746,
      "dur": 223
     },
     {
      "file": "wifi/vo/s8_8.wav",
      "text": "इस System को CDN कहते हैं।",
-     "from": 13345,
+     "from": 12985,
      "dur": 56
     },
     {
      "file": "wifi/vo/s8_9.wav",
      "text": "इसीलिए कोई Popular Video तुरंत चल जाता है, क्योंकि वो आपके पास ही कहीं रखा होता है।",
-     "from": 13417,
+     "from": 13057,
      "dur": 130
     },
     {
      "file": "wifi/vo/s8_10.wav",
      "text": "और कोई बहुत पुराना, या कम देखा गया Video, शुरू होने में थोड़ा ज़्यादा Time ले सकता है।",
-     "from": 13563,
+     "from": 13203,
      "dur": 170
     }
    ]
@@ -549,55 +549,55 @@
   {
    "id": "s9",
    "title": "MOBILE DATA VS WI-FI",
-   "from": 13768,
-   "dur": 1503,
+   "from": 13408,
+   "dur": 1409,
    "cues": [
     {
      "file": "wifi/vo/s9_1.wav",
      "text": "अब एक सवाल। जब घर से बाहर Wi-Fi नहीं होता, तब Phone में Internet कैसे चलता है?",
-     "from": 13813,
+     "from": 13453,
      "dur": 142
     },
     {
      "file": "wifi/vo/s9_2.wav",
      "text": "तब आपका Phone, Radio Waves से ही, पास के Mobile Tower से जुड़ता है। इसे हम Mobile Data कहते हैं।",
-     "from": 13971,
-     "dur": 253
+     "from": 13611,
+     "dur": 230
     },
     {
      "file": "wifi/vo/s9_3.wav",
      "text": "और वो Tower, आगे उसी Fiber Cable वाले Internet से जुड़ा होता है।",
-     "from": 14240,
+     "from": 13857,
      "dur": 92
     },
     {
      "file": "wifi/vo/s9_4.wav",
      "text": "यानी Wi-Fi हो या Mobile Data, दोनों में सिर्फ़ आख़िरी हिस्सा बिना तार का है। बाक़ी पूरा रास्ता Cable का ही है।",
-     "from": 14348,
+     "from": 13965,
      "dur": 179
     },
     {
      "file": "wifi/vo/s9_5.wav",
      "text": "फ़र्क़ बस दूरी का है। Wi-Fi Router कुछ Meter तक काम करता है, और Mobile Tower कई किलोमीटर तक।",
-     "from": 14543,
+     "from": 14159,
      "dur": 165
     },
     {
      "file": "wifi/vo/s9_6.wav",
      "text": "Wi-Fi में पूरा Connection आपके घर का होता है। लेकिन Tower को, आसपास के सैकड़ों लोग एक साथ इस्तेमाल करते हैं।",
-     "from": 14724,
-     "dur": 246
+     "from": 14341,
+     "dur": 175
     },
     {
      "file": "wifi/vo/s9_7.wav",
      "text": "इसीलिए भीड़ वाली जगह पर, Mobile Data अक्सर धीमा हो जाता है।",
-     "from": 14986,
+     "from": 14532,
      "dur": 95
     },
     {
      "file": "wifi/vo/s9_8.wav",
      "text": "और जब आप Hotspot चालू करते हैं, तब आपका Phone ख़ुद एक छोटा Wi-Fi Router बन जाता है।",
-     "from": 15097,
+     "from": 14643,
      "dur": 139
     }
    ]
@@ -605,129 +605,129 @@
   {
    "id": "s10",
    "title": "SPEED TEST LAB",
-   "from": 15271,
-   "dur": 2064,
+   "from": 14817,
+   "dur": 1935,
    "cues": [
     {
      "file": "wifi/vo/s10_1.wav",
      "text": "अब चलते हैं हमारी Speed Test Lab में, और Speed के Numbers को समझते हैं।",
-     "from": 15316,
+     "from": 14862,
      "dur": 114
     },
     {
      "file": "wifi/vo/s10_2.wav",
      "text": "Speed Test में आपको तीन चीज़ें दिखती हैं। Download, Upload, और Ping।",
-     "from": 15446,
+     "from": 14992,
      "dur": 115
     },
     {
      "file": "wifi/vo/s10_3.wav",
      "text": "Download Speed बताती है, कि Internet से आपके Device तक Data कितनी तेज़ी से आ रहा है। Video देखने में यही काम आती है।",
-     "from": 15577,
+     "from": 15123,
      "dur": 176
     },
     {
      "file": "wifi/vo/s10_4.wav",
      "text": "Upload Speed बताती है, कि आपके Device से Internet पर Data कितनी तेज़ी से जा रहा है। Video Call में ये काम आती है।",
-     "from": 15769,
-     "dur": 223
+     "from": 15315,
+     "dur": 182
     },
     {
      "file": "wifi/vo/s10_5.wav",
      "text": "और Ping बताता है, कि एक Packet को Server तक जाकर वापस आने में कितना Time लगा। ये जितना कम हो, उतना अच्छा।",
-     "from": 16008,
+     "from": 15513,
      "dur": 182
     },
     {
      "file": "wifi/vo/s10_6.wav",
      "text": "अब एक बात, जो बहुत लोगों को Confuse करती है। Megabit, और Megabyte, दोनों अलग हैं।",
-     "from": 16206,
-     "dur": 167
+     "from": 15711,
+     "dur": 149
     },
     {
      "file": "wifi/vo/s10_7.wav",
      "text": "Speed, Megabits में नापी जाती है, और File का Size, Megabytes में। एक Byte में आठ Bits होते हैं।",
-     "from": 16389,
-     "dur": 279
+     "from": 15876,
+     "dur": 167
     },
     {
      "file": "wifi/vo/s10_8.wav",
      "text": "यानी अगर आपका Plan सौ Megabit का है, तो एक Second में ज़्यादा से ज़्यादा, लगभग साढ़े बारह Megabyte की File Download होगी।",
-     "from": 16684,
+     "from": 16059,
      "dur": 224
     },
     {
      "file": "wifi/vo/s10_9.wav",
      "text": "वैसे HD Video के लिए लगभग पाँच Megabit काफ़ी है, और 4K Video के लिए लगभग बीस Megabit।",
-     "from": 16924,
+     "from": 16299,
      "dur": 160
     },
     {
      "file": "wifi/vo/s10_10.wav",
-     "text": "और याद रखिए, Plan की Speed पूरे घर में बँटती है। जितने ज़्यादा Devices, उतना छोटा हिस्सा हर एक को।",
-     "from": 17100,
-     "dur": 199
+     "text": "और याद रखिए, Plan की Speed पूरे घर में Share होती है। जितने ज़्यादा Devices, उतना छोटा हिस्सा हर एक को।",
+     "from": 16476,
+     "dur": 241
     }
    ]
   },
   {
    "id": "s11",
    "title": "MYTH OR FACT?",
-   "from": 17335,
-   "dur": 1780,
+   "from": 16752,
+   "dur": 1677,
    "cues": [
     {
      "file": "wifi/vo/s11_1.wav",
      "text": "अब कुछ ग़लतफ़हमियाँ दूर करते हैं। Myth, या Fact?",
-     "from": 17380,
-     "dur": 168
+     "from": 16797,
+     "dur": 98
     },
     {
      "file": "wifi/vo/s11_2.wav",
      "text": "पहला। Wi-Fi के पूरे Signal का मतलब है, तेज़ Internet।",
-     "from": 17564,
+     "from": 16911,
      "dur": 83
     },
     {
      "file": "wifi/vo/s11_3.wav",
      "text": "ये Myth है। Signal सिर्फ़ ये बताता है, कि Router से Connection कितना मज़बूत है। Internet की Speed, आपके Plan पर निर्भर करती है।",
-     "from": 17664,
+     "from": 17010,
      "dur": 210
     },
     {
      "file": "wifi/vo/s11_4.wav",
      "text": "दूसरा। Wi-Fi का पूरा नाम, Wireless Fidelity है।",
-     "from": 17890,
+     "from": 17236,
      "dur": 121
     },
     {
      "file": "wifi/vo/s11_5.wav",
      "text": "ये भी Myth है। Wi-Fi सिर्फ़ एक Brand Name है, जो इसलिए रखा गया, कि याद रखने में आसान हो। इसका कोई Full Form नहीं है।",
-     "from": 18026,
-     "dur": 260
+     "from": 17373,
+     "dur": 244
     },
     {
      "file": "wifi/vo/s11_6.wav",
      "text": "तीसरा। Incognito Mode में कोई नहीं देख सकता, कि आप क्या खोल रहे हैं।",
-     "from": 18302,
+     "from": 17633,
      "dur": 151
     },
     {
      "file": "wifi/vo/s11_7.wav",
      "text": "ये भी Myth है। Incognito सिर्फ़ आपके Phone में History Save नहीं करता। आपकी Internet Company फिर भी देख सकती है, कि आप किस Website पर गए।",
-     "from": 18469,
-     "dur": 271
+     "from": 17800,
+     "dur": 253
     },
     {
      "file": "wifi/vo/s11_8.wav",
      "text": "चौथा। Router को कभी-कभी Restart करने से, Wi-Fi ठीक हो जाता है।",
-     "from": 18756,
+     "from": 18069,
      "dur": 124
     },
     {
      "file": "wifi/vo/s11_9.wav",
      "text": "ये Fact है। Restart करने से Router की Memory साफ़ हो जाती है, और वो अक्सर एक कम भीड़ वाला Channel चुन लेता है।",
-     "from": 18896,
+     "from": 18209,
      "dur": 184
     }
    ]
@@ -735,67 +735,67 @@
   {
    "id": "s12",
    "title": "KEEP YOUR WI-FI SAFE",
-   "from": 19115,
-   "dur": 2062,
+   "from": 18429,
+   "dur": 1980,
    "cues": [
     {
      "file": "wifi/vo/s12_1.wav",
      "text": "अब बात करते हैं Safety की। क्योंकि आपका Wi-Fi, आपके घर का Digital दरवाज़ा है।",
-     "from": 19160,
-     "dur": 233
+     "from": 18474,
+     "dur": 177
     },
     {
      "file": "wifi/vo/s12_2.wav",
      "text": "सबसे पहले, Wi-Fi का Password मज़बूत रखिए। कम से कम बारह Characters, जिसमें Letters, Numbers और Symbols हों।",
-     "from": 19409,
+     "from": 18667,
      "dur": 187
     },
     {
      "file": "wifi/vo/s12_3.wav",
      "text": "Router की Settings में Security के लिए, WPA2 या WPA3 चुनिए। WPA3 सबसे नया, और सबसे सुरक्षित है।",
-     "from": 19612,
+     "from": 18870,
      "dur": 250
     },
     {
      "file": "wifi/vo/s12_4.wav",
      "text": "Router का अपना एक Admin Password भी होता है, जो अक्सर बहुत आसान रखा होता है। उसे ज़रूर बदल दीजिए।",
-     "from": 19878,
-     "dur": 198
+     "from": 19136,
+     "dur": 189
     },
     {
      "file": "wifi/vo/s12_5.wav",
      "text": "घर आए मेहमानों के लिए, Guest Network चालू कर दीजिए। इससे उन्हें Internet मिलेगा, लेकिन आपके Devices तक पहुँच नहीं।",
-     "from": 20091,
-     "dur": 207
+     "from": 19341,
+     "dur": 189
     },
     {
      "file": "wifi/vo/s12_6.wav",
      "text": "अब Public Wi-Fi की बात। जैसे Railway Station, Cafe या Airport का Free Wi-Fi।",
-     "from": 20314,
+     "from": 19546,
      "dur": 153
     },
     {
      "file": "wifi/vo/s12_7.wav",
      "text": "ऐसे Network पर, Banking या Payment करने से बचिए।",
-     "from": 20483,
+     "from": 19716,
      "dur": 81
     },
     {
      "file": "wifi/vo/s12_8.wav",
      "text": "क्योंकि कोई भी, मिलते-जुलते नाम का नक़ली Wi-Fi बनाकर, आपका Data देखने की कोशिश कर सकता है।",
-     "from": 20580,
+     "from": 19813,
      "dur": 147
     },
     {
      "file": "wifi/vo/s12_9.wav",
      "text": "और हमेशा देखिए, कि Website के Address में ताले का निशान हो। इसका मतलब है, कि आपका Data Lock होकर जा रहा है।",
-     "from": 20743,
+     "from": 19975,
      "dur": 163
     },
     {
      "file": "wifi/vo/s12_10.wav",
      "text": "बीच-बीच में Router की Settings में ये भी देख लीजिए, कि कौन-कौन से Devices जुड़े हैं। कोई अनजान Device दिखे, तो Password बदल दीजिए।",
-     "from": 20922,
+     "from": 20154,
      "dur": 219
     }
    ]
@@ -803,49 +803,49 @@
   {
    "id": "s13",
    "title": "FASTER WI-FI AT HOME",
-   "from": 21177,
-   "dur": 1328,
+   "from": 20409,
+   "dur": 1325,
    "cues": [
     {
      "file": "wifi/vo/s13_1.wav",
      "text": "और आख़िर में, घर का Wi-Fi तेज़ करने के कुछ आसान Tips।",
-     "from": 21222,
+     "from": 20454,
      "dur": 101
     },
     {
      "file": "wifi/vo/s13_2.wav",
      "text": "पहला। Router को घर के बीच में, और थोड़ी ऊँचाई पर रखिए। कोने में, या अलमारी के अंदर नहीं।",
-     "from": 21339,
+     "from": 20571,
      "dur": 180
     },
     {
      "file": "wifi/vo/s13_3.wav",
      "text": "दूसरा। Router को Microwave, मोटी दीवारों, और लोहे की चीज़ों से दूर रखिए।",
-     "from": 21535,
-     "dur": 148
+     "from": 20767,
+     "dur": 145
     },
     {
      "file": "wifi/vo/s13_4.wav",
      "text": "तीसरा। Router के पास हों, तो 5 Gigahertz चुनिए, और दूर वाले कमरे में 2.4 Gigahertz।",
-     "from": 21699,
+     "from": 20928,
      "dur": 170
     },
     {
      "file": "wifi/vo/s13_5.wav",
      "text": "चौथा। TV या Computer जैसे Devices, जो एक जगह रहते हैं, उन्हें LAN Cable से जोड़ दीजिए। Cable हमेशा Wi-Fi से ज़्यादा भरोसेमंद होती है।",
-     "from": 21884,
+     "from": 21114,
      "dur": 244
     },
     {
      "file": "wifi/vo/s13_6.wav",
      "text": "पाँचवाँ। घर बड़ा है, तो Mesh Wi-Fi लगाइए। इसमें दो-तीन छोटे Routers मिलकर, पूरे घर में एक जैसा Signal देते हैं।",
-     "from": 22145,
+     "from": 21374,
      "dur": 192
     },
     {
      "file": "wifi/vo/s13_7.wav",
      "text": "और छठा। Router का Software, समय-समय पर Update करते रहिए।",
-     "from": 22353,
+     "from": 21582,
      "dur": 116
     }
    ]
@@ -853,61 +853,61 @@
   {
    "id": "s14",
    "title": "THE WHOLE JOURNEY",
-   "from": 22505,
-   "dur": 1684,
+   "from": 21734,
+   "dur": 1588,
    "cues": [
     {
      "file": "wifi/vo/s14_1.wav",
      "text": "तो चलिए, पूरा सफ़र एक बार फिर देख लेते हैं।",
-     "from": 22550,
+     "from": 21779,
      "dur": 66
     },
     {
      "file": "wifi/vo/s14_2.wav",
      "text": "आप Play दबाते हैं। आपका Phone, Radio Waves से Router को Request भेजता है।",
-     "from": 22632,
-     "dur": 143
+     "from": 21861,
+     "dur": 134
     },
     {
      "file": "wifi/vo/s14_3.wav",
      "text": "Router उसे Fiber Cable से, आपकी Internet Company तक पहुँचाता है।",
-     "from": 22791,
+     "from": 22011,
      "dur": 107
     },
     {
      "file": "wifi/vo/s14_4.wav",
      "text": "DNS, Server का Address बताता है। और Request, ज़मीन और समुद्र के नीचे की Cables से होकर, Server तक पहुँचती है।",
-     "from": 22913,
-     "dur": 292
+     "from": 22134,
+     "dur": 213
     },
     {
      "file": "wifi/vo/s14_5.wav",
      "text": "Server, Video को Packets में काटकर वापस भेजता है, और आपका Phone उन्हें जोड़कर, Video चला देता है।",
-     "from": 23221,
+     "from": 22363,
      "dur": 169
     },
     {
      "file": "wifi/vo/s14_6.wav",
      "text": "और ये सब, एक Second से भी कम में।",
-     "from": 23406,
+     "from": 22548,
      "dur": 72
     },
     {
      "file": "wifi/vo/s14_7.wav",
      "text": "अगली बार जब कोई Video तुरंत चल जाए, तो याद कीजिएगा, कि उसके पीछे कितना लंबा सफ़र छुपा है।",
-     "from": 23495,
-     "dur": 160
+     "from": 22636,
+     "dur": 152
     },
     {
      "file": "wifi/vo/s14_8.wav",
      "text": "अगर आपको ये Video अच्छा लगा हो, तो इसे Like कीजिए, अपने दोस्तों के साथ Share कीजिए, और Channel को Subscribe ज़रूर कीजिए।",
-     "from": 23671,
+     "from": 22805,
      "dur": 195
     },
     {
      "file": "wifi/vo/s14_9.wav",
      "text": "Comment में बताइए, कि अगला Video किस Topic पर चाहिए। Thank you!",
-     "from": 23882,
+     "from": 23016,
      "dur": 97
     }
    ]
