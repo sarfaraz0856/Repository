@@ -6,6 +6,7 @@ const { spawn } = require('child_process');
 const fs = require('fs');
 
 const [SEG, TL, OUT] = process.argv.slice(2);
+const AUDIT = !!process.env.AUDIT; // dry run: no video, writes <out>.audit.json (is every highlighted / typed field inside the zoomed frame?)
 const T = JSON.parse(fs.readFileSync(TL, 'utf8')).segments[SEG]; // {dur, lines:[{start,end}]}
 // v3: no fake address bar (bigger page), slightly smaller viewport so the site content appears larger,
 // captured at 2x so later zoom-ins stay sharp.
@@ -37,6 +38,8 @@ const OVERLAY = (ADDR) => {
     const cs = getComputedStyle(el);
     if ((cs.position === 'fixed' || cs.position === 'sticky') && parseFloat(cs.top) < 5) el.style.top = ADDR + 'px';
   }
+  // an image the site's server refused to send would show as a broken-image box and push the layout around: hide it
+  for (const im of document.images) if (im.complete && !im.naturalWidth) im.style.display = 'none';
   const a = document.createElement('div'); a.id = 'ov-addr';
   a.innerHTML = '<span class="nav">←→⟳</span><div class="bar"><span style="margin-right:8px;font-size:12px">🔒</span><span id="ov-url"></span><span id="ov-caret" style="width:2px;height:17px;background:#202124;margin-left:1px"></span></div>';
   document.body.appendChild(a);
@@ -46,6 +49,7 @@ const OVERLAY = (ADDR) => {
     '<svg id="ov-cur" viewBox="0 0 22 26"><path d="M2 1.5v19l5-4.5 3.4 7.4 3.3-1.5-3.3-7.2 6.8-.3z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg>';
   document.body.appendChild(o);
   const SHOW_STEP = false; // step badge removed on request
+  const SHOW_CALLS = false; // text callouts removed on request (highlights, cursor and zoom stay)
   window.__ov = (s) => {
     document.getElementById('ov-url').textContent = s.url;
     document.getElementById('ov-caret').style.display = s.caret ? 'inline-block' : 'none';
@@ -53,7 +57,7 @@ const OVERLAY = (ADDR) => {
     const cur = document.getElementById('ov-cur'); cur.style.left = s.cx + 'px'; cur.style.top = s.cy + 'px'; cur.style.opacity = s.cur;
     document.getElementById('ov-rips').innerHTML = s.rips.map(r => `<div class="ov-rip" style="left:${r.x - r.r}px;top:${r.y - r.r}px;width:${2 * r.r}px;height:${2 * r.r}px;opacity:${r.o}"></div>`).join('');
     document.getElementById('ov-hls').innerHTML = s.hls.map(h => `<div class="ov-hl" style="left:${h.x}px;top:${h.y}px;width:${h.w}px;height:${h.h}px;opacity:${h.o};border-color:${h.c || '#E11D2E'}"></div>`).join('');
-    document.getElementById('ov-calls').innerHTML = s.calls.map(k => `<div class="ov-call ${k.cls || ''}" style="left:${k.x}px;top:${k.y}px;opacity:${k.o};transform:translateY(${(1 - k.o) * 8}px)">${k.html}</div>`).join('');
+    document.getElementById('ov-calls').innerHTML = (SHOW_CALLS ? s.calls : []).map(k => `<div class="ov-call ${k.cls || ''}" style="left:${k.x}px;top:${k.y}px;opacity:${k.o};transform:translateY(${(1 - k.o) * 8}px)">${k.html}</div>`).join('');
     const sp = document.getElementById('ov-step');
     if (s.step && SHOW_STEP) { sp.style.display = 'flex'; sp.querySelector('b').textContent = s.step[0]; sp.querySelector('span').textContent = s.step[1]; } else sp.style.display = 'none';
   };
@@ -72,9 +76,33 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
   if (cfg.prep) await cfg.prep(p);
   await p.waitForTimeout(300);
   const cdp = await ctx.newCDPSession(p);
-  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
+  const ff = AUDIT ? null : spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', OUT]);
-  ff.stderr.on('data', (d) => process.stderr.write(d));
+  if (ff) ff.stderr.on('data', (d) => process.stderr.write(d));
+  const aud = {};
+  const audit = async (t, kind, sel, bx) => {
+    if (!bx) return;
+    const R = 0.45, cl01 = (x) => Math.max(0, Math.min(1, x));
+    let Z = 1, sw = 1e-4, sx = 0, sy = 0;
+    for (const z of zooms) { const w = cl01((t - z.a) / R) * cl01((z.z - t) / R); const S = w * w * (3 - 2 * w); Z += (z.k - 1) * S; sw += S; sx += z.cx * S; sy += z.cy * S; }
+    const cw = VW / Z, ch = VH / Z;
+    const L = Math.min(Math.max(sx / sw * VW - cw / 2, 0), VW - cw), Tp = Math.min(Math.max(sy / sw * VH - ch / 2, 0), VH - ch);
+    const top = Math.max(Tp, ADDR);
+    const iw = Math.min(bx.x + bx.width, L + cw) - Math.max(bx.x, L), ih = Math.min(bx.y + bx.height, Tp + ch) - Math.max(bx.y, top);
+    const vis = Math.max(0, iw) * Math.max(0, ih) / Math.max(1, bx.width * bx.height);
+    let occ = null;
+    try {
+      occ = await p.locator(sel).first().evaluate((el, pt) => {
+        const e = document.elementFromPoint(pt.x, pt.y);
+        return !e || el.contains(e) || e.contains(el) ? null : (e.tagName + (e.id ? '#' + e.id : '') + '.' + String(e.className).slice(0, 30));
+      }, { x: bx.x + bx.width / 2, y: bx.y + bx.height / 2 }, { timeout: 400 });
+    } catch { /* ignore */ }
+    const cutL = Math.max(0, L - bx.x), cutR = Math.max(0, bx.x + bx.width - (L + cw)), cutT = Math.max(0, top - bx.y), cutB = Math.max(0, bx.y + bx.height - (Tp + ch));
+    if (vis > 0.985 && !occ) return;
+    const key = kind + ' ' + sel;
+    const a = aud[key] || (aud[key] = { kind, sel, t0: t, t1: t, vis: 1, zoom: 1, cut: [0, 0, 0, 0], occ: null });
+    a.t1 = t; if (vis < a.vis) { a.vis = +vis.toFixed(2); a.zoom = +Z.toFixed(2); a.cut = [cutL, cutT, cutR, cutB].map(Math.round); } if (occ) a.occ = occ;
+  };
 
   const box = async (sel) => { try { return await p.locator(sel).first().boundingBox({ timeout: 400 }); } catch { return null; } };
   const N = Math.round(T.dur * FPS);
@@ -97,10 +125,25 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
     // zoom windows: resolve the target centre once, when the window opens (applied later in ffmpeg)
     for (const [k, zm] of (cfg.zoom || []).entries()) {
       if (!zdone.has(k) && t >= zm.a) {
-        zdone.add(k); let cx = 0.5, cy = 0.5;
-        if (zm.sel) { const bx = await box(zm.sel); if (bx) { cx = (bx.x + bx.width / 2) / VW; cy = (bx.y + bx.height / 2) / VH; } }
+        zdone.add(k); let cx = 0.5, cy = 0.5, kk = zm.k || 1.3, u = null;
+        const add = (bx) => { if (!bx || !bx.width || bx.y + bx.height < ADDR || bx.y > VH) return; const q = { x0: bx.x, y0: bx.y, x1: bx.x + bx.width, y1: bx.y + bx.height }; u = u ? { x0: Math.min(u.x0, q.x0), y0: Math.min(u.y0, q.y0), x1: Math.max(u.x1, q.x1), y1: Math.max(u.y1, q.y1) } : q; };
+        if (zm.sel) { const bx = await box(zm.sel); if (bx) { cx = (bx.x + bx.width / 2) / VW; cy = (bx.y + bx.height / 2) / VH; add(bx); } }
         else if (zm.x !== undefined) { cx = zm.x / VW; cy = zm.y / VH; }
-        zooms.push({ a: zm.a, z: zm.z, k: zm.k || 1.3, cx, cy });
+        // fit: everything highlighted / typed / clicked while this window is open must stay inside the zoomed frame
+        if (zm.fit !== false) {
+          const sels = Array.isArray(zm.fit) ? zm.fit : [
+            ...(cfg.hl || []).filter((h) => h.a < zm.z - 0.4 && h.z > zm.a + 0.4).flatMap((h) => [].concat(h.sel)),
+            ...(cfg.type || []).filter((j) => j.at > zm.a - 0.3 && j.at < zm.z - 0.4).map((j) => j.sel),
+            ...(cfg.actions || []).filter((a) => a.click && a.at > zm.a && a.at < zm.z - 0.2).map((a) => a.click)];
+          for (const sel of sels) add(await box(sel));
+          if (u) {
+            const PAD = 16;
+            kk = Math.min(kk, VW / (u.x1 - u.x0 + 2 * PAD), VH / (u.y1 - u.y0 + 2 * PAD));
+            if (kk < 1.06) kk = 1;
+            cx = (u.x0 + u.x1) / 2 / VW; cy = (u.y0 + u.y1) / 2 / VH;
+          }
+        }
+        zooms.push({ a: zm.a, z: zm.z, k: kk, cx, cy });
       }
     }
     // one-shot actions
@@ -128,7 +171,7 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
     // typing jobs
     for (const j of jobs) {
       if (!j.started && t >= j.at) {
-        j.started = true; const bx = await box(j.sel);
+        j.started = true; const bx = await box(j.sel); j.t0 = t;
         if (bx) { const c = { x: bx.x + Math.min(120, bx.width / 2), y: bx.y + bx.height / 2 }; clicks.push({ at: t, ...c }); await p.mouse.click(c.x, c.y); }
       }
       if (j.started && j.n < j.text.length && t >= j.at + 0.3 + j.n * j.gap) {
@@ -174,6 +217,7 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
       for (const sel of sels) {
         const bx = await box(sel); if (!bx) continue; const pad = h.pad ?? 5;
         hls.push({ x: bx.x - pad, y: bx.y - pad, w: bx.width + 2 * pad, h: bx.height + 2 * pad, o: fade(h.a, h.z), c: h.color });
+        if (AUDIT && i % 3 === 0 && t > h.a + 0.5 && t < h.z - 0.3) await audit(t, 'highlight', sel, bx);
       }
     }
     for (const k of cfg.calls || []) {
@@ -200,9 +244,15 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
       step: (cfg.steps || []).filter((st) => t >= st.at).map((st) => st.v).pop() || null,
     };
     await p.evaluate((s) => window.__ov(s), s);
+    if (AUDIT) {
+      if (i % 3 === 0) for (const j of jobs) if (j.started && t < j.t0 + 0.3 + j.text.length * j.gap + 0.5) await audit(t, 'typing', j.sel, await box(j.sel));
+      for (const [k, act] of (cfg.actions || []).entries()) if (act.click && t >= act.at - 0.5 && t < act.at - 0.5 + 1 / FPS) await audit(t, 'click', act.click, await box(act.click));
+      continue;
+    }
     const shot = await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 92 });
     if (!ff.stdin.write(Buffer.from(shot.data, 'base64'))) await new Promise((r) => ff.stdin.once('drain', r));
   }
+  if (AUDIT) { fs.writeFileSync(OUT + '.audit.json', JSON.stringify(Object.values(aud), null, 1)); await b.close(); console.log('audit', SEG, Object.keys(aud).length, 'issues'); return; }
   ff.stdin.end();
   await new Promise((r) => ff.on('close', r));
   fs.writeFileSync(OUT + '.clicks.json', JSON.stringify(clicks.map((c) => c.at)));

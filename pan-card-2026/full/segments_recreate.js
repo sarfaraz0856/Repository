@@ -1,6 +1,7 @@
 // v3 choreography for the RECREATED after-token screens (see recreate.js) + the opening search illustration.
 // Fictional applicant; nothing is submitted. Line indexes follow script_v3.json.
 const RC = require('./recreate.js');
+const { panz } = require('./zoomhelp.js');
 const s = (L, i, off = 0) => L[i].start + off;
 const e = (L, i, off = 0) => L[i].end + off;
 const c = (L, i, k, off = 0) => L[i].start + ((L[i].cs || [])[k] || 0) + off; // start of comma-chunk k of line i
@@ -22,27 +23,23 @@ module.exports = {
     prep: (p) => p.evaluate(() => {
       document.body.style.cssText = 'margin:0;background:#fff;font-family:Inter,Arial,sans-serif';
       document.body.insertAdjacentHTML('afterbegin', `
-        <div style="padding:70px 0 0 150px;width:760px">
-          <div style="font-size:30px;font-weight:800;color:#1a73e8;margin-bottom:18px">Search</div>
-          <div style="display:flex;gap:10px"><input id="q" style="flex:1;height:46px;border:1px solid #dadce0;border-radius:24px;padding:0 20px;font-size:17px;outline:none;box-shadow:0 1px 6px rgba(32,33,36,.18)"><button id="go" style="height:46px;padding:0 24px;border-radius:24px;border:0;background:#1a73e8;color:#fff;font-size:15px">Search</button></div>
-          <div id="res" style="display:none;margin-top:28px">
+        <div style="padding:26px 0 0 150px;width:760px">
+          <div style="display:flex;gap:26px;font-size:14px;color:#5f6368;border-bottom:1px solid #ebebeb;padding:0 14px"><span style="color:#1a73e8;border-bottom:3px solid #1a73e8;padding-bottom:9px;font-weight:600">All</span><span>Images</span><span>Videos</span><span>News</span></div>
+          <div style="font-size:13px;color:#70757a;padding:12px 14px 0">About 1,20,000 results</div>
+          <div id="res" style="margin-top:8px">
             <div id="r1" style="padding:12px 14px;border-radius:10px"><div style="font-size:13px;color:#202124">tinpan.proteantech.in › services › pan</div><div style="font-size:20px;color:#1a0dab;margin:3px 0">Apply for PAN Card Online – Protean (formerly NSDL e-Gov)</div><div style="font-size:14px;color:#4d5156">Apply for a new PAN, track status, changes or correction and reprint of PAN card – Tax Information Network of Income Tax Department.</div></div>
             <div id="r2" style="padding:12px 14px;border-radius:10px;margin-top:8px"><div style="font-size:13px;color:#202124"><b>Sponsored</b> · pan-card-agent-service.example</div><div style="font-size:20px;color:#1a0dab;margin:3px 0">PAN Card in 2 Days – Apply Through Our Agents</div><div style="font-size:14px;color:#4d5156">Extra service charges apply. Not a government website.</div></div>
             <div id="r3" style="padding:12px 14px;border-radius:10px;margin-top:8px"><div style="font-size:13px;color:#202124">incometax.gov.in</div><div style="font-size:20px;color:#1a0dab;margin:3px 0">Income Tax Department – e-Filing Portal</div><div style="font-size:14px;color:#4d5156">Official portal of the Income Tax Department, Government of India.</div></div>
+            <div style="padding:12px 14px;border-radius:10px;margin-top:8px"><div style="font-size:13px;color:#202124">tin.tin.proteantech.in › pantan</div><div style="font-size:20px;color:#1a0dab;margin:3px 0">Track PAN Application Status – Protean</div><div style="font-size:14px;color:#4d5156">Check the status of your PAN application with the 15 digit acknowledgement number.</div></div>
           </div>
-        </div>
-        <div style="position:fixed;right:12px;top:10px;background:rgba(10,26,51,.88);color:#fff;font:600 12.5px Inter,Arial;padding:5px 10px;border-radius:6px">ILLUSTRATION • search ka example</div>`);
-      document.getElementById('q').value = 'NSDL PAN card apply online';
-      document.getElementById('res').style.display = 'block';
+        </div>`);
       // new-tab look while the query is typed in the address bar (like Chrome's omnibox)
       const nt = () => {
         const c = document.getElementById('ov-cover'), lk = document.querySelector('#ov-addr .bar > span');
         if (!c || !lk) return setTimeout(nt, 40);
         lk.textContent = '🔍';
-        c.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;padding-top:120px;font-family:Inter,Arial,sans-serif">
-          <div style="font-size:34px;font-weight:700;color:#5f6368;margin-bottom:26px">New Tab</div>
-          <div style="width:560px;height:46px;border-radius:24px;background:#f1f3f4;display:flex;align-items:center;padding:0 20px;color:#80868b;font-size:16px">Search or type a URL</div>
-          <div style="display:flex;gap:34px;margin-top:38px">${[0, 1, 2, 3].map(() => '<div style="width:52px;height:52px;border-radius:50%;background:#f1f3f4"></div>').join('')}</div></div>`;
+        c.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;padding-top:150px;font-family:Inter,Arial,sans-serif">
+          <div style="display:grid;grid-template-columns:repeat(4,96px);gap:26px 30px">${[0, 1, 2, 3, 4, 5, 6, 7].map(() => '<div style="display:flex;flex-direction:column;align-items:center;gap:10px"><div style="width:52px;height:52px;border-radius:50%;background:#f1f3f4"></div><div style="width:60px;height:8px;border-radius:4px;background:#f1f3f4"></div></div>').join('')}</div></div>`;
       };
       nt();
     }),
@@ -139,7 +136,10 @@ module.exports = {
       { a: s(L, 5, 0.3), z: e(L, 5, 0.3), sel: '#mo_m', pos: 'below', ox: -200, cls: 'b', html: "Mother's name optional hai" },
       { a: s(L, 6, 1.1), z: e(L, 6, -1.9), sel: 'label:has(#pp2)', pos: 'right', cls: 'b', html: 'Yahi naam PAN card par print hoga' },
     ],
-    zoom: [{ a: s(L, 0, 0.5), z: e(L, 1, 0.1), sel: '#aadname', k: 1.3 }, { a: s(L, 3, 0.9), z: e(L, 5, 0.1), sel: '#f_f', k: 1.25 }],
+    zoom: [
+      ...panz(1.3, [[s(L, 0, 0.5), '#aad4'], [s(L, 0, 1.8), '#aadname']], e(L, 1, 0.1)),
+      ...panz(1.25, [[s(L, 3, 0.9), '#f_l'], [(c(L, 3, 1) + c(L, 3, 2)) / 2 - 0.1, '#f_f'], [c(L, 3, 2, 0.3), '#f_m']], e(L, 3, 0.2)),
+    ],
     cursor: [{ at: 0.3, sel: '#aad4' }, { at: s(L, 1, 0.1), sel: '#aadname', dx: 260 }, { at: s(L, 2, 0.1), sel: '#title' }, { at: s(L, 2, 2.0), sel: '#g1' }, { at: s(L, 4, 0.1), sel: '#f_f', dx: 150 }, { at: s(L, 5, 0.1), sel: '#mo_f', dx: 100 }, { at: s(L, 6, 0.8), sel: '#pp1' }, { at: e(L, 6, -1.9), sel: NEXT }],
   }),
 
@@ -172,7 +172,7 @@ module.exports = {
       { a: s(L, 5, 3.0), z: e(L, 5, 0.5), sel: NEXT },
     ],
     calls: [{ a: s(L, 3, 0.3), z: e(L, 3, 0.3), sel: '#a4', pos: 'below', cls: 'g', html: 'Address proof jaisa hi address likhein' }],
-    zoom: [{ a: s(L, 0, 0.4), z: e(L, 1, 0.1), sel: '#si3', k: 1.25 }, { a: s(L, 2, 0.9), z: e(L, 3, 0.1), sel: '#a2', k: 1.25 }],
+    zoom: [{ a: s(L, 0, 0.4), z: e(L, 1, 0.1), sel: '#si3', k: 1.25 }, ...panz(1.25, [[s(L, 2, 0.9), '#a1'], [s(L, 2, 2.7), '#a3'], [s(L, 2, 3.85), '#a4'], [s(L, 2, 5.0), '#a5']], e(L, 2, 0.3))],
     cursor: [{ at: 0.4, sel: '#si1' }, { at: s(L, 0, 2.5), sel: '#si6' }, { at: s(L, 1, 0.6), sel: '#ac1' }, { at: s(L, 3, 0.1), sel: '#a4', dx: 150 }, { at: s(L, 4, 0.0), sel: '#st' }, { at: s(L, 5, 0.9), sel: '#mob', dx: 120 }, { at: s(L, 5, 2.8), sel: NEXT }],
   }),
 
@@ -237,7 +237,7 @@ module.exports = {
       { at: e(L, 6, -0.3), click: '#pdob_o4', dx: 70, fake: true, run: ev(() => window.__rc.pick('pdob', 4)) },
       ...dd('decl', 1, s(L, 8, 0.6), s(L, 8, 1.5)),
     ],
-    scrolls: [{ a: 0.15, z: 0.25, sel: '#poi', frac: 0.2 }],
+    scrolls: [{ a: 0.15, z: 0.25, sel: '#poi', frac: 0.35 }],
     type: [{ at: s(L, 8, 2.8), sel: '#place', text: 'PATNA', gap: 0.09 }],
     hl: [
       { a: s(L, 0, 0.6), z: e(L, 0, 0.2), sel: ['#poi', '#poa', '#pdob'] },
@@ -280,6 +280,7 @@ module.exports = {
     url: URL, prep: prepFor('preview'), hover: false,
     steps: [{ at: 0.2, v: ['STEP 13', 'Preview & Payment'] }],
     scrolls: [
+      { a: 0.15, z: 0.25, sel: 'tr:has-text("Name as per Aadhaar")', frac: 0.36 },
       { a: s(L, 1, 0.2), z: s(L, 1, 2.2), sel: NEXT, frac: 0.75 },
       { a: s(L, 2, 1.6), z: s(L, 2, 2.3), sel: '#terms', frac: 0.6 },
     ],

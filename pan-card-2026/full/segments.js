@@ -32,7 +32,7 @@ module.exports = {
     url: 'https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html',
     steps: [{ at: 0.2, v: ['STEP 2', 'Documents Required'] }],
     scrolls: [
-      { a: s(L, 0, 0.4), z: s(L, 0, 1.4), sel: 'text=FORM 93 – FOR INDIVIDUAL', frac: 0.12 },
+      { a: s(L, 0, 0.4), z: s(L, 0, 1.4), sel: 'tr:has-text("Proof of Identity")', frac: 0.34 },
       { a: s(L, 5, 0), z: s(L, 5, 1.0), sel: 'tr:has-text("Matriculation certificate")', frac: 0.5 },
     ],
     hl: [

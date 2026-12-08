@@ -165,8 +165,11 @@ module.exports = () => {
       const sl = document.getElementById(id); const r = sl.getBoundingClientRect();
       const d = document.createElement('div'); d.id = 'rc-list';
       d.style.cssText = `position:absolute;left:${r.left + window.scrollX}px;top:${r.bottom + window.scrollY}px;min-width:${Math.max(r.width, 300)}px;background:#fff;border:1px solid #767676;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:2147483000;font:13px Roboto,Arial,sans-serif;color:#111`;
-      d.innerHTML = [...sl.options].map((o, i) => `<div id="${id}_o${i}" style="padding:4px 10px;white-space:nowrap;${i === sl.selectedIndex ? 'background:#1967d2;color:#fff' : ''}">${o.text}</div>`).join('');
+      d.innerHTML = [...sl.options].map((o, i) => `<div id="${id}_o${i}" style="padding:2px 10px;white-space:nowrap;${i === sl.selectedIndex ? 'background:#1967d2;color:#fff' : ''}">${o.text}</div>`).join('');
       document.body.appendChild(d);
+      const q = d.getBoundingClientRect(); // keep the open list inside the window, like a real browser does
+      if (q.right > innerWidth - 8) d.style.left = (r.left + window.scrollX - (q.right - innerWidth + 8)) + 'px';
+      if (q.bottom > innerHeight - 8) d.style.top = Math.max(window.scrollY + 50, r.bottom + window.scrollY - (q.bottom - innerHeight + 8)) + 'px';
     },
     hover(id, i) { const d = document.getElementById('rc-list'); if (!d) return; [...d.children].forEach((c, k) => { c.style.background = k === i ? '#1967d2' : ''; c.style.color = k === i ? '#fff' : ''; }); },
     pick(id, i) { document.getElementById(id).selectedIndex = i; this.close(); },

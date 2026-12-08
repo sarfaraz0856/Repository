@@ -1,6 +1,8 @@
 // v3 additions on top of the real-site segments (segments.js): extra explanation lines, zoom windows,
 // and no typed-URL intro (the fake address bar is gone in v3).
 const base = require('./segments.js');
+const { panz } = require('./zoomhelp.js');
+const c = (L, i, k, off = 0) => L[i].start + ((L[i].cs || [])[k] || 0) + off;
 const s = (L, i, off = 0) => L[i].start + off;
 const e = (L, i, off = 0) => L[i].end + off;
 const KEYS = ['scrolls', 'hl', 'calls', 'cursor', 'actions', 'zoom', 'type'];
@@ -27,6 +29,7 @@ module.exports = {
 
   C: ext('C', (L) => ({
     scrolls: [
+      { a: s(L, 4, 0), z: s(L, 4, 0.7), sel: 'tr:has-text("Indian Passport;") >> nth=0', frac: 0.7 },
       { a: s(L, 6, 0), z: s(L, 6, 0.9), sel: 'tr:has-text("Ration card having photograph")', frac: 0.45 },
       { a: s(L, 7, 0), z: s(L, 7, 0.9), sel: 'tr:has-text("Electricity bill")', frac: 0.3 },
       { a: s(L, 8, 0), z: s(L, 8, 0.9), sel: 'tr:has-text("born on and after 01.10.2023")', frac: 0.4 },
@@ -69,8 +72,9 @@ module.exports = {
     ],
     zoom: [
       { a: s(L, 2, 0.1), z: e(L, 2, -0.3), sel: '.select2-results__option:has-text("Form No. 94")', k: 1.35 },
-      { a: s(L, 4, 0.9), z: e(L, 4, 0.2), sel: '#m_name_end', k: 1.3 },
-      { a: s(L, 8, 0.9), z: e(L, 9, 0.1), sel: '#email_id2', k: 1.25 },
+      // the zoom follows the box that is being filled: first name -> middle name -> last name
+      ...panz(1.3, [[s(L, 4, 0.9), '#f_name_end'], [c(L, 4, 1, 1.0), '#m_name_end'], [c(L, 4, 2, 1.0), '#l_name_end']], e(L, 4, 0.2)),
+      ...panz(1.25, [[s(L, 8, 0.85), '#date_of_birth_reg'], [s(L, 8, 2.0), '#email_id2'], [s(L, 8, 3.5), '#rvContactNo']], e(L, 9, 0.1)),
       { a: s(L, 11, 1.7), z: e(L, 12, 0.1), sel: SUBMIT, k: 1.3 },
     ],
     cursor: [{ at: s(L, 14, 1.0), sel: '#m_name_end', dx: 100 }],
