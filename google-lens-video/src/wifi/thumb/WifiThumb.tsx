@@ -1,7 +1,8 @@
 import '@fontsource/inter/800.css';
 import '@fontsource/plus-jakarta-sans/800.css';
 import '@fontsource/noto-sans-devanagari/800.css';
-import '@fontsource/baloo-2/800.css';
+import '@fontsource/poppins/700.css';
+import '@fontsource/poppins/800.css';
 import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, continueRender, delayRender} from 'remotion';
 import {Ico} from '../full/kit';
@@ -9,13 +10,13 @@ import {Ico} from '../full/kit';
 /** Wi-Fi & Internet thumbnails – deliberately unlike the dark, centred OTP set:
  *  A = bright white split "≠" card, B = deep ocean with a glowing seabed cable, C = loud yellow with a speed gauge.
  *  Text sits left / top-left, big objects on the right. */
-const HI = "'Baloo 2', 'Noto Sans Devanagari', sans-serif";
-const HEAD = "'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif";
+const HI = "'Poppins', 'Noto Sans Devanagari', sans-serif";
+const HEAD = "'Poppins', 'Plus Jakarta Sans', sans-serif";
 
 const useFonts = () => {
   const [h] = useState(() => delayRender('fonts'));
   useEffect(() => {
-    Promise.all(['800 20px "Plus Jakarta Sans"', '800 20px Inter', '800 20px "Noto Sans Devanagari"', '800 20px "Baloo 2"'].map((x) => document.fonts.load(x, 'Wi-Fi कैसे 95%')))
+    Promise.all(['800 20px "Plus Jakarta Sans"', '800 20px Inter', '800 20px "Noto Sans Devanagari"', '800 20px Poppins', '700 20px Poppins'].map((x) => document.fonts.load(x, 'Wi-Fi कैसे समुद्र नहीं हैं 95%')))
       .finally(() => continueRender(h));
   }, [h]);
 };
@@ -35,16 +36,15 @@ export const WifiThumbA: React.FC = () => {
   return (
     <AbsoluteFill style={{background: 'linear-gradient(120deg, #FFFFFF 0%, #EEF3FF 60%, #E3ECFF 100%)', overflow: 'hidden'}}>
       <div style={{position: 'absolute', right: -160, top: -160, width: 620, height: 620, borderRadius: '50%', background: '#4285F4', opacity: 0.08}} />
-      <div style={{position: 'absolute', left: 64, top: 40, width: 620, fontFamily: HI, fontWeight: 800, lineHeight: 1.05}}>
-        <div style={{fontSize: 124, color: '#1A73E8'}}>Wi-Fi</div>
-        <div style={{fontSize: 88, color: '#111827'}}>और</div>
-        <div style={{fontSize: 124, color: '#188038'}}>Internet</div>
-        <div style={{display: 'inline-block', marginTop: 14, fontSize: 92, color: '#fff', background: '#EA4335', padding: '4px 26px 10px', borderRadius: 18, transform: 'rotate(-2deg)', boxShadow: '0 12px 26px #EA433555'}}>एक नहीं हैं!</div>
+      <div style={{position: 'absolute', left: 60, top: 46, width: 600, fontFamily: HI, fontWeight: 800, lineHeight: 1.12, letterSpacing: -1}}>
+        <div style={{fontSize: 112, color: '#1A73E8'}}>Wi-Fi <span style={{fontSize: 80, color: '#111827'}}>और</span></div>
+        <div style={{fontSize: 108, color: '#188038'}}>Internet</div>
+        <div style={{display: 'inline-block', marginTop: 26, fontSize: 84, color: '#fff', background: '#EA4335', padding: '4px 26px 10px', borderRadius: 18, transform: 'rotate(-2deg)', boxShadow: '0 12px 26px #EA433555'}}>एक नहीं हैं!</div>
       </div>
-      <div style={{position: 'absolute', right: 50, top: 190, display: 'flex', alignItems: 'center', gap: 22}}>
-        <Tile n="wifi" c="#1A73E8" size={235} label="Wi-Fi" />
-        <div style={{fontFamily: HEAD, fontWeight: 800, fontSize: 170, color: '#EA4335', marginTop: -50}}>≠</div>
-        <Tile n="globe" c="#188038" size={235} label="Internet" />
+      <div style={{position: 'absolute', right: 44, top: 200, display: 'flex', alignItems: 'center', gap: 16}}>
+        <Tile n="wifi" c="#1A73E8" size={205} label="Wi-Fi" />
+        <div style={{fontFamily: HEAD, fontWeight: 800, fontSize: 150, color: '#EA4335', marginTop: -50}}>≠</div>
+        <Tile n="globe" c="#188038" size={205} label="Internet" />
       </div>
       <div style={{position: 'absolute', left: 64, bottom: 44, fontFamily: HI, fontWeight: 800, fontSize: 36, color: '#374151'}}>
         Router → Fiber → Server · <span style={{color: '#1A73E8'}}>पूरी जानकारी</span>
