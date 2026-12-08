@@ -45,6 +45,7 @@ const OVERLAY = (ADDR) => {
   o.innerHTML = '<div id="ov-hls"></div><div id="ov-calls"></div><div id="ov-step" style="display:none"><b></b><span></span></div><div id="ov-rips"></div>' +
     '<svg id="ov-cur" viewBox="0 0 22 26"><path d="M2 1.5v19l5-4.5 3.4 7.4 3.3-1.5-3.3-7.2 6.8-.3z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg>';
   document.body.appendChild(o);
+  const SHOW_STEP = false; // step badge removed on request
   window.__ov = (s) => {
     document.getElementById('ov-url').textContent = s.url;
     document.getElementById('ov-caret').style.display = s.caret ? 'inline-block' : 'none';
@@ -54,7 +55,7 @@ const OVERLAY = (ADDR) => {
     document.getElementById('ov-hls').innerHTML = s.hls.map(h => `<div class="ov-hl" style="left:${h.x}px;top:${h.y}px;width:${h.w}px;height:${h.h}px;opacity:${h.o};border-color:${h.c || '#E11D2E'}"></div>`).join('');
     document.getElementById('ov-calls').innerHTML = s.calls.map(k => `<div class="ov-call ${k.cls || ''}" style="left:${k.x}px;top:${k.y}px;opacity:${k.o};transform:translateY(${(1 - k.o) * 8}px)">${k.html}</div>`).join('');
     const sp = document.getElementById('ov-step');
-    if (s.step) { sp.style.display = 'flex'; sp.querySelector('b').textContent = s.step[0]; sp.querySelector('span').textContent = s.step[1]; } else sp.style.display = 'none';
+    if (s.step && SHOW_STEP) { sp.style.display = 'flex'; sp.querySelector('b').textContent = s.step[0]; sp.querySelector('span').textContent = s.step[1]; } else sp.style.display = 'none';
   };
 };
 

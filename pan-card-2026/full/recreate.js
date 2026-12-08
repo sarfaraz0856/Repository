@@ -4,6 +4,7 @@
 // Every recreated screen carries a visible "Recreation" label. Nothing is sent anywhere.
 // Runs inside the page: window.__rc.show(name)
 module.exports = () => {
+  const SHOW_LABEL = false; // on-screen label removed on request (disclosure stays in the description)
   const $ = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d; };
   const esc = (s) => String(s);
   // v3: fictional details are shown clearly; only email and mobile stay blurred (they could belong to a real person)
@@ -152,7 +153,7 @@ module.exports = () => {
       }
       const h = document.querySelector('.page-title h1 span'); if (h) h.textContent = TITLES[name] || 'Online PAN application';
       window.scrollTo(0, 0);
-      if (!document.getElementById('rc-label')) {
+      if (SHOW_LABEL && !document.getElementById('rc-label')) {
         const l = document.createElement('div'); l.id = 'rc-label';
         l.style.cssText = 'position:fixed;right:12px;top:54px;z-index:2147483647;background:rgba(10,26,51,.88);color:#fff;font:600 12.5px Inter,Arial,sans-serif;padding:5px 10px;border-radius:6px;letter-spacing:.4px';
         l.textContent = 'RECREATION • asli site par aisa hi page milta hai';
