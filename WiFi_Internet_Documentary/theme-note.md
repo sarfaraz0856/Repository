@@ -27,9 +27,10 @@ Wi-Fi settings), different music (A minor e-piano + bells), different chapter st
 **Full-screen variant (creator: "Full Screen mai dikhao"):** the same light laptop screens fill the whole 1920×1080 frame (`WifiLensFullSample`), narration text as a caption pill at the bottom, glass call-outs over the screen, title overlay at the end.
 
 ## Full video (final)
-- Composition `WifiFull` (`src/wifi/full/`), 1920×1080, 30 fps, about 13.4 min, 14 chapters, 133 narration lines in the creator's cloned voice (Hinglish).
+- Composition `WifiFull` (`src/wifi/full/`), 1920×1080, 30 fps, about 13 min, 14 chapters, 133 narration lines in the creator's cloned voice (Hinglish).
 - Look: full-screen light "laptop screen" windows (title bar + chapter counter), Inter / Plus Jakarta Sans, blue / red / yellow / green accents; next chapter slides in from the right.
 - **All on-screen text in English** (creator's instruction); **no subtitles / no caption strip** in the video (creator: "subtitle mat dena").
 - Chapters: intro journey · Wi-Fi vs Internet · packets · IP address & DNS · inside your home (ONT, router) · radio waves 2.4 / 5 GHz · undersea cables · data centers & CDN · mobile data vs Wi-Fi · speed test lab · myth or fact · Wi-Fi safety · 6 tips for faster Wi-Fi · recap + like / share / subscribe.
 - Music: A-minor e-piano + bells, soft, ducked under the voice (creator-approved quiet level), -14 LUFS.
 - File: `wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4`.
+- Audio audit (creator: "audio mai kahi kahi problem hai"): every line re-checked with large-v3-turbo speech recognition; 17 lines re-recorded (babble mid-line, "megabyte" said as "megabit", DNS stutter, unclear words); long mid-sentence pauses cut to 0.4 s; every line level-matched on speech loudness (spread now ±1 dB); final mix re-checked line by line.
