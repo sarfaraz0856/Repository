@@ -148,7 +148,7 @@ L = [
 out = [[s, d, h, e, f"{V}/line_{i+1:03d}.wav"] for i, (s, d, h, e) in enumerate(L)]
 out.append(["DI", "वीडियो अच्छा लगा हो, तो लाइक और शेयर कीजिए, और सर्विस क्वेरीज़ चैनल को सब्सक्राइब कीजिए। थैंक यू!",
             "Video achha laga ho, to like aur share kijiye, aur Service Queries channel ko subscribe kijiye. Thank you!",
-            "If you liked the video, please like and share, and subscribe to Service Queries. Thank you!", "voice_v4/line_002.wav"])
+            "If you liked the video, please like and share, and subscribe to Service Queries. Thank you!", V + "/line_045.wav"])
 json.dump(out, open(f"{HERE}/script_dl.json", "w"), ensure_ascii=False, indent=1)
 if len(sys.argv) > 1:
     open(sys.argv[1], "w", encoding="utf-8").write("\n".join(x[1] for x in out[:-1]) + "\n")

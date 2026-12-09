@@ -7,174 +7,174 @@ Applied for a PAN card, or lost your old one? Let's learn how to download the e-
 In this video I'll show, step by step, how to download the e-PAN PDF from Protean's official website.
 
 3
-00:00:12,610 --> 00:00:18,386
+00:00:12,610 --> 00:00:17,859
 I'll also tell you the PDF password and what to do if the OTP doesn't arrive, so watch till the end.
 
 4
-00:00:19,386 --> 00:00:22,275
+00:00:18,859 --> 00:00:21,747
 First, let's see what you need to download the e-PAN.
 
 5
-00:00:22,656 --> 00:00:25,543
+00:00:22,129 --> 00:00:25,015
 One: your PAN number, or the 15-digit acknowledgement number.
 
 6
-00:00:25,925 --> 00:00:28,102
+00:00:25,397 --> 00:00:27,575
 Two: your Aadhaar number and your date of birth.
 
 7
-00:00:28,484 --> 00:00:34,745
+00:00:27,956 --> 00:00:33,711
 And three: the mobile number or email ID you gave while applying for PAN, because the OTP comes there.
 
 8
-00:00:35,126 --> 00:00:40,174
+00:00:34,093 --> 00:00:39,139
 Keep one thing in mind: this website is only for people whose PAN was made through Protean (NSDL).
 
 9
-00:00:41,355 --> 00:00:45,608
+00:00:40,321 --> 00:00:44,574
 Now open Protean's online PAN page in your browser; the link is in the description.
 
 10
-00:00:45,990 --> 00:00:49,262
+00:00:44,955 --> 00:00:48,227
 At the top you'll see the Download e-PAN button; click it.
 
 11
-00:00:50,445 --> 00:00:52,395
+00:00:49,410 --> 00:00:51,361
 A page named Get e-PAN Card will open.
 
 12
-00:00:52,808 --> 00:00:58,045
+00:00:51,774 --> 00:00:56,465
 It says that if your PAN was allotted within the last 30 days, you get the e-PAN free up to three times.
 
 13
-00:00:58,426 --> 00:01:02,228
+00:00:56,846 --> 00:01:00,648
 And if it has been more than 30 days, the fee is Rs. 8.26.
 
 14
-00:01:02,611 --> 00:01:05,693
+00:01:01,030 --> 00:01:04,113
 The form has two options: Acknowledgement Number and PAN.
 
 15
-00:01:06,075 --> 00:01:11,386
+00:01:04,495 --> 00:01:09,805
 If you don't know your PAN number, choose the Acknowledgement Number option and enter the 15-digit acknowledgement number.
 
 16
-00:01:11,768 --> 00:01:15,751
+00:01:10,187 --> 00:01:14,170
 Here we'll use the PAN option; enter your 10-digit PAN number here.
 
 17
-00:01:16,133 --> 00:01:17,690
+00:01:14,552 --> 00:01:16,110
 Then enter your 12-digit Aadhaar number.
 
 18
-00:01:19,678 --> 00:01:23,686
+00:01:18,097 --> 00:01:21,670
 Now choose your month of birth and enter the year of birth, like 1996.
 
 19
-00:01:24,068 --> 00:01:26,654
+00:01:22,052 --> 00:01:24,637
 The GSTN box is optional; you can skip it.
 
 20
-00:01:27,035 --> 00:01:29,940
+00:01:25,019 --> 00:01:27,924
 Read the points written below and tick this box.
 
 21
-00:01:30,322 --> 00:01:32,502
+00:01:28,305 --> 00:01:30,485
 Then complete the captcha and click Submit.
 
 22
-00:01:35,304 --> 00:01:40,603
+00:01:33,287 --> 00:01:38,586
 After you submit, your PAN details are shown, with part of the mobile number and email ID hidden.
 
 23
-00:01:40,985 --> 00:01:43,697
+00:01:38,968 --> 00:01:41,681
 Check once that the mobile number and email are yours.
 
 24
-00:01:44,079 --> 00:01:47,556
+00:01:42,063 --> 00:01:45,540
 Now choose where you want the OTP: on email, on mobile, or on both.
 
 25
-00:01:47,938 --> 00:01:51,075
+00:01:45,922 --> 00:01:49,058
 Then tick this box and click Generate OTP.
 
 26
-00:01:52,256 --> 00:01:55,314
+00:01:50,240 --> 00:01:53,297
 You will now get a 6-digit OTP on your mobile or email.
 
 27
-00:01:55,695 --> 00:01:57,745
+00:01:53,679 --> 00:01:55,728
 Enter it here and click Validate.
 
 28
-00:01:58,968 --> 00:02:01,732
+00:01:56,952 --> 00:01:59,715
 Remember, do not share this OTP with anyone.
 
 29
-00:02:02,914 --> 00:02:06,475
+00:02:00,897 --> 00:02:04,458
 If your PAN was made within 30 days, you'll get the download option directly.
 
 30
-00:02:06,856 --> 00:02:14,686
+00:02:04,840 --> 00:02:11,858
 If it has been more than 30 days, you first pay Rs. 8.26 by UPI, card or net banking.
 
 31
-00:02:15,068 --> 00:02:18,356
+00:02:12,240 --> 00:02:15,529
 Then click Download PDF and your e-PAN will be downloaded.
 
 32
-00:02:18,738 --> 00:02:21,985
+00:02:15,911 --> 00:02:19,158
 The same e-PAN is also sent to your registered email ID.
 
 33
-00:02:22,985 --> 00:02:25,727
+00:02:20,158 --> 00:02:22,900
 When you open the e-PAN PDF, it will ask for a password.
 
 34
-00:02:26,109 --> 00:02:31,427
+00:02:23,282 --> 00:02:27,445
 The password is your date of birth: day, then month, then year, eight digits in all.
 
 35
-00:02:31,809 --> 00:02:37,112
+00:02:27,827 --> 00:02:33,131
 For example, if the birth date is 12 April 1996, the password is 12041996.
 
 36
-00:02:37,494 --> 00:02:40,354
+00:02:33,513 --> 00:02:35,531
 Do not put any space or slash in between.
 
 37
-00:02:41,354 --> 00:02:42,608
+00:02:36,531 --> 00:02:37,785
 Now a few useful points.
 
 38
-00:02:42,990 --> 00:02:48,129
+00:02:38,167 --> 00:02:43,306
 If the OTP is not arriving, check that the mobile number and email are the ones you gave while applying for PAN.
 
 39
-00:02:48,511 --> 00:02:53,741
+00:02:43,688 --> 00:02:48,918
 If it still doesn't come, you can call Protean's helpline; the number is on screen and in the description.
 
 40
-00:02:54,123 --> 00:03:00,240
+00:02:49,300 --> 00:02:55,417
 If you got an Aadhaar-based instant e-PAN from the Income Tax website, it is downloaded from the Income Tax e-filing website itself.
 
 41
-00:03:00,622 --> 00:03:04,456
+00:02:55,799 --> 00:02:59,634
 There, under Instant e-PAN, you'll find the Check Status / Download PAN option.
 
 42
-00:03:04,838 --> 00:03:08,311
+00:03:00,015 --> 00:03:03,488
 And if your PAN was made through UTI, download it from UTI's website.
 
 43
-00:03:09,311 --> 00:03:13,393
+00:03:04,488 --> 00:03:08,570
 So friends, this is how you download your e-PAN card from Protean's website.
 
 44
-00:03:13,775 --> 00:03:18,720
+00:03:08,952 --> 00:03:13,897
 To apply for a new PAN card, the full video is on the channel; the link is in the description.
 
 45
-00:03:19,102 --> 00:03:25,408
+00:03:14,279 --> 00:03:19,379
 If you liked the video, please like and share, and subscribe to Service Queries. Thank you!
 
