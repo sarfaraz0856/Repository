@@ -1,0 +1,64 @@
+"""e-PAN download video: per comma-chunk, pick the cleanest take, trim leftover tail noise, verify with ASR.
+Takes: kit/voice_dl/line_NNN.wav (first take) + kit/voice_dlc/NNN_<k>.wav (extra takes of re-done lines).
+Writes kit/voice_dlf/line_NNN.wav.   python pick_dl.py [n,n,...]"""
+import os, sys, glob, numpy as np, soundfile as sf
+from chunkq import chunks, split, score, SP
+from tailfix import speech_end, VOW
+from qa_sk import sim
+K = SP + '/kit'
+texts = [l.strip() for l in open(K + '/dl_text.txt') if l.strip()]
+only = set(int(x) for x in sys.argv[1].split(',')) if len(sys.argv) > 1 else None
+from faster_whisper import WhisperModel
+m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=4)
+def asr(x, sr):
+    y = np.interp(np.linspace(0, len(x) - 1, int(len(x) * 16000 / sr)), np.arange(len(x)), x).astype(np.float32)
+    segs, _ = m.transcribe(y, language="hi", beam_size=5, condition_on_previous_text=False,
+        initial_prompt="पैन कार्ड, ई पैन, आधार, ओ टी पी, एक्नॉलेजमेंट नंबर, पीडीएफ, डाउनलोड, प्रोटियन, कैप्चा, वैलिडेट, जी एस टी एन, यू पी आई, इंस्टेंट ई पैन")
+    t = ' '.join(s.text.strip() for s in segs)
+    for lat, dev in (('OTP', 'ओ टी पी'), ('PDF', 'पीडीएफ'), ('e-PAN', 'ई पैन'), ('PAN', 'पैन'), ('UPI', 'यू पी आई'), ('GSTN', 'जी एस टी एन'), ('NSDL', 'एन एस डी एल'), ('UTI', 'यू टी आई'), ('ID', 'आईडी')):
+        t = t.replace(lat, dev)   # the recogniser sometimes writes abbreviations in Latin letters
+    for num, dev in (('8.26', 'आठ रुपये छब्बीस'), ('1996', 'उन्नीस सौ छियानवे'), ('30', 'तीस'), ('15', 'पंद्रह'), ('12', 'बारह'), ('10', 'दस'), ('04', 'ज़ीरो चार'), ('26', 'छब्बीस'), ('8', 'आठ'), ('6', 'छह'), ('3', 'तीन')):
+        t = t.replace(num, dev)   # ... and numbers as digits
+    return t
+os.makedirs(K + '/voice_dlf', exist_ok=True)
+for n, text in enumerate(texts, 1):
+    if only and n not in only: continue
+    ch = chunks(text); cands = []
+    for rep, p in enumerate([f'{K}/voice_dl/line_{n:03d}.wav'] + sorted(glob.glob(f'{K}/voice_dlc/{n:03d}_*.wav'))):
+        if not os.path.exists(p): continue
+        a, sr = sf.read(p, dtype='float32'); ref = np.sqrt((a[np.abs(a) > 0.02] ** 2).mean())
+        sg = split(a, sr)
+        if len(sg) != len(ch): print(n, 'cand', rep, 'chunk count mismatch', len(sg), len(ch)); continue
+        cands.append((rep, a, sr, ref, sg))
+    pieces = []; ok = True; info = []
+    for k, ct in enumerate(ch):
+        opts = []
+        for rep, a, sr, ref, sg in cands:
+            s, e = sg[k]; x = a[s:e].copy(); L = len(x) / sr
+            se, lvl, o = speech_end(x, sr, ref)
+            allow = 0.07 if ct.rstrip(' ,।?!')[-1] in VOW else 0.20
+            cut = None
+            if se is not None and L - se > allow + 0.22:
+                f0 = int((se + allow) * 100); tl = lvl[f0:]
+                if (tl > -45).sum() * 0.01 >= 0.12: cut = se + allow
+            if cut:
+                nn = int(cut * sr); f = int(0.035 * sr); x = x[:nn]; x[-f:] *= 0.5 * (1 + np.cos(np.linspace(0, np.pi, f)))
+            sc = score(x, sr, ref)
+            opts.append(dict(rep=rep, x=x, sr=sr, dur=len(x) / sr, bad=sc['bad'], cut=(L - cut) if cut else 0))
+        exp = len(ct) / 14.5
+        med = np.median([o['dur'] for o in opts]) if len(opts) > 1 else exp
+        for o in opts: o['pen'] = o['bad'] + abs(o['dur'] / med - 1) * 2 + o['cut'] * 0.3
+        chosen = None
+        for o in sorted(opts, key=lambda o: o['pen']):
+            t = asr(o['x'], o['sr']); r = sim(ct, t); o['asr'] = t; o['r'] = r
+            if r >= 0.86: chosen = o; break
+        if chosen is None:
+            ok = False; good = [o for o in opts if o.get('r', 0) >= 0.6]
+            chosen = (min(good, key=lambda o: o['pen']) if good else max(opts, key=lambda o: o.get('r', 0))) if opts else None
+        if chosen is None: break
+        if chosen['bad'] >= 0.3 or abs(chosen['dur'] / exp - 1) > 0.45: ok = False
+        info.append(f"   c{k} take{chosen['rep']} dur={chosen['dur']:.2f}/{exp:.2f} bad={chosen['bad']} cut={chosen['cut']:.2f} r={chosen['r']:.2f} | {ct} => {chosen['asr']}")
+        pieces += [chosen['x'], np.zeros(int(0.14 * chosen['sr']), np.float32)]
+    if not pieces: print('NONE', n, 'NO CANDIDATES'); continue
+    out = np.concatenate(pieces[:-1]); sf.write(f'{K}/voice_dlf/line_{n:03d}.wav', out, sr, subtype='PCM_16')
+    print(('OK  ' if ok else 'WEAK'), n, f'{len(out) / sr:.2f}s', len(cands), 'cands |', text); print('\n'.join(info), flush=True)

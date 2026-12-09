@@ -134,7 +134,40 @@ module.exports = () => {
     tbl([['Acknowledgement Number (15 digits)', B('881030219876543')], ['Applicant Name', 'AMIT KUMAR VERMA'], ['Mode', 'e-Sign (paperless) — no need to send physical documents']]) +
     `<div style="font-size:13px;color:#555;margin:8px 0 12px">The acknowledgement PDF is password protected. Password = Date of Birth in <b>DDMMYYYY</b> format.</div><button class="btn btn-primary" id="b_dl">Download PDF</button>`);
 
-  const TITLES = { token: 'Online PAN application', gateway: 'Payment', receipt: 'Online PAN application' };
+
+  // ---- e-PAN download: screens that open only after a real Submit + OTP (rebuilt from Protean's own description of the flow) ----
+  const EPAN = 'ABCPV0000F'; // fictional PAN (serial 0000 is never allotted)
+  P.ep_details = () => box(
+    `<div style="font-size:15px;color:#333;margin-bottom:10px">Please verify the details and select the mode to receive the One Time Password (OTP).</div>` +
+    `<table class="table table-bordered" style="background:#fff;font-size:14px;margin:8px 0 14px;max-width:640px"><tbody>
+      <tr id="ep_pan"><th style="background:#f3efe2;width:230px">PAN</th><td>${EPAN}</td></tr>
+      <tr id="ep_mob"><th style="background:#f3efe2">Mobile Number</th><td>98XXXXXX10</td></tr>
+      <tr id="ep_em"><th style="background:#f3efe2">E-mail ID</th><td>amXXXXXXXXXX96@gmail.com</td></tr></tbody></table>` +
+    `<div id="ep_modes" style="display:inline-block;padding:2px 14px 2px 2px"><div class="mainlabel" style="font-size:14px;color:#333;margin-bottom:2px">Select any one option to receive the OTP<span class="text-danger">*</span></div>` +
+    `<div style="display:flex;gap:34px">${rad('om', 'om1', 'E-mail ID')}${rad('om', 'om2', 'Mobile Number')}${rad('om', 'om3', 'Both')}</div></div>` +
+    `<div style="margin:12px 0 4px;line-height:1.6;max-width:600px">${chk('ep_decl', 'I hereby declare that the mobile number and e-mail ID shown above belong to me, and I agree to receive the OTP on the selected option.')}</div>`) +
+    btns(['Generate OTP', 'b_next']);
+
+  P.ep_otp = () => box(
+    `<div><div id="ep_sent" style="display:inline-block;max-width:560px;font-size:15px;color:#0B7A3E;margin-bottom:14px;line-height:1.5">OTP has been sent to your mobile number 98XXXXXX10 and e-mail ID amXXXXXXXXXX96@gmail.com.</div></div>` +
+    row(col(4, fld('PAN', 'eo1', EPAN, { ro: 1 })), col(4, fld('Enter OTP', 'otp', '', { req: 1, type: 'password' })))) +
+    btns(['Validate', 'b_next']);
+
+  P.ep_dl = () => box(
+    msg('OTP validated successfully. Your e-PAN card is ready.') +
+    `<table class="table table-bordered" style="background:#fff;font-size:14px;margin:4px 0 14px;max-width:640px"><tbody>
+      <tr><th style="background:#f3efe2;width:230px">PAN</th><td>${EPAN}</td></tr>
+      <tr><th style="background:#f3efe2">Charges</th><td>Free of cost (PAN allotted within last 30 days)</td></tr></tbody></table>` +
+    `<button class="btn btn-primary" id="b_dl">Download PDF</button>` +
+    `<div id="ep_mail" style="visibility:hidden;font-size:14px;color:#333;margin-top:16px;padding:10px 14px;background:#fff;border:1px solid #d8d2bd;border-radius:4px;max-width:640px">e-PAN card has also been sent to the e-mail ID registered in your PAN application: <b>amXXXXXXXXXX96@gmail.com</b></div>`);
+
+  P.ep_pay = () => box(
+    `<div id="ep_note" style="font-size:15px;color:#333;margin-bottom:10px;max-width:640px;line-height:1.5">PAN was allotted / changes in PAN data were confirmed by ITD prior to 30 days. Charges are applicable to get the e-PAN card.</div>` +
+    `<div style="max-width:640px" id="ep_fee">${tbl([['e-PAN card charges', '₹ 7.00'], ['GST (18%)', '₹ 1.26'], ['<b>Total amount payable (inclusive of taxes)</b>', '<b>₹ 8.26</b>']], ['Particulars', 'Amount'])}</div>` +
+    `<div id="ep_pm" style="display:flex;gap:12px;margin:12px 0 4px;max-width:640px">${[['UPI', 'Any UPI app'], ['Debit / Credit Card', 'Visa, Mastercard, RuPay'], ['Net Banking', 'All major banks']].map(([t, s2]) => `<div style="flex:1;background:#fff;border:1px solid #d8d2bd;border-radius:4px;padding:10px 14px"><div style="font-size:14px;color:#222">${t}</div><div style="font-size:12px;color:#888">${s2}</div></div>`).join('')}</div>`) +
+    btns(['Continue with paid e-PAN download facility', 'b_next']);
+
+  const TITLES = { token: 'Online PAN application', gateway: 'Payment', receipt: 'Online PAN application', ep_details: 'Get e-PAN Card', ep_otp: 'Get e-PAN Card', ep_dl: 'Get e-PAN Card', ep_pay: 'Get e-PAN Card' };
   window.__rc = {
     show(name) {
       const host = document.querySelector('.tabbable') || document.querySelector('.panel-body-');
@@ -177,5 +210,13 @@ module.exports = () => {
     file(id, name) { const n = document.getElementById(id + '_n'); n.innerHTML = name + ' <b style="color:#1a9a3a">✔ Uploaded</b>'; n.style.color = '#333'; },
     set(id, v) { const e = document.getElementById(id); e.value = v; },
     showEl(id, d = 'block') { document.getElementById(id).style.display = d; },
+    vis(id) { document.getElementById(id).style.visibility = 'visible'; },
+    // browser-style "download finished" bubble under the address bar
+    dlDone(name) {
+      const d = document.createElement('div'); d.id = 'rc-dl';
+      d.style.cssText = 'position:fixed;right:14px;top:50px;z-index:2147483000;background:#fff;border:1px solid #dadce0;border-radius:10px;box-shadow:0 6px 22px rgba(0,0,0,.22);padding:12px 16px;display:flex;gap:12px;align-items:center;font:13px Roboto,Arial,sans-serif;color:#202124';
+      d.innerHTML = `<div style="width:30px;height:38px;border-radius:4px;background:#E53935;color:#fff;font:700 10px Arial;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px">PDF</div><div><div style="font-size:14px">${name}</div><div style="font-size:12px;color:#5f6368;margin-top:2px">Download complete</div></div>`;
+      document.body.appendChild(d);
+    },
   };
 };

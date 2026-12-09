@@ -1,0 +1,180 @@
+1
+00:00:00,318 --> 00:00:06,610
+PAN card apply kar diya hai, ya purana PAN card kho gaya hai? To chaliye, aaj ghar baithe, e-PAN card download karna seekhte hain.
+
+2
+00:00:06,992 --> 00:00:12,228
+Is video mein Protean ki official website se, e-PAN ki PDF download karna, step by step bataunga.
+
+3
+00:00:12,610 --> 00:00:18,386
+Saath hi PDF ka password kya hota hai, aur OTP na aaye to kya karein, ye bhi bataunga, to video end tak dekhiye.
+
+4
+00:00:19,386 --> 00:00:22,275
+Sabse pehle dekh lete hain, ki e-PAN download karne ke liye kya kya chahiye.
+
+5
+00:00:22,656 --> 00:00:25,543
+Ek, aapka PAN number, ya phir 15 digit ka acknowledgement number.
+
+6
+00:00:25,925 --> 00:00:28,102
+Do, Aadhaar number, aur aapki date of birth.
+
+7
+00:00:28,484 --> 00:00:34,745
+Aur teen, wo mobile number ya email ID, jo aapne PAN apply karte time diya tha, kyunki OTP usi par aayega.
+
+8
+00:00:35,126 --> 00:00:40,174
+Ek baat dhyan rakhiye, ye website unhi logon ke liye hai, jinka PAN Protean, yaani NSDL se bana hai.
+
+9
+00:00:41,355 --> 00:00:45,608
+Ab browser mein Protean ka online PAN wala page kholiye, iska link description mein diya hai.
+
+10
+00:00:45,990 --> 00:00:49,262
+Yahan upar, Download e-PAN ka button dikhega, is par click kijiye.
+
+11
+00:00:50,445 --> 00:00:52,395
+Ab Get e-PAN Card naam ka page khul jayega.
+
+12
+00:00:52,808 --> 00:00:58,045
+Yahan likha hai, ki agar PAN bane hue abhi 30 din nahi hue hain, to e-PAN teen baar tak free mein mil jata hai.
+
+13
+00:00:58,426 --> 00:01:02,228
+Aur 30 din se upar ho gaye hain, to 8 rupaye 26 paise ki fees lagti hai.
+
+14
+00:01:02,611 --> 00:01:05,693
+Ab form mein do option hain, Acknowledgement Number, aur PAN.
+
+15
+00:01:06,075 --> 00:01:11,386
+Agar PAN number nahi pata hai, to Acknowledgement Number wala option chuniye, aur 15 digit ka acknowledgement number bhariye.
+
+16
+00:01:11,768 --> 00:01:15,751
+Hum yahan PAN wale option se karke dekhte hain, yahan apna 10 digit ka PAN number bhariye.
+
+17
+00:01:16,133 --> 00:01:17,690
+Phir 12 digit ka Aadhaar number bhariye.
+
+18
+00:01:19,678 --> 00:01:23,686
+Ab birth ka mahina chuniye, aur birth ka saal bhariye, jaise 1996.
+
+19
+00:01:24,068 --> 00:01:26,654
+GSTN wala box optional hai, ise chhod sakte hain.
+
+20
+00:01:27,035 --> 00:01:29,940
+Neeche likhi baatein padh lijiye, aur is box par tick kar dijiye.
+
+21
+00:01:30,322 --> 00:01:32,502
+Phir captcha poora kijiye, aur Submit par click kijiye.
+
+22
+00:01:35,304 --> 00:01:40,603
+Submit karte hi, aapke PAN ki detail dikhegi, jisme mobile number aur email ID ke kuch digit chhupe rehte hain.
+
+23
+00:01:40,985 --> 00:01:43,697
+Ek baar check kar lijiye, ki mobile number aur email aapka hi hai.
+
+24
+00:01:44,079 --> 00:01:47,556
+Ab chuniye ki OTP kahan chahiye, email par, mobile par, ya dono par.
+
+25
+00:01:47,938 --> 00:01:51,075
+Phir is box par tick kijiye, aur Generate OTP par click kijiye.
+
+26
+00:01:52,256 --> 00:01:55,314
+Ab aapke mobile ya email par, 6 digit ka OTP aayega.
+
+27
+00:01:55,695 --> 00:01:57,745
+Use yahan bhariye, aur Validate par click kijiye.
+
+28
+00:01:58,968 --> 00:02:01,732
+Dhyan rakhiye, ye OTP kisi ke saath share mat kijiye.
+
+29
+00:02:02,914 --> 00:02:06,475
+Agar aapka PAN 30 din ke andar bana hai, to seedha download ka option aa jayega.
+
+30
+00:02:06,856 --> 00:02:14,686
+Aur 30 din se upar ho gaye hain, to pehle 8 rupaye 26 paise ka payment karna hoga, jo UPI, card, ya net banking se ho jata hai.
+
+31
+00:02:15,068 --> 00:02:18,356
+Phir Download PDF par click kijiye, aur aapka e-PAN download ho jayega.
+
+32
+00:02:18,738 --> 00:02:21,985
+Yahi e-PAN, aapki registered email ID par bhi bheja jata hai.
+
+33
+00:02:22,985 --> 00:02:25,727
+Ab e-PAN ki PDF kholne par, password maanga jayega.
+
+34
+00:02:26,109 --> 00:02:31,427
+Password aapki date of birth hoti hai, pehle din, phir mahina, phir saal, kul 8 digit.
+
+35
+00:02:31,809 --> 00:02:37,112
+Jaise birth date 12 April 1996 ho, to password hoga, 12, 04, 1996.
+
+36
+00:02:37,494 --> 00:02:40,354
+Beech mein koi space ya slash nahi lagana hai.
+
+37
+00:02:41,354 --> 00:02:42,608
+Ab do teen kaam ki baatein.
+
+38
+00:02:42,990 --> 00:02:48,129
+Agar OTP nahi aa raha, to check kijiye ki mobile number aur email wahi hai, jo PAN apply karte time diya tha.
+
+39
+00:02:48,511 --> 00:02:53,741
+Phir bhi na aaye, to Protean ki helpline par call kar sakte hain, number screen par hai, aur description mein bhi diya hai.
+
+40
+00:02:54,123 --> 00:03:00,240
+Agar aapne Income Tax ki website se, Aadhaar wala instant e-PAN banwaya tha, to wo Income Tax ki e-filing website se hi download hoga.
+
+41
+00:03:00,622 --> 00:03:04,456
+Wahan Instant e-PAN mein jaakar, Check Status / Download PAN wala option milta hai.
+
+42
+00:03:04,838 --> 00:03:08,311
+Aur agar PAN UTI se bana hai, to UTI ki website se download hoga.
+
+43
+00:03:09,311 --> 00:03:13,393
+To doston, aise aap Protean ki website se, apna e-PAN card download kar sakte hain.
+
+44
+00:03:13,775 --> 00:03:18,720
+Naya PAN card apply karna ho, to uska poora video channel par hai, link description mein mil jayega.
+
+45
+00:03:19,102 --> 00:03:25,408
+Video achha laga ho, to like aur share kijiye, aur Service Queries channel ko subscribe kijiye. Thank you!
+

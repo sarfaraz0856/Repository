@@ -63,7 +63,7 @@ const OVERLAY = (ADDR) => {
   };
 };
 
-const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js'), ...require('./segments_v3.js') };
+const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js'), ...require('./segments_v3.js'), ...require('./segments_dl.js') };
 
 (async () => {
   const cfg = SEGMENTS[SEG](T.lines);

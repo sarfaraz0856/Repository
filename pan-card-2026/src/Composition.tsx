@@ -6,6 +6,7 @@ import { SiteS3 } from "./site";
 import { IntroCard } from "./Intro";
 import { Thumb } from "./Thumb";
 import { CardA, CardI, CardPH, segFrames } from "./cards";
+import { CardDA, CardDI, CardDN, CardDP, CardDT, dlFrames } from "./cards_dl";
 
 type Scene = { id: number; title: string; from: number; dur: number; beats: number[]; ends: number[]; en: string[] };
 const T = timeline as { fps: number; total: number; scenes: Scene[] };
@@ -30,6 +31,9 @@ export const MyComposition = () => {
     <>
     {([["CardA", CardA, "A"], ["CardPH", CardPH, "PH"], ["CardI", CardI, "I"]] as const).map(([id, C, k]) => (
       <Composition key={id} id={id} component={C} durationInFrames={segFrames(k)} fps={30} width={1920} height={1080} />
+    ))}
+    {([["CardDA", CardDA, "DA"], ["CardDN", CardDN, "DN"], ["CardDP", CardDP, "DP"], ["CardDT", CardDT, "DT"], ["CardDI", CardDI, "DI"]] as const).map(([id, C, k]) => (
+      <Composition key={id} id={id} component={C} durationInFrames={dlFrames(k)} fps={30} width={1920} height={1080} />
     ))}
     {[1, 2, 3].map((v) => (
       <Composition key={v} id={`Thumb${v}`} component={() => <Thumb v={v} />} durationInFrames={1} fps={30} width={1280} height={720} />

@@ -47,7 +47,7 @@ for name in TL["order"]:
     off = sg["offset"]
     for ln in sg["lines"]:
         put(voice, load(f"{VOICE}/{ln['wav']}" if ln.get("wav") else f"{VOICE}/line_{ln['idx'] + 1:03d}.wav"), off + ln["start"])
-    if name != "A":
+    if name != TL["order"][0]:
         put(fx, wh, max(0, off - 0.2))
     zj = f"{SEGD}/{name}.mp4.zoom.json"
     if os.path.exists(zj):
