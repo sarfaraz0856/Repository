@@ -1,58 +1,61 @@
-TITLE
-PAN Card Online Apply | Naya Form 93 | Protean (NSDL) Website Se Step by Step | Service Queries
+टाइटल
+PAN Card Online Apply कैसे करें | नया Form 93 | Protean (NSDL) से स्टेप बाय स्टेप | Service Queries
 
-DESCRIPTION
-Is video mein Protean (NSDL) ki official website se naya PAN card online apply karna step by step dikhaya gaya hai – naye Form No. 93 ke saath.
+टाइटल के और ऑप्शन
+• घर बैठे नया PAN कार्ड कैसे बनाएं | Form 93 | Protean (NSDL) | Service Queries
+• PAN कार्ड ऑनलाइन अप्लाई – फॉर्म भरने से लेकर स्टेटस चेक तक | नया Form 93
 
-Official links:
+डिस्क्रिप्शन
+इस वीडियो में Protean (NSDL) की ऑफिशियल वेबसाइट से नया PAN कार्ड ऑनलाइन अप्लाई करना स्टेप बाय स्टेप दिखाया गया है – नए Form No. 93 के साथ। कौन से डॉक्यूमेंट लगेंगे, फीस कितनी है, फॉर्म कैसे भरना है, AO Code कैसे चुनना है, फोटो और सिग्नेचर कैसे अपलोड करना है, पेमेंट और e-Sign के बाद स्टेटस कैसे चेक करना है – सब कुछ एक ही वीडियो में।
+
+ऑफिशियल लिंक:
 • PAN Apply Online: https://tinpan.proteantech.in/services/pan/pan-index.html
-• Online application: https://onlineservices.proteantech.in/paam/endUserRegisterContact.html
-• Status track: https://tin.tin.proteantech.in/pantan/StatusTrack.html
-• Documents (Form 93): https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html
+• ऑनलाइन फॉर्म: https://onlineservices.proteantech.in/paam/endUserRegisterContact.html
+• स्टेटस ट्रैक: https://tin.tin.proteantech.in/pantan/StatusTrack.html
+• डॉक्यूमेंट की लिस्ट (Form 93): https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html
 
-CHAPTERS
-0:00 Intro
-0:22 Search karke official site kaise kholein (NSDL = Protean)
-0:37 Official Protean website – Form 93 update
-1:04 Documents required (Aadhaar DOB proof nahi)
-1:44 PAN fees
-2:05 Online form – Form 93, naam, DOB, email, mobile
-3:16 Token number
-3:30 Submission mode – e-KYC & e-Sign / scan upload / physical
-4:04 Personal details – Aadhaar naam, father / mother ka naam (last, first, middle name)
-4:38 Source of income, address, PIN
-5:05 AO Code – Area Code, AO Type, Range Code, AO Number (Patna example)
-5:51 Documents page – teeno dropdown ke saare option
-6:39 Photo, signature aur PDF ka size – kaise banayein
-7:16 Photo, signature, documents upload
-7:33 Preview aur payment
-8:08 Aadhaar OTP, e-Sign, Acknowledgement
-8:57 PAN application status track
-9:18 Recap & outro
+चैप्टर
+0:00 इंट्रो
+0:22 सर्च करके ऑफिशियल साइट कैसे खोलें (NSDL = Protean)
+0:37 ऑफिशियल Protean वेबसाइट – Form 93
+1:04 कौन से डॉक्यूमेंट लगेंगे (आधार DOB प्रूफ नहीं है)
+1:44 PAN कार्ड की फीस
+2:05 ऑनलाइन फॉर्म – Form 93, नाम, डेट ऑफ बर्थ, ईमेल, मोबाइल
+3:16 टोकन नंबर
+3:30 सबमिशन मोड – e-KYC और e-Sign / स्कैन अपलोड / फिजिकल
+4:04 पर्सनल डिटेल – आधार वाला नाम, फादर / मदर का नाम
+4:38 इनकम का सोर्स, एड्रेस, पिन कोड
+5:05 AO Code – Area Code, AO Type, Range Code, AO Number (पटना का एग्जांपल)
+5:51 डॉक्यूमेंट पेज – तीनों ड्रॉपडाउन के सारे ऑप्शन
+6:39 फोटो, सिग्नेचर और PDF का साइज – कैसे बनाएं
+7:16 फोटो, सिग्नेचर और डॉक्यूमेंट अपलोड
+7:33 प्रीव्यू और पेमेंट
+8:08 आधार OTP, e-Sign और एक्नॉलेजमेंट
+8:57 PAN एप्लीकेशन का स्टेटस ट्रैक
+9:18 रीकैप और आउट्रो
 
-CHECKLIST
-☐ Form No. 93 chunein (Indian citizen, pehli baar PAN)
-☐ Identity + Address proof (Aadhaar chalta hai)
-☐ Date of Birth proof – Aadhaar DOB proof NAHI hai; Birth certificate / Passport / Driving Licence / Voter ID / 10th marksheet
-☐ Apna email aur mobile (token number yahin aata hai)
-☐ Token number save karein (Resume Application ke liye)
-☐ Mode chunein: e-KYC & e-Sign (paperless) ya physical
-☐ Physical PAN ya only e-PAN
-☐ AO Code – list mein apni city / area wali line chunein (saath mein likhi detail padh lein)
-☐ Photo 3.5 x 2.5 cm JPEG, signature JPEG, documents PDF – size limit upload page par check karein
-☐ Fees (taxes sahit): Physical PAN card ₹107 tak (paperless mode mein ₹101); only e-PAN ₹66 (paperless) / ₹72; India ke bahar ka address ₹1,017 tak; e-Sign charge ₹5.90
-☐ 15 digit ka Acknowledgement Number save karein; Acknowledgement PDF download karke save + print kar lein
-☐ Physical mode: signed acknowledgement + photo + documents 15 din ke andar Protean, Pune
-☐ Status: apply ke 3 din baad track karein; dispatch normally ~2 week
+चेकलिस्ट
+☐ Form No. 93 चुनें (इंडियन सिटीजन, पहली बार PAN)
+☐ आइडेंटिटी और एड्रेस प्रूफ (आधार कार्ड चलता है)
+☐ डेट ऑफ बर्थ प्रूफ – आधार DOB प्रूफ नहीं है; बर्थ सर्टिफिकेट / पासपोर्ट / ड्राइविंग लाइसेंस / वोटर आईडी / दसवीं की मार्कशीट
+☐ अपना ईमेल और मोबाइल नंबर (टोकन नंबर यहीं आता है)
+☐ टोकन नंबर सेव कर लें (Resume Application के लिए)
+☐ मोड चुनें: e-KYC और e-Sign (पेपरलेस) या फिजिकल
+☐ फिजिकल PAN कार्ड या बस e-PAN
+☐ AO Code – लिस्ट में अपनी सिटी / एरिया वाली लाइन चुनें (साथ में लिखी डिटेल पढ़ लें)
+☐ फोटो 3.5 x 2.5 cm JPEG, सिग्नेचर JPEG, डॉक्यूमेंट PDF – साइज लिमिट अपलोड पेज पर चेक करें
+☐ फीस (टैक्स के साथ): फिजिकल PAN कार्ड ₹107 तक; बस e-PAN (पेपरलेस) ₹66; इंडिया के बाहर के एड्रेस पर ₹1,017 तक
+☐ 15 डिजिट का एक्नॉलेजमेंट नंबर सेव करें; एक्नॉलेजमेंट की PDF डाउनलोड करके सेव कर लें और प्रिंट निकाल लें
+☐ स्टेटस: अप्लाई करने के 3 दिन बाद ट्रैक करें
 
-Note: Fees aur rules change ho sakte hain – apply karne se pehle official website par check karein. Video mein dikhaye gaye naam/details example ke liye hain; email aur mobile blur kiye gaye hain. Form submit nahi kiya gaya. Token ke baad ke screens recreation hain – asli site par aise hi pages milte hain, par layout thoda alag ho sakta hai; asli payment/OTP nahi kiya gaya.
+नोट: फीस और नियम बदल सकते हैं – अप्लाई करने से पहले ऑफिशियल वेबसाइट पर चेक कर लें। वीडियो में दिखाए गए नाम और डिटेल एग्जांपल के लिए हैं; ईमेल और मोबाइल नंबर ब्लर किए गए हैं। फॉर्म सबमिट नहीं किया गया है। टोकन नंबर के बाद वाली स्क्रीन रीक्रिएट करके दिखाई गई हैं – असली साइट पर ऐसे ही पेज मिलते हैं, पर लेआउट थोड़ा अलग हो सकता है; असली पेमेंट या OTP नहीं किया गया है।
 
-Altered or synthetic content: Yes – narration AI voice clone se banayi gayi hai (creator ki apni aawaz ka clone).
+Altered or synthetic content: Yes – वीडियो की आवाज़ AI वॉइस क्लोन से बनाई गई है (क्रिएटर की अपनी आवाज़ का क्लोन)।
 Voice credit: Chatterbox Multilingual by Resemble AI (MIT License).
 
-Like, Share aur Subscribe karein – Service Queries
+लाइक, शेयर और सब्सक्राइब करें – Service Queries
 
-#PANCard #Form93 #PANCardApplyOnline #Protean #NSDL #ServiceQueries
+#PANCard #पैनकार्ड #Form93 #PANCardApplyOnline #Protean #NSDL #ServiceQueries
 
-TAGS
-PAN card apply online, new PAN card online apply, PAN card kaise banaye, Form 93 PAN card, Protean PAN apply, NSDL PAN card apply, PAN card online form kaise bhare, PAN card fees, e-KYC e-Sign PAN, e-PAN apply, PAN card status check, PAN card documents, Aadhaar DOB proof PAN, AO code PAN card, PAN card new rules, how to apply PAN card online, PAN card apply mobile se, naya PAN card Hindi, Service Queries
+टैग
+पैन कार्ड ऑनलाइन अप्लाई, पैन कार्ड कैसे बनाएं, नया पैन कार्ड, पैन कार्ड फॉर्म 93, पैन कार्ड की फीस, पैन कार्ड के डॉक्यूमेंट, पैन कार्ड स्टेटस चेक, घर बैठे पैन कार्ड, PAN card apply online, new PAN card online apply, PAN card kaise banaye, Form 93 PAN card, Protean PAN apply, NSDL PAN card apply, e-PAN apply, AO code PAN card, PAN card status check, PAN card documents, Service Queries
