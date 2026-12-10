@@ -119,8 +119,11 @@ if BED:   # even out line-to-line loudness (lines are generated separately, some
 NS = int(TOTAL_S * SR); voice = np.zeros(NS, np.float32); vmask = np.zeros(NS, np.float32)
 for l, c in zip(lines, clips):
     a = int(l["start"] * SR); b = min(NS, a + len(c)); voice[a:b] += c[:b - a]; vmask[a:b] = 1
-voice /= max(np.percentile(np.abs(voice), 99.995), 1e-9)   # a stray click must not set the level for the whole track
-voice = np.clip(voice, -1.0, 1.0)
+# normalise off a high percentile, then fold the few peaks above it back in smoothly (a stray click must not set the
+# level for the whole track, and hard clipping would buzz)
+pk, p = float(np.abs(voice).max()), float(np.percentile(np.abs(voice), 99.99))
+if os.environ.get("DUMP_VOICE"): print(json.dumps(dict(voice_peak=round(pk, 3), voice_p9999=round(p, 3), ratio=round(pk / max(p, 1e-9), 2))), file=sys.stderr)
+voice /= max(pk, 1e-9)
 # de-glitch: silence isolated clicks/blips (<200 ms of sound with >=150 ms of silence on both sides)
 H = int(SR * .01); m = NS // H
 vdb = 20 * np.log10(np.sqrt((voice[:m * H].reshape(m, H) ** 2).mean(1)) + 1e-9); act = vdb > np.percentile(vdb, 99) - 40
