@@ -181,7 +181,8 @@ module.exports = () => {
       `<div id="cr_modes">` +
       rad('m', 'm1', '<b>Submit digitally through e-KYC &amp; e-Sign (Paperless)</b> — Aadhaar based') +
       rad('m', 'm2', '<b>Submit scanned images through e-Sign</b> — scan &amp; upload photo, signature and supporting documents') +
-      rad('m', 'm3', '<b>Forward application documents physically</b> — send signed acknowledgement with documents by post') + `</div>`) +
+      rad('m', 'm3', '<b>Submit scanned images through Digital Signature Certificate (DSC)</b> — for applicants who hold a DSC') +
+      rad('m', 'm4', '<b>Forward application documents physically</b> — send signed acknowledgement with photographs and documents by post') + `</div>`) +
     sec('Whether Physical PAN Card is required?') + box(
       `<div id="cr_card">` + rad('c', 'c1', 'Yes — Physical PAN card at your address + e-PAN on your email (Fees applicable)') +
       rad('c', 'c2', 'No — only e-PAN on your email (Fees applicable)') + `</div>`) +
@@ -193,7 +194,7 @@ module.exports = () => {
     sec('Personal Information') + box(tickHead +
       tick('tk_name', row(col(3, fld('Title', 'title', 'Shri', { req: 1, opts: ['Shri', 'Smt', 'Kumari'] })), col(3, fld('Last Name / Surname', 'p_l', 'VERMA', { req: 1 })), col(3, fld('First Name', 'p_f', 'AMIT')), col(3, fld('Middle Name', 'p_m', 'KUMAR')))) +
       tick('tk_aname', row(col(9, fld('Name as per Aadhaar', 'c_aname', '', { req: 1 })))) +
-      tick('tk_gen', radrow('Gender', [rad('g', 'g1', 'Male', 1), rad('g', 'g2', 'Female'), rad('g', 'g3', 'Transgender')], 1)) +
+      tick('tk_gen', radrow('Gender', [rad('g', 'g1', 'Male'), rad('g', 'g2', 'Female'), rad('g', 'g3', 'Transgender')], 1)) +
       tick('tk_dob', row(col(4, fld('Date of Birth (DD/MM/YYYY)', 'p_dob', '12/04/1996', { req: 1 }))))) +
     sec('Details of Parents') + box(
       tick('tk_fa', `<div style="font-size:14px;color:#00728F;margin:2px 0 4px">Father's Name</div>` + row(col(4, fld('Last Name / Surname', 'f_l', '', { req: 1 })), col(4, fld('First Name', 'f_f')), col(4, fld('Middle Name', 'f_m')))) +
@@ -218,23 +219,23 @@ module.exports = () => {
       `<div id="cr_proofs">` + row(col(4, fld('Proof of Identity', 'poi', PS, { req: 1, opts: POI })), col(4, fld('Proof of Address', 'poa', PS, { req: 1, opts: POA })), col(4, fld('Proof of Date of Birth', 'pdob', PS, { req: 1, opts: PDOB }))) +
       row(col(6, fld('Documentary proof in support of changes requested', 'pchg', PS, { opts: PCHG })), col(6, fld('Proof of PAN', 'ppan', PS, { req: 1, opts: PPAN }))) + `</div>`) +
     sec('Upload Photo, Signature &amp; Supporting Documents') + box(
-      `<div id="cr_up">` + [['Photo', 'upP', 'JPEG, 200 DPI, 3.5 x 2.5 cm, max 50 KB'], ['Signature', 'upS', 'JPEG, 200 DPI, 2 x 4.5 cm, max 50 KB'], ['Supporting Documents', 'upD', 'PDF, max 300 KB per page']].map(([t, id, spec]) =>
-        `<div style="display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid #e3dfd0"><div style="width:190px;font-size:14px;color:#333">${t}</div><button type="button" class="btn btn-default" id="${id}" style="border:1px solid #bbb;background:#fff">Choose File</button><span id="${id}_n" style="font-size:13px;color:#888;width:210px">No file chosen</span><span style="font-size:12px;color:#888">${spec}</span></div>`).join('') + `</div>`) +
+      `<div id="cr_up">` + [['Photo', 'upP', 'JPEG image'], ['Signature', 'upS', 'JPEG image'], ['Supporting Documents', 'upD', 'PDF file']].map(([t, id, spec]) =>
+        `<div id="${id}_row" style="display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid #e3dfd0"><div style="width:190px;font-size:14px;color:#333">${t}</div><button type="button" class="btn btn-default" id="${id}" style="border:1px solid #bbb;background:#fff">Choose File</button><span id="${id}_n" style="font-size:13px;color:#888;width:210px">No file chosen</span><span style="font-size:12px;color:#888">${spec}</span></div>`).join('') + `</div>`) +
     btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Submit', 'b_next']);
 
   P.cr_preview = () => msg('Please verify the details entered by you. If everything is correct, click <b>Proceed</b>; to change anything, click <b>Edit</b>.', '#333') +
-    sec('Application summary') + box(`<div id="cr_sum">` + tbl([['Application type', 'Changes or Correction in existing PAN Data'], ['PAN', CRPAN], ['Change / correction requested in', 'Name, Date of Birth'], ['Name', 'AMIT KUMAR VERMA'], ['Date of Birth', '12/04/1996'], ["Father's Name", 'RAJESH KUMAR VERMA'], ['Address for Communication', '24, SHANTI NIWAS, RAJENDRA NAGAR, PATNA, BIHAR – 800016'], ['Mobile / Email', BL('9876543210 / AMIT.VERMA1996@GMAIL.COM')], ['Physical PAN Card', 'Yes']]) + `</div>`) +
+    sec('Application summary') + box(`<div id="cr_sum">` + tbl([['Application type', 'Changes or Correction in existing PAN Data'], ['PAN', CRPAN], ['Change / correction requested in', 'Name, Date of Birth'], ['Name', 'AMIT KUMAR VERMA'], ['Date of Birth', '12/04/1996'], ["Father's Name", 'RAJESH KUMAR VERMA'], ['Address for Communication', '24, SHANTI NIWAS, ROAD NO. 6, NEAR CITY PARK, RAJENDRA NAGAR, PATNA, BIHAR – 800016'], ['Mobile / Email', BL('9876543210 / AMIT.VERMA1996@GMAIL.COM')], ['Physical PAN Card', 'Yes']]) + `</div>`) +
     btns(['Edit', 'b_edit', 'background:#3a9d3a;border-color:#3a9d3a'], ['Proceed', 'b_next']);
 
   P.cr_pay = () => sec('Mode of Payment') + box(
-    rad('pm', 'pm1', 'Demand Draft') + rad('pm', 'pm2', 'Online payment (Credit Card / Debit Card / Net Banking / UPI)') +
+    `<div id="cr_pm">` + rad('pm', 'pm2', 'Online payment — Credit Card / Debit Card / Net Banking') + `</div>` +
     `<div id="cr_fee" style="max-width:640px">${tbl([['Physical PAN Card – paperless mode (Indian communication address)', '₹ 101'], ['<b>Total amount payable (inclusive of taxes)</b>', '<b>₹ 101</b>']], ['Particulars', 'Amount'])}</div>` +
     `<div style="margin-top:10px">${chk('terms', 'I agree to the Terms of Service')}</div>`) +
     btns(['Proceed to Payment', 'b_next']);
 
   P.cr_ack = () => sec('Acknowledgement') + box(
     msg('Thank you for using the online facility for PAN application. Your request for changes or correction in PAN data has been submitted successfully.') +
-    `<div id="cr_ackt" style="max-width:720px">` + tbl([['Acknowledgement Number (15 digits)', `<b id="cr_ackn" style="font-size:16px;letter-spacing:.5px">881030219876543</b>`], ['PAN', CRPAN], ['Applicant Name', 'AMIT KUMAR VERMA'], ['Mode', 'e-Sign (paperless) — no need to send physical documents']]) + `</div>` +
+    `<div id="cr_ackt" style="max-width:720px">` + tbl([['Acknowledgement Number (15 digits)', `<b id="cr_ackn" style="font-size:16px;letter-spacing:.5px">881030219876543</b>`], ['PAN', CRPAN], ['Applicant Name', 'AMIT KUMAR VERMA'], ['Acknowledgement receipt', '<span id="cr_ackm">PDF sent to your Email ID</span>'], ['Mode', '<span id="cr_ackp">e-Sign (paperless) — no need to send physical documents</span>']]) + `</div>` +
     `<div style="padding:8px 0 4px"><button class="btn btn-primary" id="b_dl">Download PDF</button></div>`);
 
   const TITLES = { token: 'Online PAN application', gateway: 'Payment', receipt: 'Online PAN application', ep_details: 'Get e-PAN Card', ep_otp: 'Get e-PAN Card', ep_dl: 'Get e-PAN Card', ep_pay: 'Get e-PAN Card' };

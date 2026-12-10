@@ -6,9 +6,9 @@ const D = __dirname, F = (f) => 'file://' + path.join(D, 'node_modules/@fontsour
 const face = (w) => [['devanagari', 'PD'], ['latin', 'PL']].map(([s, fam]) => `@font-face{font-family:${fam};font-weight:${w};src:url(${F(`poppins-${s}-${w}-normal.woff2`)}) format('woff2')}`).join('');
 // crop = which part of the 1056x594 screen frame the small screenshot shows: [x, y, w]
 const T = [
-  { n: 1, tag: 'घर बैठे • ऑनलाइन', a: 'PAN कार्ड', b: 'करेक्शन', col: '#E4570B', strip: 'नाम • Date of Birth चेंज करें', img: 'form.jpg', crop: [30, 150, 560], fa: 124, fb: 124, fix: 'name' },
+  { n: 1, tag: 'नया अपडेट • ऑनलाइन', a: 'PAN कार्ड', b: 'करेक्शन', col: '#E4570B', strip: 'नाम • Date of Birth चेंज करें', img: 'form.jpg', crop: [30, 150, 560], fa: 124, fb: 124, fix: 'name' },
   { n: 2, tag: 'नाम में मिस्टेक?', a: 'PAN कार्ड में', b: 'नाम ठीक करें', col: '#D81E2C', strip: 'फीस ₹101 • बस e-PAN ₹66', img: 'tick.jpg', crop: [30, 150, 560], fa: 108, fb: 100, fix: 'name' },
-  { n: 3, tag: 'स्टेप बाय स्टेप', a: 'PAN में DOB', b: 'चेंज करें', col: '#E4570B', strip: 'Protean (NSDL) ऑफिशियल साइट', img: 'opt.jpg', crop: [30, 150, 560], fa: 108, fb: 112, fix: 'dob' },
+  { n: 3, tag: 'स्टेप बाय स्टेप', a: 'PAN में DOB', b: 'चेंज करें', col: '#E4570B', strip: 'नया फॉर्म PAN CR-01', img: 'opt.jpg', crop: [30, 150, 560], fa: 108, fb: 112, fix: 'dob' },
 ];
 const qr = () => { let s = 7, o = ''; for (let i = 0; i < 121; i++) { s = (s * 1103515245 + 12345) & 0x7fffffff; o += `<b style="background:${(s >> 8) % 5 < 2 ? '#1b2a4a' : 'transparent'}"></b>`; } return o; };
 const CARD = (fix) => `<div class=card>

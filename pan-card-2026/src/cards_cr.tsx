@@ -4,7 +4,7 @@ import { FONT, Icon } from "./ui";
 import { SamplePan } from "./cards_dl";
 import TL from "./cr_timeline.json";
 
-/* Explainer cards for the "PAN card correction" video (intro, what you need, two tips, outro).
+/* Explainer cards for the "PAN card correction" video (intro, the new form, what you need, tips, outro).
    The PAN card is the SAMPLE illustration from cards_dl; names shown are fictional. */
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -48,16 +48,6 @@ const Frame: React.FC<{ kicker: string; title: string; children: React.ReactNode
   );
 };
 
-const Tip: React.FC<{ on: number; icon: React.ReactNode; q: string; children: React.ReactNode }> = ({ on, icon, q, children }) => (
-  <div style={{ display: "flex", gap: 26, alignItems: "center", background: "#fff", border: `3px solid ${on > 0 ? `rgba(242,122,18,${0.3 + on * 0.7})` : "#F0E2D2"}`, boxShadow: on > 0 ? `0 14px 40px rgba(242,122,18,${0.22 * on})` : "0 6px 18px rgba(0,0,0,0.05)", borderRadius: 22, padding: "30px 34px" }}>
-    {icon}
-    <div style={{ flex: 1 }}>
-      <div style={{ fontSize: 42, fontWeight: 900 }}>{q}</div>
-      <div style={{ fontSize: 30, color: "#5B6676", marginTop: 6, fontWeight: 600, lineHeight: 1.35 }}>{children}</div>
-    </div>
-  </div>
-);
-
 /* ---------------- Intro ---------------- */
 export const CardKA: React.FC = () => {
   const f = useCurrentFrame();
@@ -69,8 +59,9 @@ export const CardKA: React.FC = () => {
     { t: "Date of Birth", at: chunk("KA", 0, 1, 0.2) },
     { t: "Online – Ghar Baithe", at: chunk("KA", 0, 2, 1.2) },
     { t: "Step by Step", at: chunk("KA", 1, 1, 1.4) },
-    { t: "Documents", at: beat("KA", 2, 0.5) },
-    { t: "Fees", at: chunk("KA", 2, 1, 0.2) },
+    { t: "Latest Update: Form PAN CR-01", at: chunk("KA", 2, 1, 0.3), dark: true },
+    { t: "Documents", at: beat("KA", 3, 0.5) },
+    { t: "Fees", at: chunk("KA", 3, 1, 0.2) },
   ];
   const cardIn = a(beat("KA", 0, 0.3));
   const fixAt = chunk("KA", 0, 2, 0.6);
@@ -86,7 +77,7 @@ export const CardKA: React.FC = () => {
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 18, marginTop: 44, width: 940 }}>
         {chips.map((c) => (
-          <div key={c.t} style={{ opacity: a(c.at), translate: `0px ${(1 - a(c.at)) * 18}px`, background: "#fff", color: INK, fontWeight: 800, fontSize: 34, padding: "12px 26px", borderRadius: 14 }}>{c.t}</div>
+          <div key={c.t} style={{ opacity: a(c.at), translate: `0px ${(1 - a(c.at)) * 18}px`, background: "dark" in c ? INK : "#fff", color: "dark" in c ? "#fff" : INK, fontWeight: 800, fontSize: 34, padding: "12px 26px", borderRadius: 14 }}>{c.t}</div>
         ))}
       </div>
       <div style={{ position: "absolute", right: 70, top: 200, opacity: cardIn, translate: `${(1 - cardIn) * 60}px 0px` }}>
@@ -109,6 +100,67 @@ export const CardKA: React.FC = () => {
       </div>
       <div style={{ position: "absolute", left: 120, bottom: 70, opacity: a(30), fontSize: 32, fontWeight: 800 }}>Service Queries</div>
     </AbsoluteFill>
+  );
+};
+
+/* ---------------- The new form (PAN CR-01) ---------------- */
+export const CardKU: React.FC = () => {
+  const dur = crFrames("KU");
+  const b = (i: number, o = 0) => beat("KU", i, o);
+  const on1 = useOn(b(1), b(2));
+  const on2 = useOn(b(2), b(3));
+  const on3 = useOn(b(3), b(4));
+  const box = (on: number): React.CSSProperties => ({ background: "#fff", border: `3px solid rgba(242,122,18,${0.2 + on * 0.8})`, boxShadow: `0 14px 40px rgba(242,122,18,${0.22 * on})`, borderRadius: 22, padding: "34px 36px", minHeight: 220 });
+  return (
+    <Frame kicker="LATEST UPDATE" title="Correction ka naya form" dur={dur}>
+      <div style={{ display: "flex", flexDirection: "column", gap: 28, marginTop: 0 }}>
+        <div style={{ display: "flex", gap: 22 }}>
+          <In at={b(1, 0.1)} style={{ flex: 1, display: "flex" }}>
+            <div style={{ ...box(on1), flex: 1, display: "flex", gap: 22, alignItems: "center" }}>
+              <div style={{ width: 130, borderRadius: 16, overflow: "hidden", border: `3px solid ${O}`, textAlign: "center", flexShrink: 0 }}>
+                <div style={{ background: O, color: "#fff", fontSize: 24, fontWeight: 900, padding: "4px 0" }}>APRIL</div>
+                <div style={{ fontSize: 68, fontWeight: 900, lineHeight: 1.15 }}>1</div>
+              </div>
+              <div>
+                <div style={{ fontSize: 44, fontWeight: 900, lineHeight: 1.15 }}>1 April se naye form</div>
+                <div style={{ fontSize: 30, color: "#5B6676", fontWeight: 600, marginTop: 8 }}>PAN ke application ab naye form mein bhare jaate hain</div>
+              </div>
+            </div>
+          </In>
+          <In at={b(2, 0.1)} style={{ flex: 1, display: "flex" }}>
+            <div style={{ ...box(on2), flex: 1, display: "flex", gap: 22, alignItems: "center" }}>
+              <Icon.doc size={84} color={O} />
+              <div>
+                <div style={{ fontSize: 31, color: "#5B6676", fontWeight: 700 }}>Correction – Individual ka form</div>
+                <In at={chunk("KU", 2, 1, 0.0)}>
+                  <div style={{ display: "inline-block", background: INK, color: "#fff", borderRadius: 14, padding: "10px 28px", fontSize: 56, fontWeight: 900, marginTop: 8, letterSpacing: 1 }}>PAN CR-01</div>
+                </In>
+              </div>
+            </div>
+          </In>
+        </div>
+        <In at={b(3, 0.1)}>
+          <div style={{ ...box(on3), display: "flex", gap: 26, alignItems: "center" }}>
+            <Icon.id size={84} color={O} />
+            <div style={{ flex: 1 }}>
+              <div style={{ fontSize: 46, fontWeight: 900 }}>
+                Aadhaar Number <span style={{ color: RED }}>compulsory</span>
+              </div>
+              <In at={chunk("KU", 3, 1, 0.1)}>
+                <div style={{ fontSize: 34, color: "#5B6676", fontWeight: 700, marginTop: 10 }}>
+                  PAN card par wahi naam print hota hai, <span style={{ color: INK }}>jo aapke Aadhaar mein hai</span>
+                </div>
+              </In>
+            </div>
+          </div>
+        </In>
+        <In at={b(4, 0.3)}>
+          <div style={{ background: GREEN, color: "#fff", borderRadius: 18, padding: "28px 34px", fontSize: 37, fontWeight: 800, display: "flex", alignItems: "center", gap: 18 }}>
+            <Icon.check size={52} color="#fff" /> Pehle Aadhaar card mein naam aur date of birth check kar lijiye
+          </div>
+        </In>
+      </div>
+    </Frame>
   );
 };
 
@@ -150,33 +202,49 @@ export const CardKN: React.FC = () => {
   );
 };
 
-/* ---------------- Two tips: reprint, status ---------------- */
+/* ---------------- Tips: reprint, status, no second PAN, helpline ---------------- */
 export const CardKT: React.FC = () => {
   const dur = crFrames("KT");
   const b = (i: number, o = 0) => beat("KT", i, o);
-  const on1 = useOn(b(1), b(2));
-  const on2 = useOn(b(2), dur);
+  const Row: React.FC<{ from: number; to: number; icon: React.ReactNode; q: string; children: React.ReactNode }> = ({ from, to, icon, q, children }) => {
+    const on = useOn(from, to);
+    return (
+      <div style={{ display: "flex", gap: 24, alignItems: "center", background: "#fff", border: `3px solid rgba(242,122,18,${0.2 + on * 0.8})`, boxShadow: `0 14px 40px rgba(242,122,18,${0.22 * on})`, borderRadius: 20, padding: "22px 32px", minHeight: 168 }}>
+        {icon}
+        <div style={{ flex: 1 }}>
+          <div style={{ fontSize: 39, fontWeight: 900, lineHeight: 1.2 }}>{q}</div>
+          <div style={{ fontSize: 29, color: "#5B6676", marginTop: 6, fontWeight: 600, lineHeight: 1.35 }}>{children}</div>
+        </div>
+      </div>
+    );
+  };
+  const Pill: React.FC<{ c: string; children: React.ReactNode }> = ({ c, children }) => <span style={{ background: c, color: "#fff", borderRadius: 10, padding: "4px 16px", fontWeight: 800, marginLeft: 12 }}>{children}</span>;
   return (
-    <Frame kicker="DHYAN RAKHIYE" title="2 kaam ki baatein" dur={dur}>
-      <div style={{ display: "flex", flexDirection: "column", gap: 26 }}>
+    <Frame kicker="DHYAN RAKHIYE" title="Kaam ki baatein" dur={dur}>
+      <div style={{ display: "flex", flexDirection: "column", gap: 18, marginTop: -14 }}>
         <In at={b(1, 0.1)}>
-          <Tip on={on1} icon={<Icon.refresh size={74} color={O} />} q="Koi change nahi, bas card dobara chahiye?">
+          <Row from={b(1)} to={b(3)} icon={<Icon.refresh size={64} color={O} />} q="Koi change nahi, bas card dobara chahiye?">
             <In at={chunk("KT", 1, 1, 1.3)}>
               <span style={{ color: INK, fontWeight: 800 }}>"Reprint PAN Card"</span> wala option use kijiye
+              <In at={chunk("KT", 1, 2, 0.1)} style={{ display: "inline-block" }}><Pill c={GREEN}>Fees ₹50</Pill></In>
             </In>
-            <In at={chunk("KT", 1, 2, 0.1)} style={{ marginTop: 12 }}>
-              <span style={{ background: GREEN, color: "#fff", borderRadius: 12, padding: "8px 20px", fontWeight: 800, fontSize: 34 }}>Reprint fees: ₹50</span>
-              <span style={{ marginLeft: 14, fontSize: 26 }}>(India ke address par)</span>
-            </In>
-          </Tip>
+            <In at={b(2, 0.4)} style={{ marginTop: 4 }}>Tabhi, jab pichla PAN application Protean ya e-Filing portal se hua ho</In>
+          </Row>
         </In>
-        <In at={b(2, 0.1)}>
-          <Tip on={on2} icon={<Icon.search size={74} color={O} />} q="Status kaise check karein?">
-            <In at={chunk("KT", 2, 0, 1.5)}>Apply karne ke 3 din baad</In>
-            <In at={chunk("KT", 2, 1, 0.0)} style={{ marginTop: 12 }}>
-              <span style={{ background: INK, color: "#fff", borderRadius: 12, padding: "8px 20px", fontWeight: 800, fontSize: 32 }}>15 digit Acknowledgement Number se track karein</span>
-            </In>
-          </Tip>
+        <In at={b(3, 0.1)}>
+          <Row from={b(3)} to={b(4)} icon={<Icon.search size={64} color={O} />} q="Status kaise check karein?">
+            Apply karne ke 3 din baad, 15 digit Acknowledgement Number se track karein
+          </Row>
+        </In>
+        <In at={b(4, 0.1)}>
+          <Row from={b(4)} to={b(5)} icon={<Icon.warn size={64} color={RED} />} q="Pehle se PAN hai? Naya PAN apply mat kijiye">
+            Correction ke liye yahi Change / Correction wala form hai
+          </Row>
+        </In>
+        <In at={b(5, 0.1)}>
+          <Row from={b(5)} to={dur} icon={<Icon.phone size={64} color={O} />} q="Koi problem aaye?">
+            Protean ki helpline par call kijiye – number description mein diya hai
+          </Row>
         </In>
       </div>
     </Frame>

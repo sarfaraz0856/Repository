@@ -26,13 +26,15 @@ RESEARCH_NOTE = ("इस बार कीवर्ड की सर्च के
                  "इसलिए ये रिसर्च वेब सर्च में ऊपर आने वाली गाइड और पिछले PAN वीडियो की YouTube रिसर्च के पैटर्न पर टिकी है – "
                  "कौन सा कीवर्ड कितना बड़ा है, ये इसमें पक्का नहीं है।")
 
-TITLE = "PAN Card Correction Online Kaise Kare | PAN Card Me Name, Date of Birth Change Kaise Kare"
-ALT = ["PAN Card Me Name Change Kaise Kare | PAN Card Correction Online | Name, DOB Correction (NSDL)",
+TITLE = "PAN Card Correction Online Kaise Kare | New Process | PAN Card Me Name, DOB Change Kaise Kare"
+ALT = ["PAN Card Me Name Change Kaise Kare | PAN Card Correction Online New Form | Name, DOB (NSDL)",
        "PAN Card Correction Online | पैन कार्ड में नाम और जन्मतिथि कैसे ठीक करें | Step by Step",
        "How to Change Name and Date of Birth in PAN Card Online | PAN Card Correction Kaise Kare"]
 DESC_TOP = ("PAN Card correction online kaise kare? Is video mein Protean (NSDL) ki official website se PAN card me name aur date of birth "
             "change / correction karna step by step dikhaya hai – kaun sa option chunna hai, form mein kis box par tick karna hai, "
             "kaun se documents lagenge aur fees kitni hai.\n\n"
+            "Video latest update ke hisaab se hai: 1 April se correction ka naya form PAN CR-01 chal raha hai, jisme Aadhaar number compulsory hai "
+            "aur PAN card par wahi naam print hota hai jo Aadhaar mein hai. Har step aur har option detail mein samjhaya hai.\n\n"
             "पैन कार्ड में नाम या डेट ऑफ बर्थ की मिस्टेक ऑनलाइन कैसे ठीक करें – घर बैठे, स्टेप बाय स्टेप।")
 LINKS = ["PAN services page (Change/Correction in PAN Data → Apply): https://tinpan.proteantech.in/services/pan/pan-index.html",
          "Online PAN application page: https://onlineservices.proteantech.in/paam/endUserRegisterContact.html",
@@ -48,40 +50,49 @@ CHAP = [("0:00", "Intro")]   # filled in from the final timeline
 STEPS_HEAD = "Steps"; STEPS_NUM = True
 STEPS = ["Protean ki PAN services page par Change/Correction in PAN Data ke neeche Apply par click karein",
          "Application Type mein Changes or Correction in existing PAN Data chunein, Category mein INDIVIDUAL",
-         "Naam, date of birth, email, mobile aur PAN number bharein → captcha → Submit (token number milega)",
-         "Documents kaise submit karne hain ye chunein (scan + e-Sign mein post se kuch nahi bhejna padta)",
+         "First name, middle name, last name (surname compulsory), date of birth, email, mobile aur PAN number bharein → captcha → Submit (token number milega)",
+         "Documents kaise submit karne hain ye chunein – 4 option hain: e-KYC + e-Sign, scan + e-Sign, DSC, ya post se (15 din ke andar)",
+         "Physical PAN card chahiye ya bas e-PAN, ye chunein",
          "Jis detail mein change karwana hai, bas usi ke left wale box par tick karein aur sahi detail bharein",
-         "Aadhaar number, father ka naam aur address bharein",
-         "Documents chunein aur upload karein → form check karein → payment",
-         "Aadhaar OTP se e-Sign → 15 digit ka Acknowledgement Number save kar lein"]
-FAQ = [("PAN card correction ki fees kitni hai?", "Paperless mode (e-Sign) mein physical PAN card ke liye Rs 101 aur bas e-PAN ke liye Rs 66. "
-        "Documents post se bhejne wale mode mein Rs 107 / Rs 72. India ke bahar ke address par card ke liye Rs 1,011 / Rs 1,017. Fees tax ke saath hai."),
-       ("Kaun se documents lagte hain?", "Identity, address aur date of birth ka proof, PAN card ki copy, aur jo change karwa rahe hain uska proof."),
+         "Aadhaar number, Aadhaar wala naam, gender, father ka naam aur poora address (landmark + PIN code) bharein",
+         "Documents chunein aur upload karein → Submit par poori detail dikhegi, check karein → payment",
+         "Aadhaar OTP se e-Sign → 15 digit ka Acknowledgement Number save kar lein (slip email par PDF mein bhi aati hai)"]
+FAQ = [("Latest update kya hai?", "1 April se PAN ke application naye form mein bhare jaate hain. Correction ke liye individual ka form PAN CR-01 hai. "
+        "Isme Aadhaar number compulsory hai aur PAN card par wahi naam print hota hai jo Aadhaar mein hai – isliye pehle Aadhaar mein naam aur date of birth check kar lein."),
+       ("PAN card correction ki fees kitni hai?", "Paperless mode (e-Sign) mein physical PAN card ke liye Rs 101 aur bas e-PAN ke liye Rs 66. "
+        "Documents post se bhejne wale mode mein Rs 107 / Rs 72. India ke bahar ke address par card ke liye Rs 1,011 / Rs 1,017. Fees tax ke saath hai. "
+        "Paperless mode mein payment debit card, credit card ya net banking se hota hai."),
+       ("Kaun se documents lagte hain?", "Identity, address aur date of birth ka proof, PAN card ki copy (ya Income Tax ka PAN allotment letter), aur jo change karwa rahe hain uska proof. "
+        "Identity aur address ke proof mein naam wahi hona chahiye jo form mein bhara hai."),
        ("Naam ki spelling theek karwani ho to?", "Aisa identity proof dein jisme sahi naam likha ho."),
        ("Shaadi ke baad naam change karna ho to?", "Marriage certificate, marriage invitation card, gazette mein name change, gazetted officer ka certificate ya husband ke naam wala passport."),
+       ("Kisi aur wajah se naam change hua ho to?", "Gazette mein chhapa name change ya gazetted officer ka certificate dena hota hai."),
+       ("Father ke naam ki jagah husband ka naam de sakte hain?", "Nahi. Married ladies ko bhi form mein father ka hi naam bharna hota hai."),
+       ("Address change nahi karwana, phir bhi address kyon bharna hai?", "Naya PAN card isi address par aata hai, aur aap address mein change karwayein ya nahi, Income Tax ke record mein yahi address update ho jata hai."),
        ("Date of birth change karwani ho to?", "Aisa document dein jisme sahi date likhi ho, jaise birth certificate ya 10th ki marksheet. Aadhaar date of birth ka proof nahi maana jata."),
        ("Kya correction ke baad PAN number change ho jata hai?", "Nahi. PAN number wahi rehta hai, bas naya card sahi detail ke saath aata hai."),
        ("Bas card dobara chahiye, koi change nahi?", "Reprint PAN Card wala option use karein – fees Rs 50 (India ke address par). Ye option unhi ke liye hai jinka pichhla PAN application Protean se ya Income Tax ke e-Filing portal se process hua tha."),
-       ("Status kaise check karein?", "Apply karne ke 3 din baad 15 digit ke acknowledgement number se.")]
+       ("Status kaise check karein?", "Apply karne ke 3 din baad 15 digit ke acknowledgement number se."),
+       ("Kya correction ke liye naya PAN apply kar sakte hain?", "Nahi. Agar aapke paas pehle se PAN hai to naya PAN apply na karein – correction ke liye yahi Change/Correction wala form hai.")]
 NOTE = ("Note: Rules, fees aur process badal sakte hain – apply karte time official website par jo dikhe wahi final maanein. Video mein dikhaye gaye "
         "naam, PAN number, token number aur acknowledgement number example ke liye hain, kisi real person ke nahi hain. Form submit nahi kiya gaya hai "
         "aur captcha poora nahi kiya gaya hai. Submit ke baad wali screens (token number, correction form, documents, payment, e-Sign, acknowledgement) "
         "official form PAN CR-01 ke hisaab se recreate karke dikhayi gayi hain – real site par layout aur shabd alag ho sakte hain. OTP kisi ke saath share na karein.")
 TAGS = ("pan card correction online, pan card correction kaise kare, pan card me name change kaise kare, pan card name correction online, "
         "pan card me date of birth kaise change kare, pan card dob correction, pan card update kaise kare, how to change name in pan card, "
-        "pan card correction form, pan cr-01, pan card correction fees, pan card correction documents, nsdl pan card correction, "
+        "pan card correction form, pan cr-01, pan card correction new process, pan card correction new form, pan card correction fees, pan card correction documents, nsdl pan card correction, "
         "protean pan correction, pan card name change after marriage, पैन कार्ड करेक्शन, पैन कार्ड में नाम कैसे बदलें")
 HASH = "#PANCardCorrection #PANCard #NSDL #Protean #पैनकार्ड #PANCardUpdate #ServiceQueries"
-THUMB = [("थंबनेल 1 (मेन – पहले यही लगाएं)", "घर बैठे • ऑनलाइन", "PAN कार्ड करेक्शन", "नाम • Date of Birth चेंज करें",
+THUMB = [("थंबनेल 1 (मेन – पहले यही लगाएं)", "नया अपडेट • ऑनलाइन", "PAN कार्ड करेक्शन", "नाम • Date of Birth चेंज करें",
           "मेन कीवर्ड \"pan card correction\" सीधा थंबनेल पर है और कार्ड पर नाम के ऊपर लाल निशान बता देता है कि वीडियो किस बारे में है।"),
          ("थंबनेल 2 (सवाल वाला)", "नाम में मिस्टेक?", "PAN कार्ड में नाम ठीक करें", "फीस ₹101 • बस e-PAN ₹66",
           "नाम की मिस्टेक सबसे कॉमन दिक्कत है; फीस लिखी होने से \"fees\" सर्च करने वाले भी रुकते हैं।"),
-         ("थंबनेल 3 (DOB वाला)", "स्टेप बाय स्टेप", "PAN में DOB चेंज करें", "Protean (NSDL) ऑफिशियल साइट",
+         ("थंबनेल 3 (DOB वाला)", "स्टेप बाय स्टेप", "PAN में DOB चेंज करें", "नया फॉर्म PAN CR-01",
           "डेट ऑफ बर्थ वाली सर्च के लिए – कार्ड पर DOB के ऊपर निशान है।")]
 PIN = ("आपको PAN कार्ड में क्या चेंज करवाना है – नाम या डेट ऑफ बर्थ? कमेंट में बताइए 👇 "
        "करेक्शन का ऑफिशियल लिंक: https://tinpan.proteantech.in/services/pan/pan-index.html")
 UPLOAD = UPLOAD_BASE + ["End screen: PAN Card Status Check वीडियो + e-PAN Download वीडियो + Subscribe बटन",
-                        "Card: आखिर के टिप्स वाले हिस्से में PAN Card Status Check वीडियो का कार्ड लगाएं",
+                        "Card: लास्ट के टिप्स वाले हिस्से में PAN Card Status Check वीडियो का कार्ड लगाएं",
                         "Playlist: PAN Card (चारों वीडियो एक साथ)",
                         "डिस्क्रिप्शन में ब्रैकेट वाली लाइनों में अपने दूसरे वीडियो के लिंक डाल दें",
                         "थंबनेल: पहले थंबनेल 1 लगाएं; YouTube Studio के \"Test & compare\" में तीनों डालकर टेस्ट भी कर सकते हैं"]
