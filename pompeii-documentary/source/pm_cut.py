@@ -16,7 +16,7 @@ C = {
  'pm0': dict(card=None, shots=[('PA5', 0, 10), ('PD1', 0, 16), ('PF2', 4, 16)], caps=[('79 AD', 'THE SOUTHERN COAST OF ITALY', 0.04)],
              mood='dark', amb=['wind'], ev=[('boom', 'PD1', 1.5, 0.3), ('quake', 'PD1', 1.5, 3), ('riser', 'PF2', 6, 8)], t0=0.8, title='POMPEII'),
  'pm1': dict(card=('CHAPTER 1', 'A ROMAN CITY'), shots=[('PA1', 0, 16), ('PA2', 0, 16), ('PA3', 0, 16), ('PB1', 0, 16)],
-             howto=True, caps=[('POMPEII', 'ABOUT 10,000–12,000 PEOPLE', 0.25), ('THE BAY OF NAPLES', 'A PORT NEAR THE MOUTH OF THE SARNO', 0.6)], mood='calm', amb=['wind', 'birds']),
+             caps=[('POMPEII', 'ABOUT 10,000–12,000 PEOPLE', 0.12), ('THE BAY OF NAPLES', 'A PORT NEAR THE MOUTH OF THE SARNO', 0.6)], mood='calm', amb=['wind', 'birds']),
  'pm2': dict(card=('CHAPTER 2', 'DAILY LIFE'), shots=[('PB4', 0, 14), ('PB2', 0, 14), ('PB3', 0, 14), ('PB5', 0, 16)],
              caps=[('MORE THAN 30 BAKERIES', 'AND STREET COUNTERS SERVING HOT FOOD', 0.12), ('THE AMPHITHEATRE', 'SEATS FOR ABOUT 20,000', 0.76)], mood='calm', amb=['room', 'birds']),
  'pm3': dict(card=('CHAPTER 3', 'THE MOUNTAIN'), shots=[('PC1', 0, 16), ('PC2', 0, 14), ('PA3', 2, 16)],

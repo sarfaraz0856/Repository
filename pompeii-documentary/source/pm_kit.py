@@ -3,8 +3,8 @@
 import sys, os, json, subprocess, re
 S = '/tmp/claude-0/s/574460277321/scratchpad'
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
-SECS = [f'pm{i}' for i in range(15)]
-NAMES = ['Cold open', 'A Roman City', 'Daily Life', 'The Mountain', 'The Warnings', 'The Eruption', 'Stones from the Sky', 'Pliny the Elder', 'The Night',
+SECS = ['pm0', 'dub'] + [f'pm{i}' for i in range(1, 15)]   # 'dub' = the language-change demo after the cold open
+NAMES = ['Cold open', None, 'A Roman City', 'Daily Life', 'The Mountain', 'The Warnings', 'The Eruption', 'Stones from the Sky', 'Pliny the Elder', 'The Night',
          'Herculaneum', 'The Last Morning', 'The Buried City', 'The Discovery', 'The Plaster Casts', 'Vesuvius Today']
 L = json.load(open(f'{S}/doc/lines.json')); EN = json.load(open('pm_en.json'))
 info = {s: json.load(open(f'out/pmcut/{s}.json')) for s in SECS}
@@ -34,7 +34,8 @@ NUM = [('लगभग दो हज़ार साल', 'लगभग 2,000 स
        ('सत्रह साल', '17 साल'), ('तेरह लोग', '13 लोग'), ('उन्नीस सौ चौवालीस', '1944'), ('लगभग सात लाख', 'लगभग 7 लाख'), ('लगभग चालीस लाख', 'लगभग 40 लाख'), ('सोलहवीं सदी', '16वीं सदी')]
 hi = []; en = []; chap = []
 for s, name in zip(SECS, NAMES):
-    o = off[s]; st = info[s]['starts']; du = info[s]['dur']; chap.append((o, name))
+    o = off[s]; st = info[s]['starts']; du = info[s]['dur']
+    if name: chap.append((o, name))
     for i, (t0, txt) in enumerate(L[s]):
         for a, b in NUM: txt = txt.replace(a, b)
         ph = [p.strip() for p in txt.split('|')]; tot = sum(len(p) for p in ph); tt = o + st[i] + 0.05

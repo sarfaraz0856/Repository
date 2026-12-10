@@ -9,7 +9,6 @@
   "This is the story of Pompeii."
  ],
  "pm1": [
-  "If you want to watch this video in another language, open the video settings and change the language under Audio track.",
   "Pompeii was a trading town on the Bay of Naples.",
   "About ten to twelve thousand people lived here.",
   "High stone walls ran around the town, with several large gates.",
@@ -153,5 +152,11 @@
   "Every year, about four million people come to see it.",
   "Pompeii shows us the price of ignoring nature's warnings,",
   "and that a mountain that looks calm today will not always stay calm."
+ ],
+ "dub": [
+  "To change the video language,",
+  "click Settings,",
+  "then Audio track,",
+  "and choose your language."
  ]
 }
