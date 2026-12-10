@@ -1,104 +1,153 @@
 1
-00:00:00,318 --> 00:00:04,347
-Applied for a PAN card and want to know how far it has reached? Then this video is for you.
+00:00:00,318 --> 00:00:03,098
+Applied for a PAN card and want
+to know how far it has reached?
 
 2
-00:00:04,729 --> 00:00:09,480
-In this video I'll show, step by step, how to check your PAN card status on Protean's official website.
+00:00:03,138 --> 00:00:04,307
+Then this video is for you.
 
 3
-00:00:09,862 --> 00:00:14,400
-I'll also tell you how to get the status by SMS and by call, so watch till the end.
+00:00:04,729 --> 00:00:06,459
+In this video I'll show, step by step,
 
 4
-00:00:15,400 --> 00:00:19,441
-To check the status you need just one thing: the 15-digit acknowledgement number.
+00:00:06,499 --> 00:00:09,440
+how to check your PAN card status
+on Protean's official website.
 
 5
-00:00:19,823 --> 00:00:25,135
-You get this number after applying for PAN; it is printed on the acknowledgement slip and also comes by email.
+00:00:09,862 --> 00:00:14,360
+I'll also tell you how to get the status
+by SMS and by call, so watch till the end.
 
 6
-00:00:25,517 --> 00:00:29,043
-Keep one thing in mind: the status starts showing three days after you apply.
+00:00:15,400 --> 00:00:19,401
+To check the status you need just one
+thing: the 15-digit acknowledgement number.
 
 7
-00:00:29,425 --> 00:00:32,465
-And normally it takes up to two weeks for the PAN card to be made and dispatched.
+00:00:19,823 --> 00:00:23,682
+You get this number after applying for
+PAN; it is printed on the acknowledgement
 
 8
-00:00:33,647 --> 00:00:38,516
-Now open Protean's online PAN page in your browser; the link is in the description.
+00:00:23,722 --> 00:00:25,095
+slip and also comes by email.
 
 9
-00:00:38,898 --> 00:00:42,684
-At the top there is a Know Status Of PAN Application button; click it.
+00:00:25,517 --> 00:00:29,003
+Keep one thing in mind: the status starts
+showing three days after you apply.
 
 10
-00:00:43,865 --> 00:00:47,186
-A new page opens where you can track the status of your PAN application.
+00:00:29,425 --> 00:00:32,425
+And normally it takes up to two weeks for
+the PAN card to be made and dispatched.
 
 11
-00:00:47,568 --> 00:00:51,222
-Under Application Type, choose the PAN - New / Change Request option.
+00:00:33,647 --> 00:00:38,476
+Now open Protean's online PAN page in your
+browser; the link is in the description.
 
 12
-00:00:52,295 --> 00:00:54,827
-Then enter your 15-digit acknowledgement number in this box.
+00:00:38,898 --> 00:00:42,644
+At the top there is a Know Status Of
+PAN Application button; click it.
 
 13
-00:00:56,477 --> 00:00:58,715
-Now complete the captcha and click Submit.
+00:00:43,865 --> 00:00:47,146
+A new page opens where you can track
+the status of your PAN application.
 
 14
-00:01:01,277 --> 00:01:04,313
-As soon as you submit, the status of your application appears on the screen.
+00:00:47,568 --> 00:00:51,182
+Under Application Type, choose the
+PAN - New / Change Request option.
 
 15
-00:01:04,732 --> 00:01:08,463
-For example, here it says the application is under process at the Income Tax Department.
+00:00:52,295 --> 00:00:54,787
+Then enter your 15-digit
+acknowledgement number in this box.
 
 16
-00:01:09,895 --> 00:01:11,726
-The status can show different messages.
+00:00:56,477 --> 00:00:58,675
+Now complete the captcha and click Submit.
 
 17
-00:01:12,108 --> 00:01:15,244
-If it says under process, your application is still being worked on.
+00:01:01,277 --> 00:01:04,273
+As soon as you submit, the status of
+your application appears on the screen.
 
 18
-00:01:15,625 --> 00:01:21,143
-If the card has been dispatched, the Speed Post tracking number is shown too, so you can track the card on India Post's website.
+00:01:04,732 --> 00:01:08,423
+For example, here it says the application is
+under process at the Income Tax Department.
 
 19
-00:01:21,525 --> 00:01:24,442
-And if there is any problem with the application, that is written here too.
+00:01:09,895 --> 00:01:11,686
+The status can show different messages.
 
 20
-00:01:25,442 --> 00:01:28,294
-Besides the website, there are two more ways to get the status.
+00:01:12,108 --> 00:01:15,204
+If it says under process, your
+application is still being worked on.
 
 21
-00:01:28,675 --> 00:01:35,804
-First, SMS. Type PTNPAN, then a space and the 15-digit acknowledgement number, and send it to 57575.
+00:01:15,625 --> 00:01:18,931
+If the card has been dispatched, the
+Speed Post tracking number is shown too,
 
 22
-00:01:36,185 --> 00:01:40,548
-Second, call. You can also ask for the status on Protean's helpline; the number is on screen.
+00:01:18,971 --> 00:01:21,103
+so you can track the card
+on India Post's website.
 
 23
-00:01:40,930 --> 00:01:44,891
-And if you applied through UTI, the status is checked on UTI's website.
+00:01:21,525 --> 00:01:24,402
+And if there is any problem with the
+application, that is written here too.
 
 24
-00:01:45,891 --> 00:01:49,637
-So friends, this is how you can check your PAN card status from home.
+00:01:25,442 --> 00:01:28,254
+Besides the website, there are
+two more ways to get the status.
 
 25
-00:01:50,019 --> 00:01:54,574
-Once the PAN is made, the e-PAN download video is also on the channel; the link is in the description.
+00:01:28,675 --> 00:01:34,252
+First, SMS. Type PTNPAN, then a space
+and the 15-digit acknowledgement number,
 
 26
-00:01:54,955 --> 00:02:00,055
-If you liked the video, please like and share, and subscribe to Service Queries. Thank you!
+00:01:34,292 --> 00:01:35,764
+and send it to 57575.
+
+27
+00:01:36,185 --> 00:01:40,508
+Second, call. You can also ask for the status
+on Protean's helpline; the number is on screen.
+
+28
+00:01:40,930 --> 00:01:44,851
+And if you applied through UTI, the
+status is checked on UTI's website.
+
+29
+00:01:45,891 --> 00:01:49,597
+So friends, this is how you can check
+your PAN card status from home.
+
+30
+00:01:50,019 --> 00:01:50,926
+Once the PAN is made,
+
+31
+00:01:50,966 --> 00:01:54,534
+the e-PAN download video is also on the
+channel; the link is in the description.
+
+32
+00:01:54,955 --> 00:02:00,015
+If you liked the video, please like and share,
+and subscribe to Service Queries. Thank you!
 

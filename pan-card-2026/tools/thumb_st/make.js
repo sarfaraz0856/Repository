@@ -6,9 +6,9 @@ const D = __dirname, F = (f) => 'file://' + path.join(D, 'node_modules/@fontsour
 const face = (w) => [['devanagari', 'PD'], ['latin', 'PL']].map(([s, fam]) => `@font-face{font-family:${fam};font-weight:${w};src:url(${F(`poppins-${s}-${w}-normal.woff2`)}) format('woff2')}`).join('');
 // crop = which part of the 1056x594 screen frame the small screenshot shows: [x, y, w]
 const T = [
-  { n: 1, tag: 'घर बैठे', a: 'PAN कार्ड', b: 'स्टेटस चेक करें', col: '#E4570B', strip: 'Protean (NSDL) ऑफिशियल साइट', img: 'form.jpg', crop: [40, 150, 640], fa: 124, fb: 96 },
-  { n: 2, tag: 'PAN कार्ड कब आएगा?', a: 'PAN कार्ड', b: 'कहां तक पहुंचा?', col: '#D81E2C', strip: '15 डिजिट नंबर से चेक करें', img: 'result.jpg', crop: [40, 160, 660], fa: 124, fb: 92 },
-  { n: 3, tag: 'ऑनलाइन • SMS • Call', a: 'PAN स्टेटस', b: 'ऐसे पता करें', col: '#E4570B', strip: 'वेबसाइट या SMS 57575 से', img: 'form.jpg', crop: [40, 150, 640], fa: 120, fb: 100 },
+  { n: 1, tag: 'घर बैठे • ऑनलाइन', a: 'PAN कार्ड', b: 'स्टेटस चेक करें', col: '#E4570B', strip: 'Protean (NSDL) ऑफिशियल साइट', img: 'form.jpg', crop: [40, 150, 640], fa: 124, fb: 96 },
+  { n: 2, tag: 'अप्लाई कर दिया?', a: 'PAN कार्ड', b: 'कहां तक पहुंचा?', col: '#D81E2C', strip: '15 डिजिट नंबर से चेक करें', img: 'result.jpg', crop: [40, 160, 660], fa: 124, fb: 92 },
+  { n: 3, tag: 'वेबसाइट • SMS • Call', a: 'PAN कार्ड', b: 'Track करें', col: '#E4570B', strip: 'डिस्पैच हुआ या नहीं?', img: 'form.jpg', crop: [40, 150, 640], fa: 120, fb: 100 },
 ];
 const qr = () => { let s = 7, o = ''; for (let i = 0; i < 121; i++) { s = (s * 1103515245 + 12345) & 0x7fffffff; o += `<b style="background:${(s >> 8) % 5 < 2 ? '#1b2a4a' : 'transparent'}"></b>`; } return o; };
 const CARD = `<div class=card>
