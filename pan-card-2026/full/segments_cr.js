@@ -40,7 +40,9 @@ const OPT = (t) => `.select2-results__option:text-is("${t}")`;
 const OPT_IND = OPT('INDIVIDUAL');
 const CAPTCHA = 'text=Validate reCAPTCHA';
 const NAMES = ['#f_name_end', '#m_name_end', '#l_name_end'];
-const listTo = (t) => (p) => p.evaluate((t) => { const o = [...document.querySelectorAll('.select2-results__option')].find((x) => x.textContent.trim() === t); if (o) o.scrollIntoView({ block: 'nearest' }); }, t);
+// scrolls only the open select2 list (never the page) until the named option is fully inside it
+const listTo = (t) => (p) => p.evaluate((t) => { const ul = document.querySelector('.select2-results__options'); const o = ul && [...ul.querySelectorAll('.select2-results__option')].find((x) => x.textContent.trim() === t); if (!o) return;
+  const u = ul.getBoundingClientRect(), r = o.getBoundingClientRect(); if (t === 'INDIVIDUAL') ul.scrollTop = 0; else if (r.bottom > u.bottom) ul.scrollTop += r.bottom - u.bottom + 2; else if (r.top < u.top) ul.scrollTop -= u.top - r.top + 2; }, t);
 
 // KD: instructions page + documents list
 const DOCS = 'https://tinpan.proteantech.in/services/pan/documents-req.html';
