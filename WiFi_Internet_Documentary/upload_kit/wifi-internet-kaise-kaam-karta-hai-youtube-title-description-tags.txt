@@ -15,14 +15,14 @@ Video language = Hindi रखें। English title/description "Languages" म
 ------------------------------------------------------------------
 1) 3 TITLES (थंबनेल के साथ जोड़ी में)
 ------------------------------------------------------------------
-[A]  wifi-aur-internet-ek-nahi-hai-thumbnail-a.jpg  –  "Wi-Fi और Internet एक नहीं हैं!"
-     Wi-Fi और Internet कैसे काम करता है? | Router से Server तक पूरा सफ़र – पूरी जानकारी हिंदी में
+[A]  wifi-full-phir-bhi-internet-nahi-chalta-thumbnail-a.jpg  –  "Wi-Fi FULL फिर भी Internet नहीं चलता?"
+     Wi-Fi Full फिर भी Internet नहीं चलता? | Wi-Fi और Internet कैसे काम करता है – पूरी जानकारी
 
-[B]  internet-samudra-ke-neeche-se-aata-hai-undersea-cable-thumbnail-b.jpg  –  "Internet आता है समुद्र के नीचे से!"
+[B]  internet-samudra-ke-neeche-se-aata-hai-undersea-cable-thumbnail-b.jpg  –  "Internet समुद्र के नीचे से आता है!"
      Internet समुद्र के नीचे से आता है! Undersea Cable, Data Center, CDN | Internet कैसे काम करता है
 
-[C]  wifi-slow-speed-kaise-badhaye-6-tips-thumbnail-c.jpg  –  "Wi-Fi Slow? ये 6 Tips"
-     Wi-Fi Slow क्यों चलता है? 2.4 vs 5 GHz, Mbps vs MB, 6 Tips | Wi-Fi कैसे काम करता है हिंदी में
+[C]  100-mbps-mein-sirf-12-5-mb-kyun-thumbnail-c.jpg  –  "100 Mbps में सिर्फ़ 12.5 MB?"
+     100 Mbps में सिर्फ़ 12.5 MB क्यों? Mbps vs MB, Speed Test, Wi-Fi Tips | Internet कैसे काम करता है
 
 (Chapters title में नहीं – title लंबा होकर mobile पर कट जाता है। Chapters description में हैं।)
 

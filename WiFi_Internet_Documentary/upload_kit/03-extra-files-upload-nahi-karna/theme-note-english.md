@@ -34,3 +34,9 @@ Wi-Fi settings), different music (A minor e-piano + bells), different chapter st
 - Music: A-minor e-piano + bells, soft, ducked under the voice (creator-approved quiet level), -14 LUFS.
 - File: `wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4`.
 - Audio audit (creator: "audio mai kahi kahi problem hai"): every line re-checked with large-v3-turbo speech recognition; 17 lines re-recorded (babble mid-line, "megabyte" said as "megabit", DNS stutter, unclear words); long mid-sentence pauses cut to 0.4 s; every line level-matched on speech loudness (spread now ±1 dB); final mix re-checked line by line.
+
+## Thumbnails (v3, final)
+Built from real screenshots of this video (rendered at 2x) – no AI images. Big outlined Anton + Teko (Devanagari) words,
+hand-drawn red circles and arrows. A = black/red with the "Wi-Fi Full / No Internet" cards, B = navy band over the
+undersea-cable world map, C = white grid board with the "100 ÷ 8 = 12.5 MB/s" card. Different from the earlier videos'
+blue-gradient + headline-left style.

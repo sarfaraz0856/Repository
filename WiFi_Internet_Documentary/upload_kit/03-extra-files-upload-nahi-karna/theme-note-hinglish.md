@@ -31,3 +31,8 @@ music alag (A minor e-piano + bells), chapter structure alag (Speed Test Lab, My
 - Music: A-minor e-piano + bells, halka, aawaz ke neeche ducked (creator ka approved quiet level), -14 LUFS.
 - File: `wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4`.
 - Audio audit (creator: "audio mai kahi kahi problem hai"): har line large-v3-turbo speech recognition se dobara check; 17 lines dobara record (line ke beech badbadahat, "megabyte" ki jagah "megabit", DNS ka atakna, saaf na sunai dene wale shabd); vaakya ke beech ki lambi chuppi 0.4 second tak chhoti; har line ka volume barabar (ab ±1 dB); final mix line-by-line dobara check.
+
+## Thumbnails (v3, final)
+Is video ke asli screenshots (2x quality) se bane hain – koi AI image nahi. Bade outline wale Anton + Teko (Hindi) font,
+haath se bane jaise red circle aur arrow. A = black/red, "Wi-Fi Full / No Internet" cards; B = navy patti + undersea
+cable world map; C = white grid board + "100 ÷ 8 = 12.5 MB/s" card. Pichhle videos ke blue-gradient style se alag.

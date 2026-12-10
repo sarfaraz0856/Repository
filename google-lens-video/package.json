@@ -8,6 +8,8 @@
     "render:long": "remotion render GoogleLensExplainer6min out/google_lens_complete_explainer_6min.mp4 --codec=h264 --audio-codec=aac --audio-bitrate=320k --overwrite"
   },
   "dependencies": {
+    "@fontsource/anek-devanagari": "^5.3.1",
+    "@fontsource/anton": "^5.3.1",
     "@fontsource/baloo-2": "^5.3.0",
     "@fontsource/hind": "^5.3.0",
     "@fontsource/inter": "^5.3.0",
@@ -16,6 +18,7 @@
     "@fontsource/plus-jakarta-sans": "^5.3.0",
     "@fontsource/poppins": "^5.3.1",
     "@fontsource/rajdhani": "^5.3.0",
+    "@fontsource/teko": "^5.3.1",
     "@remotion/cli": "^4.0.544",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
