@@ -27,11 +27,11 @@ And in about a day, the whole town was buried under ash.
 This is the story of Pompeii.
 
 8
-00:00:34,290 --> 00:00:36,230
+00:00:34,040 --> 00:00:36,320
 To change the video language,
 
 9
-00:00:36,290 --> 00:00:37,690
+00:00:36,340 --> 00:00:37,740
 click Settings,
 
 10
@@ -39,7 +39,7 @@ click Settings,
 then Audio track,
 
 11
-00:00:39,790 --> 00:00:41,170
+00:00:39,790 --> 00:00:41,190
 and choose your language.
 
 12
