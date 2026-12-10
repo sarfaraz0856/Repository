@@ -1,54 +1,140 @@
-टाइटल
-PAN Card Download कैसे करें | e-PAN PDF डाउनलोड | Protean (NSDL) स्टेप बाय स्टेप | Service Queries
+PAN CARD DOWNLOAD (e-PAN) – अपलोड किट (Service Queries)
+====================================================
+
+टाइटल (रिसर्च के हिसाब से – यही लगाएं)
+PAN Card Download Kaise Kare | e-PAN Card Download | How to Download PAN Card Online (PDF)
 
 टाइटल के और ऑप्शन
-• e-PAN कार्ड डाउनलोड कैसे करें | PDF का पासवर्ड क्या है | Protean (NSDL) | Service Queries
-• PAN कार्ड खो गया? घर बैठे e-PAN डाउनलोड करें | OTP से | Service Queries
+• How to Download PAN Card Online | e-PAN Card Download Kaise Kare | PDF Password Kya Hai
+• PAN Card Download | पैन कार्ड डाउनलोड कैसे करें | e-PAN PDF और Password | NSDL Protean
+• PAN Card Kho Gaya? e-PAN Card Download Kaise Kare | PAN Card PDF Password
 
-डिस्क्रिप्शन
-इस वीडियो में Protean (NSDL) की ऑफिशियल वेबसाइट से e-PAN कार्ड (PAN कार्ड की PDF) डाउनलोड करना स्टेप बाय स्टेप दिखाया गया है। डाउनलोड के लिए क्या क्या चाहिए, फॉर्म कैसे भरना है, OTP कहां आता है, फीस कब लगती है, PDF का पासवर्ड क्या होता है, और OTP ना आए तो क्या करें – सब कुछ एक ही वीडियो में।
+----------------------------------------------------
+डिस्क्रिप्शन (पूरा कॉपी करके पेस्ट करें)
+----------------------------------------------------
+PAN Card download kaise kare? Is video mein Protean (NSDL) ki official website se e-PAN card (PAN card ki PDF) download karna step by step dikhaya hai – kya kya chahiye, form kaise bharna hai, OTP kahan aata hai, fees kab lagti hai, PDF ka password kya hota hai, aur OTP na aaye to kya karein.
 
-ऑफिशियल लिंक:
-• e-PAN डाउनलोड (Get e-PAN Card): https://onlineservices.proteantech.in/paam/requestAndDownloadEPAN.html
-• ऑनलाइन PAN पेज (ऊपर Download e-PAN बटन): https://onlineservices.proteantech.in/paam/endUserRegisterContact.html
-• Income Tax e-Filing (Instant e-PAN वालों के लिए): https://www.incometax.gov.in/iec/foportal/
-• UTIITSL (UTI से बने PAN के लिए): https://www.pan.utiitsl.com/
-• Protean हेल्पलाइन: 020-27218080 (सुबह 7 बजे से रात 11 बजे तक)
+पैन कार्ड डाउनलोड कैसे करें – e-PAN कार्ड की PDF घर बैठे डाउनलोड करने का पूरा प्रोसेस, और PDF का पासवर्ड।
 
-नया PAN कार्ड अप्लाई करने का पूरा वीडियो: [यहां अपने PAN Card Online Apply वीडियो का लिंक डालें]
+🔗 Official links
+• e-PAN download (Get e-PAN Card): https://onlineservices.proteantech.in/paam/requestAndDownloadEPAN.html
+• Online PAN page (upar Download e-PAN button): https://onlineservices.proteantech.in/paam/endUserRegisterContact.html
+• Income Tax e-Filing (Instant e-PAN walon ke liye): https://www.incometax.gov.in/iec/foportal/
+• UTIITSL (UTI se bane PAN ke liye): https://www.pan.utiitsl.com/
+• Protean helpline: 020-27218080 (subah 7 baje se raat 11 baje tak)
 
-चैप्टर
-0:00 इंट्रो
-0:18 e-PAN डाउनलोड के लिए क्या क्या चाहिए
-0:39 ऑफिशियल वेबसाइट – Download e-PAN बटन, फ्री या ₹8.26
-1:00 फॉर्म भरना – एक्नॉलेजमेंट नंबर या PAN, आधार, बर्थ का महीना और साल
-1:32 PAN डिटेल, OTP कहां चाहिए, OTP भरना
-2:00 पेमेंट (₹8.26) और PDF डाउनलोड
-2:19 e-PAN PDF का पासवर्ड
-2:36 OTP ना आए तो क्या करें | Income Tax और UTI वाला PAN
-3:04 रीकैप और आउट्रो
+▶ Naya PAN Card apply karne ka poora video: [yahan apne PAN Card Online Apply video ka link dalein]
+▶ PAN Card status check video: [yahan apne Status Check video ka link dalein]
 
-चेकलिस्ट
-☐ PAN नंबर, या 15 डिजिट का एक्नॉलेजमेंट नंबर
-☐ आधार नंबर (PAN वाले ऑप्शन में), बर्थ का महीना और साल
-☐ वही मोबाइल नंबर / ईमेल आईडी, जो PAN अप्लाई करते टाइम दिया था (OTP यहीं आता है)
-☐ ये पेज उन्हीं के लिए है, जिनका PAN Protean (NSDL) से बना है
-☐ PAN बने या PAN में चेंज हुए 30 दिन नहीं हुए – e-PAN 3 बार तक फ्री
-☐ 30 दिन से ऊपर – फीस ₹8.26 (टैक्स के साथ)
-☐ कैप्चा पूरा करें → Submit → OTP कहां चाहिए चुनें → Generate OTP → OTP भरें → Validate → Download PDF
-☐ PDF का पासवर्ड = डेट ऑफ बर्थ, DDMMYYYY (जैसे 12 अप्रैल 1996 → 12041996), बीच में स्पेस या स्लैश नहीं
-☐ Income Tax की वेबसाइट से बना Instant e-PAN: e-Filing पोर्टल → Instant e-PAN → Check Status / Download PAN
-☐ UTI से बना PAN: UTIITSL की वेबसाइट से डाउनलोड करें
-☐ OTP किसी के साथ शेयर ना करें
+⏱ Chapters
+0:00 Intro
+0:18 e-PAN download ke liye kya kya chahiye
+0:39 Official website – Download e-PAN button, free ya ₹8.26
+1:00 Form bharna – acknowledgement number ya PAN, Aadhaar, birth ka mahina aur saal
+1:32 PAN details, OTP kahan chahiye, OTP bharna
+2:00 Payment (₹8.26) aur PDF download
+2:19 e-PAN PDF ka password
+2:36 OTP na aaye to kya karein | Income Tax aur UTI wala PAN
+3:04 Recap
 
-नोट: फीस और नियम बदल सकते हैं – डाउनलोड करने से पहले ऑफिशियल वेबसाइट पर चेक कर लें। वीडियो में दिखाया गया PAN नंबर, आधार नंबर, मोबाइल नंबर और ईमेल एग्जांपल के लिए हैं, किसी असली व्यक्ति के नहीं हैं। फॉर्म सबमिट नहीं किया गया है और कैप्चा पूरा नहीं किया गया है। Submit के बाद वाली स्क्रीन (PAN डिटेल, OTP, पेमेंट, Download PDF) रीक्रिएट करके दिखाई गई हैं – असली साइट पर ऐसे ही स्टेप मिलते हैं, पर लेआउट थोड़ा अलग हो सकता है; असली OTP या पेमेंट नहीं किया गया है। वीडियो में दिखाया गया PAN कार्ड एक सैंपल इलस्ट्रेशन है।
+✅ Steps
+1. Online PAN page kholein → upar Download e-PAN par click karein
+2. PAN number (ya 15 digit ka acknowledgement number), Aadhaar number, birth ka mahina aur saal bharein
+3. Captcha poora karein → Submit
+4. OTP kahan chahiye chunein (mobile / email / dono) → Generate OTP → OTP bharein → Validate
+5. PAN bane 30 din se upar ho gaye hain to ₹8.26 ka payment → Download PDF
+6. PDF ka password = date of birth, DDMMYYYY (jaise 12 April 1996 → 12041996)
 
-Altered or synthetic content: Yes – वीडियो की आवाज़ AI वॉइस क्लोन से बनाई गई है (क्रिएटर की अपनी आवाज़ का क्लोन)।
+❓ FAQ
+Q. e-PAN card PDF ka password kya hota hai?
+Aapki date of birth – pehle din, phir mahina, phir saal, kul 8 digit (DDMMYYYY). Jaise 12 April 1996 → 12041996. Beech mein space ya slash nahi.
+Q. e-PAN download free hai ya paise lagte hain?
+PAN bane ya PAN mein change hue 30 din nahi hue to 3 baar tak free. 30 din se upar – ₹8.26 (tax ke saath).
+Q. OTP nahi aa raha to kya karein?
+Check karein ki mobile number aur email wahi hai jo PAN apply karte time diya tha. Phir bhi na aaye to Protean helpline par call karein.
+Q. PAN card kho gaya hai ya PAN number nahi pata to?
+PAN number se, ya 15 digit ke acknowledgement number wale option se e-PAN ki PDF download kar sakte hain.
+Q. Instant e-PAN ya UTI wala PAN kahan se download hoga?
+Instant e-PAN: Income Tax e-Filing website → Instant e-PAN → Check Status / Download PAN. UTI se bana PAN: UTIITSL ki website se.
+
+Note: Fees aur rules badal sakte hain – download karne se pehle official website par check kar lein. Ye page unhi ke liye hai jinka PAN Protean (NSDL) se bana hai. Video mein dikhaya gaya PAN number, Aadhaar number, mobile number aur email example ke liye hain, kisi real person ke nahi hain. Form submit nahi kiya gaya hai aur captcha poora nahi kiya gaya hai. Submit ke baad wali screens (PAN details, OTP, payment, Download PDF) recreate karke dikhayi gayi hain – real site par aise hi steps milte hain, par layout thoda alag ho sakta hai; real OTP ya payment nahi kiya gaya hai. Video mein dikhaya gaya PAN card ek sample illustration hai. OTP kisi ke saath share na karein.
+
+Altered or synthetic content: Yes – video ki awaaz AI voice clone se bani hai (creator ki apni awaaz ka clone).
 Voice credit: Chatterbox Multilingual by Resemble AI (MIT License).
 
-लाइक, शेयर और सब्सक्राइब करें – Service Queries
+Like, share aur subscribe karein – Service Queries
 
-#PANCard #ePAN #पैनकार्ड #PANCardDownload #Protean #NSDL #ServiceQueries
+#PANCardDownload #ePAN #PANCard #NSDL #Protean #पैनकार्ड #ServiceQueries
 
-टैग
-पैन कार्ड डाउनलोड, ई पैन कार्ड डाउनलोड, पैन कार्ड डाउनलोड कैसे करें, पैन कार्ड पीडीएफ पासवर्ड, पैन कार्ड खो गया, घर बैठे पैन कार्ड डाउनलोड, PAN card download, e-PAN card download, PAN card download kaise kare, e-PAN PDF password, Protean e-PAN download, NSDL PAN card download, download e-PAN by PAN number, download e-PAN by acknowledgement number, lost PAN card download, instant e-PAN download, Service Queries
+----------------------------------------------------
+टैग (कॉपी करके पेस्ट करें)
+----------------------------------------------------
+pan card download, e pan card download, pan card download kaise kare, how to download pan card, how to download pan card online, download pan card online, pan card kaise download karen, how to download e pan card, e pan card download kaise kare, pan card password, e pan card pdf password, nsdl pan card download, protean e pan download, pan card pdf download, lost pan card download, duplicate pan card download, पैन कार्ड डाउनलोड, ई पैन कार्ड डाउनलोड
+
+----------------------------------------------------
+थंबनेल
+----------------------------------------------------
+थंबनेल 1 (मेन – पहले यही लगाएं)
+  लिखा है: घर बैठे | e-PAN कार्ड डाउनलोड करें | Protean (NSDL) ऑफिशियल साइट
+  क्यों: मेन कीवर्ड "e pan card download" सीधा थंबनेल पर है, इसलिए सर्च से आने वाले को तुरंत समझ आता है।
+थंबनेल 2 (पासवर्ड वाला)
+  लिखा है: PDF पासवर्ड | PAN कार्ड PDF पासवर्ड क्या है? | e-PAN डाउनलोड • स्टेप बाय स्टेप
+  क्यों: "pan card password" की सर्च 87% बढ़ी है और कॉम्पिटिशन बस 15/100 है। Test & compare में इसे ज़रूर डालें।
+थंबनेल 3 (खो गया वाला)
+  लिखा है: PAN कार्ड खो गया? | ऐसे करें ऑनलाइन डाउनलोड | फीस ₹8.26 • OTP से डाउनलोड
+  क्यों: "lost pan card" और "duplicate pan card" वाली सर्च के लिए – कॉम्पिटिशन कम है (29–30/100)।
+
+----------------------------------------------------
+पिन करने वाला कमेंट
+----------------------------------------------------
+e-PAN की PDF खुल गई या पासवर्ड में अटक रहे हैं? कमेंट में बताइए 👇 पासवर्ड = डेट ऑफ बर्थ (DDMMYYYY), जैसे 12041996। डाउनलोड का लिंक: https://onlineservices.proteantech.in/paam/requestAndDownloadEPAN.html
+
+----------------------------------------------------
+अपलोड करते समय
+----------------------------------------------------
+☐ Category: Education (या Howto & Style)
+☐ Video language: Hindi
+☐ Subtitles: साथ दी गई दोनों फाइलें अपलोड करें – Hindi (.srt) और English (.srt)
+☐ Altered content: Yes चुनें (आवाज़ AI वॉइस क्लोन है)
+☐ End screen: PAN Card Online Apply वीडियो + PAN Card Status Check वीडियो + Subscribe बटन
+☐ Card: 3:08 के आसपास PAN Card Online Apply वीडियो का कार्ड लगाएं (वहां वीडियो में उसी की बात होती है)
+☐ चैप्टर: डिस्क्रिप्शन में 0:00 से लिखे हैं, YouTube अपने आप चैप्टर बना देगा
+☐ Playlist: PAN Card (तीनों वीडियो एक साथ)
+☐ डिस्क्रिप्शन में ब्रैकेट वाली लाइनों में अपने दूसरे वीडियो के लिंक डाल दें
+☐ थंबनेल: पहले थंबनेल 1 लगाएं; YouTube Studio के "Test & compare" में तीनों डालकर टेस्ट भी कर सकते हैं
+
+----------------------------------------------------
+रिसर्च में क्या मिला (YouTube India, दिसंबर 2026)
+----------------------------------------------------
+1. सबसे बड़ा कीवर्ड "pan card download" है – लगभग 1.8 लाख सर्च हर महीने, और पिछले महीने 57% बढ़ा है। टाइटल इसी से शुरू होता है।
+2. "e pan card download" – लगभग 50 हज़ार सर्च, कॉम्पिटिशन 46/100 (बड़े कीवर्ड में सबसे कम) और 60% की बढ़त। ये टाइटल में दूसरे नंबर पर है।
+3. सबसे आसान मौका: "pan card password" – 18 हज़ार सर्च, कॉम्पिटिशन बस 15/100, और 87% की बढ़त। हमारे वीडियो में पासवर्ड वाला चैप्टर है (2:19), इसलिए पासवर्ड को थंबनेल 2, FAQ के पहले सवाल, चैप्टर और टैग में रखा है।
+4. "lost pan card" और "duplicate pan card" – लगभग 19 हज़ार सर्च हर एक की, कॉम्पिटिशन 29–30/100। इनके लिए थंबनेल 3 ("PAN कार्ड खो गया?"), FAQ और टैग हैं।
+5. "download pan card online" (कॉम्पिटिशन 52) और "how to pan card download" (55) – इसलिए टाइटल में "How to Download PAN Card Online" भी है।
+6. लोग ये टॉपिक रोमन हिंग्लिश और इंग्लिश में सर्च करते हैं, इसलिए टाइटल, टैग और डिस्क्रिप्शन रोमन में हैं।
+7. वीडियो 3 मिनट 20 सेकंड का है – सीधा और छोटा, जो "download kaise kare" वाली सर्च के लिए ठीक बैठता है।
+8. ऊपर आने वाले कई वीडियो टाइटल में साल लिखते हैं; आपके कहने के हिसाब से साल कहीं नहीं डाला है।
+
+कीवर्ड (हर महीने की सर्च – अंदाज़ा | कॉम्पिटिशन 0 से 100)
+• pan card download – 183,916 | 62 | बढ़त +57%
+• download pan card – 176,232 | 68
+• how to download pan card – 99,528 | 63
+• how to pan card download – 99,528 | 55
+• download pan card online – 76,795 | 52
+• pan card online download – 76,795 | 63
+• how to download pan card online – 66,112 | 60
+• e pan card download – 49,778 | 46 | बढ़त +60%
+• pan card kaise download karen – 31,763 | 74
+• how to download e pan card – 29,110 | 59 | बढ़त +54%
+• pan card download kaise kare – 23,162 | 62 | बढ़त +43%
+• lost pan card how to get duplicate – 19,610 | 30
+• how to get duplicate pan card – 19,435 | 29
+• pan card password – 18,434 | 15 | बढ़त +87%
+• how to download e pan card online – 18,424 | 53
+
+इस टॉपिक के ऊपर आने वाले वीडियो के टाइटल
+• e-PAN Card Download Kaise Kare
+• How to Download e-PAN Card Online
+• How to Download PAN Card Online
+• NSDL PAN Card Download Online || NSDL e-pan card download || NSDL PAN Card download kaise karen
+• How to E-Pan Card download in 10 minutes? ई पैन कार्ड कैसे डाउनलोड करें?

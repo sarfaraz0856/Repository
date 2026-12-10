@@ -1,12 +1,26 @@
-"""Upload-ready subtitles for the PAN status video from the raw SRTs that assemble.py writes (one long cue per spoken line):
+"""Upload-ready subtitles for the PAN videos (status, apply, download) from the raw SRTs that assemble.py writes (one long cue per spoken line):
  - Hindi: spoken-out forms are written the way they should be read on screen (SMS, PTNPAN, 15, 57575, UTI, e-PAN ...)
  - long cues are split into short ones (max 2 lines), time shared by length
    python make_srt.py <raw.srt> <out.srt> hi|en"""
 import re, sys
 src, out, lang = sys.argv[1:4]
 HI = [("नो स्टेटस ऑफ पैन एप्लीकेशन", "Know Status Of PAN Application"), ("पैन न्यू या चेंज रिक्वेस्ट", "PAN - New / Change Request"),
-      ("पी टी एन पैन", "PTNPAN"), ("एस एम एस", "SMS"), ("फाइव सेवन फाइव सेवन फाइव", "57575"), ("यू टी आई", "UTI"), ("ई पैन", "e-PAN"),
-      ("पंद्रह डिजिट", "15 डिजिट"), ("तीन दिन", "3 दिन"), ("दो हफ्ते", "2 हफ्ते"), ("प्रोटियन", "Protean"), ("पैन", "PAN")]
+      ("पी टी एन पैन", "PTNPAN"), ("पी टी एन", "PTN"), ("एस एम एस", "SMS"), ("फाइव सेवन फाइव सेवन फाइव", "57575"), ("यू टी आई", "UTI"),
+      # apply + download videos
+      ("प्रोटियन टेक डॉट इन", "proteantech.in"), ("एनएसडीएल", "NSDL"), ("एन एस डी एल", "NSDL"),
+      ("एक अप्रैल दो हज़ार छब्बीस", "1 अप्रैल 2026"), ("एक अक्टूबर दो हज़ार तेईस", "1 अक्टूबर 2023"),
+      ("दो जनवरी दो हज़ार दो", "2 जनवरी 2002"), ("ज़ीरो दो, ज़ीरो एक, दो हज़ार दो", "02012002"),
+      ("बारह अप्रैल उन्नीस सौ छियानवे", "12 अप्रैल 1996"), ("बारह, ज़ीरो चार उन्नीस सौ छियानवे", "12041996"), ("उन्नीस सौ छियानवे", "1996"),
+      ("फॉर्म नंबर नाइंटी थ्री", "Form No. 93"), ("फॉर्म नाइंटी थ्री", "Form 93"),
+      ("ए ओ कोड", "AO Code"), ("ए ओ टाइप", "AO Type"), ("ए ओ नंबर", "AO Number"), ("ए ओ का", "AO का"),
+      ("डब्ल्यू का मतलब", "W का मतलब"), ("और सी का मतलब", "और C का मतलब"), ("वार्ड चार एक की", "वार्ड 4(1) की"),
+      ("एक सौ सात रुपये", "₹107"), ("छियासठ रुपये", "₹66"), ("एक हज़ार सत्रह रुपये", "₹1,017"), ("आठ रुपये छब्बीस पैसे", "₹8.26"),
+      ("साढ़े तीन सेंटीमीटर", "3.5 cm"), ("ढाई सेंटीमीटर", "2.5 cm"), ("पचास केबी", "50 KB"), ("तीन सौ केबी", "300 KB"),
+      ("जेपीईजी", "JPEG"), ("पीडीएफ", "PDF"), ("जी एस टी एन", "GSTN"), ("जीएसटी", "GST"), ("ई साइन", "e-Sign"), ("ई फाइलिंग", "e-Filing"),
+      ("ओ टी पी", "OTP"), ("ओटीपी", "OTP"), ("यू पी आई", "UPI"), ("यूपीआई", "UPI"),
+      ("लास्ट चार डिजिट", "लास्ट 4 डिजिट"), ("दस डिजिट", "10 डिजिट"), ("बारह डिजिट", "12 डिजिट"), ("छह डिजिट", "6 डिजिट"), ("आठ डिजिट", "8 डिजिट"),
+      ("तीस दिन", "30 दिन"), ("तीन बार", "3 बार"), ("तीन महीने", "3 महीने"), ("दो वीक", "2 वीक"), ("सर्विस क्वेरीज़", "Service Queries"),
+      ("ई पैन", "e-PAN"), ("पंद्रह डिजिट", "15 डिजिट"), ("तीन दिन", "3 दिन"), ("दो हफ्ते", "2 हफ्ते"), ("प्रोटियन", "Protean"), ("पैन", "PAN")]
 LINE = 46 if lang == 'hi' else 42            # characters per subtitle line
 def ts(x): h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60; return f"{h:02d}:{m:02d}:{int(s):02d},{int(round((s - int(s)) * 1000)):03d}".replace(',1000', ',999')
 def sec(t): h, m, s = t.replace(',', '.').split(':'); return int(h) * 3600 + int(m) * 60 + float(s)

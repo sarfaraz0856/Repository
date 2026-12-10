@@ -1,61 +1,154 @@
-टाइटल
-PAN Card Online Apply कैसे करें | नया Form 93 | Protean (NSDL) से स्टेप बाय स्टेप | Service Queries
+PAN CARD ONLINE APPLY – अपलोड किट (Service Queries)
+====================================================
+
+टाइटल (रिसर्च के हिसाब से – यही लगाएं)
+PAN Card Online Apply Kaise Kare | New PAN Card Apply Online | How to Apply PAN Card (Form 93)
 
 टाइटल के और ऑप्शन
-• घर बैठे नया PAN कार्ड कैसे बनाएं | Form 93 | Protean (NSDL) | Service Queries
-• PAN कार्ड ऑनलाइन अप्लाई – फॉर्म भरने से लेकर स्टेटस चेक तक | नया Form 93
+• PAN Card Apply Online | Naya PAN Card Kaise Banaye | Form 93 Step by Step (NSDL Protean)
+• How to Apply PAN Card Online | PAN Card Apply Kaise Kare | Documents, Fees, AO Code, e-Sign
+• New PAN Card Apply Online | पैन कार्ड ऑनलाइन अप्लाई कैसे करें | Form 93 | NSDL Protean
 
-डिस्क्रिप्शन
-इस वीडियो में Protean (NSDL) की ऑफिशियल वेबसाइट से नया PAN कार्ड ऑनलाइन अप्लाई करना स्टेप बाय स्टेप दिखाया गया है – नए Form No. 93 के साथ। कौन से डॉक्यूमेंट लगेंगे, फीस कितनी है, फॉर्म कैसे भरना है, AO Code कैसे चुनना है, फोटो और सिग्नेचर कैसे अपलोड करना है, पेमेंट और e-Sign के बाद स्टेटस कैसे चेक करना है – सब कुछ एक ही वीडियो में।
+----------------------------------------------------
+डिस्क्रिप्शन (पूरा कॉपी करके पेस्ट करें)
+----------------------------------------------------
+PAN Card online apply kaise kare? Is video mein Protean (NSDL) ki official website se new PAN card apply online karna step by step dikhaya hai, naye Form 93 ke saath – documents, fees, form bharna, AO Code, photo aur signature upload, payment, e-Sign aur status check.
 
-ऑफिशियल लिंक:
-• PAN Apply Online: https://tinpan.proteantech.in/services/pan/pan-index.html
-• ऑनलाइन फॉर्म: https://onlineservices.proteantech.in/paam/endUserRegisterContact.html
-• स्टेटस ट्रैक: https://tin.tin.proteantech.in/pantan/StatusTrack.html
-• डॉक्यूमेंट की लिस्ट (Form 93): https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html
+पैन कार्ड ऑनलाइन अप्लाई कैसे करें – नया पैन कार्ड घर बैठे बनाने का पूरा प्रोसेस, नए Form 93 के साथ।
 
-चैप्टर
-0:00 इंट्रो
-0:22 सर्च करके ऑफिशियल साइट कैसे खोलें (NSDL = Protean)
-0:37 ऑफिशियल Protean वेबसाइट – Form 93
-1:04 कौन से डॉक्यूमेंट लगेंगे (आधार DOB प्रूफ नहीं है)
-1:44 PAN कार्ड की फीस
-2:05 ऑनलाइन फॉर्म – Form 93, नाम, डेट ऑफ बर्थ, ईमेल, मोबाइल
-3:16 टोकन नंबर
-3:30 सबमिशन मोड – e-KYC और e-Sign / स्कैन अपलोड / फिजिकल
-4:04 पर्सनल डिटेल – आधार वाला नाम, फादर / मदर का नाम
-4:38 इनकम का सोर्स, एड्रेस, पिन कोड
-5:05 AO Code – Area Code, AO Type, Range Code, AO Number (पटना का एग्जांपल)
-5:51 डॉक्यूमेंट पेज – तीनों ड्रॉपडाउन के सारे ऑप्शन
-6:39 फोटो, सिग्नेचर और PDF का साइज – कैसे बनाएं
-7:16 फोटो, सिग्नेचर और डॉक्यूमेंट अपलोड
-7:33 प्रीव्यू और पेमेंट
-8:08 आधार OTP, e-Sign और एक्नॉलेजमेंट
-8:57 PAN एप्लीकेशन का स्टेटस ट्रैक
-9:18 रीकैप और आउट्रो
+🔗 Official links
+• PAN Apply Online (official): https://tinpan.proteantech.in/services/pan/pan-index.html
+• Online form: https://onlineservices.proteantech.in/paam/endUserRegisterContact.html
+• Documents ki list (Form 93): https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html
+• Status track: https://tin.tin.proteantech.in/pantan/StatusTrack.html
 
-चेकलिस्ट
-☐ Form No. 93 चुनें (इंडियन सिटीजन, पहली बार PAN)
-☐ आइडेंटिटी और एड्रेस प्रूफ (आधार कार्ड चलता है)
-☐ डेट ऑफ बर्थ प्रूफ – आधार DOB प्रूफ नहीं है; बर्थ सर्टिफिकेट / पासपोर्ट / ड्राइविंग लाइसेंस / वोटर आईडी / दसवीं की मार्कशीट
-☐ अपना ईमेल और मोबाइल नंबर (टोकन नंबर यहीं आता है)
-☐ टोकन नंबर सेव कर लें (Resume Application के लिए)
-☐ मोड चुनें: e-KYC और e-Sign (पेपरलेस) या फिजिकल
-☐ फिजिकल PAN कार्ड या बस e-PAN
-☐ AO Code – लिस्ट में अपनी सिटी / एरिया वाली लाइन चुनें (साथ में लिखी डिटेल पढ़ लें)
-☐ फोटो 3.5 x 2.5 cm JPEG, सिग्नेचर JPEG, डॉक्यूमेंट PDF – साइज लिमिट अपलोड पेज पर चेक करें
-☐ फीस (टैक्स के साथ): फिजिकल PAN कार्ड ₹107 तक; बस e-PAN (पेपरलेस) ₹66; इंडिया के बाहर के एड्रेस पर ₹1,017 तक
-☐ 15 डिजिट का एक्नॉलेजमेंट नंबर सेव करें; एक्नॉलेजमेंट की PDF डाउनलोड करके सेव कर लें और प्रिंट निकाल लें
-☐ स्टेटस: अप्लाई करने के 3 दिन बाद ट्रैक करें
+▶ PAN Card status check video: [yahan apne Status Check video ka link dalein]
+▶ e-PAN Card download video: [yahan apne e-PAN Download video ka link dalein]
 
-नोट: फीस और नियम बदल सकते हैं – अप्लाई करने से पहले ऑफिशियल वेबसाइट पर चेक कर लें। वीडियो में दिखाए गए नाम और डिटेल एग्जांपल के लिए हैं; ईमेल और मोबाइल नंबर ब्लर किए गए हैं। फॉर्म सबमिट नहीं किया गया है। टोकन नंबर के बाद वाली स्क्रीन रीक्रिएट करके दिखाई गई हैं – असली साइट पर ऐसे ही पेज मिलते हैं, पर लेआउट थोड़ा अलग हो सकता है; असली पेमेंट या OTP नहीं किया गया है।
+⏱ Chapters
+0:00 Intro
+0:22 Official site kaise kholen (NSDL = Protean)
+0:37 Official Protean website – naya Form 93
+1:04 Kaun se documents lagenge (Aadhaar DOB proof nahi hai)
+1:44 PAN card ki fees
+2:05 Online form – naam, date of birth, email, mobile
+3:16 Token number
+3:30 Submission mode – e-KYC, e-Sign, scan upload, physical
+4:04 Personal details – Aadhaar wala naam, father / mother ka naam
+4:38 Income source, address, PIN code
+5:05 AO Code kaise bharen (Patna ka example)
+5:51 Documents page – teeno dropdown ke options
+6:39 Photo, signature aur PDF ka size
+7:16 Photo, signature aur documents upload
+7:33 Preview aur payment
+8:08 Aadhaar OTP, e-Sign aur acknowledgement
+8:57 PAN application ka status track
+9:18 Recap
 
-Altered or synthetic content: Yes – वीडियो की आवाज़ AI वॉइस क्लोन से बनाई गई है (क्रिएटर की अपनी आवाज़ का क्लोन)।
+✅ Dhyan rakhein
+• Form No. 93 – Indian citizen, pehli baar PAN
+• Identity aur address proof: Aadhaar chalta hai
+• Date of birth proof: Aadhaar nahi chalta – birth certificate / passport / driving licence / voter ID / 10th ki marksheet
+• Fees (tax ke saath): physical PAN card ₹107 tak | bas e-PAN ₹66 | India ke bahar ke address par ₹1,017 tak
+• Email aur mobile apna hi dalein – token number aur updates inhi par aate hain
+• AO Code – list mein apni city / area wali line chunein
+• Photo 3.5 x 2.5 cm, JPEG, 50 KB se kam | documents ki PDF – har page 300 KB se kam
+• Token number aur 15 digit ka acknowledgement number save kar lein
+• Status: apply karne ke 3 din baad track karein
+
+❓ FAQ
+Q. Form 93 kya hai?
+Naye PAN ke liye naya form hai. Indian citizen ke liye Form No. 93 – ye tabhi bhariye jab pehle kabhi PAN ke liye apply na kiya ho.
+Q. PAN card ki fees kitni hai?
+Physical PAN card ghar par mangwane par ₹107 tak, bas e-PAN ke liye ₹66 (tax ke saath). Apply karte time site par jo fees dikhe, wahi final maniye.
+Q. PAN card ke liye kaun se documents chahiye?
+Identity, address aur date of birth ka proof. Aadhaar identity aur address ke liye chalta hai, date of birth ke liye nahi.
+Q. PAN card ke liye photo ka size kya hona chahiye?
+3.5 cm x 2.5 cm, JPEG, 50 KB se kam. Documents ki PDF ka har page 300 KB se kam.
+Q. AO Code kya hota hai?
+AO matlab Assessing Officer – aapke area ka Income Tax office. Apna state aur city chuniye, list mein se apne area wali line select kijiye, code apne aap bhar jata hai.
+Q. PAN card kitne din mein aata hai?
+Sab sahi hone par normally lagbhag 2 hafte mein dispatch ho jata hai.
+
+Note: Fees aur rules badal sakte hain – apply karne se pehle official website par check kar lein. Video mein dikhaye gaye naam aur details example ke liye hain; email aur mobile number blur kiye gaye hain. Form submit nahi kiya gaya hai. Token number ke baad wali screens recreate karke dikhayi gayi hain – real site par aise hi pages milte hain, par layout thoda alag ho sakta hai; real payment ya OTP nahi kiya gaya hai.
+
+Altered or synthetic content: Yes – video ki awaaz AI voice clone se bani hai (creator ki apni awaaz ka clone).
 Voice credit: Chatterbox Multilingual by Resemble AI (MIT License).
 
-लाइक, शेयर और सब्सक्राइब करें – Service Queries
+Like, share aur subscribe karein – Service Queries
 
-#PANCard #पैनकार्ड #Form93 #PANCardApplyOnline #Protean #NSDL #ServiceQueries
+#PANCardApply #PANCard #Form93 #NSDL #Protean #पैनकार्ड #ServiceQueries
 
-टैग
-पैन कार्ड ऑनलाइन अप्लाई, पैन कार्ड कैसे बनाएं, नया पैन कार्ड, पैन कार्ड फॉर्म 93, पैन कार्ड की फीस, पैन कार्ड के डॉक्यूमेंट, पैन कार्ड स्टेटस चेक, घर बैठे पैन कार्ड, PAN card apply online, new PAN card online apply, PAN card kaise banaye, Form 93 PAN card, Protean PAN apply, NSDL PAN card apply, e-PAN apply, AO code PAN card, PAN card status check, PAN card documents, Service Queries
+----------------------------------------------------
+टैग (कॉपी करके पेस्ट करें)
+----------------------------------------------------
+pan card online apply, pan card apply online, pan card apply, how to apply pan card, how to apply pan card online, new pan card apply, new pan card apply online, pan card apply kaise kare, pan card online apply kaise kare, how to apply new pan card, pan card kaise banaye, naya pan card kaise banaye, nsdl pan card online apply, protean pan card apply, pan card form 93, pan card documents, pan card fees, ao code pan card, pan card photo size, पैन कार्ड ऑनलाइन अप्लाई
+
+----------------------------------------------------
+थंबनेल
+----------------------------------------------------
+थंबनेल 1 (मेन – पहले यही लगाएं)
+  लिखा है: घर बैठे • नया Form 93 | PAN कार्ड ऑनलाइन अप्लाई | Protean (NSDL) ऑफिशियल साइट
+  क्यों: सबसे बड़ा कीवर्ड "pan card online apply" सीधा थंबनेल पर है, और "नया Form 93" बताता है कि वीडियो नए प्रोसेस का है।
+थंबनेल 2 (चौंकाने वाला)
+  लिखा है: ध्यान दें | आधार कार्ड DOB प्रूफ नहीं! | कौन से डॉक्यूमेंट लगेंगे?
+  क्यों: ये बात बहुत लोगों को नहीं पता, इसलिए देखने वाला रुकता है। सजेस्टेड वीडियो में अच्छा चल सकता है।
+थंबनेल 3 (नया PAN वाला)
+  लिखा है: स्टेप बाय स्टेप | नया PAN कार्ड ऐसे बनाएं | फीस ₹107 तक • नया Form 93
+  क्यों: "new pan card" और "pan card kaise banaye" वाली सर्च के लिए; फीस लिखी होने से क्लिक करने की वजह मिलती है।
+
+----------------------------------------------------
+पिन करने वाला कमेंट
+----------------------------------------------------
+PAN कार्ड अप्लाई करते टाइम किस स्टेप पर अटक रहे हैं – डॉक्यूमेंट, AO Code या पेमेंट? कमेंट में बताइए 👇 ऑफिशियल लिंक: https://tinpan.proteantech.in/services/pan/pan-index.html
+
+----------------------------------------------------
+अपलोड करते समय
+----------------------------------------------------
+☐ Category: Education (या Howto & Style)
+☐ Video language: Hindi
+☐ Subtitles: साथ दी गई दोनों फाइलें अपलोड करें – Hindi (.srt) और English (.srt)
+☐ Altered content: Yes चुनें (आवाज़ AI वॉइस क्लोन है)
+☐ End screen: PAN Card Status Check वीडियो + e-PAN Download वीडियो + Subscribe बटन
+☐ Card: 8:54 के आसपास e-PAN Download वीडियो का कार्ड, और 8:57 के बाद Status Check वीडियो का कार्ड लगाएं
+☐ चैप्टर: डिस्क्रिप्शन में 0:00 से लिखे हैं, YouTube अपने आप चैप्टर बना देगा
+☐ Playlist: PAN Card (तीनों वीडियो एक साथ)
+☐ डिस्क्रिप्शन में ब्रैकेट वाली लाइनों में अपने दूसरे वीडियो के लिंक डाल दें
+☐ थंबनेल: पहले थंबनेल 1 लगाएं; YouTube Studio के "Test & compare" में तीनों डालकर टेस्ट भी कर सकते हैं
+
+----------------------------------------------------
+रिसर्च में क्या मिला (YouTube India, दिसंबर 2026)
+----------------------------------------------------
+1. ये बहुत बड़ा टॉपिक है – "pan card online apply" की लगभग 4 लाख सर्च हर महीने होती हैं, और apply वाले बड़े कीवर्ड में इसका कॉम्पिटिशन सबसे कम है (56/100)। इसलिए टाइटल इसी से शुरू होता है।
+2. लोग "new" लगाकर सर्च कर रहे हैं: "new pan card apply" (+90%), "pan card apply online new" (+98%), "how to apply new pan card" (+87%)। इसलिए टाइटल में "New PAN Card Apply Online" रखा है।
+3. "kaise kare" वाले रोमन हिंग्लिश कीवर्ड तेज़ी से बढ़ रहे हैं – "pan card apply kaise kare" +112%, "pan card online kaise apply kare" +60% – और इनका कॉम्पिटिशन भी कम है (54–55)।
+4. "pan card kaise banaye" (−40%) और "nsdl pan card online" (−50%) की सर्च गिर रही है, इसलिए ये टाइटल में नहीं, बस टैग में हैं।
+5. "pan card photo" – 58 हज़ार सर्च, कॉम्पिटिशन 43/100 (इस लिस्ट में सबसे कम)। हमारे वीडियो में फोटो और सिग्नेचर के साइज़ वाला पूरा चैप्टर है (6:39), इसलिए इसे चैप्टर, FAQ और टैग में डाला है।
+6. Form 93 नया है, इसलिए "Form 93" टाइटल के आखिर में और थंबनेल पर है – जो लोग नया फॉर्म ढूंढ रहे हैं उन्हें यही वीडियो मिलेगा।
+7. वीडियो 9.5 मिनट का है और 18 चैप्टर हैं। चैप्टर के नाम रोमन में कीवर्ड के साथ लिखे हैं (documents, fees, AO Code, photo size) ताकि वीडियो इन छोटे सवालों की सर्च में भी दिखे।
+8. ऊपर आने वाले लगभग सभी वीडियो टाइटल में साल लिखते हैं; आपके कहने के हिसाब से साल कहीं नहीं डाला है।
+
+कीवर्ड (हर महीने की सर्च – अंदाज़ा | कॉम्पिटिशन 0 से 100)
+• pan card apply – 551,643 | 60
+• pan card online apply – 405,821 | 56
+• pan card apply online – 405,821 | 60
+• how to apply pan card – 207,008 | 60
+• how to apply pan card online – 130,918 | 61
+• new pan card – 79,658 | 64
+• pan card photo – 58,171 | 43
+• new pan card apply – 55,858 | 70 | बढ़त +90%
+• pan card kaise banaye – 54,960 | 63 | बढ़त −40%
+• how to apply for pan card online in india – 44,706 | 70 | बढ़त +144%
+• pan card apply online new – 39,350 | 72 | बढ़त +98%
+• how to apply new pan card – 31,990 | 57 | बढ़त +87%
+• online pan card apply kaise kare – 27,674 | 55
+• pan card online kaise apply kare – 27,674 | 54 | बढ़त +60%
+• pan card apply kaise kare – 26,373 | 55 | बढ़त +112%
+• nsdl pan card online – 18,622 | 61 | बढ़त −50%
+
+इस टॉपिक के ऊपर आने वाले वीडियो के टाइटल
+• New Pan Card Apply Online: Complete Mobile Guide Step-by-Step
+• Naya PAN Card Kaise Banaye Online
+• PAN Card Apply Online | Pan Card Kaise Banaye Online | NSDL New Process
+• How to Apply for a PAN Card Online
+• Protean (Formerly NSDL) PAN Card Apply with OTP & Biometric | Complete Guide
