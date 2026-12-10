@@ -8,3 +8,7 @@ out
 build
 build_audio
 release/*.zip
+
+# Python byte-code caches written while the audio tools run
+full/audio_fix/__pycache__/
+tools/kit/__pycache__/
