@@ -1,4 +1,4 @@
-"""Upload-ready subtitles for the PAN videos (status, apply, download) from the raw SRTs that assemble.py writes (one long cue per spoken line):
+"""Upload-ready subtitles for the PAN videos (status, apply, download, correction) from the raw SRTs that assemble.py writes (one long cue per spoken line):
  - Hindi: spoken-out forms are written the way they should be read on screen (SMS, PTNPAN, 15, 57575, UTI, e-PAN ...)
  - long cues are split into short ones (max 2 lines), time shared by length
    python make_srt.py <raw.srt> <out.srt> hi|en"""
@@ -20,6 +20,9 @@ HI = [("नो स्टेटस ऑफ पैन एप्लीकेशन",
       ("ओ टी पी", "OTP"), ("ओटीपी", "OTP"), ("यू पी आई", "UPI"), ("यूपीआई", "UPI"),
       ("लास्ट चार डिजिट", "लास्ट 4 डिजिट"), ("दस डिजिट", "10 डिजिट"), ("बारह डिजिट", "12 डिजिट"), ("छह डिजिट", "6 डिजिट"), ("आठ डिजिट", "8 डिजिट"),
       ("तीस दिन", "30 दिन"), ("तीन बार", "3 बार"), ("तीन महीने", "3 महीने"), ("दो वीक", "2 वीक"), ("सर्विस क्वेरीज़", "Service Queries"),
+      # correction video
+      ("चेंज और करेक्शन इन पैन डेटा", "Change/Correction in PAN Data"), ("सिटिज़न ऑफ इंडिया", "Citizen of India"), ("रीप्रिंट पैन कार्ड", "Reprint PAN Card"),
+      ("एक सौ एक रुपये", "₹101"), ("पचास रुपये", "₹50"), ("दसवीं", "10वीं"),
       ("ई पैन", "e-PAN"), ("पंद्रह डिजिट", "15 डिजिट"), ("तीन दिन", "3 दिन"), ("दो हफ्ते", "2 हफ्ते"), ("प्रोटियन", "Protean"), ("पैन", "PAN")]
 LINE = 46 if lang == 'hi' else 42            # characters per subtitle line
 def ts(x): h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60; return f"{h:02d}:{m:02d}:{int(s):02d},{int(round((s - int(s)) * 1000)):03d}".replace(',1000', ',999')

@@ -167,6 +167,76 @@ module.exports = () => {
     `<div id="ep_pm" style="display:flex;gap:12px;margin:12px 0 4px;max-width:640px">${[['UPI', 'Any UPI app'], ['Debit / Credit Card', 'Visa, Mastercard, RuPay'], ['Net Banking', 'All major banks']].map(([t, s2]) => `<div style="flex:1;background:#fff;border:1px solid #d8d2bd;border-radius:4px;padding:10px 14px"><div style="font-size:14px;color:#222">${t}</div><div style="font-size:12px;color:#888">${s2}</div></div>`).join('')}</div>`) +
     btns(['Continue with paid e-PAN download facility', 'b_next']);
 
+  // ---- PAN change / correction request (form PAN CR-01): screens that open only after the token number ----
+  // Rebuilt from the official form PAN CR-01 (same items, same order, a tick box on the left of every item).
+  const CTABS = ['Guidelines', 'Personal Details', 'Contact & other details', 'Document details'];
+  const ctabs = (a) => `<div style="display:flex;gap:0;margin-bottom:14px;border-bottom:1px solid #ddd">${CTABS.map((t, i) => `<div style="padding:13px 20px;font-size:14px;color:#fff;background:${i === a ? '#FFA200' : '#00728F'};${i === a ? 'color:#222;' : ''}">${t}</div>`).join('')}</div>`;
+  const tick = (id, inner, on) => `<div id="${id}_row" style="display:flex;gap:6px;align-items:flex-start;padding:8px 0 2px;border-bottom:1px solid #e3dfd0"><div style="width:52px;padding-top:27px;text-align:center"><span id="${id}_b" style="display:inline-block;padding:5px 8px 2px"><input type="checkbox" id="${id}" ${on ? 'checked' : ''} style="transform:scale(1.55);cursor:pointer"></span></div><div style="flex:1">${inner}</div></div>`;
+  const tickHead = `<div style="display:flex;gap:6px;font-size:12px;color:#666;padding:0 0 4px;border-bottom:1px solid #e3dfd0"><div id="tk_head" style="width:52px;text-align:center;line-height:1.2">Tick<br>Box</div><div style="flex:1;padding-top:7px">Select the box on the left of the detail in which change / correction is required</div></div>`;
+  const radrow = (label, items, req) => `<div class="form-group"><label class="mainlabel">${label}${req ? '<span class="text-danger">*</span>' : ''}</label><div style="display:flex;gap:26px">${items.join('')}</div></div>`;
+  const CRPAN = 'ABCPV0000F';
+
+  P.cr_mode = () => ctabs(1) +
+    sec('How do you want to submit your PAN application documents?') + box(
+      `<div id="cr_modes">` +
+      rad('m', 'm1', '<b>Submit digitally through e-KYC &amp; e-Sign (Paperless)</b> — Aadhaar based') +
+      rad('m', 'm2', '<b>Submit scanned images through e-Sign</b> — scan &amp; upload photo, signature and supporting documents') +
+      rad('m', 'm3', '<b>Forward application documents physically</b> — send signed acknowledgement with documents by post') + `</div>`) +
+    sec('Whether Physical PAN Card is required?') + box(
+      `<div id="cr_card">` + rad('c', 'c1', 'Yes — Physical PAN card at your address + e-PAN on your email (Fees applicable)') +
+      rad('c', 'c2', 'No — only e-PAN on your email (Fees applicable)') + `</div>`) +
+    btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Next', 'b_next']);
+
+  P.cr_form = () => ctabs(1) +
+    sec('Permanent Account Number (PAN) &amp; Aadhaar') + box(
+      row(col(4, fld('Permanent Account Number (PAN)', 'c_pan', CRPAN, { req: 1, ro: 1 })), col(4, fld('Aadhaar Number', 'c_aad', '', { req: 1 })))) +
+    sec('Personal Information') + box(tickHead +
+      tick('tk_name', row(col(3, fld('Title', 'title', 'Shri', { req: 1, opts: ['Shri', 'Smt', 'Kumari'] })), col(3, fld('Last Name / Surname', 'p_l', 'VERMA', { req: 1 })), col(3, fld('First Name', 'p_f', 'AMIT')), col(3, fld('Middle Name', 'p_m', 'KUMAR')))) +
+      tick('tk_aname', row(col(9, fld('Name as per Aadhaar', 'c_aname', '', { req: 1 })))) +
+      tick('tk_gen', radrow('Gender', [rad('g', 'g1', 'Male', 1), rad('g', 'g2', 'Female'), rad('g', 'g3', 'Transgender')], 1)) +
+      tick('tk_dob', row(col(4, fld('Date of Birth (DD/MM/YYYY)', 'p_dob', '12/04/1996', { req: 1 }))))) +
+    sec('Details of Parents') + box(
+      tick('tk_fa', `<div style="font-size:14px;color:#00728F;margin:2px 0 4px">Father's Name</div>` + row(col(4, fld('Last Name / Surname', 'f_l', '', { req: 1 })), col(4, fld('First Name', 'f_f')), col(4, fld('Middle Name', 'f_m')))) +
+      tick('tk_mo', `<div style="font-size:14px;color:#00728F;margin:2px 0 4px">Mother's Name (optional)</div>` + row(col(4, fld('Last Name / Surname', 'mo_l')), col(4, fld('First Name', 'mo_f')), col(4, fld('Middle Name', 'mo_m')))) +
+      `<div id="cr_print" style="padding:10px 0 0 58px">${radrow('Name of parent to be printed on the PAN card', [rad('pp', 'pp1', "Father's Name"), rad('pp', 'pp2', "Mother's Name")], 1)}</div>`) +
+    btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Next', 'b_next']);
+
+  P.cr_addr = () => ctabs(2) +
+    sec('Address for Communication') + box(
+      tick('tk_addr', `<div id="cr_addr_in">` + `<div style="display:flex;gap:26px">${rad('ac', 'ac1', 'Residence', 1)}${rad('ac', 'ac2', 'Office')}</div>` +
+        row(col(4, fld('Flat / Door / Building', 'a1', '', { req: 1 })), col(4, fld('Road / Street / Block / Sector', 'a2')), col(4, fld('Post Office', 'a3'))) +
+        row(col(4, fld('Area / Locality / Town / City', 'a4', '', { req: 1 })), col(4, fld('District', 'a5', '', { req: 1 })), col(4, fld('State / Union Territory', 'st', '----Please Select------', { req: 1, opts: ['----Please Select------', 'BIHAR', 'DELHI', 'MAHARASHTRA', 'UTTAR PRADESH', 'WEST BENGAL'] }))) +
+        row(col(4, fld('Country / Region', 'a6', 'INDIA', { req: 1, opts: ['INDIA'] })), col(4, fld('PIN / ZIP Code', 'pin', '', { req: 1 }))) + `</div>`, 1)) +
+    sec('Contact Details') + box(
+      tick('tk_con', row(col(3, fld('Country code', 'cc', 'India (+91)', { req: 1, opts: ['India (+91)'] })), col(4, fld('Mobile Number', 'mob', '9876543210', { req: 1, ro: 1, blur: 1 })), col(5, fld('Email ID', 'em', 'AMIT.VERMA1996@GMAIL.COM', { req: 1, ro: 1, blur: 1 }))))) +
+    btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Next', 'b_next']);
+
+  const PPAN = [PS, 'Copy of PAN card', 'Copy of intimation letter issued by the Income Tax Department in lieu of PAN card'];
+  const PCHG = [PS, 'Proof of identity containing corrected data (spelling correction / expansion of initials)', 'Marriage certificate', 'Marriage invitation card', "Publication of name-change in official gazette", 'Certificate from a gazetted officer stating name change', "Copy of passport showing husband's name", 'Document issued by competent authority containing the correct date of birth'];
+  P.cr_docs = () => ctabs(3) +
+    sec('Documents submitted as Proof of Identity, Proof of Address, Proof of Date of Birth, Proof of Change &amp; Copy of PAN') + box(
+      `<div id="cr_proofs">` + row(col(4, fld('Proof of Identity', 'poi', PS, { req: 1, opts: POI })), col(4, fld('Proof of Address', 'poa', PS, { req: 1, opts: POA })), col(4, fld('Proof of Date of Birth', 'pdob', PS, { req: 1, opts: PDOB }))) +
+      row(col(6, fld('Documentary proof in support of changes requested', 'pchg', PS, { opts: PCHG })), col(6, fld('Proof of PAN', 'ppan', PS, { req: 1, opts: PPAN }))) + `</div>`) +
+    sec('Upload Photo, Signature &amp; Supporting Documents') + box(
+      `<div id="cr_up">` + [['Photo', 'upP', 'JPEG, 200 DPI, 3.5 x 2.5 cm, max 50 KB'], ['Signature', 'upS', 'JPEG, 200 DPI, 2 x 4.5 cm, max 50 KB'], ['Supporting Documents', 'upD', 'PDF, max 300 KB per page']].map(([t, id, spec]) =>
+        `<div style="display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid #e3dfd0"><div style="width:190px;font-size:14px;color:#333">${t}</div><button type="button" class="btn btn-default" id="${id}" style="border:1px solid #bbb;background:#fff">Choose File</button><span id="${id}_n" style="font-size:13px;color:#888;width:210px">No file chosen</span><span style="font-size:12px;color:#888">${spec}</span></div>`).join('') + `</div>`) +
+    btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Submit', 'b_next']);
+
+  P.cr_preview = () => msg('Please verify the details entered by you. If everything is correct, click <b>Proceed</b>; to change anything, click <b>Edit</b>.', '#333') +
+    sec('Application summary') + box(`<div id="cr_sum">` + tbl([['Application type', 'Changes or Correction in existing PAN Data'], ['PAN', CRPAN], ['Change / correction requested in', 'Name, Date of Birth'], ['Name', 'AMIT KUMAR VERMA'], ['Date of Birth', '12/04/1996'], ["Father's Name", 'RAJESH KUMAR VERMA'], ['Address for Communication', '24, SHANTI NIWAS, RAJENDRA NAGAR, PATNA, BIHAR – 800016'], ['Mobile / Email', BL('9876543210 / AMIT.VERMA1996@GMAIL.COM')], ['Physical PAN Card', 'Yes']]) + `</div>`) +
+    btns(['Edit', 'b_edit', 'background:#3a9d3a;border-color:#3a9d3a'], ['Proceed', 'b_next']);
+
+  P.cr_pay = () => sec('Mode of Payment') + box(
+    rad('pm', 'pm1', 'Demand Draft') + rad('pm', 'pm2', 'Online payment (Credit Card / Debit Card / Net Banking / UPI)') +
+    `<div id="cr_fee" style="max-width:640px">${tbl([['Physical PAN Card – paperless mode (Indian communication address)', '₹ 101'], ['<b>Total amount payable (inclusive of taxes)</b>', '<b>₹ 101</b>']], ['Particulars', 'Amount'])}</div>` +
+    `<div style="margin-top:10px">${chk('terms', 'I agree to the Terms of Service')}</div>`) +
+    btns(['Proceed to Payment', 'b_next']);
+
+  P.cr_ack = () => sec('Acknowledgement') + box(
+    msg('Thank you for using the online facility for PAN application. Your request for changes or correction in PAN data has been submitted successfully.') +
+    `<div id="cr_ackt" style="max-width:720px">` + tbl([['Acknowledgement Number (15 digits)', `<b id="cr_ackn" style="font-size:16px;letter-spacing:.5px">881030219876543</b>`], ['PAN', CRPAN], ['Applicant Name', 'AMIT KUMAR VERMA'], ['Mode', 'e-Sign (paperless) — no need to send physical documents']]) + `</div>` +
+    `<div style="padding:8px 0 4px"><button class="btn btn-primary" id="b_dl">Download PDF</button></div>`);
+
   const TITLES = { token: 'Online PAN application', gateway: 'Payment', receipt: 'Online PAN application', ep_details: 'Get e-PAN Card', ep_otp: 'Get e-PAN Card', ep_dl: 'Get e-PAN Card', ep_pay: 'Get e-PAN Card' };
   window.__rc = {
     show(name) {

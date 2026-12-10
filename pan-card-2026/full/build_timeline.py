@@ -17,7 +17,7 @@ def chunk_starts(wp):
 HERE = os.path.dirname(os.path.abspath(__file__))
 script = json.load(open(sys.argv[3] if len(sys.argv) > 3 else f"{HERE}/script.json"))
 ORDER = list(dict.fromkeys(x[0] for x in script))
-CARDS = {"A", "F", "F2", "I", "PH", "DA", "DN", "DP", "DT", "DI", "SA", "SN", "ST", "SM", "SI"}
+CARDS = {"A", "F", "F2", "I", "PH", "DA", "DN", "DP", "DT", "DI", "SA", "SN", "ST", "SM", "SI", "KA", "KN", "KT", "KI"}
 MIN_SLOT = {  # seconds from a line's start to the next line's start (room for on-screen actions)
     "B": {0: 2.8}, "C": {0: 1.8}, "D": {0: 1.5},
     "E": {1: 2.3, 2: 2.9, 4: 4.7, 5: 1.2, 8: 5.1, 10: 1.7, 11: 2.3, 13: 1.4},
@@ -30,6 +30,9 @@ MIN_SLOT = {  # seconds from a line's start to the next line's start (room for o
     # e-PAN download video
     # PAN status video
     "S1": {0: 4.6}, "S2": {0: 3.6, 1: 5.2, 2: 4.6, 3: 4.4}, "S3": {0: 3.8, 1: 5.0},
+    # PAN correction video
+    "K1": {0: 4.6}, "K2": {1: 5.0, 2: 3.4, 3: 7.0, 5: 5.2, 6: 5.0}, "K3": {1: 3.0}, "K4": {0: 4.2, 2: 4.2, 3: 3.8, 5: 4.4, 6: 5.2},
+    "K5": {0: 6.0, 1: 5.4, 2: 5.2}, "KD": {0: 2.2}, "KF": {0: 2.2},
     "D1": {0: 4.6}, "D2": {0: 2.6, 6: 3.9, 8: 3.0, 10: 4.6}, "D3": {1: 3.4}, "D4": {1: 3.6}, "D5": {0: 4.2, 3: 3.6},
 }
 GAP, TAIL = 0.42, 0.75
