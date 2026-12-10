@@ -1,0 +1,104 @@
+1
+00:00:00,318 --> 00:00:04,347
+Applied for a PAN card and want to know how far it has reached? Then this video is for you.
+
+2
+00:00:04,729 --> 00:00:09,480
+In this video I'll show, step by step, how to check your PAN card status on Protean's official website.
+
+3
+00:00:09,862 --> 00:00:14,400
+I'll also tell you how to get the status by SMS and by call, so watch till the end.
+
+4
+00:00:15,400 --> 00:00:19,441
+To check the status you need just one thing: the 15-digit acknowledgement number.
+
+5
+00:00:19,823 --> 00:00:25,135
+You get this number after applying for PAN; it is printed on the acknowledgement slip and also comes by email.
+
+6
+00:00:25,517 --> 00:00:29,043
+Keep one thing in mind: the status starts showing three days after you apply.
+
+7
+00:00:29,425 --> 00:00:32,465
+And normally it takes up to two weeks for the PAN card to be made and dispatched.
+
+8
+00:00:33,647 --> 00:00:38,516
+Now open Protean's online PAN page in your browser; the link is in the description.
+
+9
+00:00:38,898 --> 00:00:42,684
+At the top there is a Know Status Of PAN Application button; click it.
+
+10
+00:00:43,865 --> 00:00:47,186
+A new page opens where you can track the status of your PAN application.
+
+11
+00:00:47,568 --> 00:00:51,222
+Under Application Type, choose the PAN - New / Change Request option.
+
+12
+00:00:52,295 --> 00:00:54,827
+Then enter your 15-digit acknowledgement number in this box.
+
+13
+00:00:56,477 --> 00:00:58,715
+Now complete the captcha and click Submit.
+
+14
+00:01:01,277 --> 00:01:04,313
+As soon as you submit, the status of your application appears on the screen.
+
+15
+00:01:04,732 --> 00:01:08,463
+For example, here it says the application is under process at the Income Tax Department.
+
+16
+00:01:09,895 --> 00:01:11,726
+The status can show different messages.
+
+17
+00:01:12,108 --> 00:01:15,244
+If it says under process, your application is still being worked on.
+
+18
+00:01:15,625 --> 00:01:21,143
+If the card has been dispatched, the Speed Post tracking number is shown too, so you can track the card on India Post's website.
+
+19
+00:01:21,525 --> 00:01:24,442
+And if there is any problem with the application, that is written here too.
+
+20
+00:01:25,442 --> 00:01:28,294
+Besides the website, there are two more ways to get the status.
+
+21
+00:01:28,675 --> 00:01:36,330
+First, SMS. Type PTNPAN, then a space and the 15-digit acknowledgement number, and send it to 57575.
+
+22
+00:01:36,712 --> 00:01:41,075
+Second, call. You can also ask for the status on Protean's helpline; the number is on screen.
+
+23
+00:01:41,456 --> 00:01:45,417
+And if you applied through UTI, the status is checked on UTI's website.
+
+24
+00:01:46,417 --> 00:01:50,164
+So friends, this is how you can check your PAN card status from home.
+
+25
+00:01:50,545 --> 00:01:55,100
+Once the PAN is made, the e-PAN download video is also on the channel; the link is in the description.
+
+26
+00:01:55,482 --> 00:02:00,582
+If you liked the video, please like and share, and subscribe to Service Queries. Thank you!
+

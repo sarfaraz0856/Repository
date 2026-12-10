@@ -1,0 +1,104 @@
+1
+00:00:00,318 --> 00:00:04,347
+PAN card apply kar diya hai, aur jaanna hai ki card kahan tak pahuncha, to ye video aapke liye hai.
+
+2
+00:00:04,729 --> 00:00:09,480
+Is video mein Protean ki official website se, PAN card ka status check karna, step by step bataunga.
+
+3
+00:00:09,862 --> 00:00:14,400
+Saath hi SMS aur call se status kaise pata karein, ye bhi bataunga, to video end tak dekhiye.
+
+4
+00:00:15,400 --> 00:00:19,441
+Status check karne ke liye bas ek hi cheez chahiye, 15 digit ka acknowledgement number.
+
+5
+00:00:19,823 --> 00:00:25,135
+Ye number PAN apply karne ke baad milta hai, acknowledgement slip par likha hota hai, aur email par bhi aata hai.
+
+6
+00:00:25,517 --> 00:00:29,043
+Ek baat dhyan rakhiye, status apply karne ke teen din baad dikhna shuru hota hai.
+
+7
+00:00:29,425 --> 00:00:32,465
+Aur normally PAN card bankar dispatch hone mein do hafte tak lag jate hain.
+
+8
+00:00:33,647 --> 00:00:38,516
+Ab browser mein Protean ka online PAN wala page kholiye, iska link description mein diya hai.
+
+9
+00:00:38,898 --> 00:00:42,684
+Yahan upar, Know Status Of PAN Application ka button hai, is par click kijiye.
+
+10
+00:00:43,865 --> 00:00:47,186
+Ab ek naya page khulega, jahan PAN application ka status track kar sakte hain.
+
+11
+00:00:47,568 --> 00:00:51,222
+Yahan Application Type mein, PAN - New / Change Request wala option chuniye.
+
+12
+00:00:52,295 --> 00:00:54,827
+Phir is box mein, apna 15 digit ka acknowledgement number bhariye.
+
+13
+00:00:56,477 --> 00:00:58,715
+Ab captcha poora kijiye, aur Submit par click kijiye.
+
+14
+00:01:01,277 --> 00:01:04,313
+Submit karte hi, aapki application ka status screen par aa jayega.
+
+15
+00:01:04,732 --> 00:01:08,463
+Jaise yahan likha hai, ki application abhi Income Tax Department ke paas under process hai.
+
+16
+00:01:09,895 --> 00:01:11,726
+Status mein alag alag message aa sakte hain.
+
+17
+00:01:12,108 --> 00:01:15,244
+Under process likha hai, to matlab aapki application par abhi kaam chal raha hai.
+
+18
+00:01:15,625 --> 00:01:21,143
+Card dispatch ho gaya hai, to Speed Post ka tracking number bhi dikhta hai, jisse India Post ki website par card track kar sakte hain.
+
+19
+00:01:21,525 --> 00:01:24,442
+Aur agar application mein koi problem hai, to wo bhi yahin likha aata hai.
+
+20
+00:01:25,442 --> 00:01:28,294
+Website ke saath saath, status pata karne ke do aur option bhi hain.
+
+21
+00:01:28,675 --> 00:01:36,330
+Pehla SMS. Message mein PTNPAN likhiye, phir space dekar 15 digit ka acknowledgement number likhiye, aur 57575 par bhej dijiye.
+
+22
+00:01:36,712 --> 00:01:41,075
+Doosra call. Protean ki helpline par call karke bhi status pooch sakte hain, jiska number screen par hai.
+
+23
+00:01:41,456 --> 00:01:45,417
+Aur agar aapne UTI se apply kiya tha, to status UTI ki website par check hoga.
+
+24
+00:01:46,417 --> 00:01:50,164
+To doston, aise aap ghar baithe, apne PAN card ka status check kar sakte hain.
+
+25
+00:01:50,545 --> 00:01:55,100
+PAN ban jaye, to e-PAN download karne ka video bhi channel par hai, link description mein mil jayega.
+
+26
+00:01:55,482 --> 00:02:00,582
+Video achha laga ho, to like aur share kijiye, aur Service Queries channel ko subscribe kijiye. Thank you!
+
