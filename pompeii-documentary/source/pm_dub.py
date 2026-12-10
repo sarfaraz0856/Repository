@@ -57,7 +57,7 @@ def lerp(a, b, k): return a + (b - a) * k
 SX0, SY0, SX1, SY1 = 110, 212, 1110, 774          # screen 1000 x 562
 GEAR = (1030, 750); PCMENU = (780, 1092)            # menu x-range
 ROWS1 = [('Subtitles/CC', 'Off'), ('Audio track', 'Hindi (original)  ›'), ('Playback speed', 'Normal  ›'), ('Quality', '1080p  ›')]
-LANGS = ['Hindi (original)', 'English', 'Español', 'Português', 'Français']
+LANGS = ['Hindi (original)', 'English', 'Arabic']   # the film ships in exactly these three audio tracks
 def pc(im, t, fi):
     d = ImageDraw.Draw(im)
     rr(d, (92, 194, 1128, 792), 18, fill=(16, 16, 18), outline=(60, 60, 66), width=2)
@@ -100,7 +100,7 @@ def pc(im, t, fi):
                 od.text((x0 + 22, y + 25), k, font=f(IN + 'Inter-Medium.otf', 19), fill=(255, 255, 255, A), anchor='lm')
                 od.text((x1 - 18, y + 25), v, font=f(IN + 'Inter-Regular.otf', 17), fill=(225, 225, 225, A), anchor='rm')
         else:
-            top = SY1 - 64 - 6 * 44 - 16; rr(od, (x0, top, x1, SY1 - 64), 12, fill=(28, 28, 28, int(235 * m)))
+            top = SY1 - 64 - (len(LANGS) + 1) * 44 - 16; rr(od, (x0, top, x1, SY1 - 64), 12, fill=(28, 28, 28, int(235 * m)))
             od.text((x0 + 22, top + 30), '‹   Audio track', font=f(IN + 'Inter-SemiBold.otf', 19), fill=(255, 255, 255, A), anchor='lm')
             od.line((x0, top + 54, x1, top + 54), fill=(255, 255, 255, int(50 * m)))
             sel = 1 if t > PC_CLICK[2] + 0.05 else 0
@@ -119,7 +119,7 @@ def pc(im, t, fi):
     # cursor path
     K = [(0.5, (700, 560)), (1.0, (760, 600)), (2.8, (800, 640)), (3.25, GEAR), (4.75, GEAR),
          (5.25, (PCMENU[0] + 150, SY1 - 64 - 4 * 50 - 16 + 8 + 75)), (6.45, (PCMENU[0] + 150, SY1 - 64 - 4 * 50 - 16 + 8 + 75)),
-         (6.95, (PCMENU[0] + 120, SY1 - 64 - 6 * 44 - 16 + 58 + 66)), (8.0, (PCMENU[0] + 120, SY1 - 64 - 6 * 44 - 16 + 58 + 66)), (9.0, (900, 560))]
+         (6.95, (PCMENU[0] + 120, SY1 - 64 - (len(LANGS) + 1) * 44 - 16 + 58 + 66)), (8.0, (PCMENU[0] + 120, SY1 - 64 - (len(LANGS) + 1) * 44 - 16 + 58 + 66)), (9.0, (900, 560))]
     if t < K[0][0]: p = K[0][1]
     else:
         p = K[-1][1]
@@ -163,7 +163,7 @@ def phone(im, t, fi):
         if s <= 0: continue
         o = Image.new('RGBA', im.size, (0, 0, 0, 0)); od = ImageDraw.Draw(o)
         od.rounded_rectangle((PX0, PY0, PX1, PY1), 42, fill=(0, 0, 0, int(120 * s)))
-        hgt = 4 * 56 + 40 if n == 1 else 6 * 50 + 30
+        hgt = 4 * 56 + 40 if n == 1 else (len(LANGS) + 1) * 50 + 30
         top = PY1 - hgt * s
         od.rounded_rectangle((PX0, top, PX1, PY1 + 40), 24, fill=(36, 36, 36, 255))
         rr(od, ((PX0 + PX1) // 2 - 20, top + 10, (PX0 + PX1) // 2 + 20, top + 15), 3, fill=(120, 120, 120, 255))
@@ -192,7 +192,7 @@ def phone(im, t, fi):
         od.text((cx, PY1 - 69), 'Audio track: English', font=f(IN + 'Inter-SemiBold.otf', 17), fill=(255, 255, 255, int(255 * ta)), anchor='mm'); im.alpha_composite(o)
     # finger taps
     tp = [(PH_TAP[0], ((PX0 + PX1) // 2 + 40, (VY0 + VY1) // 2 + 30)), (PH_TAP[1], PGEAR),
-          (PH_TAP[2], ((PX0 + PX1) // 2, PY1 - (4 * 56 + 40) + 30 + 2 * 56 + 28)), (PH_TAP[3], ((PX0 + PX1) // 2 - 20, PY1 - (6 * 50 + 30) + 64 + 50 + 25))]
+          (PH_TAP[2], ((PX0 + PX1) // 2, PY1 - (4 * 56 + 40) + 30 + 2 * 56 + 28)), (PH_TAP[3], ((PX0 + PX1) // 2 - 20, PY1 - ((len(LANGS) + 1) * 50 + 30) + 64 + 50 + 25))]
     for c, (x, y) in tp:
         a = ramp(t, c - 0.35, c - 0.1) * (1 - ramp(t, c + 0.15, c + 0.35)); finger(im, x, y, a); ripple(im, x, y, (t - c) / 0.45)
 # ---------- titles and steps ----------
