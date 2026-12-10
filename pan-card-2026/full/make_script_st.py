@@ -70,7 +70,7 @@ L = [
  ("SM", "वेबसाइट के साथ साथ, स्टेटस पता करने के दो और ऑप्शन भी हैं।",
   "Website ke saath saath, status pata karne ke do aur option bhi hain.",
   "Besides the website, there are two more ways to get the status."),
- ("SM", "पहला एस एम एस। मैसेज में पी टी एन पैन लिखिए, फिर स्पेस देकर पंद्रह डिजिट का एक्नॉलेजमेंट नंबर लिखिए, और पांच सात पांच सात पांच पर भेज दीजिए।",
+ ("SM", "पहला एस एम एस। मैसेज में पी टी एन पैन लिखिए, फिर स्पेस देकर पंद्रह डिजिट का एक्नॉलेजमेंट नंबर लिखिए, और फाइव सेवन फाइव सेवन फाइव पर भेज दीजिए।",
   "Pehla SMS. Message mein PTNPAN likhiye, phir space dekar 15 digit ka acknowledgement number likhiye, aur 57575 par bhej dijiye.",
   "First, SMS. Type PTNPAN, then a space and the 15-digit acknowledgement number, and send it to 57575."),
  ("SM", "दूसरा कॉल। प्रोटियन की हेल्पलाइन पर कॉल करके भी स्टेटस पूछ सकते हैं जिसका नंबर स्क्रीन पर है।",
