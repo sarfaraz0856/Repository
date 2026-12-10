@@ -196,10 +196,10 @@ def phone(im, t, fi):
     for c, (x, y) in tp:
         a = ramp(t, c - 0.35, c - 0.1) * (1 - ramp(t, c + 0.15, c + 0.35)); finger(im, x, y, a); ripple(im, x, y, (t - c) / 0.45)
 # ---------- titles and steps ----------
-STEPS = [('⚙', 'Settings', 'सेटिंग्स'), ('', 'Audio track', 'ऑडियो ट्रैक'), ('', 'Language', 'अपनी भाषा')]
+STEPS = [('⚙', 'Settings', 'सेटिंग्स'), ('', 'Audio track', 'ऑडियो ट्रैक'), ('', 'Language', 'अपनी Language')]
 def chrome(im, t):
     o = Image.new('RGBA', im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(o)
-    d.text((W // 2, 80), 'भाषा कैसे बदलें?', font=f(HI, 66), fill=(255, 205, 80, 255), anchor='mm')
+    d.text((W // 2, 80), 'Language कैसे बदलें?', font=f(HI, 66), fill=(255, 205, 80, 255), anchor='mm')
     d.text((W // 2, 142), 'HOW TO CHANGE THE AUDIO LANGUAGE', font=f(IN + 'Inter-SemiBold.otf', 22), fill=(220, 220, 220, 255), anchor='mm')
     d.text((610, 918), 'COMPUTER', font=f(IN + 'Inter-SemiBold.otf', 20), fill=(190, 190, 190, 255), anchor='mm')
     d.text((1560, 930), 'MOBILE', font=f(IN + 'Inter-SemiBold.otf', 20), fill=(190, 190, 190, 255), anchor='mm')
