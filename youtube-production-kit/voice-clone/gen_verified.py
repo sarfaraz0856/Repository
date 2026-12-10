@@ -4,10 +4,12 @@ Every comma-chunk is transcribed right after it is generated (Whisper forced to 
   - a take with a wrong, missing or extra word in the middle is thrown away and re-generated with another seed.
 usage: gen_verified.py --ref voice_reference.wav --text lines.txt --out dir [--tries 5]
 lines.txt: "<line number>|<text in Devanagari>" per line  ->  dir/line_NNN.wav (48 kHz mono) + dir/report.json"""
-import argparse, os, re, json, difflib, subprocess, tempfile
+import argparse, os, re, sys, json, difflib, subprocess, tempfile
 import numpy as np, torch, torchaudio as ta, librosa
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 from faster_whisper import WhisperModel
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from defects import analyse as acoustic_defects
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--ref', required=True); ap.add_argument('--text', required=True); ap.add_argument('--out', required=True)
@@ -75,7 +77,7 @@ def check(wav, text):
     segs, _ = w.transcribe(y16, language="hi", beam_size=3, temperature=0.0, word_timestamps=True, condition_on_previous_text=False, vad_filter=False, suppress_tokens=SUP)
     words = [(x.start, x.end, norm(x.word)) for s in segs for x in (s.words or []) if norm(x.word)]
     exp = norm(text); got = "".join(x[2] for x in words)
-    if not words: return False, 9.0, wav, dict(got="", sim=0, miss=1)
+    if not words: return False, 9.0, wav, dict(got="", sim=0, miss=1, inner_bad=0, head_cut=0, tail_cut=0, pace=0, ac="no-words")
     hit = np.zeros(len(got), bool)
     for m in difflib.SequenceMatcher(None, exp, got, autojunk=False).get_matching_blocks(): hit[m.b:m.b + m.size] = True
     cov, p = [], 0
@@ -107,11 +109,22 @@ def check(wav, text):
         if j < len(db) and (j - i) >= 12: s1 = min(len(wav), i * hop + int(.03 * SRM))   # >=120 ms pause, then more sound
     pace = (s1 - s0) / SRM / max(0.3, len(text) / 14.5)
     key_ok = all(any(v in core for v in forms) for k_, forms in KEYS.items() if k_ in exp)
-    ok = cut_ok and inner_bad == 0 and miss <= 0.22 and sim >= 0.76 and 0.55 <= pace <= 1.7 and key_ok
-    score = (1 - sim) + miss + 0.5 * inner_bad + (0 if cut_ok else 0.5) + (0 if 0.55 <= pace <= 1.7 else 0.5) + (0 if key_ok else 0.4)
+    out_pre = wav[s0:s1]
+    # acoustic faults Whisper reads straight through: a hiss burst, a motionless buzz, a full-scale click
+    bad_ac = [d for d in acoustic_defects(out_pre, SRM) if d[0] != "pop" or d[3] > 25]
+    tail_ok = True                                   # a noisy, wordless tail after the last word
+    if words and t_ == len(words):
+        te = int(words[-1][1] * SRM) - s0
+        if 0 < te < len(out_pre) - int(.12 * SRM):
+            seg = out_pre[te + int(.08 * SRM):]
+            if len(seg) and np.sqrt((seg ** 2).mean()) > np.sqrt((out_pre ** 2).mean()) * 0.12: tail_ok = False
+    ok = cut_ok and inner_bad == 0 and miss <= 0.22 and sim >= 0.76 and 0.55 <= pace <= 1.7 and key_ok and not bad_ac and tail_ok
+    score = ((1 - sim) + miss + 0.5 * inner_bad + (0 if cut_ok else 0.5) + (0 if 0.55 <= pace <= 1.7 else 0.5)
+             + (0 if key_ok else 0.4) + 0.6 * len(bad_ac) + (0 if tail_ok else 0.4))
+    info_ac = ",".join(d[0] for d in bad_ac) + ("" if tail_ok else ",tail")
     out = wav[s0:s1].copy(); f = min(len(out) // 4, int(.012 * SRM))
     if f > 0: out[:f] *= np.linspace(0, 1, f); out[-f:] *= np.linspace(1, 0, f)
-    return ok, score, out, dict(got=" ".join(x[2] for x in words), sim=round(sim, 2), miss=round(miss, 2), inner_bad=int(inner_bad), head_cut=h, tail_cut=len(words) - t_, pace=round(pace, 2))
+    return ok, score, out, dict(got=" ".join(x[2] for x in words), sim=round(sim, 2), miss=round(miss, 2), inner_bad=int(inner_bad), head_cut=h, tail_cut=len(words) - t_, pace=round(pace, 2), ac=info_ac)
 
 
 def trim(wv, thr=10 ** (-45 / 20)):
@@ -141,4 +154,4 @@ for num, line in rows:
         subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', raw.name, '-af', CHAIN, '-ac', '1', dst], check=True)
     report[n] = rep
     json.dump(report, open(os.path.join(a.out, 'report.json'), 'w'), ensure_ascii=False, indent=0)
-    print(n, "OK" if all(r["ok"] for r in rep) else "REVIEW", " | ".join(f"[{r['tries']}x sim {r['sim']} miss {r['miss']}{' cutH' if r['head_cut'] else ''}{' cutT' if r['tail_cut'] else ''}] {r['got']}" for r in rep), flush=True)
+    print(n, "OK" if all(r["ok"] for r in rep) else "REVIEW", " | ".join(f"[{r['tries']}x sim {r['sim']} miss {r['miss']}{' cutH' if r['head_cut'] else ''}{' cutT' if r['tail_cut'] else ''}{' AC:' + r['ac'] if r.get('ac') else ''}] {r['got']}" for r in rep), flush=True)

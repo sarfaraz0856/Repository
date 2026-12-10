@@ -28,6 +28,9 @@ Three tools catch that; all use Whisper forced to Devanagari, so English words a
 - `qcfull.py voice.wav voice.json tts.txt out.jsonl [first last | id,id]`: line-by-line check of the finished narration
   track (`DUMP_VOICE=1` on the video's audio builder writes `voice.wav` + `voice.json`). Read every line it prints, not only
   the flagged ones: number phrases and acronyms sometimes loop in the transcript although the audio is fine.
+- `defects.py voice.wav voice.json tts.txt` (or on a single clip): finds the faults transcription reads straight through —
+  hiss bursts, motionless buzzes and full-scale clicks. `gen_verified.py` uses it to reject a bad take, so run it on the
+  finished track as well: a click that reaches full scale also drags down the loudness of the whole video.
 - `clean_islands.py in_dir out_dir tts.txt ids report.json`: silences short stray pieces between pauses in the listed lines.
   Review its `[X]` marks before using the output (a real short word can be mis-flagged).
 Run one heavy job at a time, with `cpu_threads=4`.

@@ -30,7 +30,17 @@ def load(i, text):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(CLIPS, f"line_{i + 1:03d}.wav"), "-af", af, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
     c = np.frombuffer(raw, np.float32).copy()
-    return cap_pauses(c) if BED else c
+    return cap_pauses(declick(c)) if BED else c
+
+def declick(c, thr=12.0):
+    """Repair sample-level clicks: a jump far above the local envelope is replaced by its neighbours."""
+    if len(c) < 64: return c
+    w = int(SR * 0.05); env = np.convolve(np.abs(c), np.ones(w) / w, mode="same") + 1e-6
+    hit = np.flatnonzero(np.abs(np.diff(c)) / env[:-1] > thr)
+    for i in hit:
+        a, b = max(0, i - 2), min(len(c), i + 3)
+        c[a:b] = np.linspace(c[a], c[min(b, len(c) - 1)], b - a)
+    return c
 
 def cap_pauses(c, max_s=0.45):
     """Shorten silent pauses inside a line to max_s (the TTS sometimes leaves ~1 s between two halves of a sentence)."""
@@ -109,7 +119,8 @@ if BED:   # even out line-to-line loudness (lines are generated separately, some
 NS = int(TOTAL_S * SR); voice = np.zeros(NS, np.float32); vmask = np.zeros(NS, np.float32)
 for l, c in zip(lines, clips):
     a = int(l["start"] * SR); b = min(NS, a + len(c)); voice[a:b] += c[:b - a]; vmask[a:b] = 1
-voice /= np.abs(voice).max() + 1e-9
+voice /= max(np.percentile(np.abs(voice), 99.995), 1e-9)   # a stray click must not set the level for the whole track
+voice = np.clip(voice, -1.0, 1.0)
 # de-glitch: silence isolated clicks/blips (<200 ms of sound with >=150 ms of silence on both sides)
 H = int(SR * .01); m = NS // H
 vdb = 20 * np.log10(np.sqrt((voice[:m * H].reshape(m, H) ** 2).mean(1)) + 1e-9); act = vdb > np.percentile(vdb, 99) - 40
