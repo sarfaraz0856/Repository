@@ -14,7 +14,7 @@ def f(p, s):
     if k not in F: F[k] = ImageFont.truetype(p, s)
     return F[k]
 # narration timing
-TS = [0.7, 2.7, 4.5, 6.2]
+TS = [0.45, 2.75, 4.5, 6.2]
 DUR = [len(wavfile.read(f'{S}/doc/G_dub_{i}.wav')[1]) / 48000 for i in range(4)]
 LC = 10.8
 # event times

@@ -25,10 +25,10 @@ Shots: a quiet Roman town at dawn under a green mountain; a dog asleep on a door
 ## Language demo (after the cold open)
 Shots: a computer monitor (mouse clicks) and a phone (taps) side by side: Settings → Audio track → language. Spoken quickly, each line in time with its click.
 
-1. वीडियो की भाषा बदलने के लिए,
+1. वीडियो की लैंग्वेज चेंज करने के लिए,
 2. सेटिंग्स पर क्लिक करें।
 3. फिर, ऑडियो ट्रैक पर।
-4. और अपनी भाषा चुनें।
+4. और अपनी लैंग्वेज चुनें।
 
 ## 1. एक रोमन शहर (A Roman City)
 Shots: Pompeii from the air in the morning: the walls, the grid of streets, red-tile roofs, the Forum; the river Sarno and the port; ships in the bay of Naples; a city gate with carts going in.
