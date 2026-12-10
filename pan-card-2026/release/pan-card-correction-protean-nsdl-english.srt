@@ -1,0 +1,662 @@
+1
+00:00:00,318 --> 00:00:02,731
+Is there a spelling mistake
+in the name on your PAN card,
+
+2
+00:00:02,771 --> 00:00:04,753
+or is the date of birth
+not right? Don't worry,
+
+3
+00:00:04,793 --> 00:00:06,690
+this correction can be
+done online from home.
+
+4
+00:00:07,112 --> 00:00:08,787
+In this video I'll show, step by step,
+
+5
+00:00:08,827 --> 00:00:11,450
+how to correct your PAN card
+on Protean's official website.
+
+6
+00:00:11,872 --> 00:00:17,071
+This video follows the latest update, which
+uses the new correction form, PAN CR-01.
+
+7
+00:00:17,493 --> 00:00:22,100
+I'll also tell you which documents are needed
+and what the fee is, so watch till the end.
+
+8
+00:00:23,140 --> 00:00:24,487
+First, understand the new update.
+
+9
+00:00:24,909 --> 00:00:28,432
+From 1 April 2026, PAN applications
+are made in the new forms.
+
+10
+00:00:28,854 --> 00:00:32,123
+For corrections, the form for
+an individual is now PAN CR-01.
+
+11
+00:00:32,545 --> 00:00:34,565
+In this form the Aadhaar
+number is mandatory,
+
+12
+00:00:34,605 --> 00:00:37,495
+and the name printed on the PAN
+card is the one on your Aadhaar.
+
+13
+00:00:37,917 --> 00:00:39,147
+So before the correction,
+
+14
+00:00:39,187 --> 00:00:42,144
+check the name and date of birth
+on your Aadhaar card once.
+
+15
+00:00:43,184 --> 00:00:45,725
+First, let's see what you
+need for a correction.
+
+16
+00:00:46,147 --> 00:00:48,419
+One: your PAN number and
+a copy of your PAN card.
+
+17
+00:00:48,841 --> 00:00:51,019
+Two: your Aadhaar number, which
+is mandatory in this form.
+
+18
+00:00:51,441 --> 00:00:53,543
+Three: a document that
+shows your correct details,
+
+19
+00:00:53,583 --> 00:00:55,728
+like the correct name or
+the correct date of birth.
+
+20
+00:00:56,150 --> 00:00:58,252
+And four: your own email
+ID and mobile number.
+
+21
+00:00:58,674 --> 00:01:01,997
+Keep one thing in mind: after the correction
+your PAN number stays the same; only a
+
+22
+00:01:02,037 --> 00:01:03,618
+new card comes with the correct details.
+
+23
+00:01:04,840 --> 00:01:08,700
+Now open Protean's official website in your
+browser; the link is in the description.
+
+24
+00:01:09,122 --> 00:01:12,718
+Scroll down and you'll find the
+Change/Correction in PAN Data section.
+
+25
+00:01:13,140 --> 00:01:18,025
+It says this form is for those who already
+have a PAN and want to change the PAN details.
+
+26
+00:01:18,447 --> 00:01:21,839
+Below, it also says that for the
+detail you want to change, like name,
+
+27
+00:01:21,879 --> 00:01:25,958
+father's name or date of birth, you have to
+tick the box in front of it in the form.
+
+28
+00:01:26,380 --> 00:01:27,699
+The links for the guidelines,
+
+29
+00:01:27,739 --> 00:01:31,213
+instructions and the list of documents
+are also given here; read them once.
+
+30
+00:01:31,635 --> 00:01:33,730
+Now click the Apply link below it.
+
+31
+00:01:34,952 --> 00:01:36,931
+The Online PAN application page will open.
+
+32
+00:01:37,353 --> 00:01:39,563
+Under Application Type,
+choose the last option,
+
+33
+00:01:39,603 --> 00:01:41,477
+the one that says Changes or Correction.
+
+34
+00:01:41,899 --> 00:01:46,175
+The same option also says reprint, because
+correction and reprint use the same form.
+
+35
+00:01:46,596 --> 00:01:47,940
+Then choose INDIVIDUAL as the category.
+
+36
+00:01:49,869 --> 00:01:53,023
+If the PAN belongs to a company or
+a firm, choose its category here.
+
+37
+00:01:54,596 --> 00:01:57,940
+Now fill in your name, date of
+birth, email ID and mobile number.
+
+38
+00:01:58,362 --> 00:02:01,712
+For the name, fill the first name, then
+the middle name and then the last name,
+
+39
+00:02:01,752 --> 00:02:03,857
+that is the surname; the
+surname box is mandatory.
+
+40
+00:02:04,362 --> 00:02:06,814
+Don't put Shri, Dr. or
+Kumari before the name,
+
+41
+00:02:06,854 --> 00:02:08,927
+and don't write the name in short form.
+
+42
+00:02:09,349 --> 00:02:13,455
+Remember: fill the form with the details that are
+correct and that are written in your documents.
+
+43
+00:02:13,876 --> 00:02:15,631
+Give your own email and mobile number,
+
+44
+00:02:15,671 --> 00:02:18,182
+because the token number and
+all updates come on them.
+
+45
+00:02:18,604 --> 00:02:22,092
+Then choose Yes for Citizen of India
+and enter your 10-digit PAN number.
+
+46
+00:02:23,331 --> 00:02:26,739
+Fill the PAN number exactly right; if there
+is a mistake the application may not be
+
+47
+00:02:26,779 --> 00:02:28,359
+processed, and the fee is not refunded.
+
+48
+00:02:28,781 --> 00:02:32,542
+Now tick this box, complete
+the captcha and click Submit.
+
+49
+00:02:34,126 --> 00:02:37,692
+On submitting, a token number is
+generated, which also comes by email.
+
+50
+00:02:38,114 --> 00:02:40,884
+With this token number you can also
+complete an unfinished form later.
+
+51
+00:02:41,305 --> 00:02:43,433
+Note it down and click Continue.
+
+52
+00:02:44,033 --> 00:02:45,908
+Now choose how you want
+to submit your documents.
+
+53
+00:02:46,330 --> 00:02:49,638
+The first option is e-KYC and
+e-Sign; it is fully paperless.
+
+54
+00:02:50,060 --> 00:02:54,235
+The second option is scanned images with
+e-Sign; here you scan and upload the photo,
+
+55
+00:02:54,275 --> 00:02:55,439
+signature and documents.
+
+56
+00:02:55,861 --> 00:02:59,425
+The third option is for those who have
+a digital signature, that is a DSC.
+
+57
+00:02:59,847 --> 00:03:03,228
+And in the last option, the printed
+form, with photos and documents,
+
+58
+00:03:03,268 --> 00:03:05,140
+has to be sent by post within 15 days.
+
+59
+00:03:05,562 --> 00:03:09,986
+Here we choose the scan, upload and e-Sign
+option; nothing has to be sent by post.
+
+60
+00:03:10,408 --> 00:03:14,369
+For this your mobile number must be linked
+to Aadhaar, because the OTP comes there.
+
+61
+00:03:14,791 --> 00:03:17,677
+Then choose below whether you want a
+physical PAN card or only the e-PAN.
+
+62
+00:03:18,099 --> 00:03:22,214
+The physical card comes to your address,
+and the e-PAN comes as a PDF on your email.
+
+63
+00:03:23,435 --> 00:03:27,637
+Now the correction form opens;
+here is the most important point.
+
+64
+00:03:28,059 --> 00:03:32,984
+There is a small box to the left of every
+detail; tick only the box of the detail
+
+65
+00:03:33,024 --> 00:03:34,026
+you want changed.
+
+66
+00:03:34,448 --> 00:03:36,110
+For example, to correct the name,
+
+67
+00:03:36,150 --> 00:03:39,154
+tick the box next to the name
+and fill in the correct name.
+
+68
+00:03:39,575 --> 00:03:43,575
+To change the date of birth, tick its
+box and fill in the correct date.
+
+69
+00:03:43,996 --> 00:03:46,757
+In the date of birth, fill the day
+first, then the month and then the year.
+
+70
+00:03:47,179 --> 00:03:48,452
+Selecting the gender is also mandatory.
+
+71
+00:03:49,543 --> 00:03:52,356
+Do not tick the box of a
+detail that is not changing,
+
+72
+00:03:52,396 --> 00:03:54,725
+but all starred fields
+must still be filled.
+
+73
+00:03:55,146 --> 00:03:57,711
+The form also asks for your Aadhaar
+number and your name as per Aadhaar.
+
+74
+00:03:59,328 --> 00:04:02,197
+In the Aadhaar name box, write the name
+exactly as it is on the Aadhaar card,
+
+75
+00:04:02,237 --> 00:04:04,540
+because this is the name that
+will be printed on the PAN card.
+
+76
+00:04:04,962 --> 00:04:08,470
+Below, fill in your father's name and choose
+whether the father's or the mother's name is
+
+77
+00:04:08,510 --> 00:04:09,267
+printed on the card.
+
+78
+00:04:10,053 --> 00:04:13,887
+Remember, married women also have to fill
+their father's name here, not the husband's.
+
+79
+00:04:14,309 --> 00:04:18,140
+If the father's name needs correction,
+tick the box next to the father's name.
+
+80
+00:04:18,562 --> 00:04:21,696
+Fill the full address too, because the
+new PAN card will come to this address.
+
+81
+00:04:22,380 --> 00:04:25,456
+For the address, choose residence or
+office; if you give an office address,
+
+82
+00:04:25,496 --> 00:04:27,243
+proof of the office
+address is also needed.
+
+83
+00:04:27,665 --> 00:04:29,678
+Write the address with a landmark
+and the correct PIN code.
+
+84
+00:04:30,937 --> 00:04:33,517
+One more thing: whether you ask
+for an address change or not,
+
+85
+00:04:33,557 --> 00:04:35,751
+this address gets updated
+in the Income Tax records.
+
+86
+00:04:36,173 --> 00:04:38,635
+Below, the mobile number and
+email ID are also mandatory.
+
+87
+00:04:39,857 --> 00:04:41,008
+Now let's understand the documents.
+
+88
+00:04:41,857 --> 00:04:44,313
+Along with proof of identity,
+address and date of birth,
+
+89
+00:04:44,353 --> 00:04:46,007
+a copy of the PAN card is also needed.
+
+90
+00:04:46,429 --> 00:04:50,243
+As proof of PAN, a copy of the PAN card or the PAN
+allotment letter from the Income Tax Department
+
+91
+00:04:50,283 --> 00:04:50,715
+is accepted.
+
+92
+00:04:51,136 --> 00:04:53,215
+And you also have to give proof
+for the change you are asking for.
+
+93
+00:04:53,636 --> 00:04:55,787
+For a small correction like
+the spelling of a name,
+
+94
+00:04:55,827 --> 00:04:57,635
+give an ID proof that
+has the correct name.
+
+95
+00:04:58,056 --> 00:05:01,625
+If the name changed after marriage, a proof
+like the marriage certificate is needed.
+
+96
+00:05:02,046 --> 00:05:04,618
+Others have to give the name
+change published in the gazette,
+
+97
+00:05:04,658 --> 00:05:07,187
+or a certificate from a gazetted
+officer, for a name change.
+
+98
+00:05:07,609 --> 00:05:10,712
+And for date of birth, give a
+document with the correct date,
+
+99
+00:05:10,752 --> 00:05:13,340
+like a birth certificate
+or the Class 10 marksheet.
+
+100
+00:05:13,762 --> 00:05:16,414
+Remember, the Aadhaar card is
+proof of identity and address,
+
+101
+00:05:16,454 --> 00:05:18,613
+but it is not accepted as
+proof of date of birth.
+
+102
+00:05:19,035 --> 00:05:20,708
+And in the proof of identity and address,
+
+103
+00:05:20,748 --> 00:05:23,216
+the name must be the same as
+the one you filled in the form.
+
+104
+00:05:24,438 --> 00:05:25,403
+Now let's look at the fees.
+
+105
+00:05:26,438 --> 00:05:29,780
+In paperless mode, the fee for
+a physical PAN card is Rs. 101.
+
+106
+00:05:30,202 --> 00:05:33,718
+If you send the documents by
+post, the same fee is Rs. 107.
+
+107
+00:05:34,140 --> 00:05:36,755
+If the card has to be sent
+to an address outside India,
+
+108
+00:05:36,795 --> 00:05:38,638
+the fee in paperless mode is Rs. 1,011.
+
+109
+00:05:39,060 --> 00:05:41,435
+And if you only want the
+e-PAN, the fee is Rs. 66.
+
+110
+00:05:41,857 --> 00:05:44,281
+In the by-post mode, the
+e-PAN fee is Rs. 72.
+
+111
+00:05:44,703 --> 00:05:48,938
+These fees include taxes; treat the fee
+shown on the site while applying as final.
+
+112
+00:05:49,360 --> 00:05:53,310
+In the paperless modes, payment is made by
+debit card, credit card or net banking.
+
+113
+00:05:54,532 --> 00:05:57,084
+Now choose the documents and
+upload their scanned copies.
+
+114
+00:06:00,168 --> 00:06:01,927
+The photo should be very clear,
+
+115
+00:06:01,967 --> 00:06:05,062
+because how the photo looks
+on the card depends on it.
+
+116
+00:06:05,484 --> 00:06:06,399
+When you click Submit,
+
+117
+00:06:06,439 --> 00:06:09,917
+all the details you filled are shown on
+the screen; if something needs fixing you
+
+118
+00:06:09,957 --> 00:06:10,916
+can edit it right here.
+
+119
+00:06:11,338 --> 00:06:14,166
+Then check the whole form carefully
+once and make the payment.
+
+120
+00:06:16,611 --> 00:06:20,465
+After this an OTP comes on the Aadhaar-linked
+mobile; complete the e-Sign with it.
+
+121
+00:06:21,702 --> 00:06:24,196
+Remember, do not share
+this OTP with anyone.
+
+122
+00:06:24,618 --> 00:06:28,575
+As soon as the e-Sign is done you get a
+15-digit acknowledgement number; keep it safe.
+
+123
+00:06:28,997 --> 00:06:32,889
+The acknowledgement slip also comes
+on your email as a PDF; download it.
+
+124
+00:06:33,311 --> 00:06:36,315
+In the paperless modes, no document
+has to be sent by post after this.
+
+125
+00:06:37,355 --> 00:06:38,282
+Now a few useful points.
+
+126
+00:06:38,704 --> 00:06:42,244
+If you don't want any change
+and only need the card again,
+
+127
+00:06:42,284 --> 00:06:45,392
+use the Reprint PAN Card
+option; its fee is Rs. 50.
+
+128
+00:06:45,814 --> 00:06:49,408
+The reprint option is only for those
+whose last PAN application was processed
+
+129
+00:06:49,448 --> 00:06:51,768
+through Protean or the
+Income Tax e-Filing portal.
+
+130
+00:06:52,190 --> 00:06:53,278
+And to check the status,
+
+131
+00:06:53,318 --> 00:06:56,805
+you can track it with the acknowledgement
+number three days after applying.
+
+132
+00:06:57,226 --> 00:06:58,501
+If you already have a PAN,
+
+133
+00:06:58,541 --> 00:07:02,647
+do not apply for a new PAN for a correction;
+this correction form is meant for it.
+
+134
+00:07:03,069 --> 00:07:04,432
+And if there is any problem,
+
+135
+00:07:04,472 --> 00:07:07,738
+you can call Protean's helpline;
+the number is in the description.
+
+136
+00:07:08,778 --> 00:07:12,356
+So friends, this is how you can get
+your PAN card corrected from home.
+
+137
+00:07:12,778 --> 00:07:16,688
+The status check and e-PAN download videos
+are also on the channel; the links are
+
+138
+00:07:16,728 --> 00:07:17,615
+in the description.
+
+139
+00:07:18,037 --> 00:07:23,097
+If you liked the video, please like and share,
+and subscribe to Service Queries. Thank you!
+

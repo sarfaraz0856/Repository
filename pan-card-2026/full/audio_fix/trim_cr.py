@@ -19,7 +19,8 @@ def keep(src, dst, parts, tail=0.0):
     out.append(np.zeros(int(tail * sr), np.float32))
     sf.write(dst, np.concatenate(out), sr); print(dst.split('/')[-1], round(sum(len(o) for o in out) / sr, 2), 's')
 
-CUTS = {1: [(0, 2.10), (2.72, None)], 30: [(0, 4.56)], 94: [(0, 5.12)]}
+CUTS = {1: [(0, 2.10), (2.72, None)], 10: [(0, 2.84)], 13: [(0, 4.76)], 20: [(0, 5.36)], 30: [(0, 4.56)], 31: [(0, 4.78)], 49: [(0, 5.22)],
+        56: [(0, 4.78)], 94: [(0, 5.12)]}
 for n, parts in CUTS.items():
     f = f'{K}/voice_crf/line_{n:03d}.wav'
     if not os.path.exists(f + '.orig'): shutil.copy(f, f + '.orig')
