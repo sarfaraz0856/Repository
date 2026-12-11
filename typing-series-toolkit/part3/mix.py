@@ -1,6 +1,6 @@
 import json, subprocess
 T = json.load(open('../ui/src/p3timing.json'))
-SPEED, LEAD, TOTAL = 1.1, T['lead'], T['total']
+SPEED, LEAD, TOTAL = 1.0, T['lead'], T['total']
 f = [
     f"[1:a]aresample=44100,aformat=channel_layouts=stereo,adelay={int(LEAD*1000)}|{int(LEAD*1000)},apad=whole_dur={TOTAL},asplit=2[vo][sc]",
     f"[2:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{TOTAL},volume=0.35,afade=t=in:st=0:d=0.6,afade=t=out:st={TOTAL-3}:d=3[mu]",
