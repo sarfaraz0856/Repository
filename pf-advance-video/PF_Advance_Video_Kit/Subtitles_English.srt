@@ -1,0 +1,547 @@
+1
+00:00:00,250 --> 00:00:04,098
+Need your PF money, from
+home, without any agent?
+
+2
+00:00:04,340 --> 00:00:05,456
+In today's video,
+
+3
+00:00:05,476 --> 00:00:10,199
+I will show you the complete process of
+applying for PF Advance online,
+
+4
+00:00:10,219 --> 00:00:11,352
+live on screen.
+
+5
+00:00:11,607 --> 00:00:15,365
+I will also tell you after how much
+service you can withdraw,
+
+6
+00:00:15,385 --> 00:00:19,604
+how much you can withdraw, and in how
+many days the money arrives.
+
+7
+00:00:19,840 --> 00:00:23,369
+An error also came up in between. I
+will show its solution too,
+
+8
+00:00:23,389 --> 00:00:24,870
+so watch the full video.
+
+9
+00:00:25,107 --> 00:00:28,166
+Before starting, check four things.
+
+10
+00:00:28,407 --> 00:00:32,221
+The first thing: your UAN
+number must be activated,
+
+11
+00:00:32,241 --> 00:00:34,702
+and you must know its password.
+
+12
+00:00:34,940 --> 00:00:37,307
+Second, Aadhaar must be linked with UAN,
+
+13
+00:00:37,327 --> 00:00:40,409
+and the Aadhaar-linked mobile
+number must be active,
+
+14
+00:00:40,429 --> 00:00:42,230
+because the OTP comes on it.
+
+15
+00:00:42,473 --> 00:00:45,106
+Third, your bank account KYC
+must be complete,
+
+16
+00:00:45,126 --> 00:00:47,678
+because the money comes into that account.
+
+17
+00:00:47,940 --> 00:00:52,205
+And fourth, your PF membership must be
+at least twelve months old.
+
+18
+00:00:52,440 --> 00:00:55,211
+So let's start. First,
+
+19
+00:00:55,231 --> 00:01:02,971
+search "EPFO member portal" on
+Google and open this website.
+
+20
+00:01:03,207 --> 00:01:07,600
+Enter your UAN number and password
+here, and click Sign in.
+
+21
+00:01:07,840 --> 00:01:12,959
+Now a six-digit OTP will come on your
+Aadhaar-linked mobile number.
+
+22
+00:01:13,207 --> 00:01:15,665
+Enter the OTP here, and click Submit.
+
+23
+00:01:15,907 --> 00:01:20,169
+As soon as you log in, your
+profile opens. Check your name,
+
+24
+00:01:20,189 --> 00:01:23,948
+date of birth, Aadhaar and
+bank account here once.
+
+25
+00:01:24,207 --> 00:01:28,538
+Your claim will move ahead only if "Verified"
+is written next to Aadhaar and bank.
+
+26
+00:01:28,773 --> 00:01:31,689
+If something is wrong, or
+KYC is incomplete,
+
+27
+00:01:31,709 --> 00:01:35,775
+go to the Manage menu and fix it
+first from the KYC option.
+
+28
+00:01:36,040 --> 00:01:39,234
+Now, to make the claim, go to
+Online Services at the top.
+
+29
+00:01:39,473 --> 00:01:44,257
+And click on Claim, Form 31, 19 and 10C.
+
+30
+00:01:44,507 --> 00:01:49,548
+The Online Claim page will open,
+showing your name, date of birth,
+
+31
+00:01:49,568 --> 00:01:51,615
+Aadhaar and bank details.
+
+32
+00:01:51,873 --> 00:01:54,867
+Here you have to type your full
+bank account number,
+
+33
+00:01:54,887 --> 00:01:57,335
+the same account that is linked with PF.
+
+34
+00:01:57,573 --> 00:02:00,205
+After entering the number,
+click the Check button.
+
+35
+00:02:00,440 --> 00:02:02,691
+Now an undertaking appears,
+
+36
+00:02:02,711 --> 00:02:06,896
+saying the money will come
+into this bank account.
+
+37
+00:02:06,916 --> 00:02:08,896
+Read it and click Yes.
+
+38
+00:02:09,140 --> 00:02:10,860
+Once the account is verified,
+
+39
+00:02:10,880 --> 00:02:14,908
+the "Proceed for Online Claim" button
+appears below. Click on it.
+
+40
+00:02:15,173 --> 00:02:21,400
+Now the actual form opens. First,
+choose what you are applying for.
+
+41
+00:02:21,640 --> 00:02:23,493
+There are three options here.
+
+42
+00:02:23,513 --> 00:02:27,584
+Form 19 is for withdrawing the full
+PF after leaving the job.
+
+43
+00:02:27,840 --> 00:02:30,393
+Form 10C is for the pension money.
+
+44
+00:02:30,640 --> 00:02:32,432
+And Form 31, that is PF Advance,
+
+45
+00:02:32,452 --> 00:02:35,602
+is for withdrawing money while
+you are still in the job.
+
+46
+00:02:35,622 --> 00:02:37,280
+We have to choose this one.
+
+47
+00:02:37,540 --> 00:02:40,175
+After this, select the service, that is,
+
+48
+00:02:40,195 --> 00:02:43,976
+the company PF account from
+which you want to withdraw.
+
+49
+00:02:44,240 --> 00:02:48,421
+Now the most important part: what
+do you need the money for?
+
+50
+00:02:48,441 --> 00:02:51,791
+Under the new rules you get
+five options here.
+
+51
+00:02:52,040 --> 00:02:55,886
+The first is Illness, for your own
+or your family's treatment.
+
+52
+00:02:56,140 --> 00:03:02,396
+Marriage, for your own marriage or
+a marriage in the family.
+
+53
+00:03:02,640 --> 00:03:04,929
+Education, for education expenses.
+
+54
+00:03:05,173 --> 00:03:08,622
+Housing, for buying, building
+or repairing a house,
+
+55
+00:03:08,642 --> 00:03:10,405
+or repaying a home loan.
+
+56
+00:03:10,640 --> 00:03:16,224
+And Special Circumstances, for
+any sudden difficulty.
+
+57
+00:03:16,473 --> 00:03:19,163
+Now understand the rules.
+Under the new scheme,
+
+58
+00:03:19,183 --> 00:03:23,119
+at least twelve months of membership
+is required for all of these.
+
+59
+00:03:23,373 --> 00:03:26,128
+You can withdraw up to ten
+times for education,
+
+60
+00:03:26,148 --> 00:03:29,907
+up to five times each for marriage
+and housing, and for illness,
+
+61
+00:03:29,927 --> 00:03:31,533
+whenever the need arises.
+
+62
+00:03:31,773 --> 00:03:35,757
+With the Special option, you can
+withdraw up to two times in a year.
+
+63
+00:03:36,007 --> 00:03:40,128
+Remember one thing: twenty-five percent of the
+balance always stays in the account.
+
+64
+00:03:40,148 --> 00:03:42,423
+The full amount cannot be
+taken as advance.
+
+65
+00:03:42,673 --> 00:03:45,053
+These rules change from time to time,
+
+66
+00:03:45,073 --> 00:03:48,316
+so treat whatever the portal
+shows you as final.
+
+67
+00:03:48,573 --> 00:03:50,942
+We have selected Housing
+Related Needs here.
+
+68
+00:03:51,207 --> 00:03:52,990
+As soon as you select it,
+
+69
+00:03:53,010 --> 00:03:57,172
+the Eligible Claim Amount appears
+below in green, that is,
+
+70
+00:03:57,192 --> 00:03:59,918
+the maximum amount you can withdraw.
+
+71
+00:04:00,173 --> 00:04:02,228
+Here it shows 27,552 rupees.
+
+72
+00:04:02,248 --> 00:04:06,230
+You must enter an amount less
+than or equal to this.
+
+73
+00:04:06,473 --> 00:04:08,680
+We have entered 27,000 rupees here.
+
+74
+00:04:08,940 --> 00:04:12,290
+Now fill in your address. In the
+first box the house or locality,
+
+75
+00:04:12,310 --> 00:04:14,773
+and in the second the
+street or village name.
+
+76
+00:04:15,007 --> 00:04:16,944
+Then select your state and district,
+
+77
+00:04:16,964 --> 00:04:20,192
+and below enter the city name and
+the six-digit PIN code.
+
+78
+00:04:20,440 --> 00:04:24,129
+After filling the address,
+tick this box below.
+
+79
+00:04:24,149 --> 00:04:29,408
+It means you consent to verify your
+identity through Aadhaar OTP.
+
+80
+00:04:29,673 --> 00:04:33,191
+As soon as you tick it, the "Get
+Aadhaar OTP" button appears.
+
+81
+00:04:33,211 --> 00:04:34,037
+Click on it.
+
+82
+00:04:34,273 --> 00:04:36,237
+Now watch carefully what happened with me.
+
+83
+00:04:36,257 --> 00:04:38,795
+For a long time it only kept
+showing "Please wait".
+
+84
+00:04:39,040 --> 00:04:43,967
+And then this error came: "Unable to
+make request to the server."
+
+85
+00:04:44,207 --> 00:04:47,122
+If this happens to you too, don't panic.
+
+86
+00:04:47,142 --> 00:04:51,455
+It is a server problem; there is
+no mistake in your form.
+
+87
+00:04:51,707 --> 00:04:56,578
+The solution is simple. Log
+out, log in again,
+
+88
+00:04:56,598 --> 00:04:59,280
+and fill the form again.
+
+89
+00:04:59,540 --> 00:05:04,496
+I did the same. I logged in again and
+filled in all the same details.
+
+90
+00:05:04,740 --> 00:05:08,028
+And this time, as soon as I
+clicked Get Aadhaar OTP,
+
+91
+00:05:08,048 --> 00:05:09,769
+the OTP came immediately.
+
+92
+00:05:10,007 --> 00:05:13,972
+Now enter the OTP received on your
+Aadhaar-linked mobile here.
+
+93
+00:05:14,207 --> 00:05:17,276
+And click "Validate OTP and Submit Claim".
+
+94
+00:05:17,540 --> 00:05:20,666
+And look at this: "Online Claim
+Submitted Successfully".
+
+95
+00:05:20,686 --> 00:05:22,445
+Our claim has been submitted.
+
+96
+00:05:22,707 --> 00:05:27,307
+By clicking "Click Here" below, you
+can download the claim receipt,
+
+97
+00:05:27,327 --> 00:05:28,629
+that is, the PDF.
+
+98
+00:05:28,873 --> 00:05:33,138
+This receipt has the tracking ID, the
+claim type and the amount.
+
+99
+00:05:33,158 --> 00:05:34,158
+Keep it safe.
+
+100
+00:05:34,407 --> 00:05:39,230
+Now, how to check the claim status?
+Go to Online Services again,
+
+101
+00:05:39,250 --> 00:05:41,574
+and click Track Claim Status.
+
+102
+00:05:41,840 --> 00:05:43,751
+Your claim will appear here,
+
+103
+00:05:43,771 --> 00:05:48,039
+and the current status will say
+"Claim Submitted at Portal".
+
+104
+00:05:48,273 --> 00:05:50,661
+Now the biggest question: in how
+many days will the money come?
+
+105
+00:05:50,907 --> 00:05:54,901
+If your KYC is complete and the
+amount is up to five lakh rupees,
+
+106
+00:05:54,921 --> 00:05:57,000
+the claim is settled in auto mode,
+
+107
+00:05:57,020 --> 00:06:01,597
+and the money usually reaches the account
+in three to four working days.
+
+108
+00:06:01,840 --> 00:06:05,941
+If the claim goes into manual checking,
+it can take up to twenty days.
+
+109
+00:06:06,207 --> 00:06:08,806
+Finally, three important things. First,
+
+110
+00:06:08,826 --> 00:06:12,232
+enter only the bank account
+that is verified in PF,
+
+111
+00:06:12,252 --> 00:06:14,800
+otherwise the claim can be rejected.
+
+112
+00:06:15,040 --> 00:06:15,540
+Second,
+
+113
+00:06:15,560 --> 00:06:20,738
+your name and date of birth must be the
+same in both Aadhaar and PF.
+
+114
+00:06:20,973 --> 00:06:24,739
+And third, do not share
+your OTP with anyone,
+
+115
+00:06:24,759 --> 00:06:27,244
+and fill the claim yourself.
+
+116
+00:06:27,507 --> 00:06:32,881
+So this is how you can apply for PF
+Advance online, sitting at home.
+
+117
+00:06:33,140 --> 00:06:35,752
+If you have any question, do
+ask in the comments.
+
+118
+00:06:36,007 --> 00:06:40,199
+If you found the video useful, like it
+and subscribe to the channel.
+
+119
+00:06:40,219 --> 00:06:40,969
+Thank you!
