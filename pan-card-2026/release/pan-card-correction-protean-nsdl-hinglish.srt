@@ -295,102 +295,166 @@ Aur identity aur address ke proof mein, naam wahi hona chahiye jo aapne form mei
 Ab fees dekh lete hain.
 
 75
-00:05:26,438 --> 00:05:29,820
-Paperless mode mein, physical PAN card ke liye fees 101 rupaye hai.
+00:05:26,438 --> 00:05:30,732
+PAN correction ki fees is par depend karti hai, ki aapko physical PAN card chahiye, ya bas e-PAN.
 
 76
-00:05:30,202 --> 00:05:33,758
-Document post se bhejne wale mode mein, yahi fees 107 rupaye hai.
+00:05:31,114 --> 00:05:35,605
+Physical PAN card chahiye, to online paperless mode mein, correction ki fees 101 rupaye hai.
 
 77
-00:05:34,140 --> 00:05:38,678
-India ke bahar ke address par card mangwana ho, to paperless mode mein fees 1,011 rupaye hai.
-
-78
-00:05:39,060 --> 00:05:41,475
+00:05:35,987 --> 00:05:38,402
 Aur agar bas e-PAN chahiye, to fees 66 rupaye hai.
 
-79
-00:05:41,857 --> 00:05:44,321
-Post wale mode mein, e-PAN ki fees 72 rupaye hai.
+78
+00:05:38,784 --> 00:05:42,582
+Dhyan rakhiye, 50 rupaye wali fees bas reprint ki hai, wo correction ki fees nahi hai.
 
-80
-00:05:44,703 --> 00:05:48,978
+79
+00:05:42,964 --> 00:05:47,239
 Ye fees tax milakar hai, aur apply karte time site par jo fees dikhe, wahi final maniye.
 
-81
-00:05:49,360 --> 00:05:53,350
+80
+00:05:47,621 --> 00:05:51,611
 Paperless mode mein payment, debit card, credit card, ya net banking se hota hai.
 
+81
+00:05:52,793 --> 00:05:56,645
+Ab document wala page aata hai, yahan sabse pehle teen proof chunne hote hain.
+
 82
-00:05:54,532 --> 00:05:57,124
-Ab document chuniye, aur unki scan copy upload kijiye.
+00:05:57,027 --> 00:06:02,939
+Pehla hai Proof of Identity, isme Aadhaar card, passport, driving licence, ya voter ID mein se koi ek chuniye.
 
 83
-00:06:00,168 --> 00:06:05,102
-Photo ekdum clear honi chahiye, kyunki card par photo kaisi dikhegi, ye isi par depend karta hai.
+00:06:03,321 --> 00:06:09,305
+Doosra hai Proof of Address, isme bhi Aadhaar card, passport, driving licence, ya voter ID chun sakte hain.
 
 84
-00:06:05,484 --> 00:06:10,956
-Submit par click karne par, aapki bhari hui poori detail screen par dikhti hai, kuch theek karna ho to yahin edit kar sakte hain.
+00:06:09,687 --> 00:06:14,205
+Address ke liye bijli ka bill ya bank statement bhi chalta hai, par wo teen mahine se purana nahi hona chahiye.
 
 85
-00:06:11,338 --> 00:06:14,206
-Phir poora form ek baar dhyan se check kijiye, aur payment kar dijiye.
+00:06:14,586 --> 00:06:18,522
+Hum dono mein Aadhaar card chunte hain, isse ek hi document se dono kaam ho jate hain.
 
 86
-00:06:16,611 --> 00:06:20,505
-Iske baad Aadhaar se jude mobile par OTP aayega, usse e-Sign poora kijiye.
+00:06:18,904 --> 00:06:24,835
+Teesra hai Proof of Date of Birth, isme birth certificate, 10th ki marksheet, passport, ya driving licence chun sakte hain.
 
 87
-00:06:21,702 --> 00:06:24,236
-Dhyan rakhiye, ye OTP kisi ke saath share mat kijiye.
+00:06:25,216 --> 00:06:29,915
+Dhyan rakhiye, is list mein Aadhaar card nahi hai, kyonki Aadhaar yahan date of birth ka proof nahi maana jata.
 
 88
-00:06:24,618 --> 00:06:28,615
-e-Sign hote hi, 15 digit ka acknowledgement number mil jata hai, ise save karke rakhiye.
+00:06:30,296 --> 00:06:34,400
+Iske neeche us change ka proof chuniye jo aap karwa rahe hain, jaise sahi naam wala ID proof.
 
 89
-00:06:28,997 --> 00:06:32,929
-Acknowledgement ki slip, PDF mein aapke email par bhi aati hai, ise download kar lijiye.
+00:06:34,782 --> 00:06:37,149
+Aur Proof of PAN mein, PAN card ki copy chuniye.
 
 90
-00:06:33,311 --> 00:06:36,355
-Paperless mode mein, iske baad koi document post se nahi bhejna hota.
+00:06:38,055 --> 00:06:41,456
+Ab neeche teen cheezein upload karni hain, photo, signature, aur document.
 
 91
-00:06:37,355 --> 00:06:38,322
-Ab kuch kaam ki baatein.
+00:06:42,673 --> 00:06:46,469
+Photo nayi aur colour honi chahiye, background white ho, aur face saamne se poora dikhe.
 
 92
-00:06:38,704 --> 00:06:45,432
-Agar detail mein koi change nahi karwana, bas card dobara chahiye, to Reprint PAN Card wala option use kijiye, uski fees 50 rupaye hai.
+00:06:46,851 --> 00:06:51,785
+Photo ekdum clear honi chahiye, kyunki card par photo kaisi dikhegi, ye isi par depend karta hai.
 
 93
-00:06:45,814 --> 00:06:51,808
-Reprint wala option unhi ke liye hai, jinka pichhla PAN application, Protean ya Income Tax ke e-Filing portal se hua tha.
+00:06:52,167 --> 00:06:57,131
+Photo ki file JPEG mein ho, 200 DPI par scan ho, aur size 50 KB se kam ho.
 
 94
-00:06:52,190 --> 00:06:56,845
-Aur status check karna ho, to apply karne ke teen din baad, acknowledgement number se track kar sakte hain.
+00:06:57,513 --> 00:07:02,265
+Signature plain white paper par, black pen se kijiye, aur waisa hi kijiye jaisa aap har jagah karte hain.
 
 95
-00:06:57,226 --> 00:07:02,687
-Agar aapke paas pehle se PAN hai, to correction ke liye naya PAN apply mat kijiye, iske liye yahi correction wala form hai.
+00:07:02,647 --> 00:07:06,029
+Signature ki file bhi JPEG mein, aur 50 KB se kam honi chahiye.
 
 96
-00:07:03,069 --> 00:07:07,778
-Aur koi problem aaye, to Protean ki helpline par call kar sakte hain, number description mein diya hai.
+00:07:06,411 --> 00:07:10,882
+Document ki scan copy PDF mein upload hoti hai, aur har page 300 KB se kam hona chahiye.
 
 97
-00:07:08,778 --> 00:07:12,396
-To doston, aise aap ghar baithe, apne PAN card mein correction karwa sakte hain.
+00:07:11,264 --> 00:07:15,427
+Size ki limit upload wale page par bhi likhi rehti hai, wahan jo likha ho, wahi follow kijiye.
 
 98
-00:07:12,778 --> 00:07:17,655
-Status check karne aur e-PAN download karne ke video bhi channel par hain, link description mein mil jayega.
+00:07:15,809 --> 00:07:20,250
+File badi ya blur hui, to site use accept nahi karti, isliye upload se pehle ek baar check kar lijiye.
 
 99
-00:07:18,037 --> 00:07:23,137
+00:07:21,432 --> 00:07:24,576
+Upar jo document chune hain, unhi ki scan copy yahan upload karni hai.
+
+100
+00:07:26,341 --> 00:07:31,813
+Submit par click karne par, aapki bhari hui poori detail screen par dikhti hai, kuch theek karna ho to yahin edit kar sakte hain.
+
+101
+00:07:32,195 --> 00:07:35,064
+Phir poora form ek baar dhyan se check kijiye, aur payment kar dijiye.
+
+102
+00:07:37,467 --> 00:07:41,362
+Iske baad Aadhaar se jude mobile par OTP aayega, usse e-Sign poora kijiye.
+
+103
+00:07:42,558 --> 00:07:45,093
+Dhyan rakhiye, ye OTP kisi ke saath share mat kijiye.
+
+104
+00:07:45,475 --> 00:07:49,473
+e-Sign hote hi, 15 digit ka acknowledgement number mil jata hai, ise save karke rakhiye.
+
+105
+00:07:49,855 --> 00:07:53,786
+Acknowledgement ki slip, PDF mein aapke email par bhi aati hai, ise download kar lijiye.
+
+106
+00:07:54,168 --> 00:07:57,213
+Paperless mode mein, iske baad koi document post se nahi bhejna hota.
+
+107
+00:07:58,213 --> 00:07:59,179
+Ab kuch kaam ki baatein.
+
+108
+00:07:59,561 --> 00:08:06,289
+Agar detail mein koi change nahi karwana, bas card dobara chahiye, to Reprint PAN Card wala option use kijiye, uski fees 50 rupaye hai.
+
+109
+00:08:06,671 --> 00:08:12,665
+Reprint wala option unhi ke liye hai, jinka pichhla PAN application, Protean ya Income Tax ke e-Filing portal se hua tha.
+
+110
+00:08:13,047 --> 00:08:17,702
+Aur status check karna ho, to apply karne ke teen din baad, acknowledgement number se track kar sakte hain.
+
+111
+00:08:18,084 --> 00:08:23,545
+Agar aapke paas pehle se PAN hai, to correction ke liye naya PAN apply mat kijiye, iske liye yahi correction wala form hai.
+
+112
+00:08:23,926 --> 00:08:28,635
+Aur koi problem aaye, to Protean ki helpline par call kar sakte hain, number description mein diya hai.
+
+113
+00:08:29,635 --> 00:08:33,254
+To doston, aise aap ghar baithe, apne PAN card mein correction karwa sakte hain.
+
+114
+00:08:33,635 --> 00:08:38,513
+Status check karne aur e-PAN download karne ke video bhi channel par hain, link description mein mil jayega.
+
+115
+00:08:38,895 --> 00:08:43,995
 Video achha laga ho, to like aur share kijiye, aur Service Queries channel ko subscribe kijiye. Thank you!
 

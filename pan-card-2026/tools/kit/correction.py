@@ -1,7 +1,7 @@
 """Kit config: PAN Card Correction video. Research: how the topic is searched (web search, December 2026) + the two earlier
 PAN kits' YouTube research; keyword numbers were not available for this topic (see RESEARCH_NOTE). Facts: Protean's own pages."""
 from common import AI, UPLOAD_BASE
-NAME = "PAN CARD CORRECTION"; NAME_EN = "PAN Card Correction Online"; LENGTH = "7 मिनट 24 सेकंड"
+NAME = "PAN CARD CORRECTION"; NAME_EN = "PAN Card Correction Online"; LENGTH = "8 मिनट 45 सेकंड"
 THUMB_FILE = "pan-card-correction-thumbnail-{i}.jpg"
 SUB = "रिसर्च: वेब सर्च + Protean की ऑफिशियल साइट, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -46,8 +46,9 @@ RELATED = ["PAN Card status check video: [yahan apne PAN Card Status Check video
 CHAP = [("0:00", "Intro"), ("0:22", "Latest update – naya form PAN CR-01"), ("0:42", "Correction ke liye kya kya chahiye"),
         ("1:04", "Protean website par Change/Correction wala section"), ("1:34", "Online PAN application form"),
         ("2:33", "Token number aur documents submit karne ke option"), ("3:22", "Correction form kaise bharein"),
-        ("4:39", "Kaun se documents lagenge"), ("5:23", "Fees"), ("5:54", "Upload, payment, e-Sign, Acknowledgement Number"),
-        ("6:37", "Kaam ki baatein")]
+        ("4:39", "Kaun se documents lagenge"), ("5:23", "Correction ki fees"),
+        ("5:52", "Identity, address, date of birth ka proof"), ("6:42", "Photo, signature aur PDF ka size"),
+        ("7:20", "Upload, payment, e-Sign, Acknowledgement Number"), ("7:57", "Kaam ki baatein")]
 STEPS_HEAD = "Steps"; STEPS_NUM = True
 STEPS = ["Protean ki PAN services page par Change/Correction in PAN Data ke neeche Apply par click karein",
          "Application Type mein Changes or Correction in existing PAN Data chunein, Category mein INDIVIDUAL",
@@ -63,7 +64,7 @@ FAQ = [("Latest update kya hai?", "1 April se correction ke liye individual ka n
         "Rs 50 wali fees bas Reprint ki hai, correction ki nahi. Payment debit card, credit card ya net banking se hota hai."),
        ("Kaun se documents chunne hain?", "Identity aur address ka proof: Aadhaar, passport, driving licence ya voter ID (address ke liye bijli ka bill / bank statement bhi, "
         "3 mahine se purana nahi). Date of birth ka proof: birth certificate, 10th ki marksheet, passport ya driving licence – Aadhaar yahan nahi chalta. "
-        "Saath mein PAN card ki copy aur jo change karwa rahe hain uska proof."),
+        "Saath mein PAN card ki copy aur change ka proof."),
        ("Photo, signature aur documents kaise upload karein?", "Photo: nayi, colour, white background, JPEG, 200 DPI, 50 KB se kam. "
         "Signature: white paper par black pen se, JPEG, 50 KB se kam. Documents: PDF, har page 300 KB se kam. Upload page par jo limit likhi ho wahi final hai."),
        ("Naam change ke liye kya proof lagta hai?", "Spelling jaisa chhota correction: aisa identity proof jisme sahi naam ho. Shaadi ke baad: marriage certificate."),
