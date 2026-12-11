@@ -5,7 +5,7 @@ Facts: Protean's own pages (PAN General FAQ, Documents to be submitted, PAN intr
 for Form 93/94, Instructions for filling Form 93, AO Codes), the official Form No. 93 PDF, and
 Protean's articles on the minor PAN card."""
 from common import AI, UPLOAD_BASE
-NAME = "BACHCHE KA PAN CARD – FULL PROCESS"; NAME_EN = "Minor PAN Card Full Process"; LENGTH = "LENGTH_PLACEHOLDER"
+NAME = "BACHCHE KA PAN CARD – FULL PROCESS"; NAME_EN = "Minor PAN Card Full Process"; LENGTH = "8:15"
 THUMB_FILE = "pan-card-minor-full-thumbnail-{i}.jpg"
 SUB = "रिसर्च: वेब सर्च + Protean की ऑफिशियल साइट, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -37,11 +37,9 @@ TITLE = "Bachche Ka PAN Card Kaise Banaye | Minor PAN Card Full Process Step By 
 ALT = ["Minor PAN Card Online Apply Full Process | Form 93 Ka Har Part, Documents, AO Code Aur Fees",
        "Bachche Ka PAN Card Step By Step | Form 93 Kaise Bhare | Representative Assessee Aur Full Process",
        "Kya Bachche Ka PAN Card Ban Sakta Hai? | Minor PAN Card A To Z Process | Protean NSDL Official"]
-DESC_TOP = ("Bachche ka PAN card kaise banaye – ye poora step by step video hai. Protean (NSDL) ki official website se har step "
-            "dikhaya hai: documents, official Form 93 ke har part (A se G tak), AO code, fees, submit ke baad kya hota hai "
-            "aur status check.\n\n"
-            "PAN bachche ke naam par banta hai, par form parent bharte hain – unhi ko Form 93 mein Representative Assessee "
-            "kaha jata hai.\n\n"
+DESC_TOP = ("Bachche ka PAN card kaise banaye – poora step by step video. Protean (NSDL) ki official site se har step: documents, "
+            "Form 93 ke sab part (A se G), AO code, fees, submit ke baad kya hota hai aur status check.\n\n"
+            "PAN bachche ke naam par banta hai, par form parent bharte hain – unhe Form 93 mein Representative Assessee kehte hain.\n\n"
             "बच्चे का पैन कार्ड ऑनलाइन – पूरा स्टेप बाय स्टेप प्रोसेस।")
 LINKS = ["New PAN application (Form 93): https://onlineservices.proteantech.in/paam/endUserRegisterContact.html",
          "Guidelines (Form 93 / 94): https://tinpan.proteantech.in/services/pan/form-form_93-form_94.html",
@@ -54,7 +52,24 @@ RELATED = ["PAN Card online apply video: [yahan iska link dalein]",
            "PAN Card correction video: [yahan iska link dalein]",
            "PAN Card status check video: [yahan iska link dalein]",
            "Reprint PAN Card video: [yahan iska link dalein]"]
-CHAP = [("0:00", "Intro")]
+CHAP = [("0:00", "Bachche ka PAN – intro"),
+        ("0:19", "Official site kholein"),
+        ("0:35", "Minor PAN kaise banta hai"),
+        ("1:07", "Documents ki list"),
+        ("1:58", "Parent ki detail kahan"),
+        ("2:11", "Part A – naam, DOB, Aadhaar"),
+        ("2:38", "Address aur status"),
+        ("3:09", "Part B, C – income aur parents"),
+        ("3:47", "Part D – AO code kaise nikale"),
+        ("4:12", "Part E – Representative Assessee"),
+        ("4:37", "Part F, G – address aur proof"),
+        ("5:02", "Online form bharna (live)"),
+        ("5:53", "Submit ke baad kya hota hai"),
+        ("6:21", "Fees kitni lagti hai"),
+        ("6:48", "Acknowledgement aur posting"),
+        ("7:11", "Status check karna"),
+        ("7:28", "Common queries"),
+        ("8:00", "Recap")]
 STEPS_HEAD = "Steps"; STEPS_NUM = True
 STEPS = ["Protean ki site par Services - PAN - Apply Online kholein",
          "Documents taiyar karein: bachche ka Aadhaar, parent ka proof, date of birth ka proof",
@@ -70,22 +85,21 @@ STEPS = ["Protean ki site par Services - PAN - Apply Online kholein",
          "Physical mode mein acknowledgement aur proof 15 din ke andar Pune bhejein",
          "Acknowledgement number se status track karein – card normally 2 hafte"]
 FAQ = [("Bachche ka PAN card ban sakta hai?", "Haan. Income Tax Act 2025 ke section 303 ke hisaab se minor ko Representative Assessee "
-        "represent kar sakta hai – PAN bachche ke naam par banta hai aur form parent ya guardian bharte hain."),
-       ("Representative Assessee kya hota hai?", "Jo parent ya guardian bachche ki taraf se form bharte aur sign karte hain. Form 93 ke Part E "
-        "mein unka naam, PAN (ya PAN na ho to Aadhaar), address, mobile aur email dena compulsory hai."),
-       ("Minor PAN ke liye kaun se documents lagte hain?", "Bachche ka Aadhaar, aur parent/guardian ka koi listed document – official list ke Note 1 "
-        "aur Note 3 ke hisaab se wahi identity aur address proof dono maana jata hai. Date of birth ka proof alag se."),
+        "represent kar sakta hai – PAN bachche ke naam par banta hai, form parent bharte hain."),
+       ("Representative Assessee kya hota hai?", "Jo parent bachche ki taraf se form bharte aur sign karte hain. Form 93 ke Part E mein unka naam, "
+        "PAN (ya Aadhaar), address, mobile aur email compulsory hai."),
+       ("Minor PAN ke liye kaun se documents lagte hain?", "Bachche ka Aadhaar, aur parent ka koi listed document – official list ke Note 1 aur Note 3 ke hisaab se "
+        "wahi identity aur address proof dono maana jata hai. Date of birth ka proof alag se."),
        ("Birth certificate compulsory hai kya?", "1 October 2023 ko ya uske baad paida hue bachchon ke liye municipal birth certificate compulsory hai."),
-       ("AO code kahan se milega?", "Protean ke AO Codes page par region ke hisaab se list hai – usmein se Area Code, AO Type, Range Code aur AO "
-        "Number lena hai. Online form mein search ka option bhi milta hai."),
+       ("AO code kahan se milega?", "Protean ke AO Codes page par region wise list hai – usmein se Area Code, AO Type, Range Code aur AO Number "
+        "lena hai. Online form mein search ka option bhi hai."),
        ("Documents bhejne ke kitne option hain?", "Chaar: e-KYC & e-Sign, scanned images e-Sign ke saath, scanned images DSC ke saath, ya post. "
-        "Paperless mode mein kuch post nahi karna padta."),
+        "Paperless mode mein post nahi karna padta."),
        ("Minor ke PAN card par photo kyun nahi hoti?", "Card par photo aur signature print nahi hote – photo ki jagah \"Minor\" likha aata hai."),
-       ("18 saal ke baad kya karna padta hai?", "PAN number wahi rehta hai, lekin photo aur signature add karwane ke liye PAN update karwana hota hai."),
-       ("Minor PAN ki fees kitni hai?", "Physical card India mein Rs 107 (post wale mode) ya Rs 101 (paperless). Sirf e-PAN ke liye Rs 72 ya Rs 66 – "
-        "taxes ke saath.")]
-NOTE = ("Note: Rules, fees aur process badal sakte hain – apply karte time official website par jo dikhe wahi final maanein. Video mein dikhaye gaye "
-        "naam, DOB, email aur mobile example hain. Form submit nahi kiya gaya – Submit sirf dikhaya gaya hai.")
+       ("18 saal ke baad kya karna padta hai?", "PAN number wahi rehta hai, photo aur signature add karwane ke liye PAN update karwana hota hai."),
+       ("Minor PAN ki fees kitni hai?", "Physical card India mein Rs 107 (post mode) ya Rs 101 (paperless). Sirf e-PAN ke liye Rs 72 ya Rs 66, taxes ke saath.")]
+NOTE = ("Note: Rules, fees aur process badal sakte hain – apply karte time official site par jo dikhe wahi final maanein. Video ke naam, "
+        "DOB, email aur mobile example hain. Form submit nahi kiya gaya – Submit sirf dikhaya gaya hai.")
 TAGS = ("bachche ka pan card kaise banaye, minor pan card apply online, minor pan card full process, child pan card online apply, "
         "pan card for minor, minor pan card documents, form 93 kaise bhare, representative assessee, ao code kaise pata kare, "
         "minor pan card fees, pan card for child under 18, bacho ka pan card, nsdl minor pan card, protean pan card, "
