@@ -55,16 +55,26 @@ def scroll():
     for i in range(6):
         c = mclick(0.05); a = int(i * 0.06 * SR); out[a:a + len(c)] += c[:len(out) - a]
     return out
-for t, k in FX['sfx']:
-    if k == 'click': put(t, mclick())
+# keys: thin fast typing to <= ~7 per second (min gap 0.14 s), so sped-up typing doesn't become crackle
+keys_kept = []; last = -9
+for t, k in sorted(FX['sfx']):
+    if k == 'key':
+        if t - last >= 0.14: keys_kept.append(t); last = t
+    elif k == 'click': put(t, mclick())
     elif k == 'release': put(t, mclick(0.12))
-    elif k == 'key': put(t, key())
     elif k == 'scroll': put(t, scroll())
+keyb = np.zeros(n); sfx_save = sfx; sfx = keyb
+for t in keys_kept: put(t, key(0.07))
+sfx = sfx_save
+# soften keys: lowpass ~4.5 kHz (removes the harsh hiss), duck under voice
+al2 = np.exp(-2 * np.pi * 4500 / SR); keyb = lfilter([1 - al2], [1, -al2], lfilter([1 - al2], [1, -al2], keyb))
+vduck = mavg(np.where(env > 0.008, 0.35, 1.0), 0.2 * SR)
+sfx += keyb * vduck
 # soft whoosh on topic chips
 for c in FX['chips']:
     m = int(0.6 * SR); x = np.arange(m) / SR
     nz = mavg(rng.standard_normal(m), 12)
-    put(c['t'] - 0.15, nz * np.sin(np.pi * x / 0.6) ** 2 * 0.08)
+    al3 = np.exp(-2 * np.pi * 1500 / SR); put(c['t'] - 0.15, lfilter([1 - al3], [1, -al3], lfilter([1 - al3], [1, -al3], nz)) * np.sin(np.pi * x / 0.6) ** 2 * 0.06)
 sf.write(f'{D}/voice_stem.wav', voice[:int(TOTAL*SR)].astype(np.float32), SR); sf.write(f'{D}/bed_stem.wav', (music+sfx)[:int(TOTAL*SR)].astype(np.float32), SR)
 mix = voice + music + sfx
 mix = mix[:int(TOTAL * SR)]

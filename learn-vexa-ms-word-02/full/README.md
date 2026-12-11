@@ -56,3 +56,16 @@ The narration uses the creator's own voice clone (Chatterbox Multilingual). When
 - Loudness is -16 LUFS, true peak -1.5 dBTP.
 
 Whisper often spells English words (Word, table, PDF) differently from the script, so a transcript match below 0.8 does not always mean an error. Every flagged line was compared by hand.
+
+## Audio fix (v2): crackle during fast typing
+
+In the first version, the sped-up typing sections ("3x/4x Speed") had a crackling, irritating sound under the voice. The cause was the keyboard sound effect, not the voice: it played 20–37 bright clicks per second, which together sounded like static. It was most noticeable around 2:26, 3:25, 4:05, 4:36, 4:57, 5:25 and 5:55.
+
+What changed (`source/scripts/mix_v2.py`):
+
+- Typing clicks are limited to about 7 per second (at least 0.14 s apart).
+- The clicks are quieter and low-passed at about 4.5 kHz, so they no longer hiss.
+- The clicks are turned down further whenever the voice is speaking.
+- The short "whoosh" at each new step is softer and duller.
+
+The voice and the picture are unchanged. Only the audio was remixed and put back on the same video. Loudness is still -16 LUFS.
