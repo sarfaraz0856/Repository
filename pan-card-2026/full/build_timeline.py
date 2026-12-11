@@ -17,7 +17,7 @@ def chunk_starts(wp):
 HERE = os.path.dirname(os.path.abspath(__file__))
 script = json.load(open(sys.argv[3] if len(sys.argv) > 3 else f"{HERE}/script.json"))
 ORDER = list(dict.fromkeys(x[0] for x in script))
-CARDS = {"A", "F", "F2", "I", "PH", "DA", "DN", "DP", "DT", "DI", "SA", "SN", "ST", "SM", "SI", "KA", "KU", "KN", "KG", "KT", "KI", "RA", "RN", "RT", "RI"}
+CARDS = {"A", "F", "F2", "I", "PH", "DA", "DN", "DP", "DT", "DI", "SA", "SN", "ST", "SM", "SI", "KA", "KU", "KN", "KG", "KT", "KI", "RA", "RN", "RT", "RI", "MA", "MN", "MP", "MT", "MI"}
 MIN_SLOT = {  # seconds from a line's start to the next line's start (room for on-screen actions)
     "B": {0: 2.8}, "C": {0: 1.8}, "D": {0: 1.5},
     "E": {1: 2.3, 2: 2.9, 4: 4.7, 5: 1.2, 8: 5.1, 10: 1.7, 11: 2.3, 13: 1.4},
@@ -37,6 +37,10 @@ MIN_SLOT = {  # seconds from a line's start to the next line's start (room for o
     # Reprint PAN card video
     "R1": {0: 5.2, 1: 4.2}, "R2": {0: 2.6, 1: 4.6, 3: 3.6, 4: 4.6, 5: 5.0, 6: 7.4, 8: 5.2, 9: 2.8, 10: 5.0},
     "R3": {0: 2.6, 1: 5.0, 4: 6.6, 5: 4.6, 6: 4.2, 7: 4.6},
+    # minor (child) PAN card video
+    "M1": {0: 4.4, 1: 4.2, 2: 4.6, 3: 3.0, 4: 5.0, 5: 5.6},
+    "M3": {0: 3.6, 1: 4.6}, "M2": {0: 3.6, 1: 4.6, 2: 5.0, 3: 4.6, 4: 5.4},
+    "M4": {0: 3.6, 1: 3.8, 2: 4.6, 3: 5.0, 4: 3.4, 5: 3.2, 6: 5.6, 7: 2.8, 8: 2.6, 9: 4.6},
     "D1": {0: 4.6}, "D2": {0: 2.6, 6: 3.9, 8: 3.0, 10: 4.6}, "D3": {1: 3.4}, "D4": {1: 3.6}, "D5": {0: 4.2, 3: 3.6},
 }
 GAP, TAIL = 0.42, 0.75
