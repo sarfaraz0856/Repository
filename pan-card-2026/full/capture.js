@@ -63,7 +63,7 @@ const OVERLAY = (ADDR) => {
   };
 };
 
-const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js'), ...require('./segments_v3.js'), ...require('./segments_dl.js'), ...require('./segments_st.js'), ...require('./segments_cr.js'), ...require('./segments_rp.js'), ...require('./segments_mn.js'), ...require('./segments_mf.js') };
+const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js'), ...require('./segments_v3.js'), ...require('./segments_dl.js'), ...require('./segments_st.js'), ...require('./segments_cr.js'), ...require('./segments_rp.js'), ...require('./segments_mn.js'), ...require('./segments_mf.js'), ...require('./segments_ep.js') };
 
 (async () => {
   const cfg = SEGMENTS[SEG](T.lines);

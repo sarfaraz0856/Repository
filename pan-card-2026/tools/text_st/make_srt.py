@@ -41,6 +41,20 @@ HI = [("नो स्टेटस ऑफ पैन एप्लीकेशन",
       ("कम्युनिकेशन एड्रेस", "Communication Address"), ("एकनॉलेजमेंट", "Acknowledgement"),
       ("आइटम फिफ्टीन", "Item 15"), ("आइटम ट्वेंटी थ्री", "Item 23"), ("आइटम ट्वेंटी फोर", "Item 24"),
       ("पंद्रह दिन", "15 दिन"), ("एक अक्टूबर दो हज़ार तेईस", "1 October 2023"),
+      # Instant e-PAN (free PAN through Aadhaar) video
+      ("वैलिडेट आधार ओ टी पी एंड कंटिन्यू", "Validate Aadhaar OTP and Continue"),
+      ("चेक स्टेटस स्लैश डाउनलोड ई पैन", "Check Status / Download e-PAN"), ("व्यू स्लैश डाउनलोड ई पैन", "View / Download e-PAN"),
+      ("इंस्टेंट ई पैन यूज़र मैनुअल", "Instant e-PAN User Manual"), ("इंस्टेंट ई पैन", "Instant e-PAN"),
+      ("गेट न्यू ई पैन", "Get New e-PAN"), ("व्यू ई पैन", "View e-PAN"), ("डाउनलोड ई पैन", "Download e-PAN"),
+      ("क्रिएट ई फाइलिंग अकाउंट", "Create e-Filing Account"), ("फॉरगॉट सिक्योरिटी पिन", "Forgot security PIN"),
+      ("रिसेंड ओ टी पी", "Resend OTP"), ("आई एक्सेप्ट दैट", "I Accept that"), ("प्री रिक्विज़िट्स", "Pre-requisites"),
+      ("क्विक लिंक्स", "Quick Links"), ("सिक्योरिटी पिन", "security PIN"), ("डिजिलॉकर", "DigiLocker"),
+      ("वी आई डी", "VID"), ("यू आई डी ए आई", "UIDAI"), ("सी जी एच एस", "CGHS"), ("मैट्रिकुलेशन", "Matriculation"),
+      ("डेट ऑफ बर्थ", "Date of Birth"), ("ओवरव्यू", "Overview"),
+      ("स्टेप वन", "Step 1"), ("स्टेप टू", "Step 2"), ("स्टेप थ्री", "Step 3"), ("स्टेप फोर", "Step 4"),
+      ("स्टेप फाइव", "Step 5"), ("स्टेप सिक्स", "Step 6"), ("स्टेप सेवन", "Step 7"), ("स्टेप एट", "Step 8"),
+      ("स्टेप नाइन", "Step 9"), ("स्टेप टेन", "Step 10"), ("स्टेप इलेवन", "Step 11"),
+      ("तीन पॉइंट दो", "3.2"), ("सोलह डिजिट", "16 डिजिट"), ("पंद्रह मिनट", "15 मिनट"), ("तीन ही चांस", "3 ही चांस"),
       ("ई पैन", "e-PAN"), ("पंद्रह डिजिट", "15 डिजिट"), ("तीन दिन", "3 दिन"), ("दो हफ्ते", "2 हफ्ते"), ("प्रोटियन", "Protean"), ("पैन", "PAN")]
 LINE = 46 if lang == 'hi' else 42            # characters per subtitle line
 def ts(x): h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60; return f"{h:02d}:{m:02d}:{int(s):02d},{int(round((s - int(s)) * 1000)):03d}".replace(',1000', ',999')

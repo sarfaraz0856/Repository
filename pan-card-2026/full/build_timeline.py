@@ -18,7 +18,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 script = json.load(open(sys.argv[3] if len(sys.argv) > 3 else f"{HERE}/script.json"))
 ORDER = list(dict.fromkeys(x[0] for x in script))
 CARDS = {"A", "F", "F2", "I", "PH", "DA", "DN", "DP", "DT", "DI", "SA", "SN", "ST", "SM", "SI", "KA", "KU", "KN", "KG", "KT", "KI", "RA", "RN", "RT", "RI", "MA", "MN", "MP", "MT", "MI",
-          "NA", "NB", "NC", "ND", "NE", "NF", "NG", "NH", "NI", "NJ", "NK", "NL", "NM", "NN"}
+          "NA", "NB", "NC", "ND", "NE", "NF", "NG", "NH", "NI", "NJ", "NK", "NL", "NM", "NN",
+          "PA", "PB", "PC", "PD", "PE", "PF", "PG", "PI", "PJ", "PK", "PL"}
 MIN_SLOT = {  # seconds from a line's start to the next line's start (room for on-screen actions)
     "B": {0: 2.8}, "C": {0: 1.8}, "D": {0: 1.5},
     "E": {1: 2.3, 2: 2.9, 4: 4.7, 5: 1.2, 8: 5.1, 10: 1.7, 11: 2.3, 13: 1.4},
@@ -38,6 +39,14 @@ MIN_SLOT = {  # seconds from a line's start to the next line's start (room for o
     # Reprint PAN card video
     "R1": {0: 5.2, 1: 4.2}, "R2": {0: 2.6, 1: 4.6, 3: 3.6, 4: 4.6, 5: 5.0, 6: 7.4, 8: 5.2, 9: 2.8, 10: 5.0},
     "R3": {0: 2.6, 1: 5.0, 4: 6.6, 5: 4.6, 6: 4.2, 7: 4.6},
+    # Instant e-PAN (free PAN through Aadhaar) video
+    "P1": {0: 4.2, 1: 3.6, 2: 4.6},
+    "P2": {0: 3.6, 1: 4.6},
+    "P3": {0: 4.0, 1: 4.6, 2: 3.8, 3: 4.2},
+    "P4": {0: 4.0, 1: 4.2, 2: 4.6, 3: 4.0, 4: 5.0, 5: 4.2},
+    "P5": {0: 4.6, 1: 4.2, 2: 4.0, 3: 4.4, 4: 4.0, 5: 4.8, 6: 4.2},
+    "P6": {0: 3.0, 1: 4.2, 2: 4.2, 3: 4.4, 4: 4.0, 5: 3.4, 6: 4.2},
+    "P7": {0: 4.2, 1: 3.6, 2: 4.2, 3: 3.6, 4: 4.6, 5: 3.8},
     # minor (child) PAN card - full step by step video
     "N1": {0: 4.0, 1: 3.4, 2: 3.6},
     "N2": {0: 4.4, 1: 4.2, 2: 4.6, 3: 3.0, 4: 5.0, 5: 5.6},
