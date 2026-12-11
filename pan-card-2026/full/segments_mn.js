@@ -137,27 +137,31 @@ module.exports = {
   }),
 
   // the fee tables and the dispatch time on the PAN introduction page
-  M2: (L) => ({
+  M2: (L) => {
+    // the two e-PAN rows are named at the end of one line, so the switch is timed off that line's end
+    const t66 = Math.min(s(L, 4, 3.3), e(L, 4, -1.1));
+    return {
     url: INTRO, typeUrl: { a: s(L, 0, 0.4), z: s(L, 0, 2.2) }, cursorFrom: s(L, 0, 2.6), hover: false, prep: NEWTAB,
     scrolls: [
       { a: s(L, 1, -0.2), z: s(L, 1, 1.2), sel: FEEA, frac: 0.30 },
       { a: s(L, 2, -0.2), z: s(L, 2, 1.0), sel: R107, frac: 0.30 },
       { a: s(L, 3, -0.2), z: s(L, 3, 1.0), sel: R101, frac: 0.30 },
       { a: s(L, 4, -0.2), z: s(L, 4, 1.0), sel: R72, frac: 0.30 },
-      { a: c(L, 4, 1, -0.2), z: c(L, 4, 1, 1.0), sel: R66, frac: 0.30 },
+      { a: t66 - 1.1, z: t66 - 0.1, sel: R66, frac: 0.30 },
       { a: s(L, 5, -0.2), z: s(L, 5, 0.9), sel: TWOWK, frac: 0.34 },
     ],
     hl: [
       { a: s(L, 1, 1.4), z: e(L, 1, 0.3), sel: FEEA },
       { a: s(L, 2, 1.2), z: e(L, 2, 0.3), sel: R107, color: GREEN },
       { a: s(L, 3, 1.2), z: e(L, 3, 0.3), sel: R101, color: GREEN },
-      { a: s(L, 4, 1.1), z: c(L, 4, 1, 0.9), sel: R72, color: GREEN },
-      { a: c(L, 4, 1, 1.0), z: e(L, 4, 0.3), sel: R66, color: GREEN },
+      { a: s(L, 4, 1.1), z: t66 - 1.2, sel: R72, color: GREEN },
+      { a: t66, z: e(L, 4, 0.3), sel: R66, color: GREEN },
       { a: s(L, 5, 1.0), z: e(L, 5, 0.4), sel: TWOWK, color: RED },
     ],
     zoom: [
       { a: s(L, 2, 1.2), z: e(L, 3, 0.1), sel: R107, k: 1.2 },
-      { a: s(L, 4, 1.1), z: e(L, 4, 0.1), sel: R72, k: 1.2 },
+      { a: s(L, 4, 1.1), z: t66 - 1.2, sel: R72, k: 1.2 },
+      { a: t66, z: e(L, 4, 0.1), sel: R66, k: 1.2 },
       { a: s(L, 5, 1.0), z: e(L, 5, 0.1), sel: TWOWK, k: 1.3 },
     ],
     cursor: [
@@ -166,5 +170,6 @@ module.exports = {
       { at: s(L, 4, 1.0), sel: R72, dx: 320 },
       { at: s(L, 5, 0.9), sel: TWOWK, dx: 160 },
     ],
-  }),
+    };
+  },
 };

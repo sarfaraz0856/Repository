@@ -90,9 +90,9 @@ L = [
   "Online bhi isi form ki detail bharni hoti hai, to ek baar iska Part E dekh lijiye.",
   "Online you fill in the same form's details, so take a look at its Part E."),
 
- ("MP", "ये रहा फॉर्म नाइंटी थ्री का पार्ट ई, रिप्रेज़ेंटेटिव असेसी।",
-  "Ye raha Form 93 ka Part E, Representative Assessee.",
-  "Here is Part E of Form 93: Representative Assessee."),
+ ("MP", "ये रहा फॉर्म नाइंटी थ्री का पार्ट ई, जिसे रिप्रेज़ेंटेटिव असेसी कहते हैं।",
+  "Ye raha Form 93 ka Part E, jise Representative Assessee kehte hain.",
+  "Here is Part E of Form 93, the Representative Assessee part."),
  ("MP", "फॉर्म में क्लियर लिखा है, अगर एप्लीकेंट माइनर है, तो ये पार्ट भरना कंपलसरी है।",
   "Form mein clear likha hai, agar applicant minor hai, to ye part bharna compulsory hai.",
   "The form states clearly that this part is mandatory if the applicant is a minor."),

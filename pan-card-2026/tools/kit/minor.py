@@ -51,7 +51,17 @@ RELATED = ["PAN Card online apply video: [yahan apne PAN Card Apply video ka lin
            "PAN Card correction video: [yahan apne PAN Card Correction video ka link dalein]",
            "PAN Card status check video: [yahan apne PAN Card Status Check video ka link dalein]",
            "Reprint PAN Card video: [yahan apne Reprint PAN Card video ka link dalein]"]
-CHAP = [("0:00", "Intro")]
+CHAP = [
+    ("0:00", "Intro"),
+    ("0:18", "Minor ka PAN kaise banta hai"),
+    ("0:50", "Documents kya kya lagenge"),
+    ("1:28", "Form 93 kahan se download kare"),
+    ("1:41", "Part E - parent ki detail"),
+    ("2:06", "Online apply ka process"),
+    ("2:48", "Fees kitni lagti hai"),
+    ("3:15", "Kaam ki 4 tips"),
+    ("3:35", "Recap"),
+]
 STEPS_HEAD = "Steps"; STEPS_NUM = True
 STEPS = ["Documents taiyar karein: bachche ka Aadhaar, parent ka Aadhaar / voter ID, aur date of birth ka proof",
          "1 October 2023 ya uske baad janme bachche ke liye municipal birth certificate compulsory hai",
