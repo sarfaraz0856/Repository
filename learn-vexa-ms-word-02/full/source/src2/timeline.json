@@ -1,0 +1,495 @@
+{
+"beats": {
+"h1": {
+"s": 0.6,
+"d": 4.36,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/h1.wav"
+},
+"h2": {
+"s": 5.31,
+"d": 7.388,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/h2.wav"
+},
+"h3": {
+"s": 13.048,
+"d": 4.454,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/h3.wav"
+},
+"h4": {
+"s": 17.852,
+"d": 6.645,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/h4.wav"
+},
+"h5": {
+"s": 24.847,
+"d": 6.213,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/h5.wav"
+},
+"h6": {
+"s": 31.41,
+"d": 8.075,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/h6.wav"
+},
+"w1": {
+"s": 40.734,
+"d": 2.182,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/w1.wav"
+},
+"w2": {
+"s": 43.266,
+"d": 8.936,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/w2.wav"
+},
+"w3": {
+"s": 52.552,
+"d": 9.122,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/w3.wav"
+},
+"st1": {
+"s": 62.924,
+"d": 4.38,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/st1.wav"
+},
+"st2": {
+"s": 67.654,
+"d": 3.985,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/st2.wav"
+},
+"st3": {
+"s": 71.99,
+"d": 4.193,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/st3.wav"
+},
+"st4": {
+"s": 76.533,
+"d": 4.433,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/st4.wav"
+},
+"t1": {
+"s": 82.216,
+"d": 3.479,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/t1.wav"
+},
+"t2": {
+"s": 86.045,
+"d": 4.495,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/t2.wav"
+},
+"t3": {
+"s": 90.89,
+"d": 4.819,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/t3.wav"
+},
+"t4": {
+"s": 96.059,
+"d": 5.782,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/t4.wav"
+},
+"ps1": {
+"s": 103.091,
+"d": 3.059,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ps1.wav"
+},
+"ps2": {
+"s": 106.499,
+"d": 3.307,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ps2.wav"
+},
+"ps3": {
+"s": 110.156,
+"d": 6.071,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ps3.wav"
+},
+"ps4": {
+"s": 116.577,
+"d": 4.33,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ps4.wav"
+},
+"nm1": {
+"s": 122.157,
+"d": 2.845,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/nm1.wav"
+},
+"nm2": {
+"s": 125.941,
+"d": 5.337,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/nm2.wav"
+},
+"nm3": {
+"s": 131.629,
+"d": 3.405,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/nm3.wav"
+},
+"nm4": {
+"s": 135.384,
+"d": 7.719,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/nm4.wav"
+},
+"nm5": {
+"s": 144.293,
+"d": 4.752,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/nm5.wav"
+},
+"nm6": {
+"s": 151.745,
+"d": 4.335,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/nm6.wav"
+},
+"nm7": {
+"s": 156.431,
+"d": 7.248,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/nm7.wav"
+},
+"hl1": {
+"s": 164.929,
+"d": 5.212,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/hl1.wav"
+},
+"hl2": {
+"s": 170.491,
+"d": 4.465,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/hl2.wav"
+},
+"hl3": {
+"s": 175.307,
+"d": 3.682,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/hl3.wav"
+},
+"hl4": {
+"s": 179.339,
+"d": 7.119,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/hl4.wav"
+},
+"hl5": {
+"s": 186.808,
+"d": 4.962,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/hl5.wav"
+},
+"co1": {
+"s": 193.02,
+"d": 6.223,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/co1.wav"
+},
+"co2": {
+"s": 199.594,
+"d": 5.103,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/co2.wav"
+},
+"co3": {
+"s": 205.047,
+"d": 6.212,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/co3.wav"
+},
+"co4": {
+"s": 212.059,
+"d": 3.76,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/co4.wav"
+},
+"ed1": {
+"s": 217.069,
+"d": 6.532,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ed1.wav"
+},
+"ed2": {
+"s": 223.951,
+"d": 6.574,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ed2.wav"
+},
+"ed3": {
+"s": 230.875,
+"d": 3.16,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ed3.wav"
+},
+"ed4": {
+"s": 234.384,
+"d": 7.973,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ed4.wav"
+},
+"ed5": {
+"s": 242.708,
+"d": 5.262,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ed5.wav"
+},
+"ed6": {
+"s": 248.32,
+"d": 4.306,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ed6.wav"
+},
+"td1": {
+"s": 253.876,
+"d": 3.429,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/td1.wav"
+},
+"td2": {
+"s": 257.656,
+"d": 4.59,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/td2.wav"
+},
+"td3": {
+"s": 262.596,
+"d": 5.973,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/td3.wav"
+},
+"sk1": {
+"s": 269.819,
+"d": 4.679,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sk1.wav"
+},
+"sk2": {
+"s": 274.848,
+"d": 2.392,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sk2.wav"
+},
+"sk3": {
+"s": 277.589,
+"d": 4.137,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sk3.wav"
+},
+"sk4": {
+"s": 282.857,
+"d": 3.04,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sk4.wav"
+},
+"sk5": {
+"s": 286.247,
+"d": 4.486,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sk5.wav"
+},
+"tr1": {
+"s": 291.983,
+"d": 2.398,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/tr1.wav"
+},
+"tr2": {
+"s": 295.981,
+"d": 4.254,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/tr2.wav"
+},
+"tr3": {
+"s": 303.095,
+"d": 3.384,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/tr3.wav"
+},
+"tr4": {
+"s": 306.829,
+"d": 5.943,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/tr4.wav"
+},
+"pd1": {
+"s": 314.022,
+"d": 4.236,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/pd1.wav"
+},
+"pd2": {
+"s": 318.608,
+"d": 5.083,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/pd2.wav"
+},
+"pd3": {
+"s": 324.041,
+"d": 6.935,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/pd3.wav"
+},
+"pd4": {
+"s": 331.326,
+"d": 6.998,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/pd4.wav"
+},
+"pd5": {
+"s": 338.674,
+"d": 6.797,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/pd5.wav"
+},
+"pd6": {
+"s": 345.821,
+"d": 5.213,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/pd6.wav"
+},
+"dc1": {
+"s": 352.284,
+"d": 2.382,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/dc1.wav"
+},
+"dc2": {
+"s": 355.086,
+"d": 2.538,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/dc2.wav"
+},
+"dc3": {
+"s": 359.265,
+"d": 2.988,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/dc3.wav"
+},
+"dc4": {
+"s": 363.173,
+"d": 4.716,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/dc4.wav"
+},
+"fh1": {
+"s": 369.139,
+"d": 3.69,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/fh1.wav"
+},
+"fh2": {
+"s": 373.179,
+"d": 10.774,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/fh2.wav"
+},
+"fh3": {
+"s": 384.303,
+"d": 2.879,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/fh3.wav"
+},
+"fh4": {
+"s": 387.532,
+"d": 5.958,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/fh4.wav"
+},
+"fh5": {
+"s": 393.841,
+"d": 5.137,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/fh5.wav"
+},
+"fh6": {
+"s": 399.327,
+"d": 5.167,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/fh6.wav"
+},
+"fh7": {
+"s": 411.554,
+"d": 5.892,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/fh7.wav"
+},
+"ph1": {
+"s": 418.696,
+"d": 5.433,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ph1.wav"
+},
+"ph2": {
+"s": 424.479,
+"d": 6.604,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ph2.wav"
+},
+"ph3": {
+"s": 431.432,
+"d": 3.736,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ph3.wav"
+},
+"ph4": {
+"s": 435.518,
+"d": 5.532,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ph4.wav"
+},
+"ph5": {
+"s": 441.401,
+"d": 5.819,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ph5.wav"
+},
+"ph6": {
+"s": 447.569,
+"d": 7.108,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ph6.wav"
+},
+"ph7": {
+"s": 455.028,
+"d": 5.492,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/ph7.wav"
+},
+"fc1": {
+"s": 461.77,
+"d": 2.982,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/fc1.wav"
+},
+"fc2": {
+"s": 465.102,
+"d": 5.923,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/fc2.wav"
+},
+"fc3": {
+"s": 471.374,
+"d": 4.26,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/fc3.wav"
+},
+"sv1": {
+"s": 476.884,
+"d": 3.939,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sv1.wav"
+},
+"sv2": {
+"s": 481.173,
+"d": 7.4,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sv2.wav"
+},
+"sv3": {
+"s": 488.923,
+"d": 7.022,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sv3.wav"
+},
+"sv4": {
+"s": 496.294,
+"d": 5.122,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sv4.wav"
+},
+"sv5": {
+"s": 501.766,
+"d": 3.07,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sv5.wav"
+},
+"sv6": {
+"s": 505.876,
+"d": 6.991,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/sv6.wav"
+},
+"tp1": {
+"s": 514.117,
+"d": 2.518,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/tp1.wav"
+},
+"tp2": {
+"s": 516.985,
+"d": 6.526,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/tp2.wav"
+},
+"tp3": {
+"s": 523.862,
+"d": 4.678,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/tp3.wav"
+},
+"tp4": {
+"s": 528.89,
+"d": 3.997,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/tp4.wav"
+},
+"tp5": {
+"s": 533.237,
+"d": 7.118,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/tp5.wav"
+},
+"rc1": {
+"s": 541.605,
+"d": 5.313,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/rc1.wav"
+},
+"rc2": {
+"s": 547.268,
+"d": 5.966,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/rc2.wav"
+},
+"rc3": {
+"s": 553.584,
+"d": 6.061,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/rc3.wav"
+},
+"rc4": {
+"s": 559.995,
+"d": 8.436,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/rc4.wav"
+},
+"rc5": {
+"s": 568.781,
+"d": 6.008,
+"wav": "/tmp/claude-0/s/806278690135/scratchpad/ep02/full/final/rc5.wav"
+}
+},
+"total": 576.14
+}

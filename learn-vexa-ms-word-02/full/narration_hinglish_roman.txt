@@ -1,0 +1,98 @@
+h1	Kya aapko pata hai, ki kisi bhi job ke liye, company sabse pehle aapka Resume dekhti hai?
+h2	Aur aksar, ek resume ko dekhne ke liye, bas kuch hi second milte hain.
+h3	Agar resume saaf aur professional hai, toh interview call aane ke chance bahut badh jaate hain.
+h4	Aaj ke is video mein, hum Microsoft Word mein, ek professional resume bilkul zero se banayenge. Welcome to LEARN VEXA!
+h5	Hum page setup, border line, table, bullets, photo, aur PDF, sab kuch step by step karenge.
+h6	Video ke end tak, aapke paas ek aisa resume hoga, jise aap seedhe job ke liye bhej sakte hain. Chaliye shuru karte hain!
+w1	Sabse pehle samajhte hain, ki resume hota kya hai.
+w2	Resume ek ya do page ka document hota hai, jisme aapki padhai, skills, aur experience ki jaankari hoti hai.
+w3	Aam bolchaal mein log ise CV, ya Biodata bhi keh dete hain. Freshers ke liye, ek page ka resume sabse accha rehta hai.
+st1	Ek acche resume mein, ye sections hote hain.
+st2	Sabse upar naam, phone number, email, aur pata. Saath mein ek photo.
+st3	Uske baad Career Objective, Education aur Skills. Phir Training aur Experience.
+st4	Aur last mein, Personal Details, aur Declaration. Hum isi order mein resume banayenge.
+t1	Word mein resume ke liye, ready-made templates bhi milte hain.
+t2	Word kholkar, More templates par click kijiye, aur Resumes and Cover Letters chuniye.
+t3	Yahan bahut saare designs hain. Kisi par bhi click karke, aap apni details bhar sakte hain.
+t4	Lekin aaj hum Blank document se, khud apna resume banayenge, taaki aap har step acche se samajh sakein.
+ps1	Blank document khul gaya. Sabse pehle page setup karte hain.
+ps2	Layout tab mein jaakar, Margins par click kijiye, aur Narrow chuniye.
+ps3	Narrow margin se page par zyada jagah milti hai, aur poora resume ek page mein aa jaata hai.
+ps4	Phir Size mein, A4 size chun lijiye. Bharat mein zyadatar yahi page use hota hai.
+nm1	Ab Home tab par aakar, sabse upar apna naam type karte hain.
+nm2	Naam ko select kijiye, aur font size 26 kar dijiye. Naam hamesha sabse bada aur saaf dikhna chahiye.
+nm3	Bold kijiye, aur Font Color mein ek dark blue color chun lijiye.
+nm4	Naam ke neeche, ek chhoti si line mein bataiye, ki aap kya hain. Jaise, B.Com Graduate, aur Accounts Assistant.
+nm5	Phir apna phone number, email ID, aur pata, alag alag line mein type kijiye.
+nm6	Dhyan rakhiye, email ID professional honi chahiye, jaise aapka naam dot surname.
+nm7	In teen lines ko select karke, No Spacing style laga dete hain, taaki lines paas paas aa jaayein.
+hl1	Ab contact details ke neeche, ek seedhi line daalte hain, jo resume ko professional look deti hai.
+hl2	Cursor ko pata wali line par rakhiye. Home tab mein, Borders ke arrow par click kijiye.
+hl3	Aur Bottom Border chuniye. Dekhiye, poori chaudai mein ek line aa gayi.
+hl4	Ye draw ki hui line nahi hai, balki paragraph ka border hai, isliye ye hamesha text ke saath sahi jagah par rehti hai.
+hl5	Ek shortcut bhi hai. Khaali line mein teen hyphen type karke Enter dabaiye, toh bhi aisi line ban jaati hai.
+co1	Ab neeche wali khaali line mein, pehla section likhte hain, Career Objective.
+co2	Section headings ko capital letters mein likhna accha rehta hai. Inki formatting hum baad mein ek saath karenge.
+co3	Iske neeche, do teen lines mein likhiye, ki aap kaisi job chahte hain, aur company ke liye kya kar sakte hain.
+co4	Paragraph ko Justify kar dijiye, taaki dono taraf se text seedha dikhe.
+ed1	Agla section hai Education. Padhai ki details ke liye, table sabse acchi rehti hai.
+ed2	Education heading type karke, Enter dabaiye. Phir Insert tab mein, Table par click kijiye.
+ed3	Grid mein, 4 columns aur 4 rows select kijiye.
+ed4	Pehli row mein headings likhiye. Qualification, Board ya University, Year, aur Marks.
+ed5	Agle cell mein jaane ke liye Tab key dabaiye. Ab neeche ki rows mein, apni degree ki details bhariye.
+ed6	Sabse latest degree sabse upar likhiye. Pehle B.Com, phir 12th, aur phir 10th.
+td1	Table ke andar click karte hi, upar Table Design tab aa jaata hai.
+td2	Table Styles mein se, ek simple blue style chun lete hain. Header row apne aap highlight ho gayi.
+td3	Resume mein bahut zyada colors mat daaliye. Ek ya do colors hi kaafi hain.
+sk1	Ab Skills section. Table ke neeche click karke, Skills heading type karte hain.
+sk2	Phir apni skills, ek ek line mein likhiye.
+sk3	MS Office, Tally Prime with GST, Typing Speed, aur Communication Skills.
+sk4	In lines ko select kijiye, aur Bullets ke arrow par click kijiye.
+sk5	Bullet Library se, ye arrow wala bullet chunte hain. Resume mein ye kaafi accha dikhta hai.
+tr1	Iske baad, Training and Experience section banate hain.
+tr2	Fresher hain, toh computer course, certificate, ya internship yahan likhiye.
+tr3	Bullets button par click karte hi, wahi arrow bullet lag jaata hai.
+tr4	Job experience ho, toh company ka naam, post, aur kitne samay kaam kiya, ye zaroor likhiye.
+pd1	Ab Personal Details. Yahan ek pro trick use karte hain, bina border wali table.
+pd2	Heading ke neeche, 2 columns, aur 4 rows ki table insert kijiye.
+pd3	Left column mein label, aur right column mein details bhariye. Jaise Father's Name, Date of Birth, Languages, aur Hobbies.
+pd4	Ab poori table select kijiye. Table Design mein, Borders par click karke, No Border chuniye.
+pd5	Dekhiye, borders gayab ho gaye, lekin text do column mein ekdam seedha align hai.
+pd6	Ye halki dotted lines sirf screen par dikhti hain. Print ya PDF mein ye nahi aatin.
+dc1	Aur aakhiri section hai, Declaration.
+dc2	Isme likhte hain, ki upar di gayi saari jaankari sahi hai.
+dc3	Neeche Date aur Place likhiye, aur apna naam right side mein.
+dc4	Naam wali line par click karke, Align Right kar dijiye. Ctrl + R se bhi ye ho jaata hai.
+fh1	Ab saare section headings ko, ek jaisa professional look dete hain.
+fh2	Pehle Career Objective heading ko select kijiye. Ise Bold kijiye, size 12 kijiye, aur naam wala blue color dijiye.
+fh3	Phir Borders se, iske neeche bhi Bottom Border laga dijiye.
+fh4	Line Spacing mein, Add Space Before Paragraph chuniye, taaki har section ke upar thodi jagah rahe.
+fh5	Ab yahi formatting baaki headings par lagaani hai. Iske liye Format Painter par double click kijiye.
+fh6	Double click karne se Format Painter ON rehta hai. Ab ek ek karke, har heading par drag karte jaaiye.
+fh7	Saari headings ek jaisi ho gayin. Kaam poora hone par, Esc dabakar Format Painter band kar dijiye.
+ph1	Ab resume mein apni photo lagate hain. Scroll karke upar chalte hain.
+ph2	Cursor ko naam ki shuruaat mein rakhiye. Phir Insert tab mein, Pictures, aur This Device par click kijiye.
+ph3	Apni passport size photo chuniye, aur Insert dabaiye.
+ph4	Photo line ke andar aa gayi, aur naam side mein khisak gaya. Ise theek karne ke liye, Wrap Text use karte hain.
+ph5	Picture Format tab mein, Wrap Text par click kijiye, aur Square chuniye.
+ph6	Ab photo ko aasani se kahin bhi drag kar sakte hain. Ise upar right side mein le jaate hain.
+ph7	Corner se drag karke size thoda chhota kijiye, aur Picture Border se ek patli border laga dijiye.
+fc1	Resume lagbhag taiyaar hai. Ab ek baar poora page check karte hain.
+fc2	Spelling ki koi galti nahi honi chahiye. Laal line dikhe, toh right click karke use theek kijiye.
+fc3	Phir Ctrl + P dabakar, Print Preview mein dekhiye, ki sab kuch ek hi page mein aa raha hai.
+sv1	Ab resume ko save karte hain. Ctrl + S dabaiye, aur Browse par click kijiye.
+sv2	File ka naam professional rakhiye, jaise Priya Sharma Resume. Phir save kijiye.
+sv3	Company ko resume bhejna ho, toh PDF sabse sahi rehta hai, kyunki PDF ka design, kisi bhi mobile ya computer par nahi bigadta.
+sv4	File mein jaakar, Save As, aur Browse par click kijiye. Save as type mein, PDF chuniye.
+sv5	Open file after publishing par tick lagaiye, aur Save dabaiye.
+sv6	Dekhiye, hamara resume PDF ban kar khul gaya. Ab ise email kar sakte hain, ya job portal par upload kar sakte hain.
+tp1	Jaate jaate, resume ke kuch zaroori tips.
+tp2	Pehla, resume ko ek page mein rakhiye, aur simple font use kijiye, jaise Calibri ya Arial.
+tp3	Doosra, koi bhi galat jaankari mat likhiye. Interview mein, inhi cheezon ke baare mein sawaal poochhe jaate hain.
+tp4	Teesra, har job ke hisaab se, Career Objective aur Skills ko thoda badal lijiye.
+tp5	Aur chautha, bhejne se pehle, phone number aur email, do baar check kar lijiye.
+rc1	Toh dosto, aaj humne Word mein, ek poora professional resume banaya.
+rc2	Page setup, border line, table, custom bullets, Format Painter, photo, aur PDF.
+rc3	Aaj ki practice, aap apni details ke saath, apna khud ka resume banaiye.
+rc4	Next video mein hum seekhenge, Word mein professional Cover Letter, aur Job Application kaise likhte hain.
+rc5	Agar video pasand aaya ho, toh like kijiye, share kijiye, aur LEARN VEXA ko subscribe zaroor kijiye. Thank you!
