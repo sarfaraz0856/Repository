@@ -2,7 +2,7 @@
 PAN kits' YouTube research; keyword numbers were not available for this topic (see RESEARCH_NOTE).
 Facts: Protean's reprint page and the official "Guidelines for reprint of PAN card through separate online link"."""
 from common import AI, UPLOAD_BASE
-NAME = "REPRINT PAN CARD"; NAME_EN = "Reprint PAN Card Online"; LENGTH = "LENGTH_TBD"
+NAME = "REPRINT PAN CARD"; NAME_EN = "Reprint PAN Card Online"; LENGTH = "3 मिनट 19 सेकंड"
 THUMB_FILE = "pan-card-reprint-thumbnail-{i}.jpg"
 SUB = "रिसर्च: वेब सर्च + Protean की ऑफिशियल साइट, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -45,7 +45,10 @@ LINKS = ["Reprint PAN card (official form): https://onlineservices.proteantech.i
 RELATED = ["PAN Card correction video: [yahan apne PAN Card Correction video ka link dalein]",
            "PAN Card status check video: [yahan apne PAN Card Status Check video ka link dalein]",
            "e-PAN Card download video: [yahan apne e-PAN Download video ka link dalein]"]
-CHAP = [("0:00", "Intro")]
+CHAP = [("0:00", "Intro"), ("0:17", "Reprint ka matlab kya hai"), ("0:29", "Fees – Rs 50 aur Rs 959"),
+        ("0:41", "Ye option kinke liye hai"), ("0:58", "Protean website par Reprint wala section"),
+        ("1:12", "Reprint ka form bharna"), ("1:46", "Consent, captcha aur Submit"), ("2:01", "OTP kahan aayega"),
+        ("2:25", "Payment aur Acknowledgement Number"), ("2:42", "Kaam ki baatein")]
 STEPS_HEAD = "Steps"; STEPS_NUM = True
 STEPS = ["Protean ki PAN services page kholein aur Reprint of PAN Card wale section tak scroll karein",
          "Us section mein \"here\" wale link par click karein – reprint ka form khulta hai",
