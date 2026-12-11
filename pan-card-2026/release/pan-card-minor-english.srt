@@ -1,0 +1,336 @@
+1
+00:00:00,318 --> 00:00:04,724
+Can a child have a PAN card? Yes, absolutely,
+and you can apply online from home.
+
+2
+00:00:05,145 --> 00:00:08,353
+In this video I'll show the process
+of applying for a PAN for a minor,
+
+3
+00:00:08,393 --> 00:00:10,952
+that is a child under 18, on
+Protean's official website.
+
+4
+00:00:11,374 --> 00:00:13,277
+Which documents you need, what the fee is,
+
+5
+00:00:13,317 --> 00:00:17,348
+and where the parent's details go in the form:
+I'll cover it all, so watch till the end.
+
+6
+00:00:18,388 --> 00:00:19,994
+First, let's get one thing clear.
+
+7
+00:00:20,415 --> 00:00:22,923
+Under section 303 of the
+Income Tax Act, 2025,
+
+8
+00:00:22,963 --> 00:00:26,302
+a minor may be represented through
+a Representative Assessee.
+
+9
+00:00:26,724 --> 00:00:29,027
+In plain words, the PAN
+is in the child's name,
+
+10
+00:00:29,067 --> 00:00:31,120
+and the parent or guardian fills the form.
+
+11
+00:00:31,542 --> 00:00:34,130
+That parent is the Representative
+Assessee in the form,
+
+12
+00:00:34,170 --> 00:00:36,184
+and their details have
+to be given as well.
+
+13
+00:00:36,605 --> 00:00:40,925
+The application carries the child's own details:
+name, date of birth and Aadhaar, all the child's.
+
+14
+00:00:41,347 --> 00:00:45,325
+This PAN can later be asked for in investments
+or bank-related work in the child's name.
+
+15
+00:00:45,747 --> 00:00:49,339
+And remember, a child also gets only one
+PAN; holding more than one PAN is illegal.
+
+16
+00:00:50,561 --> 00:00:52,403
+Now let's see which documents are needed.
+
+17
+00:00:54,561 --> 00:00:58,940
+The documents page on Protean's site is
+open; it carries the full list for Form 93.
+
+18
+00:00:59,362 --> 00:01:01,304
+At the top of the list
+is the Aadhaar card,
+
+19
+00:01:01,344 --> 00:01:03,470
+which works as both
+identity and address proof.
+
+20
+00:01:03,892 --> 00:01:06,061
+Listen carefully to one rule
+about proof of date of birth.
+
+21
+00:01:06,619 --> 00:01:09,057
+For children born on or
+after 1 October 2023,
+
+22
+00:01:09,097 --> 00:01:12,471
+a birth certificate from the
+municipal authority is mandatory.
+
+23
+00:01:12,893 --> 00:01:15,948
+Now read Note 1: for a minor,
+besides the child's Aadhaar,
+
+24
+00:01:15,988 --> 00:01:20,111
+any listed document of any parent or
+guardian is treated as proof of identity.
+
+25
+00:01:20,533 --> 00:01:23,867
+And Note 3 says the same document is
+accepted as proof of address too.
+
+26
+00:01:24,289 --> 00:01:28,171
+So the child's Aadhaar plus the
+parent's Aadhaar or voter ID is enough.
+
+27
+00:01:29,393 --> 00:01:32,367
+Now let's see where the parent's
+details go in the form.
+
+28
+00:01:32,789 --> 00:01:36,383
+Protean's downloads section has
+the official PDF of Form 93.
+
+29
+00:01:36,971 --> 00:01:40,699
+Online you fill in the same form's
+details, so take a look at its Part E.
+
+30
+00:01:41,739 --> 00:01:45,365
+Here is Part E of Form 93, the
+Representative Assessee part.
+
+31
+00:01:45,786 --> 00:01:49,679
+The form states clearly that this part is
+mandatory if the applicant is a minor.
+
+32
+00:01:50,101 --> 00:01:53,195
+Here go the parent's first name,
+middle name and last name.
+
+33
+00:01:53,617 --> 00:01:57,341
+Then the parent's PAN number, and if
+there is no PAN, the Aadhaar number.
+
+34
+00:01:57,763 --> 00:02:02,368
+After that the parent's address, mobile
+number and e-mail ID, all three mandatory.
+
+35
+00:02:02,790 --> 00:02:05,811
+And the declaration at the bottom is signed
+by the parent, on behalf of the child.
+
+36
+00:02:07,033 --> 00:02:08,947
+Now let's open the
+online application page.
+
+37
+00:02:10,305 --> 00:02:14,179
+This is the first page of a new PAN
+application on Protean's online services.
+
+38
+00:02:14,601 --> 00:02:17,936
+In Application Type pick Form
+93; it is for Indian citizens.
+
+39
+00:02:18,783 --> 00:02:21,331
+In the name boxes enter the
+child's name, not the parent's.
+
+40
+00:02:23,328 --> 00:02:26,132
+Write the name exactly as it
+appears on the child's Aadhaar.
+
+41
+00:02:26,554 --> 00:02:28,474
+In date of birth, enter
+the child's date of birth.
+
+42
+00:02:29,463 --> 00:02:32,124
+It's better to give the parent's
+e-mail and mobile here,
+
+43
+00:02:32,164 --> 00:02:34,729
+because the token number and
+all updates come to them.
+
+44
+00:02:35,151 --> 00:02:36,720
+Tick the consent box below.
+
+45
+00:02:37,696 --> 00:02:39,115
+Then complete the captcha step.
+
+46
+00:02:40,060 --> 00:02:42,546
+As soon as you submit, a token
+number appears on screen,
+
+47
+00:02:42,586 --> 00:02:44,396
+with which you can finish the form later.
+
+48
+00:02:44,818 --> 00:02:48,224
+We are not submitting the form here; we
+are only showing you where the button is.
+
+49
+00:02:49,445 --> 00:02:50,640
+Now let's talk about the fee.
+
+50
+00:02:52,718 --> 00:02:55,523
+The introduction page on Protean
+carries the full fee list,
+
+51
+00:02:55,563 --> 00:02:57,115
+and all these fees include taxes.
+
+52
+00:02:57,537 --> 00:03:00,556
+If you want the physical PAN card at
+an Indian address and are posting the
+
+53
+00:03:00,596 --> 00:03:02,665
+documents, the fee is one
+hundred and seven rupees.
+
+54
+00:03:03,086 --> 00:03:05,513
+And in paperless mode, where
+the documents go online,
+
+55
+00:03:05,553 --> 00:03:07,514
+the same fee is one
+hundred and one rupees.
+
+56
+00:03:07,935 --> 00:03:09,968
+If you don't want the card
+and only want the e-PAN,
+
+57
+00:03:10,008 --> 00:03:12,000
+the fee is lower: seventy-two
+or sixty-six rupees.
+
+58
+00:03:12,845 --> 00:03:14,635
+And the card normally
+takes two weeks to arrive.
+
+59
+00:03:15,675 --> 00:03:16,606
+Now a few useful points.
+
+60
+00:03:17,028 --> 00:03:20,250
+A minor's PAN card carries no photograph
+and no signature; the word Minor is
+
+61
+00:03:20,290 --> 00:03:21,495
+printed where the photo goes.
+
+62
+00:03:21,916 --> 00:03:23,308
+And when the child turns 18,
+
+63
+00:03:23,348 --> 00:03:26,479
+the PAN has to be updated to add
+the photograph and signature.
+
+64
+00:03:26,901 --> 00:03:30,199
+The parent's identity proof and
+address proof must also be given.
+
+65
+00:03:30,621 --> 00:03:33,794
+And both the mother's and the father's
+names have to be filled in the form,
+
+66
+00:03:33,834 --> 00:03:35,079
+except in single-parent cases.
+
+67
+00:03:36,119 --> 00:03:39,293
+So friends, this is how you can apply
+for your child's PAN card from home.
+
+68
+00:03:39,715 --> 00:03:40,872
+The correction, status check,
+
+69
+00:03:40,912 --> 00:03:44,629
+e-PAN download and reprint videos are on the
+channel too; the links are in the description.
+
+70
+00:03:45,051 --> 00:03:50,111
+If you liked the video, please like and share,
+and subscribe to Service Queries. Thank you!
+

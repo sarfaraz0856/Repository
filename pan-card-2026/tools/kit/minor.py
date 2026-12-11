@@ -3,7 +3,7 @@
 Facts: Protean's own pages (PAN General FAQ, Documents to be submitted, PAN introduction), the official
 Form No. 93 PDF, and Protean's articles on the minor PAN card."""
 from common import AI, UPLOAD_BASE
-NAME = "BACHCHE KA PAN CARD (MINOR)"; NAME_EN = "Minor PAN Card Online Apply"; LENGTH = "LENGTH_PLACEHOLDER"
+NAME = "BACHCHE KA PAN CARD (MINOR)"; NAME_EN = "Minor PAN Card Online Apply"; LENGTH = "3:51"
 THUMB_FILE = "pan-card-minor-thumbnail-{i}.jpg"
 SUB = "रिसर्च: वेब सर्च + Protean की ऑफिशियल साइट, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -36,29 +36,29 @@ ALT = ["Minor PAN Card Online Apply Kaise Kare | Bachche Ka PAN Card | Documents
        "Kya Bachche Ka PAN Card Ban Sakta Hai? | Minor PAN Card Full Process | Protean NSDL Official Site",
        "Bachche Ka PAN Card Online | Representative Assessee Kya Hota Hai | Minor PAN Card Step By Step"]
 DESC_TOP = ("Kya bachche ka bhi PAN card ban sakta hai? Haan – minor yani 18 saal se kam umar ke bachche ka PAN online apply ho jata hai. "
-            "Is video mein Protean (NSDL) ki official website se poora process dikhaya hai: documents kaun se lagte hain, fees kitni hai, "
-            "aur official Form 93 ke Part E mein parent (Representative Assessee) ki detail kahan bharni hai.\n\n"
-            "PAN bachche ke naam par banta hai, par form parent ya guardian bharte hain. Minor ke card par photo aur "
-            "signature print nahi hote – 18 saal ke baad update karwana padta hai.\n\n"
-            "बच्चे का पैन कार्ड ऑनलाइन कैसे बनवाएं – डॉक्यूमेंट, फीस और पूरा प्रोसेस।")
+            "Is video mein Protean (NSDL) ki official site se poora process hai: documents, fees, aur Form 93 ke "
+            "Part E mein parent (Representative Assessee) ki detail kahan bharni hai.\n\n"
+            "PAN bachche ke naam par banta hai par form parent bharte hain. Minor ke card par photo aur signature "
+            "print nahi hote – 18 saal ke baad update karwana padta hai.\n\n"
+            "बच्चे का पैन कार्ड ऑनलाइन कैसे बनवाएं – पूरा प्रोसेस।")
 LINKS = ["New PAN application (Form 93): https://onlineservices.proteantech.in/paam/endUserRegisterContact.html",
          "Documents to be submitted: https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
          "Form No. 93 (official PDF): https://tinpan.proteantech.in/downloads/pan/download/Form%2093.pdf",
          "Fees aur processing time: https://tinpan.proteantech.in/services/pan/pan-introduction.html",
          "Status check: https://tin.tin.proteantech.in/pantan/StatusTrack.html",
          "Protean helpline: 020-27218080 (7 am – 11 pm)"]
-RELATED = ["PAN Card online apply video: [yahan apne PAN Card Apply video ka link dalein]",
-           "PAN Card correction video: [yahan apne PAN Card Correction video ka link dalein]",
-           "PAN Card status check video: [yahan apne PAN Card Status Check video ka link dalein]",
-           "Reprint PAN Card video: [yahan apne Reprint PAN Card video ka link dalein]"]
+RELATED = ["PAN Card online apply video: [yahan iska link dalein]",
+           "PAN Card correction video: [yahan iska link dalein]",
+           "PAN Card status check video: [yahan iska link dalein]",
+           "Reprint PAN Card video: [yahan iska link dalein]"]
 CHAP = [
     ("0:00", "Intro"),
     ("0:18", "Minor ka PAN kaise banta hai"),
-    ("0:50", "Documents kya kya lagenge"),
-    ("1:28", "Form 93 kahan se download kare"),
+    ("0:50", "Documents kya lagenge"),
+    ("1:28", "Form 93 download kahan se"),
     ("1:41", "Part E - parent ki detail"),
     ("2:06", "Online apply ka process"),
-    ("2:48", "Fees kitni lagti hai"),
+    ("2:48", "Fees kitni hai"),
     ("3:15", "Kaam ki 4 tips"),
     ("3:35", "Recap"),
 ]
