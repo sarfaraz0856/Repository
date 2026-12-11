@@ -238,7 +238,40 @@ module.exports = () => {
     `<div id="cr_ackt" style="max-width:720px">` + tbl([['Acknowledgement Number (15 digits)', `<b id="cr_ackn" style="font-size:16px;letter-spacing:.5px">881030219876543</b>`], ['PAN', CRPAN], ['Applicant Name', 'AMIT KUMAR VERMA'], ['Acknowledgement receipt', '<span id="cr_ackm">PDF sent to your Email ID</span>'], ['Mode', '<span id="cr_ackp">e-Sign (paperless) — no need to send physical documents</span>']]) + `</div>` +
     `<div style="padding:8px 0 4px"><button class="btn btn-primary" id="b_dl">Download PDF</button></div>`);
 
-  const TITLES = { token: 'Online PAN application', gateway: 'Payment', receipt: 'Online PAN application', ep_details: 'Get e-PAN Card', ep_otp: 'Get e-PAN Card', ep_dl: 'Get e-PAN Card', ep_pay: 'Get e-PAN Card' };
+  // ---- Reprint of PAN card: the screens that open only after a real Submit (captcha + OTP + payment).
+  // Rebuilt from Protean's own reprint page and from "Guidelines for reprint of PAN card through separate online
+  // link" (same steps, same order). No OTP is ever requested and no payment is ever made.
+  P.rp_otp = () => box(
+    `<div style="font-size:15px;color:#333;margin-bottom:10px">Please verify the details below and select the mode on which you want to receive the One Time Password (OTP).</div>` +
+    `<table class="table table-bordered" style="background:#fff;font-size:14px;margin:8px 0 14px;max-width:660px"><tbody>
+      <tr id="rp_pan"><th style="background:#f3efe2;width:280px">PAN</th><td>${EPAN}</td></tr>
+      <tr id="rp_nm"><th style="background:#f3efe2">Applicant Name</th><td>AMIT KUMAR VERMA</td></tr>
+      <tr id="rp_mob"><th style="background:#f3efe2">Mobile Number (as per ITD records)</th><td>98XXXXXX10</td></tr>
+      <tr id="rp_em"><th style="background:#f3efe2">E-mail ID (as per ITD records)</th><td>amXXXXXXXXXX96@gmail.com</td></tr></tbody></table>` +
+    `<div id="rp_modes" style="display:inline-block;padding:2px 14px 2px 2px"><div class="mainlabel" style="font-size:14px;color:#333;margin-bottom:2px">Select any one option to receive the OTP<span class="text-danger">*</span></div>` +
+    `<div style="display:flex;gap:34px">${rad('om', 'om1', 'E-mail ID')}${rad('om', 'om2', 'Mobile Number')}${rad('om', 'om3', 'Both')}</div></div>` +
+    `<div id="rp_note" style="font-size:14px;color:#9a2222;background:#fff;border:1px solid #e0c3c3;border-radius:4px;padding:10px 14px;margin:12px 0 4px;max-width:660px;line-height:1.5">Mobile number / e-mail ID must be available in the PAN database of the Income Tax Department. If neither is available, this facility cannot be used &mdash; a change request has to be made in the PAN data.</div>` +
+    `<div style="margin:10px 0 4px;line-height:1.6;max-width:660px">${chk('rp_decl', 'I hereby declare that the mobile number and e-mail ID shown above belong to me, and I agree to receive the OTP on the selected option.')}</div>`) +
+    btns(['Generate OTP', 'b_next']);
+
+  P.rp_otp2 = () => box(
+    `<div><div id="rp_sent" style="display:inline-block;max-width:580px;font-size:15px;color:#0B7A3E;margin-bottom:14px;line-height:1.5">OTP has been sent to your mobile number 98XXXXXX10 and e-mail ID amXXXXXXXXXX96@gmail.com. The OTP is valid for 10 minutes.</div></div>` +
+    row(col(4, fld('PAN', 'ro1', EPAN, { ro: 1 })), col(4, fld('Enter OTP', 'otp', '', { req: 1, type: 'password' })))) +
+    btns(['Validate', 'b_next']);
+
+  P.rp_pay = () => box(
+    `<div id="rp_pnote" style="font-size:15px;color:#333;margin-bottom:10px;max-width:660px;line-height:1.5">OTP validated successfully. Your communication address as per the latest records of the Income Tax Department is an Indian address.</div>` +
+    `<div style="max-width:660px" id="rp_fee">${tbl([['Reprint of PAN card &mdash; dispatch within India', '&#8377; 50.00'], ['<b>Total amount payable (inclusive of taxes)</b>', '<b>&#8377; 50.00</b>']], ['Particulars', 'Amount'])}</div>` +
+    `<div id="rp_pm" style="display:flex;gap:12px;margin:12px 0 4px;max-width:660px">${[['Debit Card', 'Visa, Mastercard, RuPay'], ['Credit Card', 'Visa, Mastercard, RuPay'], ['Net Banking', 'All major banks']].map(([t, s2]) => `<div style="flex:1;background:#fff;border:1px solid #d8d2bd;border-radius:4px;padding:10px 14px"><div style="font-size:14px;color:#222">${t}</div><div style="font-size:12px;color:#888">${s2}</div></div>`).join('')}</div>` +
+    `<div style="margin-top:10px">${chk('terms', 'I agree to the Terms of Service')}</div>`) +
+    btns(['Proceed to Payment', 'b_next']);
+
+  P.rp_ack = () => sec('Acknowledgement') + box(
+    msg('Your request for reprint of PAN card has been registered successfully. The PAN card will be dispatched to the communication address available with the Income Tax Department.') +
+    `<div id="rp_ackt" style="max-width:720px">` + tbl([['Acknowledgement Number', `<b id="rp_ackn" style="font-size:16px;letter-spacing:.5px">881030247715208</b>`], ['PAN', EPAN], ['Applicant Name', 'AMIT KUMAR VERMA'], ['Amount Paid', '&#8377; 50.00'], ['e-PAN card', '<span id="rp_ackm">will be sent to the e-mail ID available in the PAN records: amXXXXXXXXXX96@gmail.com</span>']]) + `</div>` +
+    `<div style="padding:8px 0 4px"><button class="btn btn-primary" id="b_dl">Download Receipt</button></div>`);
+
+  const TITLES = { token: 'Online PAN application', gateway: 'Payment', receipt: 'Online PAN application', ep_details: 'Get e-PAN Card', ep_otp: 'Get e-PAN Card', ep_dl: 'Get e-PAN Card', ep_pay: 'Get e-PAN Card', rp_otp: 'Request for Reprint of PAN Card', rp_otp2: 'Request for Reprint of PAN Card', rp_pay: 'Request for Reprint of PAN Card', rp_ack: 'Request for Reprint of PAN Card' };
   window.__rc = {
     show(name) {
       const host = document.querySelector('.tabbable') || document.querySelector('.panel-body-');

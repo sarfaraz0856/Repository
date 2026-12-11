@@ -1,0 +1,310 @@
+[
+ [
+  "RA",
+  "पैन कार्ड कहीं खो गया है, या फट गया है? तो नया पैन अप्लाई मत कीजिए, उसी पैन का कार्ड दोबारा मंगवा सकते हैं।",
+  "PAN card kahin kho gaya hai, ya phat gaya hai? To naya PAN apply mat kijiye, usi PAN ka card dobara mangwa sakte hain.",
+  "Lost your PAN card, or has it torn? Don't apply for a new PAN; you can get the card for the same PAN sent again.",
+  "voice_rpf/line_001.wav"
+ ],
+ [
+  "RA",
+  "इस वीडियो में प्रोटियन की ऑफिशियल वेबसाइट से, रीप्रिंट पैन कार्ड का प्रोसेस स्टेप बाय स्टेप बताऊंगा।",
+  "Is video mein Protean ki official website se, Reprint PAN Card ka process step by step bataunga.",
+  "In this video I'll show, step by step, the Reprint PAN Card process on Protean's official website.",
+  "voice_rpf/line_002.wav"
+ ],
+ [
+  "RA",
+  "साथ ही फीस कितनी लगती है, और ये ऑप्शन किन लोगों के लिए है, ये भी बताऊंगा, तो वीडियो एंड तक देखिए।",
+  "Saath hi fees kitni lagti hai, aur ye option kin logon ke liye hai, ye bhi bataunga, to video end tak dekhiye.",
+  "I'll also tell you what the fee is and who this option is for, so watch till the end.",
+  "voice_rpf/line_003.wav"
+ ],
+ [
+  "RN",
+  "सबसे पहले एक बात क्लियर कर लीजिए।",
+  "Sabse pehle ek baat clear kar lijiye.",
+  "First, let's get one thing clear.",
+  "voice_rpf/line_004.wav"
+ ],
+ [
+  "RN",
+  "रीप्रिंट का मतलब है, वही पुराना कार्ड दोबारा छप कर आएगा, डिटेल वैसी की वैसी रहेंगी।",
+  "Reprint ka matlab hai, wahi purana card dobara chhap kar aayega, detail waisi ki waisi rahengi.",
+  "Reprint means the same card is printed again; the details stay exactly as they are.",
+  "voice_rpf/line_005.wav"
+ ],
+ [
+  "RN",
+  "इसमें नाम, डेट ऑफ बर्थ या एड्रेस चेंज नहीं होता, उसके लिए करेक्शन वाला फॉर्म भरना पड़ता है।",
+  "Isme naam, date of birth ya address change nahi hota, uske liye correction wala form bharna padta hai.",
+  "It does not change the name, date of birth or address; for that you have to fill the correction form.",
+  "voice_rpf/line_006.wav"
+ ],
+ [
+  "RN",
+  "फीस बहुत कम है, इंडिया में कार्ड मंगवाने की फीस पचास रुपये है।",
+  "Fees bahut kam hai, India mein card mangwane ki fees pachaas rupaye hai.",
+  "The fee is small: getting the card within India costs fifty rupees.",
+  "voice_rpf/line_007.wav"
+ ],
+ [
+  "RN",
+  "और कार्ड इंडिया से बाहर मंगवाना हो, तो फीस नौ सौ उनसठ रुपये है।",
+  "Aur card India se bahar mangwana ho, to fees nau sau unsath rupaye hai.",
+  "And to get the card outside India, the fee is nine hundred and fifty-nine rupees.",
+  "voice_rpf/line_008.wav"
+ ],
+ [
+  "RN",
+  "कार्ड उसी एड्रेस पर आता है, जो इनकम टैक्स डिपार्टमेंट के रिकॉर्ड में अभी दर्ज है।",
+  "Card usi address par aata hai, jo Income Tax Department ke record mein abhi darj hai.",
+  "The card goes to the address that is currently in the Income Tax Department's records.",
+  "voice_rpf/line_009.wav"
+ ],
+ [
+  "RN",
+  "और ये ऑप्शन उन्हीं के लिए है, जिनका पिछला पैन एप्लीकेशन प्रोटियन से हुआ था, या जिन्हें इनकम टैक्स की साइट से इंस्टेंट ई पैन मिला था।",
+  "Aur ye option unhi ke liye hai, jinka pichhla PAN application Protean se hua tha, ya jinhein Income Tax ki site se Instant e-PAN mila tha.",
+  "And this option is only for people whose last PAN application was processed through Protean, or who got an Instant e-PAN from the Income Tax site.",
+  "voice_rpf/line_010.wav"
+ ],
+ [
+  "RN",
+  "अगर आपका पैन यू टी आई से बना था, तो आपको चेंज रिक्वेस्ट वाला फॉर्म भरना होगा।",
+  "Agar aapka PAN UTI se bana tha, to aapko change request wala form bharna hoga.",
+  "If your PAN was made through UTI, you will have to fill the change request form.",
+  "voice_rpf/line_011.wav"
+ ],
+ [
+  "RN",
+  "और एक बात, अगर पैन पिछले तीस दिन में बना या अपडेट हुआ है, तो ई पैन फ्री में डाउनलोड हो जाता है।",
+  "Aur ek baat, agar PAN pichhle tees din mein bana ya update hua hai, to e-PAN free mein download ho jata hai.",
+  "And one more thing: if the PAN was made or changed in the last thirty days, the e-PAN can be downloaded free.",
+  "voice_rpf/line_012.wav"
+ ],
+ [
+  "R1",
+  "अब ब्राउज़र में प्रोटियन का पैन सर्विसेज वाला पेज खोलिए, इसका लिंक डिस्क्रिप्शन में दिया है।",
+  "Ab browser mein Protean ka PAN services wala page kholiye, iska link description mein diya hai.",
+  "Now open Protean's PAN services page in your browser; the link is in the description.",
+  "voice_rpf/line_013.wav"
+ ],
+ [
+  "R1",
+  "इस पेज को नीचे स्क्रॉल कीजिए, यहां रिक्वेस्ट फॉर रीप्रिंट ऑफ पैन कार्ड वाला सेक्शन मिलेगा।",
+  "Is page ko neeche scroll kijiye, yahan Request for Reprint of PAN card wala section milega.",
+  "Scroll down this page and you'll find the Request for Reprint of PAN card section.",
+  "voice_rpf/line_014.wav"
+ ],
+ [
+  "R1",
+  "यहां पहले गाइडलाइन पढ़ लीजिए, फिर अप्लाई करने के लिए इस लिंक पर क्लिक कीजिए।",
+  "Yahan pehle guideline padh lijiye, phir apply karne ke liye is link par click kijiye.",
+  "Read the guidelines here first, then click this link to apply.",
+  "voice_rpf/line_015.wav"
+ ],
+ [
+  "R2",
+  "अब रीप्रिंट का फॉर्म खुल जाता है।",
+  "Ab reprint ka form khul jata hai.",
+  "The reprint form now opens.",
+  "voice_rpf/line_016.wav"
+ ],
+ [
+  "R2",
+  "राइट साइड में इंस्ट्रक्शन लिखे हैं, इन्हें एक बार पढ़ लीजिए।",
+  "Right side mein instruction likhe hain, inhein ek baar padh lijiye.",
+  "The instructions are on the right side; read them once.",
+  "voice_rpf/line_017.wav"
+ ],
+ [
+  "R2",
+  "यहीं लिखा है कि इंडिया में फीस पचास रुपये है, और इंडिया से बाहर नौ सौ उनसठ रुपये।",
+  "Yahin likha hai ki India mein fees pachaas rupaye hai, aur India se bahar nau sau unsath rupaye.",
+  "It says right here that the fee within India is fifty rupees, and outside India nine hundred and fifty-nine.",
+  "voice_rpf/line_018.wav"
+ ],
+ [
+  "R2",
+  "अब लेफ्ट साइड में फॉर्म भरना है।",
+  "Ab left side mein form bharna hai.",
+  "Now fill the form on the left side.",
+  "voice_rpf/line_019.wav"
+ ],
+ [
+  "R2",
+  "पहले बॉक्स में अपना दस डिजिट का पैन नंबर भरिए।",
+  "Pehle box mein apna das digit ka PAN number bhariye.",
+  "In the first box, enter your ten-digit PAN number.",
+  "voice_rpf/line_020.wav"
+ ],
+ [
+  "R2",
+  "नीचे आधार नंबर भरिए, ये इंडिविजुअल के लिए कंपलसरी है।",
+  "Neeche Aadhaar number bhariye, ye individual ke liye compulsory hai.",
+  "Below that, enter the Aadhaar number; it is compulsory for an individual.",
+  "voice_rpf/line_021.wav"
+ ],
+ [
+  "R2",
+  "फिर डेट ऑफ बर्थ में, महीना और साल चुनिए, जैसा पैन कार्ड पर लिखा है।",
+  "Phir date of birth mein, mahina aur saal chuniye, jaisa PAN card par likha hai.",
+  "Then in date of birth, choose the month and the year exactly as printed on the PAN card.",
+  "voice_rpf/line_022.wav"
+ ],
+ [
+  "R2",
+  "जी एस टी एन वाला बॉक्स ऑप्शनल है, ये बिज़नेस वालों के लिए है, बाकी लोग इसे खाली छोड़ दीजिए।",
+  "GSTN wala box optional hai, ye business walon ke liye hai, baaki log ise khaali chhod dijiye.",
+  "The GSTN box is optional; it is for businesses, everyone else can leave it blank.",
+  "voice_rpf/line_023.wav"
+ ],
+ [
+  "R2",
+  "नीचे कंसेंट वाला बॉक्स है, इसमें लिखा है कि आपका आधार बस इसी काम के लिए यूज़ होगा।",
+  "Neeche consent wala box hai, isme likha hai ki aapka Aadhaar bas isi kaam ke liye use hoga.",
+  "Below is the consent box; it says your Aadhaar will be used only for this purpose.",
+  "voice_rpf/line_024.wav"
+ ],
+ [
+  "R2",
+  "इसे पढ़ कर टिक कीजिए।",
+  "Ise padh kar tick kijiye.",
+  "Read it and tick it.",
+  "voice_rpf/line_025.wav"
+ ],
+ [
+  "R2",
+  "अब नीचे कैप्चा वाला बॉक्स है, इस पर टिक करके कैप्चा पूरा कीजिए।",
+  "Ab neeche captcha wala box hai, is par tick karke captcha poora kijiye.",
+  "Below that is the captcha box; tick it to complete the captcha.",
+  "voice_rpf/line_026.wav"
+ ],
+ [
+  "R2",
+  "और फिर सबमिट पर क्लिक कीजिए।",
+  "Aur phir Submit par click kijiye.",
+  "And then click Submit.",
+  "voice_rpf/line_027.wav"
+ ],
+ [
+  "R3",
+  "सबमिट करते ही, ओ टी पी वाला पेज आता है।",
+  "Submit karte hi, OTP wala page aata hai.",
+  "As soon as you submit, the OTP page opens.",
+  "voice_rpf/line_028.wav"
+ ],
+ [
+  "R3",
+  "यहां चुनना होता है कि ओ टी पी कहां चाहिए, मोबाइल पर, ईमेल पर, या दोनों पर।",
+  "Yahan chunna hota hai ki OTP kahan chahiye, mobile par, email par, ya dono par.",
+  "Here you choose where you want the OTP: on the mobile, on the e-mail, or on both.",
+  "voice_rpf/line_029.wav"
+ ],
+ [
+  "R3",
+  "ध्यान रखिए, ओ टी पी उसी मोबाइल या ईमेल पर आएगा, जो इनकम टैक्स के रिकॉर्ड में दर्ज है।",
+  "Dhyan rakhiye, OTP usi mobile ya email par aayega, jo Income Tax ke record mein darj hai.",
+  "Remember, the OTP goes to the mobile number or e-mail that is in the Income Tax records.",
+  "voice_rpf/line_030.wav"
+ ],
+ [
+  "R3",
+  "अगर वहां मोबाइल और ईमेल दोनों नहीं हैं, तो ये फॉर्म काम नहीं करेगा, चेंज रिक्वेस्ट वाला फॉर्म भरना पड़ेगा।",
+  "Agar wahan mobile aur email dono nahi hain, to ye form kaam nahi karega, change request wala form bharna padega.",
+  "If neither a mobile number nor an e-mail is there, this form will not work and you'll have to use the change request form.",
+  "voice_rpf/line_031.wav"
+ ],
+ [
+  "R3",
+  "ओ टी पी भरिए और वेरिफाई कीजिए, और ये ओ टी पी किसी के साथ शेयर मत कीजिए।",
+  "OTP bhariye aur verify kijiye, aur ye OTP kisi ke saath share mat kijiye.",
+  "Enter the OTP and verify, and never share this OTP with anyone.",
+  "voice_rpf/line_032.wav"
+ ],
+ [
+  "R3",
+  "अब पेमेंट वाला पेज आता है, जहां पचास रुपये की फीस दिखती है।",
+  "Ab payment wala page aata hai, jahan pachaas rupaye ki fees dikhti hai.",
+  "Now the payment page opens, showing the fee of fifty rupees.",
+  "voice_rpf/line_033.wav"
+ ],
+ [
+  "R3",
+  "पेमेंट डेबिट कार्ड, क्रेडिट कार्ड या नेट बैंकिंग से हो जाता है।",
+  "Payment debit card, credit card ya net banking se ho jata hai.",
+  "Payment can be made by debit card, credit card or net banking.",
+  "voice_rpf/line_034.wav"
+ ],
+ [
+  "R3",
+  "पेमेंट होते ही एक्नॉलेजमेंट नंबर मिल जाता है, इसे सेव करके रखिए।",
+  "Payment hote hi acknowledgement number mil jata hai, ise save karke rakhiye.",
+  "As soon as the payment goes through you get an acknowledgement number; save it.",
+  "voice_rpf/line_035.wav"
+ ],
+ [
+  "R3",
+  "और ई पैन उसी ईमेल आईडी पर आता है, जो इनकम टैक्स के रिकॉर्ड में दर्ज है।",
+  "Aur e-PAN usi email ID par aata hai, jo Income Tax ke record mein darj hai.",
+  "And the e-PAN is sent only to the e-mail ID that is in the Income Tax records.",
+  "voice_rpf/line_036.wav"
+ ],
+ [
+  "RT",
+  "अब कुछ काम की बातें।",
+  "Ab kuch kaam ki baatein.",
+  "Now a few useful points.",
+  "voice_rpf/line_037.wav"
+ ],
+ [
+  "RT",
+  "रीप्रिंट वाले इस लिंक में डिटेल अपडेट करने का ऑप्शन नहीं मिलता, ये बस कार्ड दोबारा छापने के लिए है।",
+  "Reprint wale is link mein detail update karne ka option nahi milta, ye bas card dobara chhapne ke liye hai.",
+  "This reprint link has no option to update details; it is only for printing the card again.",
+  "voice_rpf/line_038.wav"
+ ],
+ [
+  "RT",
+  "नाम या एड्रेस ठीक करवाना हो, तो करेक्शन वाला फॉर्म भरिए, उसका वीडियो भी चैनल पर है।",
+  "Naam ya address theek karwana ho, to correction wala form bhariye, uska video bhi channel par hai.",
+  "If you need the name or address corrected, fill the correction form; there's a video for that on the channel too.",
+  "voice_rpf/line_039.wav"
+ ],
+ [
+  "RT",
+  "एक्नॉलेजमेंट नंबर से कार्ड का स्टेटस ट्रैक कर सकते हैं, उसका भी वीडियो चैनल पर है।",
+  "Acknowledgement number se card ka status track kar sakte hain, uska bhi video channel par hai.",
+  "You can track the card's status with the acknowledgement number; there's a video for that as well.",
+  "voice_rpf/line_040.wav"
+ ],
+ [
+  "RT",
+  "और कोई प्रॉब्लम आए, तो प्रोटियन की हेल्पलाइन पर कॉल कर सकते हैं, नंबर डिस्क्रिप्शन में दिया है।",
+  "Aur koi problem aaye, to Protean ki helpline par call kar sakte hain, number description mein diya hai.",
+  "And if you run into any problem, you can call Protean's helpline; the number is in the description.",
+  "voice_rpf/line_041.wav"
+ ],
+ [
+  "RI",
+  "तो दोस्तों, ऐसे आप घर बैठे, अपना पैन कार्ड दोबारा मंगवा सकते हैं।",
+  "To doston, aise aap ghar baithe, apna PAN card dobara mangwa sakte hain.",
+  "So friends, this is how you can get your PAN card sent again from home.",
+  "voice_rpf/line_042.wav"
+ ],
+ [
+  "RI",
+  "करेक्शन, स्टेटस चेक और ई पैन डाउनलोड करने के वीडियो भी चैनल पर हैं, लिंक डिस्क्रिप्शन में मिल जाएगा।",
+  "Correction, status check aur e-PAN download karne ke video bhi channel par hain, link description mein mil jayega.",
+  "The correction, status check and e-PAN download videos are on the channel too; the links are in the description.",
+  "voice_rpf/line_043.wav"
+ ],
+ [
+  "RI",
+  "वीडियो अच्छा लगा हो, तो लाइक और शेयर कीजिए, और सर्विस क्वेरीज़ चैनल को सब्सक्राइब कीजिए। थैंक यू!",
+  "Video achha laga ho, to like aur share kijiye, aur Service Queries channel ko subscribe kijiye. Thank you!",
+  "If you liked the video, please like and share, and subscribe to Service Queries. Thank you!",
+  "voice_dlf/line_045.wav"
+ ]
+]
