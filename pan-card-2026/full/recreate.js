@@ -14,7 +14,7 @@ module.exports = () => {
   const box = (inner) => `<div class="light-bg"><div class="panel-body">${inner}</div></div>`;
   const row = (...cols) => `<div class="row">${cols.join('')}</div>`;
   const col = (n, inner) => `<div class="col-sm-${n}">${inner}</div>`;
-  const fld = (label, id, val = '', o = {}) => `<div class="form-group"><label class="mainlabel">${label}${o.req ? '<span class="text-danger">*</span>' : ''}</label>` +
+  const fld = (label, id, val = '', o = {}) => `<div class="form-group" id="${id}_g"><label class="mainlabel">${label}${o.req ? '<span class="text-danger">*</span>' : ''}</label>` +
     (o.opts ? `<select id="${id}" class="form-control">${o.opts.map((x) => `<option${x === val ? ' selected' : ''}>${x}</option>`).join('')}</select>`
       : `<input id="${id}" class="form-control" type="${o.type || 'text'}" value="${esc(val)}" autocomplete="off" ${o.ro ? 'readonly style="background:#f5f5f5' + (o.blur ? ';filter:blur(5px)' : '') + '"' : (o.blur ? 'style="filter:blur(5px)"' : '')}>`) + `</div>`;
   const rad = (name, id, label, on) => `<div style="margin:7px 0"><label style="font-size:14px;color:#333;font-weight:400;cursor:pointer"><input type="radio" name="${name}" id="${id}" ${on ? 'checked' : ''} style="margin-right:8px;transform:scale(1.2)">${label}</label></div>`;

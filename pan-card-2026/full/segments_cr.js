@@ -459,7 +459,7 @@ module.exports = {
     return {
       url: HOME, prep: prepFor('cr_docs'), hover: false,
       scrolls: [
-        { a: 0.15, z: 0.25, sel: '#cr_proofs', frac: 0.16 },
+        { a: 0.15, z: 0.25, sel: '#cr_proofs', frac: 0.3 },
         { a: s(L, 9, -0.2), z: s(L, 9, 0.5), sel: '#cr_up', frac: 0.3 },
       ],
       actions: [
@@ -470,12 +470,12 @@ module.exports = {
         open(s(L, 8, 0.4), 'ppan'), hov(Math.max(c(L, 8, 1, 0.1), s(L, 8, 1.0)), 'ppan', 1), pick(e(L, 8, 0.1), 'ppan', 1),
       ],
       hl: [
-        { a: s(L, 0, 1.6), z: e(L, 0, 0.2), sel: '#poi' }, { a: s(L, 0, 1.6), z: e(L, 0, 0.2), sel: '#poa' }, { a: s(L, 0, 1.6), z: e(L, 0, 0.2), sel: '#pdob' },
+        { a: s(L, 0, 1.6), z: e(L, 0, 0.2), sel: '#poi_g' }, { a: s(L, 0, 1.6), z: e(L, 0, 0.2), sel: '#poa_g' }, { a: s(L, 0, 1.6), z: e(L, 0, 0.2), sel: '#pdob_g' },
         { a: c(L, 3, 1, 0.1), z: e(L, 3, 0.2), sel: O('poa', 7), pad: 1 }, { a: c(L, 3, 1, 0.1), z: e(L, 3, 0.2), sel: O('poa', 11), pad: 1 },
-        { a: s(L, 4, 1.3), z: e(L, 4, 0.3), sel: '#poi', color: GREEN }, { a: s(L, 4, 1.3), z: e(L, 4, 0.3), sel: '#poa', color: GREEN },
+        { a: s(L, 4, 1.3), z: e(L, 4, 0.3), sel: '#poi_g', color: GREEN }, { a: s(L, 4, 1.3), z: e(L, 4, 0.3), sel: '#poa_g', color: GREEN },
         { a: s(L, 6, 0.4), z: e(L, 6, -0.7), sel: '#rc-list', pad: 2 },
-        { a: e(L, 7, 0.3), z: s(L, 8, 0.3), sel: '#pchg', color: GREEN },
-        { a: e(L, 8, 0.3), z: s(L, 9, 0.2), sel: '#ppan', color: GREEN },
+        { a: e(L, 7, 0.3), z: s(L, 8, 0.3), sel: '#pchg_g', color: GREEN },
+        { a: e(L, 8, 0.3), z: s(L, 9, 0.2), sel: '#ppan_g', color: GREEN },
         { a: c(L, 9, 1, 0.0), z: e(L, 9, 0.5), sel: '#upP_row', pad: 3 },
         { a: c(L, 9, 2, 0.0), z: e(L, 9, 0.5), sel: '#upS_row', pad: 3 },
         { a: c(L, 9, 3, 0.0), z: e(L, 9, 0.5), sel: '#upD_row', pad: 3 },
@@ -507,7 +507,8 @@ module.exports = {
     return {
       url: HOME, prep: prepFor('cr_docs', filled), hover: false,
       scrolls: [
-        { a: 0.15, z: 0.25, sel: '#cr_proofs', frac: 0.2 },
+        { a: 0.15, z: 0.25, sel: '#cr_proofs', frac: 0.3 },
+        { a: tSub - 1.1, z: tSub - 0.6, sel: '#cr_up', frac: 0.2 },
         { a: tSub + 0.55, z: tSub + 0.65, sel: '#cr_sum', frac: 0.2 },
         { a: tPay + 0.2, z: tPay + 0.3, sel: '#cr_fee', frac: 0.45 },
         { a: s(L, 3, 0.9), z: s(L, 3, 1.4), sel: '#esdlg', frac: 0.3 },
