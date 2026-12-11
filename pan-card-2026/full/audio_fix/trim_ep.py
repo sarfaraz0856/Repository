@@ -37,6 +37,7 @@ CUTS = {
     77: [(0.0, 4.02)],   # ends 3.86, -21 dB island 4.40-4.55 (dur 4.56)
     83: [(0.0, 6.70)],   # ends 6.54, -21 dB tail to 9.28
     96: [(0.0, 5.10)],   # ends 4.94, -28 dB island 5.20-5.40 (dur 5.45)
+    102:[(0.0, 4.86)],   # ends 4.72, -38 dB tail to 5.00
 }
 for d, cuts, gap in (('voice_epf', CUTS, 0.0),):
     for n, parts in cuts.items():
