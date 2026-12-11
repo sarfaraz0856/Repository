@@ -1,0 +1,678 @@
+1
+00:00:00,318 --> 00:00:04,135
+Can you get a PAN card without paying a
+rupee, sitting at home? Yes, you can.
+
+2
+00:00:04,556 --> 00:00:08,016
+The Income Tax Department's official
+site has a service called Instant e-PAN,
+
+3
+00:00:08,056 --> 00:00:09,198
+and it is completely free.
+
+4
+00:00:09,620 --> 00:00:12,120
+In this video I'll show every
+step on the official pages,
+
+5
+00:00:12,160 --> 00:00:13,814
+from the start to downloading the PAN.
+
+6
+00:00:15,035 --> 00:00:18,962
+First open the Income Tax e-Filing site;
+I'll put the link in the description.
+
+7
+00:00:19,384 --> 00:00:21,647
+On the home page you get a
+Quick Links box lower down.
+
+8
+00:00:22,656 --> 00:00:26,958
+That box has the Instant e-PAN option,
+and the whole process starts there.
+
+9
+00:00:27,380 --> 00:00:32,134
+Note this: the service works without
+logging in, so no account is needed first.
+
+10
+00:00:33,174 --> 00:00:35,406
+Now let's understand what
+Instant e-PAN actually is.
+
+11
+00:00:35,828 --> 00:00:39,198
+It is a pre-login service of the Income
+Tax Department that gives you a new PAN
+
+12
+00:00:39,238 --> 00:00:40,147
+based on your Aadhaar.
+
+13
+00:00:40,569 --> 00:00:44,605
+The PAN comes in electronic
+form, as a digitally signed PDF.
+
+14
+00:00:45,027 --> 00:00:48,736
+The official page states plainly that there
+is no fee: the service is free of cost.
+
+15
+00:00:49,158 --> 00:00:53,441
+The normal PAN application through Protean is a
+different thing, with a form, documents and a fee.
+
+16
+00:00:53,863 --> 00:00:58,641
+Instant e-PAN needs none of that: just Aadhaar,
+the mobile linked to it, and DigiLocker.
+
+17
+00:00:59,863 --> 00:01:02,532
+The site's Help section has
+its own Instant e-PAN page.
+
+18
+00:01:03,135 --> 00:01:06,411
+You get three things here:
+videos, FAQs and the user manual.
+
+19
+00:01:07,317 --> 00:01:10,653
+In the user manual the department has
+published a screenshot of every step; that's
+
+20
+00:01:10,693 --> 00:01:11,435
+what we'll look at.
+
+21
+00:01:12,656 --> 00:01:13,845
+Let's open the FAQ tab first,
+
+22
+00:01:13,885 --> 00:01:16,344
+because the department has
+written the answers itself here.
+
+23
+00:01:16,765 --> 00:01:20,415
+The first question is what Instant
+e-PAN is and who can use it.
+
+24
+00:01:20,837 --> 00:01:22,230
+The answer says it is a free,
+
+25
+00:01:22,270 --> 00:01:25,740
+pre-login service that gives a digitally
+signed PAN in electronic form.
+
+26
+00:01:26,162 --> 00:01:29,224
+The second question is about the
+fee, and the whole answer is: No.
+
+27
+00:01:29,264 --> 00:01:30,540
+The service is free of cost.
+
+28
+00:01:30,962 --> 00:01:33,966
+So there is never any need to pay
+a website or an agent for this.
+
+29
+00:01:34,388 --> 00:01:37,548
+The third question is who cannot apply,
+and three categories are listed.
+
+30
+00:01:38,025 --> 00:01:41,349
+Someone who already has a PAN, someone who
+is a minor on the date of the request,
+
+31
+00:01:41,389 --> 00:01:42,886
+and the Representative Assessee case.
+
+32
+00:01:43,308 --> 00:01:46,857
+The fourth question is about the
+pre-requisites: the same three things, Aadhaar,
+
+33
+00:01:46,897 --> 00:01:48,652
+its linked mobile and DigiLocker access.
+
+34
+00:01:49,074 --> 00:01:52,876
+The fifth question says where to apply
+from: the Quick Links on the home page.
+
+35
+00:01:53,298 --> 00:01:57,122
+Clicking Load More opens the rest;
+there are twenty-five questions in all.
+
+36
+00:01:57,544 --> 00:02:00,101
+Now let's go through those
+conditions one by one.
+
+37
+00:02:01,141 --> 00:02:04,105
+Now the most important part:
+who can apply and who cannot.
+
+38
+00:02:04,527 --> 00:02:07,351
+First condition: you must
+not already have a PAN.
+
+39
+00:02:07,773 --> 00:02:11,395
+Second: you must have a valid Aadhaar with
+an active mobile number linked to it.
+
+40
+00:02:11,817 --> 00:02:14,797
+Third: you must not be a minor
+on the date of the request,
+
+41
+00:02:14,837 --> 00:02:16,255
+so eighteen years completed.
+
+42
+00:02:16,677 --> 00:02:19,901
+And fourth: you must not fall under the
+definition of a Representative Assessee.
+
+43
+00:02:20,323 --> 00:02:23,714
+A child's PAN cannot be made with this
+service; that needs the Form 93 process,
+
+44
+00:02:23,754 --> 00:02:25,321
+and there is a separate video for it.
+
+45
+00:02:26,361 --> 00:02:28,594
+Now let's see what you need to have ready.
+
+46
+00:02:29,015 --> 00:02:32,148
+One: your Aadhaar number, or the
+sixteen-digit VID of your Aadhaar.
+
+47
+00:02:32,570 --> 00:02:36,718
+Two: the mobile number linked to your
+Aadhaar, because the OTP comes there.
+
+48
+00:02:37,140 --> 00:02:40,194
+Three: a DigiLocker account holding
+one proof of date of birth.
+
+49
+00:02:40,615 --> 00:02:43,497
+If you have no DigiLocker account you
+can create one inside the same process,
+
+50
+00:02:43,537 --> 00:02:44,711
+with your Aadhaar-linked mobile.
+
+51
+00:02:45,933 --> 00:02:48,244
+This is the official
+Instant e-PAN user manual,
+
+52
+00:02:48,284 --> 00:02:50,145
+and its first section is the Overview.
+
+53
+00:02:50,567 --> 00:02:54,749
+It says the service is for individual taxpayers
+who have not yet been allotted a PAN.
+
+54
+00:02:55,171 --> 00:02:58,767
+And the date-of-birth proof is fetched
+from DigiLocker with your consent.
+
+55
+00:02:59,189 --> 00:03:01,397
+Below, the second section
+lists the pre-requisites,
+
+56
+00:03:01,437 --> 00:03:03,028
+the same four conditions we just saw.
+
+57
+00:03:03,450 --> 00:03:08,365
+After that the step-by-step guide
+begins, and we'll go through each step.
+
+58
+00:03:09,405 --> 00:03:11,999
+The list of date-of-birth proofs is
+also given in the official manual.
+
+59
+00:03:12,421 --> 00:03:16,171
+First, a birth certificate from a municipal
+authority or the Registrar of Births and Deaths.
+
+60
+00:03:16,593 --> 00:03:19,971
+Second, the matriculation certificate,
+and third, a driving license.
+
+61
+00:03:20,393 --> 00:03:24,501
+Fourth, a matriculation marksheet of a
+recognised board, and fifth, a CGHS card.
+
+62
+00:03:24,923 --> 00:03:27,274
+One of these documents must
+be in your DigiLocker.
+
+63
+00:03:27,695 --> 00:03:29,495
+If none of these is in your DigiLocker,
+
+64
+00:03:29,535 --> 00:03:32,893
+Instant e-PAN will not work and you
+must use the normal PAN application.
+
+65
+00:03:34,115 --> 00:03:37,202
+Now step one: in the Quick Links on
+the home page, click Instant e-PAN.
+
+66
+00:03:37,751 --> 00:03:40,775
+Step two: on the e-PAN page,
+click the Get New e-PAN button.
+
+67
+00:03:41,569 --> 00:03:45,078
+The same page shows a second tile,
+Check Status / Download e-PAN,
+
+68
+00:03:45,118 --> 00:03:46,389
+which you'll need later.
+
+69
+00:03:46,811 --> 00:03:49,813
+Step three: on the Get New e-PAN page
+you have to tick five checkboxes.
+
+70
+00:03:50,447 --> 00:03:52,425
+Four of them are eligibility declarations,
+
+71
+00:03:52,465 --> 00:03:55,452
+and the fifth is consent for
+DigiLocker data and Aadhaar e-KYC.
+
+72
+00:03:55,874 --> 00:03:57,349
+Until all the checkboxes are ticked,
+
+73
+00:03:57,389 --> 00:03:59,370
+the Continue button does
+not even become active.
+
+74
+00:03:59,792 --> 00:04:02,200
+Step four: read the disclaimer
+and click Continue,
+
+75
+00:04:02,240 --> 00:04:04,011
+and the site sends you to DigiLocker.
+
+76
+00:04:05,051 --> 00:04:09,175
+Two things confuse people in the DigiLocker
+part: the VID and the security PIN.
+
+77
+00:04:09,596 --> 00:04:14,635
+The VID is a temporary sixteen-digit UIDAI
+number used in place of the Aadhaar number.
+
+78
+00:04:15,056 --> 00:04:18,335
+It stays valid for one day and can
+be generated again free of cost.
+
+79
+00:04:18,757 --> 00:04:20,512
+You can get it from the UIDAI site,
+
+80
+00:04:20,552 --> 00:04:23,025
+or by sending an SMS from
+your registered mobile.
+
+81
+00:04:23,447 --> 00:04:27,657
+The security PIN is the six-digit code you
+set when you first registered on DigiLocker.
+
+82
+00:04:28,079 --> 00:04:29,559
+If you don't remember the PIN,
+
+83
+00:04:29,599 --> 00:04:32,448
+click Forgot security PIN and
+set a new one using an OTP.
+
+84
+00:04:33,670 --> 00:04:35,240
+Now step five: on the DigiLocker page,
+
+85
+00:04:35,280 --> 00:04:37,739
+enter the Aadhaar or VID number
+and the captcha, then Next.
+
+86
+00:04:38,161 --> 00:04:42,345
+Step six: enter the OTP sent to your
+Aadhaar-linked mobile and click Continue.
+
+87
+00:04:42,767 --> 00:04:46,682
+Step seven: enter your six-digit DigiLocker
+security PIN and click Continue.
+
+88
+00:04:47,104 --> 00:04:51,464
+Step eight: now select which document to
+share with the Income Tax Department.
+
+89
+00:04:51,885 --> 00:04:55,612
+This becomes your date-of-birth
+proof; select it and click Allow.
+
+90
+00:04:56,034 --> 00:04:57,948
+You may select more than one document,
+
+91
+00:04:57,988 --> 00:05:00,417
+and you can also edit the
+consent validity date.
+
+92
+00:05:00,839 --> 00:05:04,499
+Remember, if you select more than one,
+the documents are sorted alphabetically.
+
+93
+00:05:04,921 --> 00:05:07,817
+And only the first one is used
+as the proof of date of birth.
+
+94
+00:05:08,857 --> 00:05:11,456
+The official manual also states
+some rules about the OTP.
+
+95
+00:05:11,878 --> 00:05:15,909
+The OTP stays valid for fifteen minutes,
+and you get only three attempts.
+
+96
+00:05:16,331 --> 00:05:22,168
+A timer runs on screen showing
+when the OTP will expire.
+
+97
+00:05:22,590 --> 00:05:26,432
+If the OTP doesn't arrive, clicking
+Resend OTP sends a new one.
+
+98
+00:05:27,654 --> 00:05:29,654
+Step nine: now the Aadhaar
+validation page appears.
+
+99
+00:05:30,381 --> 00:05:33,796
+Here you enter the Aadhaar number for
+PAN allotment and click Generate OTP.
+
+100
+00:05:34,218 --> 00:05:37,862
+If the Aadhaar details do not match
+DigiLocker, an error appears right here.
+
+101
+00:05:38,284 --> 00:05:42,231
+And if a PAN is already allotted, or linked
+to another PAN, an error is shown too.
+
+102
+00:05:42,653 --> 00:05:46,067
+Step ten: enter the OTP received on your
+Aadhaar-linked mobile and click Continue.
+
+103
+00:05:46,489 --> 00:05:49,140
+Step eleven: on the Aadhaar Details
+page, enter your father's name.
+
+104
+00:05:49,580 --> 00:05:53,778
+Then tick the I Accept that checkbox,
+click Submit, and then Continue.
+
+105
+00:05:54,200 --> 00:05:57,978
+Linking or validating the e-mail ID is
+optional; you can do it here if you want.
+
+106
+00:05:59,018 --> 00:06:01,107
+As soon as you submit, a success
+message appears on the screen.
+
+107
+00:06:01,529 --> 00:06:04,938
+Along with it you get an acknowledgement
+number, which you should keep safe.
+
+108
+00:06:05,360 --> 00:06:08,084
+A confirmation message also comes
+to your Aadhaar-linked mobile.
+
+109
+00:06:08,505 --> 00:06:09,961
+If you did not validate the e-mail,
+
+110
+00:06:10,001 --> 00:06:12,484
+it becomes compulsory when you
+create the e-Filing account.
+
+111
+00:06:12,905 --> 00:06:16,660
+And if the request is rejected, the normal
+PAN application route is still open.
+
+112
+00:06:17,882 --> 00:06:21,496
+Now section three point two of the manual:
+checking the status and downloading the e-PAN.
+
+113
+00:06:21,918 --> 00:06:28,104
+Again go to Instant e-PAN in the
+Quick Links on the home page.
+
+114
+00:06:28,525 --> 00:06:31,635
+This time click Continue on the
+Check Status / Download e-PAN tile.
+
+115
+00:06:32,344 --> 00:06:34,858
+Here enter your twelve-digit
+Aadhaar number and click Continue.
+
+116
+00:06:35,616 --> 00:06:39,737
+Then enter the six-digit OTP and click
+Validate Aadhaar OTP and Continue.
+
+117
+00:06:40,159 --> 00:06:42,543
+The next screen shows the
+current status of your request.
+
+118
+00:06:43,614 --> 00:06:47,194
+If the PAN has been allotted you
+get three options: View e-PAN,
+
+119
+00:06:47,234 --> 00:06:49,665
+Download e-PAN and
+Create e-Filing Account.
+
+120
+00:06:50,705 --> 00:06:52,914
+The e-PAN can also be
+downloaded after logging in.
+
+121
+00:06:53,335 --> 00:06:57,002
+For that you must first register on the
+e-Filing portal, after the PAN is issued.
+
+122
+00:06:57,424 --> 00:07:01,416
+After logging in, go to Services on the
+dashboard and choose View / Download e-PAN.
+
+123
+00:07:01,838 --> 00:07:05,761
+There too you enter the Aadhaar number
+and OTP, and then the PAN downloads.
+
+124
+00:07:06,183 --> 00:07:10,279
+This PDF is digitally signed, so you
+don't need to get it printed separately.
+
+125
+00:07:11,319 --> 00:07:13,815
+Now some questions people
+ask the most on this topic.
+
+126
+00:07:14,237 --> 00:07:18,539
+First, what does it cost? The official
+FAQ says the service is free of cost.
+
+127
+00:07:18,961 --> 00:07:20,924
+Second, what if the mobile
+is not linked to Aadhaar?
+
+128
+00:07:20,964 --> 00:07:22,849
+You must first get it linked
+at an Aadhaar centre.
+
+129
+00:07:23,271 --> 00:07:25,405
+Third, what if you have
+no DigiLocker account?
+
+130
+00:07:25,445 --> 00:07:28,477
+One can be created inside the same
+flow with your Aadhaar mobile.
+
+131
+00:07:28,899 --> 00:07:32,100
+Fourth, what if DigiLocker won't
+open? Wait a while and try again,
+
+132
+00:07:32,140 --> 00:07:34,015
+and don't refresh the page mid-process.
+
+133
+00:07:34,436 --> 00:07:37,219
+Fifth, what if you already have a
+PAN? Then this service won't work,
+
+134
+00:07:37,259 --> 00:07:39,087
+and holding more than
+one PAN is not allowed.
+
+135
+00:07:39,509 --> 00:07:43,833
+Sixth, is the e-mail compulsory? No, linking
+or validating the e-mail is optional.
+
+136
+00:07:44,873 --> 00:07:49,469
+So friends, with Aadhaar and DigiLocker a PAN
+card is made without any fee, sitting at home.
+
+137
+00:07:49,891 --> 00:07:51,843
+Just make sure the mobile
+is linked to Aadhaar,
+
+138
+00:07:51,883 --> 00:07:54,641
+DigiLocker has a date-of-birth
+proof, and you have no PAN already.
+
+139
+00:07:55,063 --> 00:07:58,041
+From PAN apply, correction and
+status check to a child's PAN,
+
+140
+00:07:58,081 --> 00:07:59,526
+every video is on the channel.
+
+141
+00:07:59,948 --> 00:08:05,008
+If you liked the video, please like and share,
+and subscribe to Service Queries. Thank you!
+

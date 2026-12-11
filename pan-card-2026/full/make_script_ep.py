@@ -63,9 +63,9 @@ V = "voice_epf"      # new takes for this video
 # (segment, devanagari, hinglish, english, reused_wav or None)
 L = [
  # ---------------------------------------------------------------- intro card
- ("PA", "क्या पैन कार्ड फ्री में, दस मिनट में बन सकता है? जी हां, बन सकता है।",
-  "Kya PAN card free mein, 10 minute mein ban sakta hai? Ji haan, ban sakta hai.",
-  "Can you get a PAN card free, in ten minutes? Yes, you can.", None),
+ ("PA", "क्या पैन कार्ड बिना एक रुपया दिए, घर बैठे बन सकता है? जी हां, बन सकता है।",
+  "Kya PAN card bina ek rupaya diye, ghar baithe ban sakta hai? Ji haan, ban sakta hai.",
+  "Can you get a PAN card without paying a rupee, sitting at home? Yes, you can.", None),
  ("PA", "इनकम टैक्स डिपार्टमेंट की ऑफिशियल साइट पर एक सर्विस है, इंस्टेंट ई पैन, और ये बिल्कुल फ्री है।",
   "Income Tax Department ki official site par ek service hai, Instant e-PAN, aur ye bilkul free hai.",
   "The Income Tax Department's official site has a service called Instant e-PAN, and it is completely free.", None),

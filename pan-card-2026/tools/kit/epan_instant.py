@@ -6,7 +6,7 @@ Facts: the Income Tax Department's own e-Filing portal - the Instant e-PAN help 
 3.2 Check status / Download e-PAN, 3.3 post-login View / Download e-PAN) and the Instant e-PAN FAQ,
 all read on 11 December 2026."""
 from common import AI, UPLOAD_BASE
-NAME = "INSTANT e-PAN – FREE PAN CARD (AADHAAR SE)"; NAME_EN = "Instant e-PAN Free PAN Card"; LENGTH = "8:34"
+NAME = "INSTANT e-PAN – FREE PAN CARD (AADHAAR SE)"; NAME_EN = "Instant e-PAN Free PAN Card"; LENGTH = "8:05"
 THUMB_FILE = "instant-e-pan-thumbnail-{i}.jpg"
 SUB = "रिसर्च: वेब सर्च + Income Tax e-Filing पोर्टल, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -39,9 +39,9 @@ TITLE = "Instant e-PAN Kaise Banaye | FREE PAN Card Aadhaar Se | Income Tax Port
 ALT = ["Free PAN Card Aadhaar Se Kaise Banaye | Instant e-PAN Full Process Step By Step",
        "Instant e-PAN Apply Online | DigiLocker, VID Aur Security PIN – Poora Process",
        "Bina Fees PAN Card | Instant e-PAN Kaise Banaye Aur Download Karein | Official Portal"]
-DESC_TOP = ("Instant e-PAN kaise banaye – Income Tax Department ke apne e-Filing portal se, bilkul free. Is video mein har step "
-            "screen recording ke saath hai: kaun apply kar sakta hai, DigiLocker mein kaun se date of birth proof chahiye, "
-            "VID aur security PIN kya hote hain, OTP ke rules, aur submit ke baad e-PAN status check aur download.\n\n"
+DESC_TOP = ("Instant e-PAN kaise banaye – Income Tax Department ke apne e-Filing portal se, bilkul free. Har step screen recording "
+            "ke saath: kaun apply kar sakta hai, DigiLocker mein kaun sa date of birth proof chahiye, VID aur security PIN, "
+            "OTP ke rules, aur submit ke baad status check aur download.\n\n"
             "Official FAQ ke mutabik ye service free of cost hai. PAN Aadhaar ke e-KYC se banta hai, isliye koi document upload nahi karna padta.\n\n"
             "आधार से फ्री PAN कार्ड – पूरा स्टेप बाय स्टेप प्रोसेस।")
 LINKS = ["Income Tax e-Filing portal: https://www.incometax.gov.in/iec/foportal/",
@@ -54,23 +54,24 @@ RELATED = ["PAN Card online apply video: [yahan iska link dalein]",
            "PAN Card status check video: [yahan iska link dalein]",
            "Bachche ka PAN Card video: [yahan iska link dalein]"]
 CHAP = [("0:00", "Instant e-PAN – intro"),
-        ("0:17", "Official portal kholein"),
-        ("0:38", "Instant e-PAN kya hai"),
-        ("1:10", "Help page par kya hai"),
-        ("1:25", "Kaun apply kar sakta hai"),
-        ("1:54", "Kya kya taiyar rakhein"),
-        ("2:17", "Official user manual"),
-        ("2:45", "DigiLocker ke DOB proof"),
-        ("3:16", "Step 1 se 4 – shuruaat"),
-        ("3:53", "VID aur security PIN"),
-        ("4:27", "Step 5 se 8 – DigiLocker"),
-        ("5:12", "OTP ke rules"),
-        ("5:32", "Step 9 se 11 – submit"),
-        ("6:08", "Submit ke baad kya milta hai"),
-        ("6:31", "Status check aur download"),
-        ("7:05", "Login karke download"),
-        ("7:29", "Common queries"),
-        ("8:09", "Recap")]
+        ("0:14", "Official portal kholein"),
+        ("0:32", "Instant e-PAN kya hai"),
+        ("0:59", "Help page par kya hai"),
+        ("1:12", "Official FAQ – fees aur eligibility"),
+        ("2:00", "Kaun apply kar sakta hai"),
+        ("2:26", "Kya kya taiyar rakhein"),
+        ("2:45", "Official user manual"),
+        ("3:09", "DigiLocker ke DOB proof"),
+        ("3:33", "Step 1 se 4 – shuruaat"),
+        ("4:04", "VID aur security PIN"),
+        ("4:33", "Step 5 se 8 – DigiLocker"),
+        ("5:08", "OTP ke rules"),
+        ("5:27", "Step 9 se 11 – submit"),
+        ("5:58", "Submit ke baad kya milta hai"),
+        ("6:17", "Status check aur download"),
+        ("6:50", "Login karke download"),
+        ("7:11", "Common queries"),
+        ("7:44", "Recap")]
 STEPS_HEAD = "Steps"; STEPS_NUM = True
 STEPS = ["Income Tax e-Filing portal kholein aur Quick Links mein 'Instant e-PAN' par click karein",
          "'Get New e-PAN' button dabayein",
@@ -85,14 +86,13 @@ STEPS = ["Income Tax e-Filing portal kholein aur Quick Links mein 'Instant e-PAN
          "Aadhaar details page par father's name bharein, 'I Accept that' tick karein aur Submit",
          "Acknowledgement number note karein – SMS bhi Aadhaar wale mobile par aata hai",
          "Baad mein Quick Links - Instant e-PAN - 'Check Status / Download e-PAN' se e-PAN download karein"]
-FAQ = [("Instant e-PAN ki fees kitni hai?", "Kuch bhi nahi. Income Tax portal ka official FAQ kehta hai ki ye service free of cost hai."),
+FAQ = [("Instant e-PAN ki fees kitni hai?", "Kuch bhi nahi. Official FAQ kehta hai: the service is free of cost."),
        ("Kaun Instant e-PAN bana sakta hai?", "Wahi individual jiske paas pehle se PAN na ho, Aadhaar aur usse linked mobile ho, DigiLocker "
         "access ho, request ki date par minor na ho, aur Representative Assessee wala case na ho."),
        ("Kya documents upload karne padte hain?", "Nahi. Date of birth ka proof DigiLocker se liya jata hai – birth certificate, "
         "matriculation certificate ya marksheet, driving license, ya CGHS card."),
        ("DigiLocker account nahi hai to?", "Usi process ke andar Aadhaar se linked mobile se DigiLocker account banaya ja sakta hai."),
-       ("VID kya hota hai?", "UIDAI ka ek temporary 16 digit number jo Aadhaar number ki jagah use hota hai. Ek din valid rehta hai aur "
-        "free mein dobara banaya ja sakta hai."),
+       ("VID kya hota hai?", "UIDAI ka temporary 16 digit number jo Aadhaar number ki jagah chalta hai – ek din valid, free."),
        ("DigiLocker security PIN kya hai?", "DigiLocker par register karte time set kiya gaya 6 digit code. Yaad na ho to 'Forgot security PIN?' "
         "se OTP ke through naya set kar sakte hain."),
        ("Mobile Aadhaar se linked nahi hai to?", "Pehle Aadhaar Enrolment / Update Centre par mobile link karwana padta hai – OTP wahin aata hai."),
