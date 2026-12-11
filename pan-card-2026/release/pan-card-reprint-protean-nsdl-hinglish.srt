@@ -1,0 +1,176 @@
+1
+00:00:00,318 --> 00:00:05,981
+PAN card kahin kho gaya hai, ya phat gaya hai? To naya PAN apply mat kijiye, usi PAN ka card dobara mangwa sakte hain.
+
+2
+00:00:06,363 --> 00:00:10,896
+Is video mein Protean ki official website se, Reprint PAN Card ka process step by step bataunga.
+
+3
+00:00:11,278 --> 00:00:16,505
+Saath hi fees kitni lagti hai, aur ye option kin logon ke liye hai, ye bhi bataunga, to video end tak dekhiye.
+
+4
+00:00:17,505 --> 00:00:19,333
+Sabse pehle ek baat clear kar lijiye.
+
+5
+00:00:19,715 --> 00:00:24,291
+Reprint ka matlab hai, wahi purana card dobara chhap kar aayega, detail waisi ki waisi rahengi.
+
+6
+00:00:24,673 --> 00:00:29,225
+Isme naam, date of birth ya address change nahi hota, uske liye correction wala form bharna padta hai.
+
+7
+00:00:29,606 --> 00:00:32,613
+Fees bahut kam hai, India mein card mangwane ki fees pachaas rupaye hai.
+
+8
+00:00:32,995 --> 00:00:36,643
+Aur card India se bahar mangwana ho, to fees nine hundred fifty nine rupaye hai.
+
+9
+00:00:37,025 --> 00:00:40,684
+Card usi address par aata hai, jo Income Tax Department ke record mein abhi darj hai.
+
+10
+00:00:41,065 --> 00:00:47,622
+Aur ye option unhi ke liye hai, jinka pichhla PAN application Protean se hua tha, ya jinhein Income Tax ki site se Instant e-PAN mila tha.
+
+11
+00:00:48,004 --> 00:00:51,989
+Agar aapka PAN UTI se bana tha, to aapko change request wala form bharna hoga.
+
+12
+00:00:52,372 --> 00:00:57,053
+Aur ek baat, agar PAN pichhle tees din mein bana ya update hua hai, to e-PAN free mein download ho jata hai.
+
+13
+00:00:58,235 --> 00:01:02,309
+Ab browser mein Protean ka PAN services wala page kholiye, iska link description mein diya hai.
+
+14
+00:01:02,962 --> 00:01:06,925
+Is page ko neeche scroll kijiye, yahan Request for Reprint of PAN card wala section milega.
+
+15
+00:01:07,307 --> 00:01:10,989
+Yahan pehle guideline padh lijiye, phir apply karne ke liye is link par click kijiye.
+
+16
+00:01:12,171 --> 00:01:13,671
+Ab reprint ka form khul jata hai.
+
+17
+00:01:14,535 --> 00:01:17,191
+Right side mein instruction likhe hain, inhein ek baar padh lijiye.
+
+18
+00:01:18,716 --> 00:01:22,967
+Yahin likha hai ki India mein fees pachaas rupaye hai, aur India se bahar nine hundred fifty nine rupaye.
+
+19
+00:01:23,349 --> 00:01:24,710
+Ab left side mein form bharna hai.
+
+20
+00:01:26,622 --> 00:01:28,695
+Pehle box mein apna das digit ka PAN number bhariye.
+
+21
+00:01:30,804 --> 00:01:33,670
+Neeche Aadhaar number bhariye, ye individual ke liye compulsory hai.
+
+22
+00:01:35,349 --> 00:01:39,125
+Phir date of birth mein, mahina aur saal chuniye, jaisa PAN card par likha hai.
+
+23
+00:01:42,076 --> 00:01:46,542
+GSTN wala box optional hai, ye business walon ke liye hai, baaki log ise khaali chhod dijiye.
+
+24
+00:01:46,924 --> 00:01:50,953
+Neeche consent wala box hai, isme likha hai ki aapka Aadhaar bas isi kaam ke liye use hoga.
+
+25
+00:01:51,651 --> 00:01:52,640
+Ise padh kar tick kijiye.
+
+26
+00:01:54,196 --> 00:01:57,494
+Ab neeche captcha wala box hai, is par tick karke captcha poora kijiye.
+
+27
+00:01:58,742 --> 00:02:00,069
+Aur phir Submit par click kijiye.
+
+28
+00:02:01,251 --> 00:02:03,805
+Submit karte hi, OTP wala page aata hai.
+
+29
+00:02:04,186 --> 00:02:08,431
+Yahan chunna hota hai ki OTP kahan chahiye, mobile par, email par, ya dono par.
+
+30
+00:02:08,813 --> 00:02:13,521
+Dhyan rakhiye, OTP usi mobile ya email par aayega, jo Income Tax ke record mein darj hai.
+
+31
+00:02:13,903 --> 00:02:19,123
+Agar wahan mobile aur email dono nahi hain, to ye form kaam nahi karega, change request wala form bharna padega.
+
+32
+00:02:19,505 --> 00:02:23,094
+OTP bhariye aur verify kijiye, aur ye OTP kisi ke saath share mat kijiye.
+
+33
+00:02:25,505 --> 00:02:29,273
+Ab payment wala page aata hai, jahan pachaas rupaye ki fees dikhti hai.
+
+34
+00:02:29,686 --> 00:02:32,224
+Payment debit card, credit card ya net banking se ho jata hai.
+
+35
+00:02:33,505 --> 00:02:36,914
+Payment hote hi acknowledgement number mil jata hai, ise save karke rakhiye.
+
+36
+00:02:37,686 --> 00:02:41,379
+Aur e-PAN usi email ID par aata hai, jo Income Tax ke record mein darj hai.
+
+37
+00:02:42,379 --> 00:02:43,331
+Ab kuch kaam ki baatein.
+
+38
+00:02:43,713 --> 00:02:48,667
+Reprint wale is link mein detail update karne ka option nahi milta, ye bas card dobara chhapne ke liye hai.
+
+39
+00:02:49,049 --> 00:02:53,846
+Naam ya address theek karwana ho, to correction wala form bhariye, uska video bhi channel par hai.
+
+40
+00:02:54,228 --> 00:02:58,119
+Acknowledgement number se card ka status track kar sakte hain, uska bhi video channel par hai.
+
+41
+00:02:58,501 --> 00:03:02,933
+Aur koi problem aaye, to Protean ki helpline par call kar sakte hain, number description mein diya hai.
+
+42
+00:03:03,933 --> 00:03:07,891
+To doston, aise aap ghar baithe, apna PAN card dobara mangwa sakte hain.
+
+43
+00:03:08,273 --> 00:03:13,201
+Correction, status check aur e-PAN download karne ke video bhi channel par hain, link description mein mil jayega.
+
+44
+00:03:13,583 --> 00:03:18,683
+Video achha laga ho, to like aur share kijiye, aur Service Queries channel ko subscribe kijiye. Thank you!
+

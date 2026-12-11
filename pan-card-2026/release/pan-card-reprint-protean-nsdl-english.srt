@@ -1,0 +1,256 @@
+1
+00:00:00,318 --> 00:00:02,064
+Lost your PAN card, or has it torn?
+
+2
+00:00:02,104 --> 00:00:05,941
+Don't apply for a new PAN; you can get
+the card for the same PAN sent again.
+
+3
+00:00:06,363 --> 00:00:08,099
+In this video I'll show, step by step,
+
+4
+00:00:08,139 --> 00:00:10,856
+the Reprint PAN Card process
+on Protean's official website.
+
+5
+00:00:11,278 --> 00:00:16,465
+I'll also tell you what the fee is and who
+this option is for, so watch till the end.
+
+6
+00:00:17,505 --> 00:00:19,293
+First, let's get one thing clear.
+
+7
+00:00:19,715 --> 00:00:24,251
+Reprint means the same card is printed
+again; the details stay exactly as they are.
+
+8
+00:00:24,673 --> 00:00:25,908
+It does not change the name,
+
+9
+00:00:25,948 --> 00:00:29,185
+date of birth or address; for that
+you have to fill the correction form.
+
+10
+00:00:29,606 --> 00:00:32,573
+The fee is small: getting the card
+within India costs fifty rupees.
+
+11
+00:00:32,995 --> 00:00:36,603
+And to get the card outside India, the fee
+is nine hundred and fifty-nine rupees.
+
+12
+00:00:37,025 --> 00:00:40,644
+The card goes to the address that is currently
+in the Income Tax Department's records.
+
+13
+00:00:41,065 --> 00:00:44,778
+And this option is only for people whose
+last PAN application was processed through
+
+14
+00:00:44,818 --> 00:00:47,582
+Protean, or who got an Instant
+e-PAN from the Income Tax site.
+
+15
+00:00:48,004 --> 00:00:51,949
+If your PAN was made through UTI, you will
+have to fill the change request form.
+
+16
+00:00:52,372 --> 00:00:55,583
+And one more thing: if the PAN was made
+or changed in the last thirty days,
+
+17
+00:00:55,623 --> 00:00:57,013
+the e-PAN can be downloaded free.
+
+18
+00:00:58,235 --> 00:01:02,269
+Now open Protean's PAN services page in your
+browser; the link is in the description.
+
+19
+00:01:02,962 --> 00:01:06,885
+Scroll down this page and you'll find the
+Request for Reprint of PAN card section.
+
+20
+00:01:07,307 --> 00:01:10,949
+Read the guidelines here first,
+then click this link to apply.
+
+21
+00:01:12,171 --> 00:01:13,631
+The reprint form now opens.
+
+22
+00:01:14,535 --> 00:01:17,151
+The instructions are on the
+right side; read them once.
+
+23
+00:01:18,716 --> 00:01:21,099
+It says right here that the fee
+within India is fifty rupees,
+
+24
+00:01:21,139 --> 00:01:22,927
+and outside India nine
+hundred and fifty-nine.
+
+25
+00:01:23,349 --> 00:01:24,670
+Now fill the form on the left side.
+
+26
+00:01:26,622 --> 00:01:28,655
+In the first box, enter
+your ten-digit PAN number.
+
+27
+00:01:30,804 --> 00:01:33,630
+Below that, enter the Aadhaar number;
+it is compulsory for an individual.
+
+28
+00:01:35,349 --> 00:01:39,085
+Then in date of birth, choose the month and
+the year exactly as printed on the PAN card.
+
+29
+00:01:42,076 --> 00:01:46,502
+The GSTN box is optional; it is for
+businesses, everyone else can leave it blank.
+
+30
+00:01:46,924 --> 00:01:50,913
+Below is the consent box; it says your
+Aadhaar will be used only for this purpose.
+
+31
+00:01:51,651 --> 00:01:52,600
+Read it and tick it.
+
+32
+00:01:54,196 --> 00:01:57,454
+Below that is the captcha box;
+tick it to complete the captcha.
+
+33
+00:01:58,742 --> 00:02:00,029
+And then click Submit.
+
+34
+00:02:01,251 --> 00:02:03,765
+As soon as you submit, the OTP page opens.
+
+35
+00:02:04,186 --> 00:02:08,391
+Here you choose where you want the OTP:
+on the mobile, on the e-mail, or on both.
+
+36
+00:02:08,813 --> 00:02:13,481
+Remember, the OTP goes to the mobile number
+or e-mail that is in the Income Tax records.
+
+37
+00:02:13,903 --> 00:02:16,020
+If neither a mobile number
+nor an e-mail is there,
+
+38
+00:02:16,060 --> 00:02:19,083
+this form will not work and you'll
+have to use the change request form.
+
+39
+00:02:19,505 --> 00:02:23,054
+Enter the OTP and verify, and
+never share this OTP with anyone.
+
+40
+00:02:25,505 --> 00:02:29,233
+Now the payment page opens,
+showing the fee of fifty rupees.
+
+41
+00:02:29,686 --> 00:02:32,184
+Payment can be made by debit
+card, credit card or net banking.
+
+42
+00:02:33,505 --> 00:02:36,874
+As soon as the payment goes through you
+get an acknowledgement number; save it.
+
+43
+00:02:37,686 --> 00:02:41,339
+And the e-PAN is sent only to the e-mail
+ID that is in the Income Tax records.
+
+44
+00:02:42,379 --> 00:02:43,291
+Now a few useful points.
+
+45
+00:02:43,713 --> 00:02:48,627
+This reprint link has no option to update
+details; it is only for printing the card again.
+
+46
+00:02:49,049 --> 00:02:50,808
+If you need the name or address corrected,
+
+47
+00:02:50,848 --> 00:02:53,806
+fill the correction form; there's a
+video for that on the channel too.
+
+48
+00:02:54,228 --> 00:02:58,079
+You can track the card's status with the acknowledgement
+number; there's a video for that as well.
+
+49
+00:02:58,501 --> 00:02:59,908
+And if you run into any problem,
+
+50
+00:02:59,948 --> 00:03:02,893
+you can call Protean's helpline;
+the number is in the description.
+
+51
+00:03:03,933 --> 00:03:07,851
+So friends, this is how you can get
+your PAN card sent again from home.
+
+52
+00:03:08,273 --> 00:03:08,899
+The correction,
+
+53
+00:03:08,939 --> 00:03:13,161
+status check and e-PAN download videos are on the
+channel too; the links are in the description.
+
+54
+00:03:13,583 --> 00:03:18,643
+If you liked the video, please like and share,
+and subscribe to Service Queries. Thank you!
+
