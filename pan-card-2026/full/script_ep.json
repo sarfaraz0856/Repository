@@ -112,6 +112,83 @@
   "voice_epf/line_016.wav"
  ],
  [
+  "P8",
+  "पहले एफ ए क्यू वाला टैब खोल लेते हैं, क्योंकि यहां डिपार्टमेंट ने खुद जवाब लिखे हैं।",
+  "Pehle FAQ wala tab khol lete hain, kyunki yahan department ne khud jawab likhe hain.",
+  "Let's open the FAQ tab first, because the department has written the answers itself here.",
+  "voice_epf/line_099.wav"
+ ],
+ [
+  "P8",
+  "पहला सवाल यही है कि इंस्टेंट ई पैन है क्या, और इसे कौन यूज़ कर सकता है।",
+  "Pehla sawal yahi hai ki Instant e-PAN hai kya, aur ise kaun use kar sakta hai.",
+  "The first question is what Instant e-PAN is and who can use it.",
+  "voice_epf/line_100.wav"
+ ],
+ [
+  "P8",
+  "जवाब में लिखा है, ये एक फ्री, प्री लॉगिन सर्विस है, जिससे डिजिटली साइन्ड पैन इलेक्ट्रॉनिक फॉर्म में मिलता है।",
+  "Jawab mein likha hai, ye ek free, pre-login service hai, jisse digitally signed PAN electronic form mein milta hai.",
+  "The answer says it is a free, pre-login service that gives a digitally signed PAN in electronic form.",
+  "voice_epf/line_101.wav"
+ ],
+ [
+  "P8",
+  "दूसरा सवाल फीस का है, और जवाब सिर्फ इतना है, नो, द सर्विस इज़ फ्री ऑफ कॉस्ट।",
+  "Doosra sawal fees ka hai, aur jawab sirf itna hai: No, the service is free of cost.",
+  "The second question is about the fee, and the whole answer is: No. The service is free of cost.",
+  "voice_epf/line_102.wav"
+ ],
+ [
+  "P8",
+  "यानी इसके लिए किसी वेबसाइट या एजेंट को पैसे देने की कोई नौबत नहीं आती।",
+  "Yaani iske liye kisi website ya agent ko paise dene ki koi naubat nahi aati.",
+  "So there is never any need to pay a website or an agent for this.",
+  "voice_epf/line_103.wav"
+ ],
+ [
+  "P8",
+  "तीसरा सवाल है कि कौन अप्लाई नहीं कर सकता, और यहां तीन कैटेगरी लिखी हैं।",
+  "Teesra sawal hai ki kaun apply nahi kar sakta, aur yahan teen category likhi hain.",
+  "The third question is who cannot apply, and three categories are listed.",
+  "voice_epf/line_104.wav"
+ ],
+ [
+  "P8",
+  "जिसके पास पहले से पैन है, जो रिक्वेस्ट की तारीख पर माइनर है, और रिप्रेज़ेंटेटिव असेसी वाला केस।",
+  "Jiske paas pehle se PAN hai, jo request ki tareekh par minor hai, aur Representative Assessee wala case.",
+  "Someone who already has a PAN, someone who is a minor on the date of the request, and the Representative Assessee case.",
+  "voice_epf/line_105.wav"
+ ],
+ [
+  "P8",
+  "चौथा सवाल प्री रिक्विज़िट्स का है, वही तीन चीज़ें, आधार, उससे लिंक मोबाइल, और डिजिलॉकर एक्सेस।",
+  "Chautha sawal pre-requisites ka hai: wahi teen cheezein, Aadhaar, usse link mobile, aur DigiLocker access.",
+  "The fourth question is about the pre-requisites: the same three things, Aadhaar, its linked mobile and DigiLocker access.",
+  "voice_epf/line_106.wav"
+ ],
+ [
+  "P8",
+  "पांचवां सवाल बताता है कि अप्लाई कहां से करना है, होम पेज के क्विक लिंक्स से।",
+  "Panchwa sawal batata hai ki apply kahan se karna hai: home page ke Quick Links se.",
+  "The fifth question says where to apply from: the Quick Links on the home page.",
+  "voice_epf/line_107.wav"
+ ],
+ [
+  "P8",
+  "लोड मोर पर क्लिक करेंगे तो बाकी सवाल भी खुलते जाते हैं, कुल पच्चीस सवाल हैं।",
+  "Load More par click karenge to baaki sawal bhi khulte jaate hain; kul pachees sawal hain.",
+  "Clicking Load More opens the rest; there are twenty-five questions in all.",
+  "voice_epf/line_108.wav"
+ ],
+ [
+  "P8",
+  "अब इन्हीं शर्तों को एक एक करके ठीक से समझ लेते हैं।",
+  "Ab inhi sharton ko ek ek karke theek se samajh lete hain.",
+  "Now let's go through those conditions one by one.",
+  "voice_epf/line_109.wav"
+ ],
+ [
   "PC",
   "अब सबसे कंपलसरी बात, कौन अप्लाई कर सकता है और कौन नहीं।",
   "Ab sabse compulsory baat, kaun apply kar sakta hai aur kaun nahi.",
@@ -680,9 +757,9 @@
  ],
  [
   "PL",
-  "पैन अप्लाई, करेक्शन, स्टेटस चेक, ई पैन डाउनलोड और बच्चे के पैन के वीडियो भी चैनल पर हैं।",
-  "PAN apply, correction, status check, e-PAN download aur bachche ke PAN ke video bhi channel par hain.",
-  "Videos on PAN apply, correction, status check, e-PAN download and a child's PAN are on the channel too.",
+  "पैन अप्लाई, करेक्शन और स्टेटस चेक से लेकर बच्चे के पैन तक, सबके वीडियो चैनल पर हैं।",
+  "PAN apply, correction aur status check se lekar bachche ke PAN tak, sabke video channel par hain.",
+  "From PAN apply, correction and status check to a child's PAN, every video is on the channel.",
   "voice_epf/line_098.wav"
  ],
  [

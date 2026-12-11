@@ -4,6 +4,7 @@
 // from the department's own published screenshots inside its Instant E-PAN User Manual.
 //   P1 - the e-Filing home page: the Quick Links box and the Instant E-PAN tile.
 //   P2 - the Help Centre page for Instant e-PAN: Videos, FAQ and User Manual.
+//   P8 - the FAQ tab on that Help Centre page: the department's own answers 1 to 5.
 //   P3 - the user manual: 1. Overview, the consent line, 2. Pre-requisites, 3. Step-by-Step Guide.
 //   P4 - the manual's steps 1 to 4 (quick link, Get New e-PAN, the five checkboxes, disclaimer).
 //   P5 - the manual's steps 5 to 8 (DigiLocker: Aadhaar/VID, OTP, security PIN, Allow).
@@ -47,6 +48,16 @@ const HTAG = 'p:has-text("No Waiting, No Worries")';
 const TVID = 'a.panel-title:has-text("Videos")';
 const TFAQ = 'a.panel-title:has-text("FAQ")';
 const TUM = 'a.panel-title:has-text("User Manual")';
+
+// P8 - the FAQ accordion inside the Help Centre page (one answer open at a time)
+const FQ = (t) => `h3.faqfield-question:has-text("${t}")`;
+const FA = (t) => `h3.faqfield-question:has-text("${t}") + div`;
+const Q1 = 'What is Instant e-PAN';
+const Q2 = 'Is there any fee';
+const Q3 = 'Who is not eligible';
+const Q4 = 'What are the prerequisites';
+const Q5 = 'How can I apply for new e-PAN';
+const MORE = 'button.faq-load-more';
 
 // P3..P7 - the user manual. Step paragraphs repeat in sections 3.1, 3.2 and 3.3, so they are
 // picked by position; the step screenshots have stable alt texts ("1", "2", ... "30").
@@ -110,6 +121,49 @@ module.exports = {
     cursor: [
       { at: s(L, 1, 0.7), sel: TFAQ, dx: 120 },
       { at: s(L, 2, 0.7), sel: TUM, dx: 90 },
+    ],
+  }),
+
+  // the FAQ tab on the Help Centre page - the department's own answers, nothing typed or submitted
+  P8: (L) => ({
+    url: HELP, typeUrl: { a: s(L, 0, 0.1), z: s(L, 0, 1.8) }, cursorFrom: s(L, 0, 2.2), hover: false, prep: PRELOAD,
+    actions: [
+      { at: s(L, 0, 3.1), click: TFAQ, wait: 1400 },
+      { at: s(L, 3, 0.3), click: FQ(Q2), wait: 900 },
+      { at: s(L, 5, 0.3), click: FQ(Q3), wait: 900 },
+      { at: s(L, 7, 0.3), click: FQ(Q4), wait: 900 },
+      { at: s(L, 8, 0.3), click: FQ(Q5), wait: 900 },
+      { at: s(L, 9, 0.6), click: MORE, wait: 1600 },
+    ],
+    scrolls: [
+      { a: s(L, 1, -0.2), z: s(L, 1, 0.9), sel: FQ(Q1), frac: 0.30 },
+      { a: s(L, 2, -0.2), z: s(L, 2, 0.9), sel: FA(Q1), frac: 0.34 },
+      { a: s(L, 3, 0.9), z: s(L, 3, 1.8), sel: FQ(Q2), frac: 0.30 },
+      { a: s(L, 5, 0.9), z: s(L, 5, 1.8), sel: FQ(Q3), frac: 0.28 },
+      { a: s(L, 7, 0.9), z: s(L, 7, 1.8), sel: FQ(Q4), frac: 0.28 },
+      { a: s(L, 8, 0.9), z: s(L, 8, 1.8), sel: FQ(Q5), frac: 0.30 },
+      { a: s(L, 9, 1.8), z: s(L, 9, 2.7), sel: MORE, frac: 0.45 },
+    ],
+    hl: [
+      { a: s(L, 0, 3.7), z: e(L, 0, 0.3), sel: TFAQ, color: GREEN },
+      { a: s(L, 1, 1.0), z: e(L, 1, 0.3), sel: FQ(Q1) },
+      { a: s(L, 2, 1.0), z: e(L, 2, 0.3), sel: FA(Q1), color: GREEN },
+      { a: s(L, 3, 1.9), z: e(L, 3, 0.3), sel: FQ(Q2) },
+      { a: s(L, 4, 0.3), z: e(L, 4, 0.3), sel: FA(Q2), color: GREEN },
+      { a: s(L, 5, 1.9), z: e(L, 5, 0.3), sel: FQ(Q3) },
+      { a: s(L, 6, 0.3), z: e(L, 6, 0.3), sel: FA(Q3), color: RED },
+      { a: s(L, 7, 1.9), z: e(L, 7, 0.3), sel: FA(Q4), color: GREEN },
+      { a: s(L, 8, 1.9), z: e(L, 8, 0.3), sel: FA(Q5), color: GREEN },
+      { a: s(L, 9, 2.8), z: e(L, 9, 0.3), sel: MORE },
+    ],
+    zoom: [
+      { a: s(L, 4, 0.3), z: e(L, 4, 0.2), sel: FA(Q2), k: 1.45 },
+      { a: s(L, 6, 0.3), z: e(L, 6, 0.2), sel: FA(Q3), k: 1.2 },
+    ],
+    cursor: [
+      { at: s(L, 3, 0.1), sel: FQ(Q2), dx: 60 },
+      { at: s(L, 5, 0.1), sel: FQ(Q3), dx: 60 },
+      { at: s(L, 9, 0.4), sel: MORE, dx: 0 },
     ],
   }),
 

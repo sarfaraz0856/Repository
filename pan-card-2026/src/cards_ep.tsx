@@ -393,7 +393,7 @@ export const CardPL: React.FC = () => {
         ))}
       </div>
       <div style={{ opacity: a(b(2, 0.3)), marginTop: 30, fontSize: 32, fontWeight: 750, lineHeight: 1.35, width: 1120, position: "relative", zIndex: 2 }}>
-        PAN apply, correction, status check, e-PAN download and a child's PAN — all on the channel.
+        From PAN apply, correction and status check to a child's PAN — every video is on the channel.
       </div>
       <div style={{ position: "absolute", right: 86, top: 300, opacity: a(b(1, 1.0)) }}>
         <SamplePan scale={0.82} rotate={-6} />

@@ -42,6 +42,8 @@ HI = [("नो स्टेटस ऑफ पैन एप्लीकेशन",
       ("आइटम फिफ्टीन", "Item 15"), ("आइटम ट्वेंटी थ्री", "Item 23"), ("आइटम ट्वेंटी फोर", "Item 24"),
       ("पंद्रह दिन", "15 दिन"), ("एक अक्टूबर दो हज़ार तेईस", "1 October 2023"),
       # Instant e-PAN (free PAN through Aadhaar) video
+      ("नो, द सर्विस इज़ फ्री ऑफ कॉस्ट", "\"No. The service is free of cost\""), ("फ्री ऑफ कॉस्ट", "free of cost"),
+      ("एफ ए क्यू", "FAQ"), ("लोड मोर", "Load More"), ("प्री लॉगिन", "pre-login"), ("पच्चीस सवाल", "25 सवाल"),
       ("वैलिडेट आधार ओ टी पी एंड कंटिन्यू", "Validate Aadhaar OTP and Continue"),
       ("चेक स्टेटस स्लैश डाउनलोड ई पैन", "Check Status / Download e-PAN"), ("व्यू स्लैश डाउनलोड ई पैन", "View / Download e-PAN"),
       ("इंस्टेंट ई पैन यूज़र मैनुअल", "Instant e-PAN User Manual"), ("इंस्टेंट ई पैन", "Instant e-PAN"),
