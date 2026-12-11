@@ -11,6 +11,7 @@ import { CardSA, CardSI, CardSM, CardSN, CardST, stFrames } from "./cards_st";
 import { CardKA, CardKG, CardKI, CardKN, CardKT, CardKU, crFrames } from "./cards_cr";
 import { CardRA, CardRI, CardRN, CardRT, rpFrames } from "./cards_rp";
 import { CardMA, CardMI, CardMN, CardMP, CardMT, mnFrames } from "./cards_mn";
+import { CardNA, CardNB, CardNC, CardND, CardNE, CardNF, CardNG, CardNH, CardNI, CardNJ, CardNK, CardNL, CardNM, CardNN, mfFrames } from "./cards_mf";
 
 type Scene = { id: number; title: string; from: number; dur: number; beats: number[]; ends: number[]; en: string[] };
 const T = timeline as { fps: number; total: number; scenes: Scene[] };
@@ -50,6 +51,9 @@ export const MyComposition = () => {
     ))}
     {([["CardMA", CardMA, "MA"], ["CardMN", CardMN, "MN"], ["CardMP", CardMP, "MP"], ["CardMT", CardMT, "MT"], ["CardMI", CardMI, "MI"]] as const).map(([id, C, k]) => (
       <Composition key={id} id={id} component={C} durationInFrames={mnFrames(k)} fps={30} width={1920} height={1080} />
+    ))}
+    {([["CardNA", CardNA, "NA"], ["CardNB", CardNB, "NB"], ["CardNC", CardNC, "NC"], ["CardND", CardND, "ND"], ["CardNE", CardNE, "NE"], ["CardNF", CardNF, "NF"], ["CardNG", CardNG, "NG"], ["CardNH", CardNH, "NH"], ["CardNI", CardNI, "NI"], ["CardNJ", CardNJ, "NJ"], ["CardNK", CardNK, "NK"], ["CardNL", CardNL, "NL"], ["CardNM", CardNM, "NM"], ["CardNN", CardNN, "NN"]] as const).map(([id, C, k]) => (
+      <Composition key={id} id={id} component={C} durationInFrames={mfFrames(k)} fps={30} width={1920} height={1080} />
     ))}
     {[1, 2, 3].map((v) => (
       <Composition key={v} id={`Thumb${v}`} component={() => <Thumb v={v} />} durationInFrames={1} fps={30} width={1280} height={720} />
