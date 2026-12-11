@@ -186,6 +186,22 @@ export const Hands: React.FC<{L: Layout; evs?: Ev[]; t: number; enterL?: number;
 		const cx = (homes[0].cx + homes[3].cx) / 2 + sgn * 0.3 * U;
 		const cy = homes[0].cy + 2.5 * U;
 		const thumb: Finger = side === 'L' ? 'LT' : 'RT';
+		// Real typists move the whole hand a little toward a far key instead of stretching one finger:
+		// shift the palm by part of the reaching finger's offset; resting fingers follow halfway.
+		let hx = 0;
+		let hy = 0;
+		for (const f of fs) {
+			const mv = fingerMove(evs, f, t);
+			if (!mv.key) continue;
+			const g = L.map[mv.key];
+			const h = L.map[HOME[f]];
+			const sx = (g.cx - h.cx) * 0.4 * mv.m;
+			const sy = (g.cy - h.cy) * 0.3 * mv.m;
+			if (Math.hypot(sx, sy) > Math.hypot(hx, hy)) {
+				hx = sx;
+				hy = sy;
+			}
+		}
 		const fingers = [...fs, thumb].map((f) => {
 			const isThumb = f === 'LT' || f === 'RT';
 			const homeX = isThumb ? sp.cx - sgn * 1.25 * U : L.map[HOME[f]].cx;
@@ -199,25 +215,31 @@ export const Hands: React.FC<{L: Layout; evs?: Ev[]; t: number; enterL?: number;
 				ty = homeY + (g.cy + 0.28 * U - homeY) * mv.m;
 			}
 			if (isThumb) ty += mv.m * 0.08 * U;
+			// resting fingers ride along with the hand; the reaching finger lands exactly on its key
+			const follow = mv.key && !isThumb ? 1 - mv.m : 0.5;
+			tx += hx * follow;
+			ty += hy * follow;
 			const base = isThumb ? 0.6 : f.endsWith('P') ? 0.44 : f.endsWith('R') ? 0.5 : 0.54;
 			const press = mv.m > 0.6 ? (mv.m - 0.6) / 0.4 : 0;
 			const width = base * U * (1 - 0.07 * press);
-			const bx = isThumb ? cx + sgn * 0.6 * U : cx + (homeX - cx) * 0.62;
-			const by = isThumb ? cy + 0.25 * U : cy - (f.endsWith('P') ? 0.65 : 0.95) * U;
+			const bx = (isThumb ? cx + sgn * 0.6 * U : cx + (homeX - cx) * 0.62) + hx;
+			const by = (isThumb ? cy + 0.25 * U : cy - (f.endsWith('P') ? 0.65 : 0.95) * U) + hy;
 			return {f, bx, by, tx, ty, width};
 		});
-		const ax = cx - sgn * 0.55 * U;
+		const ax = cx - sgn * 0.55 * U + hx * 0.4;   // the wrist moves less than the palm
+		const pcx = cx + hx;
+		const pcy = cy + hy;
 		const ay = cy + 6 * U;
 		const dy = (1 - enter) * 650;
 		return (
 			<g key={side} transform={`translate(0 ${dy})`} opacity={Math.min(1, enter * 1.3)}>
-				<line x1={cx} y1={cy} x2={ax} y2={ay} stroke={SKIN_D} strokeWidth={2.35 * U + 6} strokeLinecap="round" />
-				<ellipse cx={cx} cy={cy} rx={1.72 * U + 3} ry={1.3 * U + 3} fill={SKIN_D} />
+				<line x1={pcx} y1={pcy} x2={ax} y2={ay} stroke={SKIN_D} strokeWidth={2.35 * U + 6} strokeLinecap="round" />
+				<ellipse cx={pcx} cy={pcy} rx={1.72 * U + 3} ry={1.3 * U + 3} fill={SKIN_D} />
 				{fingers.map((p) => (
 					<line key={p.f + 'o'} x1={p.bx} y1={p.by} x2={p.tx} y2={p.ty} stroke={SKIN_D} strokeWidth={p.width + 6} strokeLinecap="round" />
 				))}
-				<line x1={cx} y1={cy} x2={ax} y2={ay} stroke={SKIN} strokeWidth={2.35 * U} strokeLinecap="round" />
-				<ellipse cx={cx} cy={cy} rx={1.72 * U} ry={1.3 * U} fill={SKIN} />
+				<line x1={pcx} y1={pcy} x2={ax} y2={ay} stroke={SKIN} strokeWidth={2.35 * U} strokeLinecap="round" />
+				<ellipse cx={pcx} cy={pcy} rx={1.72 * U} ry={1.3 * U} fill={SKIN} />
 				{fingers.map((p) => (
 					<line key={p.f + 'f'} x1={p.bx} y1={p.by} x2={p.tx} y2={p.ty} stroke={SKIN} strokeWidth={p.width} strokeLinecap="round" />
 				))}
