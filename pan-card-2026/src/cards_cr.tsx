@@ -202,6 +202,102 @@ export const CardKN: React.FC = () => {
   );
 };
 
+/* ---------------- What to upload: photo, signature, documents ---------------- */
+export const CardKG: React.FC = () => {
+  const dur = crFrames("KG");
+  const b = (i: number, o = 0) => beat("KG", i, o);
+  const c = (i: number, k: number, o = 0) => chunk("KG", i, k, o);
+  const Col: React.FC<{ from: number; to: number; title: string; pic: React.ReactNode; children: React.ReactNode }> = ({ from, to, title, pic, children }) => {
+    const on = useOn(from, to);
+    return (
+      <div style={{ flex: 1, background: "#fff", border: `3px solid rgba(242,122,18,${0.22 + on * 0.78})`, boxShadow: `0 14px 40px rgba(242,122,18,${0.22 * on})`, borderRadius: 22, padding: "24px 26px 22px", minHeight: 560, display: "flex", flexDirection: "column" }}>
+        <div style={{ display: "flex", gap: 20, alignItems: "center", minHeight: 150 }}>
+          {pic}
+          <div style={{ fontSize: 46, fontWeight: 900 }}>{title}</div>
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 13, marginTop: 20 }}>{children}</div>
+      </div>
+    );
+  };
+  const Pt: React.FC<{ at: number; t: React.ReactNode }> = ({ at, t }) => (
+    <In at={at}>
+      <div style={{ display: "flex", gap: 12, alignItems: "flex-start", fontSize: 31, fontWeight: 700, lineHeight: 1.22 }}>
+        <div style={{ marginTop: 5, flexShrink: 0 }}><Icon.check size={30} color={GREEN} /></div>
+        <div>{t}</div>
+      </div>
+    </In>
+  );
+  const Spec: React.FC<{ at: number; items: string[] }> = ({ at, items }) => (
+    <In at={at}>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginTop: 6 }}>
+        {items.map((t) => (
+          <div key={t} style={{ background: INK, color: "#fff", borderRadius: 12, padding: "8px 16px 6px", fontSize: 28, fontWeight: 800, whiteSpace: "nowrap" }}>{t}</div>
+        ))}
+      </div>
+    </In>
+  );
+  const photo = (
+    <div style={{ width: 112, height: 140, borderRadius: 10, background: "#fff", border: "3px solid #C9D3E3", overflow: "hidden", flexShrink: 0 }}>
+      <svg viewBox="0 0 60 75" width="106" height="134"><rect width="60" height="75" fill="#fff" /><circle cx="30" cy="27" r="13" fill="#3E6DB5" /><path d="M5 75c0-18 11-27 25-27s25 9 25 27z" fill="#3E6DB5" /></svg>
+    </div>
+  );
+  const sign = (
+    <div style={{ width: 190, height: 96, borderRadius: 10, background: "#fff", border: "3px solid #C9D3E3", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+      <svg viewBox="0 0 170 70" width="166" height="68"><path d="M12 52c10-30 20-42 26-38c8 6-10 40-4 40c6 0 12-22 20-22c6 0 0 18 6 18c6 0 8-16 14-16c5 0 2 14 8 14c8 0 10-22 20-30c6-4 4 30 14 30c8 0 14-8 40-12" fill="none" stroke="#111" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
+    </div>
+  );
+  const pdf = (
+    <div style={{ width: 106, height: 134, borderRadius: 10, background: "#fff", border: "3px solid #C9D3E3", position: "relative", flexShrink: 0 }}>
+      {[26, 44, 62].map((y) => <div key={y} style={{ position: "absolute", left: 16, right: 16, top: y, height: 7, borderRadius: 4, background: "#C9D3E3" }} />)}
+      <div style={{ position: "absolute", left: -3, right: -3, bottom: 14, background: RED, color: "#fff", fontSize: 26, fontWeight: 900, textAlign: "center", padding: "3px 0 1px", borderRadius: 6 }}>PDF</div>
+    </div>
+  );
+  return (
+    <Frame kicker="UPLOAD KARNE SE PEHLE" title="Photo, Signature aur Document kaise hon?" dur={dur}>
+      <div style={{ display: "flex", flexDirection: "column", gap: 22, marginTop: -8 }}>
+        <div style={{ display: "flex", gap: 22 }}>
+          <In at={b(0, 0.0)} style={{ flex: 1, display: "flex" }}>
+            <Col from={b(0)} to={b(3)} title="Photo" pic={photo}>
+              <Pt at={b(0, 0.3)} t="Nayi aur colour photo" />
+              <Pt at={c(0, 1, 0.1)} t="Background white" />
+              <Pt at={c(0, 2, 0.1)} t="Face saamne se poora dikhe" />
+              <Pt at={b(1, 0.3)} t="Ekdum clear – card par yahi print hoti hai" />
+              <Spec at={b(2, 0.4)} items={["JPEG", "200 DPI", "50 KB se kam"]} />
+            </Col>
+          </In>
+          <In at={b(3, 0.0)} style={{ flex: 1, display: "flex" }}>
+            <Col from={b(3)} to={b(5)} title="Signature" pic={sign}>
+              <Pt at={b(3, 0.3)} t="Plain white paper par" />
+              <Pt at={c(3, 1, 0.1)} t="Black pen se" />
+              <Pt at={c(3, 2, 0.1)} t="Waisa hi, jaisa aap har jagah karte hain" />
+              <Spec at={b(4, 0.4)} items={["JPEG", "50 KB se kam"]} />
+            </Col>
+          </In>
+          <In at={b(5, 0.0)} style={{ flex: 1, display: "flex" }}>
+            <Col from={b(5)} to={b(6)} title="Documents" pic={pdf}>
+              <Pt at={b(5, 0.3)} t="Scan copy PDF mein" />
+              <Pt at={c(5, 1, 0.1)} t="Har page clear padha jaye" />
+              <Spec at={c(5, 1, 0.5)} items={["PDF", "Har page 300 KB se kam"]} />
+            </Col>
+          </In>
+        </div>
+        <div style={{ display: "flex", gap: 22 }}>
+          <In at={b(6, 0.3)} style={{ flex: 1.25, display: "flex" }}>
+            <div style={{ flex: 1, background: GREEN, color: "#fff", borderRadius: 18, padding: "20px 28px", fontSize: 31, fontWeight: 800, display: "flex", alignItems: "center", gap: 16 }}>
+              <Icon.check size={44} color="#fff" /> Size ki limit upload wale page par likhi hoti hai – wahi follow kijiye
+            </div>
+          </In>
+          <In at={b(7, 0.3)} style={{ flex: 1, display: "flex" }}>
+            <div style={{ flex: 1, background: "#fff", border: `3px solid ${RED}`, color: RED, borderRadius: 18, padding: "20px 28px", fontSize: 31, fontWeight: 800, display: "flex", alignItems: "center", gap: 16 }}>
+              <Icon.warn size={44} color={RED} /> File badi ya blur hui to accept nahi hoti
+            </div>
+          </In>
+        </div>
+      </div>
+    </Frame>
+  );
+};
+
 /* ---------------- Tips: reprint, status, no second PAN, helpline ---------------- */
 export const CardKT: React.FC = () => {
   const dur = crFrames("KT");

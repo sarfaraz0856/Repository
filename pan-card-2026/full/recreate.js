@@ -219,7 +219,7 @@ module.exports = () => {
       `<div id="cr_proofs">` + row(col(4, fld('Proof of Identity', 'poi', PS, { req: 1, opts: POI })), col(4, fld('Proof of Address', 'poa', PS, { req: 1, opts: POA })), col(4, fld('Proof of Date of Birth', 'pdob', PS, { req: 1, opts: PDOB }))) +
       row(col(6, fld('Documentary proof in support of changes requested', 'pchg', PS, { opts: PCHG })), col(6, fld('Proof of PAN', 'ppan', PS, { req: 1, opts: PPAN }))) + `</div>`) +
     sec('Upload Photo, Signature &amp; Supporting Documents') + box(
-      `<div id="cr_up">` + [['Photo', 'upP', 'JPEG image'], ['Signature', 'upS', 'JPEG image'], ['Supporting Documents', 'upD', 'PDF file']].map(([t, id, spec]) =>
+      `<div id="cr_up">` + [['Photo', 'upP', 'JPEG, 200 DPI, max 50 KB'], ['Signature', 'upS', 'JPEG, 200 DPI, max 50 KB'], ['Supporting Documents', 'upD', 'PDF, max 300 KB per page']].map(([t, id, spec]) =>
         `<div id="${id}_row" style="display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid #e3dfd0"><div style="width:190px;font-size:14px;color:#333">${t}</div><button type="button" class="btn btn-default" id="${id}" style="border:1px solid #bbb;background:#fff">Choose File</button><span id="${id}_n" style="font-size:13px;color:#888;width:210px">No file chosen</span><span style="font-size:12px;color:#888">${spec}</span></div>`).join('') + `</div>`) +
     btns(['Back', 'b_back'], ['Save Draft', 'b_save'], ['Submit', 'b_next']);
 

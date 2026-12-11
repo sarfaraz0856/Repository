@@ -1,6 +1,6 @@
 // "PAN card correction" video: choreography on the real Protean pages (K1: PAN services page, K2: online PAN
 // application page, KD: instructions for the change request form, KF: fee table) and on the recreated screens that
-// only open after a real Submit (K3-K5, see recreate.js; rebuilt from the official form PAN CR-01).
+// only open after a real Submit (K3, K4, KP, K5, see recreate.js; rebuilt from the official form PAN CR-01).
 // Nothing is submitted: the captcha is never solved and the Submit button is only highlighted. Sample data is
 // fictional (PAN serial 0000 is never allotted, the Aadhaar number fails the Aadhaar checksum).
 // Line indexes follow script_cr.json.
@@ -66,6 +66,8 @@ const F_PL = (i) => `tr:has-text("paperless modes") >> nth=${i}`;
 const F_PH = (i) => `tr:has-text("using physical mode") >> nth=${i}`;
 const F_ROW = (v) => `tr:has(td:text-is("${v}"))`;
 const F_PAY = 'li:has-text("then the payment can be made only through credit card/debit card or Net banking")';
+const F_INTRO = 'li:has-text("If Physical PAN Card is required")'; // the paragraph above the first fee table
+const F_RP = 'tr:has-text("Request for Reprint of PAN card")'; // heading row of the reprint fee (Rs 50)
 
 module.exports = {
   // PAN services page -> "Change/Correction in PAN Data" -> Apply (opens the online PAN application page; shown in K2)
@@ -406,68 +408,112 @@ module.exports = {
   KF: (L) => ({
     url: FEES, hover: false,
     scrolls: [
-      { a: 0.3, z: s(L, 0, 1.2), sel: F_HEAD, frac: 0.3 },
-      { a: s(L, 1, -0.3), z: s(L, 1, 0.6), sel: F_PL(0), frac: 0.3 },
-      { a: s(L, 2, -0.3), z: s(L, 2, 0.6), sel: F_PH(0), frac: 0.3 },
-      { a: s(L, 3, -0.3), z: s(L, 3, 0.6), sel: F_ROW('1,011'), frac: 0.45 },
-      { a: s(L, 4, -0.3), z: s(L, 4, 0.7), sel: F_PL(1), frac: 0.3 },
-      { a: s(L, 5, -0.3), z: s(L, 5, 0.6), sel: F_PH(1), frac: 0.3 },
-      { a: s(L, 6, -0.3), z: s(L, 6, 0.6), sel: F_HEAD2, frac: 0.3 },
-      { a: s(L, 7, -0.3), z: s(L, 7, 0.7), sel: F_PAY, frac: 0.42 },
+      { a: 0.3, z: s(L, 0, 1.2), sel: F_INTRO, frac: 0.22 },
+      { a: s(L, 2, -0.3), z: s(L, 2, 0.6), sel: F_PL(0), frac: 0.3 },
+      { a: s(L, 3, -0.3), z: s(L, 3, 0.7), sel: F_PL(1), frac: 0.3 },
+      { a: s(L, 4, -0.3), z: s(L, 4, 0.7), sel: F_RP, frac: 0.3 },
+      { a: s(L, 5, -0.3), z: s(L, 5, 0.6), sel: F_HEAD, frac: 0.3 },
+      { a: s(L, 6, -0.3), z: s(L, 6, 0.7), sel: F_PAY, frac: 0.42 },
     ],
     hl: [
-      { a: s(L, 1, 0.7), z: e(L, 1, 0.3), sel: F_ROW('101'), color: GREEN },
-      { a: s(L, 2, 0.7), z: e(L, 2, 0.3), sel: F_ROW('107'), color: GREEN },
-      { a: s(L, 3, 0.7), z: e(L, 3, 0.3), sel: F_ROW('1,011'), color: GREEN },
-      { a: s(L, 4, 0.8), z: e(L, 4, 0.3), sel: F_ROW('66'), color: GREEN },
-      { a: s(L, 5, 0.7), z: e(L, 5, 0.3), sel: F_ROW('72'), color: GREEN },
-      { a: s(L, 6, 0.7), z: e(L, 6, 0.3), sel: F_HEAD2 + ' >> th >> nth=3' },
-      { a: s(L, 7, 0.8), z: e(L, 7, 0.4), sel: F_PAY, color: GREEN },
+      { a: s(L, 1, 0.3), z: e(L, 1, 0.3), sel: F_INTRO, pad: 4 },
+      { a: s(L, 2, 0.7), z: e(L, 2, 0.3), sel: F_ROW('101'), color: GREEN },
+      { a: s(L, 3, 0.8), z: e(L, 3, 0.3), sel: F_ROW('66'), color: GREEN },
+      { a: s(L, 4, 0.8), z: e(L, 4, 0.3), sel: F_RP },
+      { a: s(L, 4, 0.8), z: e(L, 4, 0.3), sel: F_ROW('50') },
+      { a: s(L, 5, 0.7), z: e(L, 5, 0.3), sel: F_HEAD + ' >> th >> nth=3' },
+      { a: s(L, 6, 0.8), z: e(L, 6, 0.4), sel: F_PAY, color: GREEN },
     ],
     zoom: [
-      { a: s(L, 1, 0.7), z: e(L, 1, 0.2), sel: F_ROW('101'), k: 1.45, fit: [F_PL(0), F_ROW('101')] },
-      { a: s(L, 2, 0.7), z: e(L, 2, 0.2), sel: F_ROW('107'), k: 1.45, fit: [F_PH(0), F_ROW('107')] },
-      { a: s(L, 3, 0.7), z: e(L, 3, 0.2), sel: F_ROW('1,011'), k: 1.45, fit: [F_ROW('1,011')] },
-      { a: s(L, 4, 0.8), z: e(L, 4, 0.2), sel: F_ROW('66'), k: 1.45, fit: [F_PL(1), F_ROW('66')] },
-      { a: s(L, 5, 0.7), z: e(L, 5, 0.2), sel: F_ROW('72'), k: 1.45, fit: [F_PH(1), F_ROW('72')] },
-      { a: s(L, 6, 0.7), z: e(L, 6, 0.2), sel: F_HEAD2, k: 1.45, fit: [F_HEAD2, F_PH(1)] },
-      { a: s(L, 7, 0.8), z: e(L, 7, 0.4), sel: F_PAY, k: 1.5, fit: [F_PAY] },
+      { a: s(L, 2, 0.7), z: e(L, 2, 0.2), sel: F_ROW('101'), k: 1.45, fit: [F_PL(0), F_ROW('101')] },
+      { a: s(L, 3, 0.8), z: e(L, 3, 0.2), sel: F_ROW('66'), k: 1.45, fit: [F_PL(1), F_ROW('66')] },
+      { a: s(L, 4, 0.8), z: e(L, 4, 0.2), sel: F_ROW('50'), k: 1.45, fit: [F_RP, F_ROW('50')] },
+      { a: s(L, 5, 0.7), z: e(L, 5, 0.2), sel: F_HEAD, k: 1.45, fit: [F_HEAD] },
+      { a: s(L, 6, 0.8), z: e(L, 6, 0.4), sel: F_PAY, k: 1.5, fit: [F_PAY] },
     ],
     cursorStart: { x: 640, y: 420 },
     cursor: [
-      { at: s(L, 0, 1.2), sel: F_HEAD, dx: 200, dy: 40 },
-      { at: s(L, 1, 0.6), sel: F_ROW('101') + ' >> td >> nth=3' },
-      { at: s(L, 2, 0.6), sel: F_ROW('107') + ' >> td >> nth=3' },
-      { at: s(L, 3, 0.6), sel: F_ROW('1,011') + ' >> td >> nth=3' },
-      { at: s(L, 4, 0.7), sel: F_ROW('66') + ' >> td >> nth=3' },
-      { at: s(L, 5, 0.6), sel: F_ROW('72') + ' >> td >> nth=3' },
-      { at: s(L, 6, 0.6), sel: F_HEAD2 + ' >> th >> nth=3', dy: 30 },
-      { at: s(L, 7, 0.7), sel: F_PAY, dx: 240, dy: 50 },
+      { at: s(L, 0, 1.2), sel: F_INTRO, dx: 200, dy: 60 },
+      { at: s(L, 2, 0.6), sel: F_ROW('101') + ' >> td >> nth=3' },
+      { at: s(L, 3, 0.7), sel: F_ROW('66') + ' >> td >> nth=3' },
+      { at: s(L, 4, 0.7), sel: F_ROW('50') + ' >> td >> nth=3' },
+      { at: s(L, 5, 0.6), sel: F_HEAD + ' >> th >> nth=3', dy: 30 },
+      { at: s(L, 6, 0.7), sel: F_PAY, dx: 240, dy: 50 },
     ],
   }),
 
-  // RECREATED: documents + upload -> check and pay -> e-Sign with Aadhaar OTP -> acknowledgement number
-  K5: (L) => {
-    const tUp = Math.max(e(L, 0, -2.6), s(L, 0, 2.6));
-    const tSub = s(L, 2, 1.0), tEd = Math.max(c(L, 2, 1, 0.2), s(L, 2, 4.6));
-    const tPay = Math.max(c(L, 3, 1, -0.4), s(L, 3, 2.4));
-    const tOtp = Math.max(c(L, 4, 1, 0.2), s(L, 4, 3.2));
-    const tDl = Math.max(c(L, 7, 1, 0.0), s(L, 7, 3.4));
+  // RECREATED: the documents page - the three proofs are explained while they are chosen, then proof of change,
+  // proof of PAN and the three upload rows (what the files must look like is the card KG that follows)
+  KP: (L) => {
+    const O = (id, i) => `#${id}_o${i}`;
+    const open = (at, id) => ({ at, click: '#' + id, fake: true, run: ev((x) => window.__rc.open(x), id) });
+    const hov = (at, id, i) => ({ at, run: ev(([x, k]) => window.__rc.hover(x, k), [id, i]) });
+    const pick = (at, id, i) => ({ at, click: O(id, i), fake: true, run: ev(([x, k]) => window.__rc.pick(x, k), [id, i]) });
+    const cur = (at, id, i) => ({ at: at - 0.3, sel: O(id, i), dx: 150 });
+    // [time, option] pairs: the option is lit while its name is spoken
+    const idn = [[c(L, 1, 1, 0.15), 1], [c(L, 1, 2), 2], [c(L, 1, 3), 3], [c(L, 1, 4, 0.1), 4]];
+    const adr = [[c(L, 2, 1, 0.3), 1], [c(L, 2, 2), 2], [c(L, 2, 3), 3], [c(L, 2, 4, 0.1), 4], [s(L, 3, 0.5), 7], [s(L, 3, 1.8), 11]];
+    const dob = [[c(L, 5, 1, 0.15), 5], [c(L, 5, 2), 4], [c(L, 5, 3), 1], [c(L, 5, 4, 0.1), 2]];
+    const ok = (arr, from) => arr.filter(([t]) => t > from); // a missing chunk mark falls back to the line start: skip it
+    const I = ok(idn, s(L, 1, 0.6)), A = ok(adr, s(L, 2, 0.6)), D = ok(dob, s(L, 5, 0.6));
     return {
       url: HOME, prep: prepFor('cr_docs'), hover: false,
+      scrolls: [
+        { a: 0.15, z: 0.25, sel: '#cr_proofs', frac: 0.16 },
+        { a: s(L, 9, -0.2), z: s(L, 9, 0.5), sel: '#cr_up', frac: 0.3 },
+      ],
+      actions: [
+        open(s(L, 1, 0.5), 'poi'), ...I.map(([t, i]) => hov(t, 'poi', i)), hov(e(L, 1, -0.2), 'poi', 1), pick(e(L, 1, 0.15), 'poi', 1),
+        open(s(L, 2, 0.5), 'poa'), ...A.map(([t, i]) => hov(t, 'poa', i)), hov(s(L, 4, 0.3), 'poa', 1), pick(s(L, 4, 1.0), 'poa', 1),
+        open(s(L, 5, 0.5), 'pdob'), ...D.map(([t, i]) => hov(t, 'pdob', i)), hov(e(L, 6, -0.6), 'pdob', 4), pick(e(L, 6, 0.1), 'pdob', 4),
+        open(s(L, 7, 0.5), 'pchg'), hov(Math.max(c(L, 7, 1, 0.1), s(L, 7, 1.2)), 'pchg', 1), pick(e(L, 7, 0.1), 'pchg', 1),
+        open(s(L, 8, 0.4), 'ppan'), hov(Math.max(c(L, 8, 1, 0.1), s(L, 8, 1.0)), 'ppan', 1), pick(e(L, 8, 0.1), 'ppan', 1),
+      ],
+      hl: [
+        { a: s(L, 0, 1.6), z: e(L, 0, 0.2), sel: '#poi' }, { a: s(L, 0, 1.6), z: e(L, 0, 0.2), sel: '#poa' }, { a: s(L, 0, 1.6), z: e(L, 0, 0.2), sel: '#pdob' },
+        { a: c(L, 3, 1, 0.1), z: e(L, 3, 0.2), sel: O('poa', 7), pad: 1 }, { a: c(L, 3, 1, 0.1), z: e(L, 3, 0.2), sel: O('poa', 11), pad: 1 },
+        { a: s(L, 4, 1.3), z: e(L, 4, 0.3), sel: '#poi', color: GREEN }, { a: s(L, 4, 1.3), z: e(L, 4, 0.3), sel: '#poa', color: GREEN },
+        { a: s(L, 6, 0.4), z: e(L, 6, -0.7), sel: '#rc-list', pad: 2 },
+        { a: e(L, 7, 0.3), z: s(L, 8, 0.3), sel: '#pchg', color: GREEN },
+        { a: e(L, 8, 0.3), z: s(L, 9, 0.2), sel: '#ppan', color: GREEN },
+        { a: c(L, 9, 1, 0.0), z: e(L, 9, 0.5), sel: '#upP_row', pad: 3 },
+        { a: c(L, 9, 2, 0.0), z: e(L, 9, 0.5), sel: '#upS_row', pad: 3 },
+        { a: c(L, 9, 3, 0.0), z: e(L, 9, 0.5), sel: '#upD_row', pad: 3 },
+      ],
+      zoom: [
+        { a: s(L, 9, 0.7), z: e(L, 9, 0.4), sel: '#cr_up', k: 1.25, fit: ['#cr_up'] },
+      ],
+      cursorStart: { x: 640, y: 430 },
+      cursor: [
+        { at: s(L, 0, 1.4), sel: '#poi', dy: 30 },
+        { at: s(L, 1, 0.1), sel: '#poi' }, ...I.map(([t, i]) => cur(t, 'poi', i)), cur(e(L, 1, -0.2), 'poi', 1),
+        { at: s(L, 2, 0.1), sel: '#poa' }, ...A.map(([t, i]) => cur(t, 'poa', i)), cur(s(L, 4, 0.3), 'poa', 1),
+        { at: s(L, 5, 0.1), sel: '#pdob' }, ...D.map(([t, i]) => cur(t, 'pdob', i)), cur(e(L, 6, -0.6), 'pdob', 4),
+        { at: s(L, 7, 0.1), sel: '#pchg' }, cur(Math.max(c(L, 7, 1, 0.1), s(L, 7, 1.2)), 'pchg', 1),
+        { at: s(L, 8, 0.0), sel: '#ppan' }, cur(Math.max(c(L, 8, 1, 0.1), s(L, 8, 1.0)), 'ppan', 1),
+        { at: s(L, 9, 0.6), sel: '#upP', dx: 60, dy: 10 }, { at: c(L, 9, 2, -0.2), sel: '#upS', dx: 60, dy: 10 }, { at: c(L, 9, 3, -0.2), sel: '#upD', dx: 60, dy: 10 },
+      ],
+    };
+  },
+
+  // RECREATED: upload -> check and pay -> e-Sign with Aadhaar OTP -> acknowledgement number
+  K5: (L) => {
+    const tUp = Math.max(c(L, 0, 1, 0.2), s(L, 0, 1.6));
+    const tSub = s(L, 1, 1.0), tEd = Math.max(c(L, 1, 1, 0.2), s(L, 1, 4.6));
+    const tPay = Math.max(c(L, 2, 1, -0.4), s(L, 2, 2.4));
+    const tOtp = Math.max(c(L, 3, 1, 0.2), s(L, 3, 3.2));
+    const tDl = Math.max(c(L, 6, 1, 0.0), s(L, 6, 3.4));
+    const filled = () => { const r = window.__rc; r.pick('poi', 1); r.pick('poa', 1); r.pick('pdob', 4); r.pick('pchg', 1); r.pick('ppan', 1); };
+    return {
+      url: HOME, prep: prepFor('cr_docs', filled), hover: false,
       scrolls: [
         { a: 0.15, z: 0.25, sel: '#cr_proofs', frac: 0.2 },
         { a: tSub + 0.55, z: tSub + 0.65, sel: '#cr_sum', frac: 0.2 },
         { a: tPay + 0.2, z: tPay + 0.3, sel: '#cr_fee', frac: 0.45 },
-        { a: s(L, 4, 0.9), z: s(L, 4, 1.4), sel: '#esdlg', frac: 0.3 },
-        { a: s(L, 6, 0.0), z: s(L, 6, 0.1), sel: '#cr_ackt', frac: 0.3 },
+        { a: s(L, 3, 0.9), z: s(L, 3, 1.4), sel: '#esdlg', frac: 0.3 },
+        { a: s(L, 5, 0.0), z: s(L, 5, 0.1), sel: '#cr_ackt', frac: 0.3 },
       ],
       actions: [
-        { at: s(L, 0, 0.5), click: '#poi', fake: true, run: ev(() => window.__rc.open('poi')) },
-        { at: s(L, 0, 1.2), click: '#poi_o1', fake: true, run: ev(() => { window.__rc.pick('poi', 1); window.__rc.pick('poa', 1); }) },
-        { at: s(L, 0, 1.6), run: ev(() => { window.__rc.pick('pdob', 4); }) },
-        { at: s(L, 0, 1.9), run: ev(() => { window.__rc.pick('pchg', 1); }) },
-        { at: s(L, 0, 2.2), run: ev(() => { window.__rc.pick('ppan', 1); }) },
         { at: tUp, click: '#upP', fake: true, run: ev(() => window.__rc.file('upP', 'photo.jpg')) },
         { at: tUp + 0.8, click: '#upS', fake: true, run: ev(() => window.__rc.file('upS', 'signature.jpg')) },
         { at: tUp + 1.6, click: '#upD', fake: true, run: ev(() => window.__rc.file('upD', 'documents.pdf')) },
@@ -477,55 +523,50 @@ module.exports = {
         { at: tPay + 0.15, run: show('cr_pay') },
         { at: tPay + 0.9, click: '#pm2' },
         { at: tPay + 1.5, click: '#terms' },
-        { at: e(L, 3, 0.15), click: NEXT, fake: true },
-        { at: s(L, 4, -0.15), run: show('esign') },
-        { at: s(L, 4, 0.5), click: '#b_esign', run: ev(() => window.__rc.showEl('esdlg')) },
-        { at: s(L, 4, 1.7), click: '#es_ok' },
-        { at: s(L, 4, 2.5), click: '#es_send', run: ev(() => { window.__rc.showEl('es_otp'); window.__rc.showEl('es_ver', 'inline-block'); document.getElementById('es_send').style.display = 'none'; }) },
-        { at: e(L, 5, 0.1), click: '#es_ver', fake: true },
-        { at: s(L, 6, -0.15), run: show('cr_ack') },
-        { at: e(L, 7, -0.4), click: '#b_dl', fake: true },
+        { at: e(L, 2, 0.15), click: NEXT, fake: true },
+        { at: s(L, 3, -0.15), run: show('esign') },
+        { at: s(L, 3, 0.5), click: '#b_esign', run: ev(() => window.__rc.showEl('esdlg')) },
+        { at: s(L, 3, 1.7), click: '#es_ok' },
+        { at: s(L, 3, 2.5), click: '#es_send', run: ev(() => { window.__rc.showEl('es_otp'); window.__rc.showEl('es_ver', 'inline-block'); document.getElementById('es_send').style.display = 'none'; }) },
+        { at: e(L, 4, 0.1), click: '#es_ver', fake: true },
+        { at: s(L, 5, -0.15), run: show('cr_ack') },
+        { at: e(L, 6, -0.4), click: '#b_dl', fake: true },
       ],
       type: [{ at: tOtp, sel: '#es_o', text: '739105', gap: 0.11 }],
       hl: [
-        { a: s(L, 0, 1.4), z: tUp - 0.1, sel: '#cr_proofs' },
-        { a: tUp, z: e(L, 0, 0.3), sel: '#cr_up', color: GREEN },
-        { a: s(L, 1, 0.3), z: e(L, 1, 0.3), sel: '#upP_row', pad: 4 },
-        { a: s(L, 2, 0.3), z: tSub + 0.1, sel: NEXT },
+        { a: s(L, 0, 0.3), z: tUp - 0.2, sel: '#cr_proofs' },
+        { a: tUp - 0.1, z: e(L, 0, 0.4), sel: '#cr_up', color: GREEN },
+        { a: s(L, 1, 0.3), z: tSub + 0.1, sel: NEXT },
         { a: tSub + 1.0, z: tEd, sel: '#cr_sum' },
-        { a: tEd, z: e(L, 2, 0.3), sel: '#b_edit', color: GREEN },
-        { a: s(L, 3, 0.3), z: tPay - 0.1, sel: '#cr_sum' },
-        { a: tPay + 0.6, z: e(L, 3, 0.1), sel: '#cr_fee', color: GREEN },
-        { a: s(L, 5, 0.3), z: e(L, 5, 0.1), sel: '#es_o', color: '#C62828' },
-        { a: s(L, 6, 1.2), z: e(L, 6, 0.3), sel: 'tr:has(#cr_ackn)', color: GREEN },
-        { a: s(L, 7, 0.4), z: tDl, sel: 'tr:has(#cr_ackm)' },
-        { a: tDl, z: e(L, 7, 0.3), sel: '#b_dl', color: GREEN },
-        { a: s(L, 8, 0.4), z: e(L, 8, 0.5), sel: 'tr:has(#cr_ackp)', color: GREEN },
+        { a: tEd, z: e(L, 1, 0.3), sel: '#b_edit', color: GREEN },
+        { a: s(L, 2, 0.3), z: tPay - 0.1, sel: '#cr_sum' },
+        { a: tPay + 0.6, z: e(L, 2, 0.1), sel: '#cr_fee', color: GREEN },
+        { a: s(L, 4, 0.3), z: e(L, 4, 0.1), sel: '#es_o', color: '#C62828' },
+        { a: s(L, 5, 1.2), z: e(L, 5, 0.3), sel: 'tr:has(#cr_ackn)', color: GREEN },
+        { a: s(L, 6, 0.4), z: tDl, sel: 'tr:has(#cr_ackm)' },
+        { a: tDl, z: e(L, 6, 0.3), sel: '#b_dl', color: GREEN },
+        { a: s(L, 7, 0.4), z: e(L, 7, 0.5), sel: 'tr:has(#cr_ackp)', color: GREEN },
       ],
       zoom: [
-        { a: s(L, 1, 0.3), z: e(L, 1, 0.2), sel: '#upP_row', k: 1.3, fit: ['#cr_up'] },
-        { a: s(L, 4, 1.5), z: e(L, 5, 0.05), sel: '#esdlg', k: 1.3, fit: ['#esdlg'] },
-        { a: s(L, 6, 0.8), z: e(L, 8, 0.5), sel: '#cr_ackn', k: 1.25, fit: ['#cr_ackt', '#b_dl'] },
+        { a: s(L, 3, 1.5), z: e(L, 4, 0.05), sel: '#esdlg', k: 1.3, fit: ['#esdlg'] },
+        { a: s(L, 5, 0.8), z: e(L, 7, 0.5), sel: '#cr_ackn', k: 1.25, fit: ['#cr_ackt', '#b_dl'] },
       ],
-      cursorStart: { x: 640, y: 430 },
+      cursorStart: { x: 640, y: 300 },
       cursor: [
-        { at: 0.3, sel: '#poi' },
-        { at: s(L, 0, 0.8), sel: '#poi_o1', dx: 120 },
-        { at: s(L, 0, 1.5), sel: '#pchg', dx: 200, dy: 22 },
+        { at: s(L, 0, 0.3), sel: '#pchg', dx: 200, dy: 22 },
         { at: tUp - 0.5, sel: '#upP' }, { at: tUp + 0.4, sel: '#upS' }, { at: tUp + 1.2, sel: '#upD' },
-        { at: s(L, 1, 0.3), sel: '#upP', dx: 60, dy: 20 },
-        { at: s(L, 2, 0.2), sel: NEXT },
+        { at: s(L, 1, 0.2), sel: NEXT },
         { at: tSub + 1.0, sel: '#cr_sum', dx: 520, dy: 150 },
         { at: tEd, sel: '#b_edit' },
-        { at: s(L, 3, 0.3), sel: '#cr_sum', dx: 520, dy: 110 },
+        { at: s(L, 2, 0.3), sel: '#cr_sum', dx: 520, dy: 110 },
         { at: tPay - 0.5, sel: NEXT },
-        { at: tPay + 0.6, sel: '#pm2' }, { at: tPay + 1.2, sel: '#terms' }, { at: e(L, 3, -0.4), sel: NEXT },
-        { at: s(L, 4, 0.0), sel: '#b_esign' }, { at: s(L, 4, 1.2), sel: '#es_ok' }, { at: s(L, 4, 2.1), sel: '#es_send' },
-        { at: s(L, 5, 0.3), sel: '#es_o', dx: 170, dy: 28 }, { at: e(L, 5, -0.4), sel: '#es_ver' },
-        { at: s(L, 6, 0.2), sel: '#cr_ackn', dx: 240, dy: 20 },
-        { at: s(L, 7, 0.3), sel: '#cr_ackm', dx: 200, dy: 16 },
+        { at: tPay + 0.6, sel: '#pm2' }, { at: tPay + 1.2, sel: '#terms' }, { at: e(L, 2, -0.4), sel: NEXT },
+        { at: s(L, 3, 0.0), sel: '#b_esign' }, { at: s(L, 3, 1.2), sel: '#es_ok' }, { at: s(L, 3, 2.1), sel: '#es_send' },
+        { at: s(L, 4, 0.3), sel: '#es_o', dx: 170, dy: 28 }, { at: e(L, 4, -0.4), sel: '#es_ver' },
+        { at: s(L, 5, 0.2), sel: '#cr_ackn', dx: 240, dy: 20 },
+        { at: s(L, 6, 0.3), sel: '#cr_ackm', dx: 200, dy: 16 },
         { at: tDl, sel: '#b_dl' },
-        { at: s(L, 8, 0.3), sel: '#cr_ackp', dx: 300, dy: 16 },
+        { at: s(L, 7, 0.3), sel: '#cr_ackp', dx: 300, dy: 16 },
       ],
     };
   },

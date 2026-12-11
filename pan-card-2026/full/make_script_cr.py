@@ -1,5 +1,5 @@
 """Script for the PAN correction (change request, PAN CR-01) video. Writes script_cr.json and the TTS text file
-(one Devanagari line each).   python3 make_script_cr.py [tts_text_file]
+(one Devanagari line each).   python3 make_script_cr.py [tts_text_file [tts_text_file_second_run]]
 Facts are from Protean's own pages (PAN services page, correction guidelines + fee table, instructions, documents list,
 do's and don'ts, form PAN CR-01), read December 2026. Detailed version: every step and option is explained."""
 import json, os, sys
@@ -313,11 +313,91 @@ L = [
   "The status check and e-PAN download videos are also on the channel; the links are in the description."),
 ]
 out = [[s, d, h, e, f"{V}/line_{i+1:03d}.wav"] for i, (s, d, h, e) in enumerate(L)]
+BASE_TTS = [x[1] for x in out]   # the first voice run: voice_crf/line_NNN.wav follows this order
+
+# ---- v2 (channel owner's feedback): the fee part only tells the correction fee (and that Rs 50 is the reprint fee),
+# a new part KP explains the three proofs while they are selected, and a card KG tells what the photo, signature and PDF must look like.
+# New lines are a second voice run: voice_csf/line_NNN.wav in the order of N. Upload limits: Protean's own article
+# "PAN card documents scanning & uploading method" (photo / signature JPEG, 200 DPI, max 50 KB; documents PDF, max 300 KB per page).
+N = [
+ ("पैन करेक्शन की फीस इस पर डिपेंड करती है, कि आपको फिज़िकल पैन कार्ड चाहिए, या बस ई पैन।",
+  "PAN correction ki fees is par depend karti hai, ki aapko physical PAN card chahiye, ya bas e-PAN.",
+  "The PAN correction fee depends on whether you want a physical PAN card or only the e-PAN."),
+ ("फिज़िकल पैन कार्ड चाहिए, तो ऑनलाइन पेपरलेस मोड में, करेक्शन की फीस एक सौ एक रुपये है।",
+  "Physical PAN card chahiye, to online paperless mode mein, correction ki fees 101 rupaye hai.",
+  "If you want the physical PAN card, the correction fee in the online paperless mode is Rs. 101."),
+ ("ध्यान रखिए, पचास रुपये वाली फीस बस रीप्रिंट की है, वो करेक्शन की फीस नहीं है।",
+  "Dhyan rakhiye, 50 rupaye wali fees bas reprint ki hai, wo correction ki fees nahi hai.",
+  "Remember, the Rs. 50 fee is only for a reprint; it is not the correction fee."),
+ ("अब डॉक्यूमेंट वाला पेज आता है, यहां सबसे पहले तीन प्रूफ चुनने होते हैं।",
+  "Ab document wala page aata hai, yahan sabse pehle teen proof chunne hote hain.",
+  "Now the documents page opens; first you have to choose three proofs here."),
+ ("पहला है प्रूफ ऑफ आइडेंटिटी, इसमें आधार कार्ड, पासपोर्ट, ड्राइविंग लाइसेंस, या वोटर आईडी में से कोई एक चुनिए।",
+  "Pehla hai Proof of Identity, isme Aadhaar card, passport, driving licence, ya voter ID mein se koi ek chuniye.",
+  "The first is Proof of Identity: choose any one of Aadhaar card, passport, driving licence or voter ID."),
+ ("दूसरा है प्रूफ ऑफ एड्रेस, इसमें भी आधार कार्ड, पासपोर्ट, ड्राइविंग लाइसेंस, या वोटर आईडी चुन सकते हैं।",
+  "Doosra hai Proof of Address, isme bhi Aadhaar card, passport, driving licence, ya voter ID chun sakte hain.",
+  "The second is Proof of Address: here too you can choose Aadhaar card, passport, driving licence or voter ID."),
+ ("एड्रेस के लिए बिजली का बिल या बैंक स्टेटमेंट भी चलता है, पर वो तीन महीने से पुराना नहीं होना चाहिए।",
+  "Address ke liye bijli ka bill ya bank statement bhi chalta hai, par wo teen mahine se purana nahi hona chahiye.",
+  "For address, an electricity bill or a bank statement also works, but it must not be more than three months old."),
+ ("हम दोनों में आधार कार्ड चुनते हैं, इससे एक ही डॉक्यूमेंट से दोनों काम हो जाते हैं।",
+  "Hum dono mein Aadhaar card chunte hain, isse ek hi document se dono kaam ho jate hain.",
+  "We choose Aadhaar card in both, so one document covers both."),
+ ("तीसरा है प्रूफ ऑफ डेट ऑफ बर्थ, इसमें बर्थ सर्टिफिकेट, दसवीं की मार्कशीट, पासपोर्ट, या ड्राइविंग लाइसेंस चुन सकते हैं।",
+  "Teesra hai Proof of Date of Birth, isme birth certificate, 10th ki marksheet, passport, ya driving licence chun sakte hain.",
+  "The third is Proof of Date of Birth: you can choose a birth certificate, 10th mark sheet, passport or driving licence."),
+ ("ध्यान रखिए, इस लिस्ट में आधार कार्ड नहीं है, क्योंकि आधार यहां डेट ऑफ बर्थ का प्रूफ नहीं माना जाता।",
+  "Dhyan rakhiye, is list mein Aadhaar card nahi hai, kyonki Aadhaar yahan date of birth ka proof nahi maana jata.",
+  "Note that Aadhaar card is not in this list, because Aadhaar is not accepted here as proof of date of birth."),
+ ("इसके नीचे उस चेंज का प्रूफ चुनिए जो आप करवा रहे हैं, जैसे सही नाम वाला आईडी प्रूफ।",
+  "Iske neeche us change ka proof chuniye jo aap karwa rahe hain, jaise sahi naam wala ID proof.",
+  "Below it, choose the proof for the change you are requesting, such as an ID proof with the correct name."),
+ ("और प्रूफ ऑफ पैन में, पैन कार्ड की कॉपी चुनिए।",
+  "Aur Proof of PAN mein, PAN card ki copy chuniye.",
+  "And in Proof of PAN, choose copy of PAN card."),
+ ("अब नीचे तीन चीज़ें अपलोड करनी हैं, फोटो, सिग्नेचर, और डॉक्यूमेंट।",
+  "Ab neeche teen cheezein upload karni hain, photo, signature, aur document.",
+  "Now three things have to be uploaded below: photo, signature and documents."),
+ ("फोटो नई और कलर होनी चाहिए, बैकग्राउंड वाइट हो, और फेस सामने से पूरा दिखे।",
+  "Photo nayi aur colour honi chahiye, background white ho, aur face saamne se poora dikhe.",
+  "The photo should be recent and in colour, with a white background and the full face seen from the front."),
+ ("फोटो की फाइल जे पी ई जी में हो, दो सौ डी पी आई पर स्कैन हो, और साइज़ पचास के बी से कम हो।",
+  "Photo ki file JPEG mein ho, 200 DPI par scan ho, aur size 50 KB se kam ho.",
+  "The photo file should be a JPEG, scanned at 200 DPI, and smaller than 50 KB."),
+ ("सिग्नेचर प्लेन वाइट पेपर पर, ब्लैक पेन से कीजिए, और वैसा ही कीजिए जैसा आप हर जगह करते हैं।",
+  "Signature plain white paper par, black pen se kijiye, aur waisa hi kijiye jaisa aap har jagah karte hain.",
+  "Sign on plain white paper with a black pen, the same way you sign everywhere."),
+ ("सिग्नेचर की फाइल भी जे पी ई जी में, और पचास के बी से कम होनी चाहिए।",
+  "Signature ki file bhi JPEG mein, aur 50 KB se kam honi chahiye.",
+  "The signature file should also be a JPEG and smaller than 50 KB."),
+ ("डॉक्यूमेंट की स्कैन कॉपी पी डी एफ में अपलोड होती है, और हर पेज तीन सौ के बी से कम होना चाहिए।",
+  "Document ki scan copy PDF mein upload hoti hai, aur har page 300 KB se kam hona chahiye.",
+  "The scanned documents are uploaded as a PDF, and each page should be under 300 KB."),
+ ("ऊपर जो डॉक्यूमेंट चुने हैं, उन्हीं की स्कैन कॉपी यहां अपलोड करनी है।",
+  "Upar jo document chune hain, unhi ki scan copy yahan upload karni hai.",
+  "Upload the scanned copies of the same documents you selected above."),
+ ("साइज़ की लिमिट अपलोड वाले पेज पर भी लिखी रहती है, वहां जो लिखा हो, वही फॉलो कीजिए।",
+  "Size ki limit upload wale page par bhi likhi rehti hai, wahan jo likha ho, wahi follow kijiye.",
+  "The size limits are also written on the upload page; follow whatever is written there."),
+ ("फाइल बड़ी या ब्लर हुई, तो साइट उसे एक्सेप्ट नहीं करती, इसलिए अपलोड से पहले एक बार चेक कर लीजिए।",
+  "File badi ya blur hui, to site use accept nahi karti, isliye upload se pehle ek baar check kar lijiye.",
+  "If a file is too big or blurry, the site does not accept it, so check it once before uploading."),
+]
+B = lambda i, seg=None: [seg or out[i][0]] + out[i][1:]          # a line of the first run (0-based index)
+Nw = lambda k, seg: [seg, *N[k], f"voice_csf/line_{k+1:03d}.wav"]   # a line of the second run
+assert out[73][1].startswith("अब फीस") and out[77][1].startswith("और अगर बस ई पैन") and out[82][1].startswith("फोटो एकदम") and out[90][0] == "KT"
+KF = [B(73), Nw(0, "KF"), Nw(1, "KF"), B(77), Nw(2, "KF"), B(79), B(80)]
+KP = [Nw(k, "KP") for k in range(3, 13)]                                               # the three proofs + what is uploaded (screen)
+KG = [Nw(13, "KG"), B(82, "KG")] + [Nw(k, "KG") for k in (14, 15, 16, 17, 19, 20)]       # card: photo, signature, documents
+out = out[:73] + KF + KP + KG + [Nw(18, "K5")] + out[83:90] + out[90:]
 # the outro line is the same sentence as in the e-PAN download video: its cleaned take is reused
 out.append(["KI", "वीडियो अच्छा लगा हो, तो लाइक और शेयर कीजिए, और सर्विस क्वेरीज़ चैनल को सब्सक्राइब कीजिए। थैंक यू!",
             "Video achha laga ho, to like aur share kijiye, aur Service Queries channel ko subscribe kijiye. Thank you!",
             "If you liked the video, please like and share, and subscribe to Service Queries. Thank you!", "voice_dlf/line_045.wav"])
 json.dump(out, open(f"{HERE}/script_cr.json", "w"), ensure_ascii=False, indent=1)
 if len(sys.argv) > 1:
-    open(sys.argv[1], "w", encoding="utf-8").write("\n".join(x[1] for x in out[:-1]) + "\n")
+    open(sys.argv[1], "w", encoding="utf-8").write("\n".join(BASE_TTS) + "\n")
+if len(sys.argv) > 2:
+    open(sys.argv[2], "w", encoding="utf-8").write("\n".join(x[0] for x in N) + "\n")
 print(len(out), "lines")

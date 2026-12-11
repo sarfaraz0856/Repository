@@ -37,7 +37,6 @@ DESC_TOP = ("PAN Card correction online kaise kare? Protean (NSDL) ki official w
             "पैन कार्ड में नाम और डेट ऑफ बर्थ ऑनलाइन कैसे ठीक करें।")
 LINKS = ["PAN services page (Change/Correction → Apply): https://tinpan.proteantech.in/services/pan/pan-index.html",
          "Guidelines aur fees: https://tinpan.proteantech.in/services/pan/correction.html",
-         "Instructions (proof of change): https://tinpan.proteantech.in/services/pan/instructionscorr.html",
          "Documents ki list: https://tinpan.proteantech.in/services/pan/documents-req.html",
          "Status check: https://tin.tin.proteantech.in/pantan/StatusTrack.html",
          "Protean helpline: 020-27218080 (7 am – 11 pm)"]
@@ -56,21 +55,21 @@ STEPS = ["Protean ki PAN services page par Change/Correction in PAN Data ke neec
          "Documents submit karne ka option chunein (e-KYC, scan + e-Sign, DSC ya post), phir physical card ya bas e-PAN",
          "Jis detail mein change karwana hai, bas usi ke left wale box par tick karein aur sahi detail bharein",
          "Aadhaar number, Aadhaar wala naam, gender, father ka naam aur poora address bharein",
-         "Documents upload karein → Submit par poori detail check karein → payment",
+         "Teeno proof chunein, photo, signature aur documents upload karein → Submit par detail check karein → payment",
          "Aadhaar OTP se e-Sign → 15 digit ka Acknowledgement Number save kar lein"]
 FAQ = [("Latest update kya hai?", "1 April se correction ke liye individual ka naya form PAN CR-01 hai. Isme Aadhaar number compulsory hai aur "
         "PAN card par wahi naam print hota hai jo Aadhaar mein hai – isliye pehle Aadhaar mein naam aur date of birth check kar lein."),
-       ("PAN card correction ki fees kitni hai?", "Paperless mode (e-Sign) mein physical PAN card ke liye Rs 101 aur bas e-PAN ke liye Rs 66. "
-        "Documents post se bhejne wale mode mein Rs 107 / Rs 72 (tax ke saath). "
-        "Paperless mode mein payment debit card, credit card ya net banking se hota hai."),
-       ("Kaun se documents lagte hain?", "Identity, address aur date of birth ka proof, PAN card ki copy (ya PAN allotment letter), aur jo change karwa rahe hain uska proof. "
-        "Identity aur address ke proof mein naam wahi hona chahiye jo form mein bhara hai."),
-       ("Naam change ke liye kya proof lagta hai?", "Spelling jaisa chhota correction: aisa identity proof jisme sahi naam ho. Shaadi ke baad: marriage certificate jaisa proof. "
-        "Baaki cases mein: gazette mein chhapa name change ya gazetted officer ka certificate."),
-       ("Date of birth change karwani ho to?", "Aisa document dein jisme sahi date likhi ho, jaise birth certificate ya 10th ki marksheet. Aadhaar date of birth ka proof nahi maana jata."),
+       ("PAN card correction ki fees kitni hai?", "Physical PAN card chahiye to Rs 101, bas e-PAN chahiye to Rs 66 (online paperless mode, tax ke saath). "
+        "Rs 50 wali fees bas Reprint ki hai, correction ki nahi. Payment debit card, credit card ya net banking se hota hai."),
+       ("Kaun se documents chunne hain?", "Identity aur address ka proof: Aadhaar, passport, driving licence ya voter ID (address ke liye bijli ka bill / bank statement bhi, "
+        "3 mahine se purana nahi). Date of birth ka proof: birth certificate, 10th ki marksheet, passport ya driving licence – Aadhaar yahan nahi chalta. "
+        "Saath mein PAN card ki copy aur jo change karwa rahe hain uska proof."),
+       ("Photo, signature aur documents kaise upload karein?", "Photo: nayi, colour, white background, JPEG, 200 DPI, 50 KB se kam. "
+        "Signature: white paper par black pen se, JPEG, 50 KB se kam. Documents: PDF, har page 300 KB se kam. Upload page par jo limit likhi ho wahi final hai."),
+       ("Naam change ke liye kya proof lagta hai?", "Spelling jaisa chhota correction: aisa identity proof jisme sahi naam ho. Shaadi ke baad: marriage certificate."),
        ("Father ke naam ki jagah husband ka naam de sakte hain?", "Nahi. Married ladies ko bhi form mein father ka hi naam bharna hota hai."),
        ("Kya correction ke baad PAN number change ho jata hai?", "Nahi. PAN number wahi rehta hai. Correction ke liye naya PAN apply na karein."),
-       ("Bas card dobara chahiye, koi change nahi?", "Reprint PAN Card wala option use karein – fees Rs 50. Ye unhi ke liye hai jinka pichhla PAN application Protean ya e-Filing portal se hua tha.")]
+       ("Bas card dobara chahiye, koi change nahi?", "Reprint PAN Card wala option – fees Rs 50.")]
 NOTE = ("Note: Rules, fees aur process badal sakte hain – apply karte time official website par jo dikhe wahi final maanein. Video ke naam, "
         "PAN number, token number aur acknowledgement number example hain. Form submit nahi kiya gaya hai. Submit ke baad wali screens "
         "official form PAN CR-01 ke hisaab se recreate karke dikhayi gayi hain – real site par layout alag ho sakta hai. OTP kisi ke saath share na karein.")
@@ -93,4 +92,6 @@ UPLOAD = UPLOAD_BASE + ["End screen: PAN Card Status Check वीडियो + 
                         "डिस्क्रिप्शन में ब्रैकेट वाली लाइनों में अपने दूसरे वीडियो के लिंक डाल दें",
                         "थंबनेल: पहले थंबनेल 1 लगाएं; YouTube Studio के \"Test & compare\" में तीनों डालकर टेस्ट भी कर सकते हैं"]
 FACT_NOTE = ("फैक्ट्स का सोर्स: Protean की अपनी वेबसाइट (गाइडलाइन, फीस टेबल, इंस्ट्रक्शन, डॉक्यूमेंट लिस्ट) और ऑफिशियल फॉर्म PAN CR-01 – 10 दिसंबर 2026 को पढ़े गए। "
-             "टोकन नंबर के बाद वाली स्क्रीन असली सबमिशन के बिना नहीं खुलतीं, इसलिए वो फॉर्म PAN CR-01 के हिसाब से रीक्रिएट की गई हैं; असली साइट पर उनका लेआउट चेक नहीं हो पाया।")
+             "टोकन नंबर के बाद वाली स्क्रीन असली सबमिशन के बिना नहीं खुलतीं, इसलिए वो फॉर्म PAN CR-01 के हिसाब से रीक्रिएट की गई हैं; असली साइट पर उनका लेआउट चेक नहीं हो पाया। "
+             "फोटो, सिग्नेचर और PDF की लिमिट (JPEG, 200 DPI, 50 KB / PDF 300 KB हर पेज) Protean के अपने आर्टिकल से ली गई हैं; असली अपलोड स्क्रीन नहीं देखी जा सकी, "
+             "इसलिए वीडियो में ये भी कहा गया है कि अपलोड वाले पेज पर जो लिमिट लिखी हो वही फॉलो करें। करेक्शन की फीस ₹101 / ₹66 है – ₹50 वाली फीस बस रीप्रिंट की है।")
