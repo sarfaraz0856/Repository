@@ -54,7 +54,7 @@ const Frame: React.FC<{ kicker: string; title: string; children: React.ReactNode
 };
 
 /* ---------- a page of the real Form 93 PDF, with the fields marked as they are explained ---------- */
-type MarkDef = { from: number; to: number; top: number; height: number; label: string; red?: boolean };
+type MarkDef = { from: number; to: number; top: number; height: number; label: string; red?: boolean; br?: boolean };
 type NoteDef = { from: number; to: number; text: React.ReactNode; red?: boolean };
 
 const FormCard: React.FC<{ seg: string; src: string; kicker: string; title: string; marks: MarkDef[]; notes?: NoteDef[] }> = ({ seg: k, src, kicker, title, marks, notes = [] }) => {
@@ -71,13 +71,13 @@ const FormCard: React.FC<{ seg: string; src: string; kicker: string; title: stri
     </Frame>
   );
 };
-const Mark: React.FC<MarkDef> = ({ from, to, top, height, label, red }) => {
+const Mark: React.FC<MarkDef> = ({ from, to, top, height, label, red, br }) => {
   const on = useOn(from, to);
   if (on <= 0.01) return null;
   const col = red ? RED : GREEN;
   return (
     <div style={{ position: "absolute", left: "0.5%", right: "0.5%", top: `${top}%`, height: `${height}%`, border: `5px solid ${col}`, borderRadius: 10, background: `${red ? "rgba(198,40,40" : "rgba(11,122,62"},0.09)`, opacity: on }}>
-      <div style={{ position: "absolute", right: 8, top: -6, background: col, color: "#fff", fontSize: 24, fontWeight: 800, padding: "4px 14px", borderRadius: 8 }}>{label}</div>
+      <div style={{ position: "absolute", right: 8, ...(br ? { bottom: -6 } : { top: -6 }), background: col, color: "#fff", fontSize: 24, fontWeight: 800, padding: "4px 14px", borderRadius: 8 }}>{label}</div>
     </div>
   );
 };
@@ -301,9 +301,9 @@ export const CardNG: React.FC = () => {
       seg="NG" src="form93-p4.png"
       kicker="OFFICIAL FORM 93 PDF" title="Part B – Source of income, Part C – Parents"
       marks={[
-        { from: b(0), to: b(2), top: 4.5, height: 24, label: "Pick at least one option" },
-        { from: b(3), to: b(3, 2.2), top: 39, height: 9.5, label: "Single parent? Yes / No" },
-        { from: b(3, 2.2), to: dur, top: 48, height: 21.5, label: "Father's name" },
+        { from: b(0), to: b(2), top: 6, height: 32, label: "Pick at least one option" },
+        { from: b(3), to: b(3, 2.2), top: 52, height: 13, label: "Single parent? Yes / No" },
+        { from: b(3, 2.2), to: dur, top: 64.5, height: 28.5, label: "Father's name" },
       ]}
       notes={[
         { from: b(1), to: b(2), text: <>A child with no income of their own can select <b>“No Income”</b></> },
@@ -361,9 +361,9 @@ export const CardNJ: React.FC = () => {
       seg="NJ" src="form93-p7.png"
       kicker="OFFICIAL FORM 93 PDF" title="Part F – Address, Part G – Declaration"
       marks={[
-        { from: b(0), to: b(2), top: 6.5, height: 24, label: "Where the card is to be sent" },
-        { from: b(2), to: b(4), top: 38, height: 35, label: "Proofs of the child" },
-        { from: b(4), to: dur, top: 75, height: 24, label: "Proofs of the Representative Assessee" },
+        { from: b(0), to: b(2), top: 4, height: 24, label: "Where the card is to be sent" },
+        { from: b(2), to: b(4), top: 36, height: 36, label: "Proofs of the child", br: true },
+        { from: b(4), to: dur, top: 74, height: 24.5, label: "Proofs of the Representative Assessee" },
       ]}
       notes={[
         { from: b(1), to: b(2), text: <>For a minor you may also pick the <b>Representative Assessee's address</b></> },

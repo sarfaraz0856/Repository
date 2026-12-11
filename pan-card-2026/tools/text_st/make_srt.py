@@ -30,6 +30,17 @@ HI = [("नो स्टेटस ऑफ पैन एप्लीकेशन",
       ("इनकम टैक्स एक्ट दो हज़ार पच्चीस", "Income Tax Act 2025"), ("सेक्शन तीन सौ तीन", "Section 303"),
       ("रिप्रेज़ेंटेटिव असेसी", "Representative Assessee"), ("पार्ट ई", "Part E"), ("नोट वन", "Note 1"), ("नोट थ्री", "Note 3"),
       ("अठारह साल", "18 साल"), ("एड्रेस फॉर कम्युनिकेशन", "Address for Communication"),
+      # minor (child) PAN - full step by step video
+      ("फॉर्म नाइंटी थ्री", "Form 93"), ("पार्ट ए", "Part A"), ("पार्ट बी", "Part B"), ("पार्ट सी", "Part C"),
+      ("पार्ट डी", "Part D"), ("पार्ट एफ", "Part F"), ("पार्ट जी", "Part G"),
+      ("ए ओ कोड", "AO code"), ("ए ओ टाइप", "AO Type"), ("ए ओ नंबर", "AO Number"), ("एरिया कोड", "Area Code"),
+      ("रेंज कोड", "Range Code"), ("असेसिंग ऑफिसर", "Assessing Officer"),
+      ("ई के वाई सी", "e-KYC"), ("ई साइन", "e-Sign"), ("डी एस सी", "DSC"), ("टी आई एन", "TIN"),
+      ("नेम ऐज़ पर आधार", "Name as per Aadhaar"), ("सोर्स ऑफ इनकम", "Source of Income"),
+      ("नो इनकम", "No Income"), ("रेज़िडेंशियल स्टेटस", "Residential Status"), ("रेज़िडेंस एड्रेस", "Residence Address"),
+      ("कम्युनिकेशन एड्रेस", "Communication Address"), ("एकनॉलेजमेंट", "Acknowledgement"),
+      ("आइटम फिफ्टीन", "Item 15"), ("आइटम ट्वेंटी थ्री", "Item 23"), ("आइटम ट्वेंटी फोर", "Item 24"),
+      ("पंद्रह दिन", "15 दिन"), ("एक अक्टूबर दो हज़ार तेईस", "1 October 2023"),
       ("ई पैन", "e-PAN"), ("पंद्रह डिजिट", "15 डिजिट"), ("तीन दिन", "3 दिन"), ("दो हफ्ते", "2 हफ्ते"), ("प्रोटियन", "Protean"), ("पैन", "PAN")]
 LINE = 46 if lang == 'hi' else 42            # characters per subtitle line
 def ts(x): h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60; return f"{h:02d}:{m:02d}:{int(s):02d},{int(round((s - int(s)) * 1000)):03d}".replace(',1000', ',999')

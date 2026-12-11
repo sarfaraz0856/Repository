@@ -174,6 +174,8 @@ module.exports = {
       { a: s(L, 7, -0.2), z: s(L, 7, 0.8), sel: MAIL, frac: 0.40 },
       { a: s(L, 8, -0.2), z: s(L, 8, 0.8), sel: CONSENT, frac: 0.34 },
       { a: s(L, 9, -0.2), z: s(L, 9, 0.8), sel: CAPTCHA, frac: 0.38 },
+      { a: s(L, 10, -0.2), z: s(L, 10, 0.9), sel: FN, frac: 0.42 },
+      { a: s(L, 11, -0.3), z: s(L, 11, 0.7), sel: SUBMIT, frac: 0.55 },
     ],
     type: [
       { at: s(L, 4, 1.2), sel: FN, text: 'AARAV', gap: 0.12 },
