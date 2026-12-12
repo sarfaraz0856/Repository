@@ -144,7 +144,7 @@ L = [
  ("LB", "अब समझिए कि ये लिंकिंग कंपलसरी क्यों है।",
   "Ab samajhiye ki ye linking compulsory kyon hai.",
   "Now let us see why this linking is compulsory.", None),
- ("LB", "मैनुअल कहता है, इनकम टैक्स एक्ट उन्नीस सौ इकसठ के सेक्शन एक सौ उनतालीस डबल ए के मुताबिक,",
+ ("LB", "मैनुअल कहता है, इनकम टैक्स एक्ट उन्नीस सौ इकसठ, सेक्शन एक सौ उनतालीस डबल ए,",
   "Manual kehta hai, Income Tax Act 1961 ke section 139AA ke mutabik,",
   "The manual says that under section 139AA of the Income Tax Act, 1961,", None),
  ("LB", "या इनकम टैक्स एक्ट दो हज़ार पच्चीस के सेक्शन दो सौ बासठ के मुताबिक, पैन को आधार से लिंक करना कंपलसरी है।",
