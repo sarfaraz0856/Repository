@@ -1,0 +1,156 @@
+PAN AADHAAR LINK + LINK STATUS CHECK – अपलोड किट (Service Queries)
+====================================================
+
+टाइटल (रिसर्च के हिसाब से – यही लगाएं)
+PAN Aadhaar Link Kaise Kare | Link Aadhaar Status Check | Income Tax Portal Process
+
+टाइटल के और ऑप्शन
+• PAN Card Ko Aadhaar Se Link Kaise Kare | Fees, Challan Aur Status Check – Full Process
+• Link Aadhaar With PAN Online | PAN Inoperative Kaise Theek Kare | Official Portal
+• PAN Aadhaar Link Status Check | Kisko Compulsory Nahi Hai | Step By Step Hindi
+
+----------------------------------------------------
+डिस्क्रिप्शन (पूरा कॉपी करके पेस्ट करें)
+----------------------------------------------------
+PAN ko Aadhaar se link kaise karein – Income Tax Department ke apne e-Filing portal se, har step screen recording ke saath. Fees kitni hai, challan mein kya chunna hai, request kaise submit hoti hai, aur status kaise check karte hain.
+
+Official user manual ke mutabik do main step hain: pehle link fee ka payment, phir Link Aadhaar request – uske baad status check. Kuch logon par linking compulsory nahi hai, aur link na hone par PAN inoperative ho jata hai.
+
+पैन को आधार से लिंक करने का पूरा प्रोसेस और स्टेटस चेक – स्टेप बाय स्टेप।
+
+🔗 Official links
+• Income Tax e-Filing portal: https://www.incometax.gov.in/iec/foportal/
+• Link Aadhaar help page: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/link-aadhaar
+• Link Aadhaar User Manual (official): https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/link-aadhaar-um
+• Know Your AO (delinking ke liye): https://eportal.incometax.gov.in/iec/foservices/#/pre-login/knowYourAO
+• Income Tax helpline: 1800 103 0025 / 1800 419 0025 (8 am – 8 pm, Mon–Fri)
+
+▶ Instant e-PAN (free) video: [yahan iska link dalein]
+▶ PAN Card online apply video: [yahan iska link dalein]
+
+⏱ Chapters
+0:00 PAN Aadhaar link kyun zaroori hai
+0:17 Portal par 'Link Aadhaar/View Status' kahan hai
+0:34 Section 139AA / 262 – compulsory kis par hai
+1:22 FAQ: kise link karna hai
+2:04 Kin logon par linking compulsory nahi
+2:28 Inoperative PAN ke char consequences
+2:53 User Manual – do main steps
+3:41 Fees payment – e-Pay Tax ke steps
+4:40 Fees Rs 1,000 – minor head 500 / major head 0021
+5:00 Link request – post-login aur pre-login
+5:58 Teen scenarios
+6:40 Name ya DOB mismatch ho to kya karein
+7:11 Link Aadhaar status check
+8:11 Common queries
+8:42 Last baatein
+
+✅ Steps
+1. Income Tax e-Filing portal kholein – Quick Links mein 'Link Aadhaar/View Status'
+2. Fees: Quick Links - 'Link Aadhaar' - Continue - PAN aur Aadhaar - 'Validate'
+3. 'Continue to Pay Through e-Pay Tax' - Applicable Income Tax Act, 2025 - Continue
+4. PAN, confirm PAN aur valid mobile number daalein – OTP wahin aayega
+5. OTP ke baad e-Pay Tax page par Continue, phir 'Income Tax' tile mein 'Proceed'
+6. Tax Year chunein, Type of Payment 'Other Receipts (500)', Sub type 'Fee for delay in Linking Pan with Aadhaar'
+7. Amount bhara milta hai – Continue, challan banta hai, phir bank par payment
+8. Payment ke baad: Quick Links - 'Link Aadhaar' - Continue - PAN aur Aadhaar - 'Validate'
+9. Details verify hone par detail bharkar 'Link Aadhaar', phir 6 digit OTP se 'Validate'
+10. Status: Quick Links - 'Link Aadhaar/View Status' - 'View Status' tile - PAN aur Aadhaar - 'View Link Aadhaar Status'
+
+❓ FAQ
+Q. PAN Aadhaar link karne ki fees kitni hai?
+Official FAQ mein delayed linkage ke liye ₹1,000 ki prescribed fee likhi hai. Challan mein ye minor head 500, major head 0021 ke neeche jata hai.
+Q. Login karna compulsory hai?
+Nahi. FAQ ke mutabik registered aur unregistered, dono user bina login bhi link kar sakte hain – home page ke Quick Links se.
+Q. Kinke liye ye linking compulsory nahi hai?
+FAQ 2 ke mutabik – Assam, Jammu and Kashmir aur Meghalaya mein rehne wale, non-resident, previous year mein kabhi 80 saal ya usse zyada umar wale, aur non-citizen. Ye aage ke notification se change ho sakte hain.
+Q. Link na karein to kya hota hai?
+PAN inoperative ho jata hai – refund nahi milta, us period ka interest bhi nahi, TDS section 206AA aur TCS section 206CC ke hisaab se zyada rate par lagta hai.
+Q. Fees dene ke turant baad request daal sakte hain?
+Manual kehta hai – 'Payments details not found' aaye aur fees de chuke hain, to 4-5 working days wait karke request submit karein.
+Q. Naam ya date of birth match nahi karti to?
+PAN ya Aadhaar, kisi ek mein correction karwayein taaki dono match ho jayein. PAN ka naam Protean ya UTIITSL se, Aadhaar ka naam UIDAI se.
+Q. Phir bhi linking fail ho to?
+FAQ 5 biometric based authentication ki salaah deta hai – Protean / UTIITSL ke centre par, saath mein PAN, Aadhaar aur ₹1,000 challan copy; centre ka biometric charge alag.
+Q. Mera PAN kisi dusre Aadhaar se link hai to?
+Jurisdictional Assessing Officer se delinking ki request deni padti hai – unki detail 'Know Your AO' se ya login karke My Profile se milti hai.
+
+Note: Rules, dates aur fees badal sakte hain – link karte time official portal par jo dikhe wahi final maanein. Video mein koi form submit, OTP verify ya payment nahi kiya gaya – saare step official pages aur user manual ke screenshot par hain.
+
+Altered or synthetic content: Yes – video ki awaaz AI voice clone se bani hai (creator ki apni awaaz ka clone).
+Voice credit: Chatterbox Multilingual by Resemble AI (MIT License).
+
+Like, share aur subscribe karein – Service Queries
+
+#PANAadhaarLink #LinkAadhaar #PANCard #Aadhaar #IncomeTax #पैनकार्ड #ServiceQueries
+
+----------------------------------------------------
+टैग (कॉपी करके पेस्ट करें)
+----------------------------------------------------
+pan aadhaar link kaise kare, pan card aadhaar se link, link aadhaar with pan, pan aadhaar link status check, pan aadhaar link fee, pan inoperative, aadhaar pan link online, link aadhaar income tax portal, pan aadhaar link challan, pan aadhaar name mismatch, pan aadhaar delink, pan aadhaar link exemption, pan aadhaar status check kaise kare, पैन आधार लिंक, आधार पैन लिंक स्टेटस
+
+----------------------------------------------------
+थंबनेल
+----------------------------------------------------
+थंबनेल 1 (मेन – पहले यही लगाएं)
+  लिखा है: फीस ₹1,000 | PAN–AADHAAR LINK | फुल प्रोसेस + स्टेटस चेक
+  क्यों: सबसे बड़ी सर्च सीधी थंबनेल पर है, और फीस वाला नंबर ऑफिशियल FAQ से है – लोग यही सबसे पहले पूछते हैं।
+थंबनेल 2 (डर वाला)
+  लिखा है: लिंक नहीं किया? | PAN INOPERATIVE | रिफंड नहीं • TDS ज़्यादा
+  क्यों: इनऑपरेटिव PAN के कंसीक्वेंसेस सबसे ज़्यादा सर्च होने वाली चीज़ों में हैं – दोनों सीधे थंबनेल पर हैं।
+थंबनेल 3 (स्टेटस वाला)
+  लिखा है: बिना लॉगिन | LINK STATUS CHECK | PAN + आधार डालिए, बस
+  क्यों: जो लोग सिर्फ स्टेटस देखना चाहते हैं उनके लिए – "बिना लॉगिन" वाली बात ऑफिशियल FAQ से है।
+
+----------------------------------------------------
+पिन करने वाला कमेंट
+----------------------------------------------------
+आपका PAN आधार से लिंक है या नहीं? एक बार स्टेटस चेक करके कमेंट में बताइए 👇 ऑफिशियल पेज: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/link-aadhaar
+
+----------------------------------------------------
+अपलोड करते समय
+----------------------------------------------------
+☐ Category: Education (या Howto & Style)
+☐ Video language: Hindi
+☐ Subtitles: साथ दी गई दोनों फाइलें अपलोड करें – Hindi (.srt) और English (.srt)
+☐ Altered content: Yes चुनें (आवाज़ AI वॉइस क्लोन है)
+☐ End screen: Instant e-PAN वीडियो + PAN Card Apply वीडियो + Subscribe बटन
+☐ Card: फीस वाले हिस्से में PAN Correction वीडियो का कार्ड लगाएं
+☐ Playlist: PAN Card (सारे वीडियो एक साथ)
+☐ डिस्क्रिप्शन में ब्रैकेट वाली लाइनों में अपने दूसरे वीडियो के लिंक डाल दें
+☐ चैप्टर डिस्क्रिप्शन में हैं – अपलोड के बाद एक बार चेक कर लें कि YouTube ने पकड़ लिए हैं
+☐ थंबनेल: पहले थंबनेल 1 लगाएं; YouTube Studio के "Test & compare" में तीनों डालकर टेस्ट भी कर सकते हैं
+
+----------------------------------------------------
+रिसर्च में क्या मिला (दिसंबर 2026)
+----------------------------------------------------
+1. सबसे बड़ी सर्च "pan aadhaar link kaise kare" और "link status check" के आस पास है – इसलिए वीडियो में दोनों चीज़ें हैं, लिंक करने का पूरा रास्ता और स्टेटस चेक का रास्ता, और टाइटल में भी दोनों हैं।
+2. दूसरा सबसे बड़ा सवाल फीस का है। ऑफिशियल FAQ में एक हज़ार रुपए की prescribed fee लिखी है, और मैनुअल में challan का minor head 500 / major head 0021 भी लिखा है – ये डिटेल ज़्यादातर गाइड में नहीं होती, इसलिए एक पूरा कार्ड इसी पर है।
+3. तीसरी बड़ी सर्च "PAN inoperative" है। FAQ के चार कंसीक्वेंसेस (रिफंड नहीं, इंटरेस्ट नहीं, TDS section 206AA, TCS section 206CC) जैसे लिखे हैं वैसे ही दिखाए हैं।
+4. बहुत लोग ये नहीं जानते कि कुछ लोगों पर लिंकिंग कंपलसरी ही नहीं है – असम, जम्मू एंड कश्मीर, मेघालय, नॉन रेज़िडेंट, अस्सी साल से ऊपर, और नॉन सिटिज़न। ये लिस्ट FAQ 2 से वैसी ही रखी है, नोट के साथ कि ये नोटिफिकेशन से चेंज हो सकती है।
+5. प्रैक्टिकल प्रॉब्लम वाले तीन सिनेरियो (payment details not found, PAN पहले से किसी आधार से लिंक, और verified popup) मैनुअल में अलग से दिए हैं – इनको पूरा दिखाया है, क्योंकि लोग यहीं अटकते हैं।
+6. नाम या डेट ऑफ बर्थ के मिसमैच का जवाब FAQ 5 में है, बायोमेट्रिक ऑथेंटिकेशन वाले रास्ते तक – वो भी वीडियो में है।
+7. आपके कहने के हिसाब से वीडियो के अंदर का सारा टेक्स्ट इंग्लिश में है, और टाइटल/टैग/थंबनेल में साल नहीं डाला है।
+
+लोग ये टॉपिक ऐसे सर्च करते हैं (सर्च के नंबर इस बार नहीं मिल पाए)
+• pan aadhaar link kaise kare
+• pan card aadhaar se link kaise kare
+• link aadhaar with pan online
+• pan aadhaar link status check
+• pan aadhaar link fee 1000
+• pan inoperative kaise theek kare
+• aadhaar pan link last date
+• pan aadhaar link kis par compulsory nahi
+• pan aadhaar link name mismatch
+• link aadhaar income tax portal
+• pan aadhaar link challan minor head 500
+• pan aadhaar delink jurisdictional ao
+• pan aadhaar link payment details not found
+• link aadhaar status pending uidai
+
+इस टॉपिक पर ऊपर आने वाली गाइड (वेब सर्च)
+• Link Aadhaar - Income Tax Department e-Filing portal (official help page + user manual)
+• How to link PAN with Aadhaar online - ClearTax / Tax2win
+• PAN-Aadhaar linking fee of Rs 1,000 and the inoperative PAN rules - Economic Times / Mint
+• Aadhaar-PAN linkage exemptions (Assam, J&K, Meghalaya, NRIs, 80+) - BankBazaar
+• Name mismatch between PAN and Aadhaar: what to correct where - Protean / UTIITSL / UIDAI pages

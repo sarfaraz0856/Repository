@@ -6,7 +6,7 @@ Facts: the Income Tax Department's own e-Filing portal - the Link Aadhaar help p
 with its three scenarios, 5 View Link Aadhaar Status pre-login, 6 post-login) and the Link Aadhaar
 FAQ (six questions), all read on 12 December 2026."""
 from common import AI, UPLOAD_BASE
-NAME = "PAN AADHAAR LINK + LINK STATUS CHECK"; NAME_EN = "PAN Aadhaar Link and Status"; LENGTH = "8:40"
+NAME = "PAN AADHAAR LINK + LINK STATUS CHECK"; NAME_EN = "PAN Aadhaar Link and Status"; LENGTH = "9:02"
 THUMB_FILE = "pan-aadhaar-link-thumbnail-{i}.jpg"
 SUB = "रिसर्च: वेब सर्च + Income Tax e-Filing पोर्टल, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -43,63 +43,65 @@ ALT = ["PAN Card Ko Aadhaar Se Link Kaise Kare | Fees, Challan Aur Status Check 
        "Link Aadhaar With PAN Online | PAN Inoperative Kaise Theek Kare | Official Portal",
        "PAN Aadhaar Link Status Check | Kisko Compulsory Nahi Hai | Step By Step Hindi"]
 DESC_TOP = ("PAN ko Aadhaar se link kaise karein – Income Tax Department ke apne e-Filing portal se, har step screen recording ke saath. "
-            "Fees kitni hai, challan mein kya chunna hai, link request kaise submit hoti hai, aur link status kaise check karte hain – "
-            "login karke aur bina login bhi.\n\n"
-            "Official user manual ke mutabik linking ke do main step hain: pehle Aadhaar-PAN link fee ka payment, phir portal par "
-            "Link Aadhaar request. Uske baad status check.\n\n"
-            "Kuch logon par ye linking compulsory nahi hai, aur link na hone par PAN inoperative ho jata hai – dono baatein official "
-            "FAQ se video mein hain.\n\n"
+            "Fees kitni hai, challan mein kya chunna hai, request kaise submit hoti hai, aur status kaise check karte hain.\n\n"
+            "Official user manual ke mutabik do main step hain: pehle link fee ka payment, phir Link Aadhaar request – uske baad "
+            "status check. Kuch logon par linking compulsory nahi hai, aur link na hone par PAN inoperative ho jata hai.\n\n"
             "पैन को आधार से लिंक करने का पूरा प्रोसेस और स्टेटस चेक – स्टेप बाय स्टेप।")
 LINKS = ["Income Tax e-Filing portal: https://www.incometax.gov.in/iec/foportal/",
          "Link Aadhaar help page: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/link-aadhaar",
          "Link Aadhaar User Manual (official): https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/link-aadhaar-um",
          "Know Your AO (delinking ke liye): https://eportal.incometax.gov.in/iec/foservices/#/pre-login/knowYourAO",
-         "UIDAI (Aadhaar update): https://uidai.gov.in/en/my-aadhaar/update-aadhaar.html",
          "Income Tax helpline: 1800 103 0025 / 1800 419 0025 (8 am – 8 pm, Mon–Fri)"]
-RELATED = ["PAN Card online apply video: [yahan iska link dalein]",
-           "Instant e-PAN (free) video: [yahan iska link dalein]",
-           "PAN Card correction video: [yahan iska link dalein]",
-           "PAN Card status check video: [yahan iska link dalein]"]
-CHAP = [("0:00", "PAN Aadhaar link – intro")]
+RELATED = ["Instant e-PAN (free) video: [yahan iska link dalein]",
+           "PAN Card online apply video: [yahan iska link dalein]"]
+CHAP = [("0:00", "PAN Aadhaar link kyun zaroori hai"),
+        ("0:17", "Portal par 'Link Aadhaar/View Status' kahan hai"),
+        ("0:34", "Section 139AA / 262 – compulsory kis par hai"),
+        ("1:22", "FAQ: kise link karna hai"),
+        ("2:04", "Kin logon par linking compulsory nahi"),
+        ("2:28", "Inoperative PAN ke char consequences"),
+        ("2:53", "User Manual – do main steps"),
+        ("3:41", "Fees payment – e-Pay Tax ke steps"),
+        ("4:40", "Fees Rs 1,000 – minor head 500 / major head 0021"),
+        ("5:00", "Link request – post-login aur pre-login"),
+        ("5:58", "Teen scenarios"),
+        ("6:40", "Name ya DOB mismatch ho to kya karein"),
+        ("7:11", "Link Aadhaar status check"),
+        ("8:11", "Common queries"),
+        ("8:42", "Last baatein")]
 STEPS_HEAD = "Steps"; STEPS_NUM = True
-STEPS = ["Income Tax e-Filing portal kholein – Quick Links mein 'Link Aadhaar/View Status' hai",
-         "Fees ke liye: Quick Links - 'Link Aadhaar' - 'Continue'",
-         "PAN aur Aadhaar number daalkar 'Validate'",
-         "'Continue to Pay Through e-Pay Tax' par click karein",
-         "Applicable Income Tax Act, 2025 chunkar Continue",
-         "PAN, confirm PAN aur koi valid mobile number daalein – OTP wahin aayega",
-         "OTP verification ke baad e-Pay Tax page par Continue",
-         "'Income Tax' tile mein 'Proceed' dabayein",
-         "Tax Year chunein, Type of Payment 'Other Receipts (500)', Sub type 'Fee for delay in Linking Pan with Aadhaar', Continue",
-         "Amount pehle se bhara milta hai – Continue, challan ban jata hai, phir payment mode chunkar bank par pay karein",
+STEPS = ["Income Tax e-Filing portal kholein – Quick Links mein 'Link Aadhaar/View Status'",
+         "Fees: Quick Links - 'Link Aadhaar' - Continue - PAN aur Aadhaar - 'Validate'",
+         "'Continue to Pay Through e-Pay Tax' - Applicable Income Tax Act, 2025 - Continue",
+         "PAN, confirm PAN aur valid mobile number daalein – OTP wahin aayega",
+         "OTP ke baad e-Pay Tax page par Continue, phir 'Income Tax' tile mein 'Proceed'",
+         "Tax Year chunein, Type of Payment 'Other Receipts (500)', Sub type 'Fee for delay in Linking Pan with Aadhaar'",
+         "Amount bhara milta hai – Continue, challan banta hai, phir bank par payment",
          "Payment ke baad: Quick Links - 'Link Aadhaar' - Continue - PAN aur Aadhaar - 'Validate'",
-         "Payment details verify hone par Continue, mangi gayi detail bharkar 'Link Aadhaar'",
-         "Mobile par aaya 6 digit OTP daalkar 'Validate' – request submit ho jati hai",
-         "Status ke liye: Quick Links - 'Link Aadhaar/View Status' - 'View Status' tile mein Continue",
-         "PAN aur Aadhaar daalkar 'View Link Aadhaar Status' – screen par message aa jata hai"]
-FAQ = [("PAN Aadhaar link karne ki fees kitni hai?", "Official FAQ mein delayed linkage ke liye ₹1,000 ki prescribed fee likhi hai. "
-        "Challan mein ye minor head 500, major head 0021 ke neeche jata hai."),
-       ("Login karna compulsory hai?", "Nahi. FAQ ke mutabik registered aur unregistered, dono user bina login bhi link kar sakte hain – "
-        "home page ke Quick Links se."),
-       ("Kinke liye ye linking compulsory nahi hai?", "FAQ 2 ke mutabik – Assam, Jammu and Kashmir aur Meghalaya mein rehne wale, "
-        "Income Tax Act ke hisaab se non-resident, previous year mein kabhi bhi 80 saal ya usse zyada umar wale, aur jo India ke "
-        "citizen nahi hain. Ye exemption aage ke notification se change ho sakte hain."),
-       ("Link na karein to kya hota hai?", "PAN inoperative ho jata hai – tax refund nahi milta, us period ka interest bhi nahi, "
-        "TDS section 206AA ke hisaab se zyada rate par katta hai aur TCS section 206CC ke hisaab se zyada rate par collect hota hai."),
-       ("Inoperative PAN dobara operative kaise hota hai?", "FAQ 6 ke mutabik ₹1,000 ki fee dekar Aadhaar number intimate karne par."),
-       ("Fees dene ke turant baad request daal sakte hain?", "Manual kehta hai – agar portal par 'Payments details not found' aaye "
-        "aur fees aap de chuke hain, to 4-5 working days wait karke request submit karein."),
-       ("Naam ya date of birth match nahi karti to?", "PAN ya Aadhaar, kisi ek mein correction karwayein taaki dono match ho jayein. "
-        "PAN ka naam Protean ya UTIITSL se, Aadhaar ka naam UIDAI se."),
-       ("Phir bhi linking fail ho to?", "FAQ 5 biometric based authentication ki salaah deta hai – Protean / UTIITSL ke dedicated "
-        "centre par. Saath mein PAN, Aadhaar aur ₹1,000 fees ka challan copy le jana hai, aur centre ka biometric charge alag lagta hai."),
-       ("Mera PAN kisi dusre Aadhaar se link hai to?", "Jurisdictional Assessing Officer se contact karke delinking ki request deni "
-        "padti hai – unki detail 'Know Your AO' service se ya login karke My Profile se milti hai."),
-       ("Naya PAN bana rahe hain to bhi link karna padega?", "Nahi. Manual ke mutabik naye PAN application mein Aadhaar-PAN linking "
-        "application stage par apne aap ho jati hai.")]
-NOTE = ("Note: Rules, dates aur fees badal sakte hain – link karte time official portal par jo dikhe wahi final maanein. Video mein koi "
-        "form submit nahi kiya gaya, koi OTP verify nahi kiya gaya aur koi payment nahi kiya gaya – saare step official pages aur "
-        "official user manual ke screenshot par dikhaye gaye hain.")
+         "Details verify hone par detail bharkar 'Link Aadhaar', phir 6 digit OTP se 'Validate'",
+         "Status: Quick Links - 'Link Aadhaar/View Status' - 'View Status' tile - PAN aur Aadhaar - 'View Link Aadhaar Status'"]
+
+FAQ = [
+       ('PAN Aadhaar link karne ki fees kitni hai?',
+        'Official FAQ mein delayed linkage ke liye ₹1,000 ki prescribed fee likhi hai. Challan mein ye minor head 500, major head 0021 ke neeche jata hai.'),
+       ('Login karna compulsory hai?',
+        'Nahi. FAQ ke mutabik registered aur unregistered, dono user bina login bhi link kar sakte hain – home page ke Quick Links se.'),
+       ('Kinke liye ye linking compulsory nahi hai?',
+        'FAQ 2 ke mutabik – Assam, Jammu and Kashmir aur Meghalaya mein rehne wale, non-resident, previous year mein kabhi 80 saal ya usse zyada umar wale, aur non-citizen. Ye aage ke notification se change ho sakte hain.'),
+       ('Link na karein to kya hota hai?',
+        'PAN inoperative ho jata hai – refund nahi milta, us period ka interest bhi nahi, TDS section 206AA aur TCS section 206CC ke hisaab se zyada rate par lagta hai.'),
+       ('Fees dene ke turant baad request daal sakte hain?',
+        "Manual kehta hai – 'Payments details not found' aaye aur fees de chuke hain, to 4-5 working days wait karke request submit karein."),
+       ('Naam ya date of birth match nahi karti to?',
+        'PAN ya Aadhaar, kisi ek mein correction karwayein taaki dono match ho jayein. PAN ka naam Protean ya UTIITSL se, Aadhaar ka naam UIDAI se.'),
+       ('Phir bhi linking fail ho to?',
+        'FAQ 5 biometric based authentication ki salaah deta hai – Protean / UTIITSL ke centre par, saath mein PAN, Aadhaar aur ₹1,000 challan copy; centre ka biometric charge alag.'),
+       ('Mera PAN kisi dusre Aadhaar se link hai to?',
+        "Jurisdictional Assessing Officer se delinking ki request deni padti hai – unki detail 'Know Your AO' se ya login karke My Profile se milti hai."),
+       ]
+
+NOTE = ("Note: Rules, dates aur fees badal sakte hain – link karte time official portal par jo dikhe wahi final maanein. Video mein "
+        "koi form submit, OTP verify ya payment nahi kiya gaya – saare step official pages aur user manual ke screenshot par hain.")
 TAGS = ("pan aadhaar link kaise kare, pan card aadhaar se link, link aadhaar with pan, pan aadhaar link status check, "
         "pan aadhaar link fee, pan inoperative, aadhaar pan link online, link aadhaar income tax portal, "
         "pan aadhaar link challan, pan aadhaar name mismatch, pan aadhaar delink, pan aadhaar link exemption, "

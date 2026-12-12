@@ -1,0 +1,700 @@
+1
+00:00:00,318 --> 00:00:04,863
+Is your PAN linked with Aadhaar? If it
+is not, the PAN becomes inoperative.
+
+2
+00:00:05,285 --> 00:00:08,499
+In this video we go through the whole
+process on the Income Tax e-Filing portal.
+
+3
+00:00:08,921 --> 00:00:12,916
+How to link, what the fee is, who is
+exempt, and how to check the status.
+
+4
+00:00:13,338 --> 00:00:16,714
+Everything here comes from the
+department's own user manual and FAQ.
+
+5
+00:00:17,935 --> 00:00:20,580
+First, open the Income Tax
+e-Filing portal in your browser.
+
+6
+00:00:22,117 --> 00:00:24,273
+On the home page, lower down, you
+will find the Quick Links box.
+
+7
+00:00:25,935 --> 00:00:29,623
+Inside it is the 'Link Aadhaar/View
+Status' link. Both jobs start from here.
+
+8
+00:00:30,663 --> 00:00:33,532
+The good part is that you can use
+this service without logging in.
+
+9
+00:00:34,917 --> 00:00:36,666
+Now let us see why this
+linking is compulsory.
+
+10
+00:00:37,088 --> 00:00:42,219
+The manual says that under section
+139AA of the Income Tax Act, 1961,
+
+11
+00:00:42,641 --> 00:00:47,506
+or section 262 of the Income Tax Act, 2025,
+linking PAN with Aadhaar is mandatory.
+
+12
+00:00:47,928 --> 00:00:50,967
+For new PAN applications the linking is done
+automatically at the application stage.
+
+13
+00:00:51,389 --> 00:00:56,687
+But holders who were allotted PAN on or
+before 01-07-2017 must link it themselves.
+
+14
+00:00:57,109 --> 00:01:01,208
+The service is for individual taxpayers,
+both registered and unregistered.
+
+15
+00:01:02,430 --> 00:01:05,908
+Now we open the department's
+help page for this service.
+
+16
+00:01:06,612 --> 00:01:10,554
+The page is titled 'Link Aadhaar', with
+the tagline 'Simplify Your Tax Journey'.
+
+17
+00:01:10,975 --> 00:01:14,268
+There are three tabs here:
+Videos, FAQ and User Manual.
+
+18
+00:01:14,794 --> 00:01:18,046
+Videos has the department's own videos,
+FAQ has the questions and answers,
+
+19
+00:01:18,468 --> 00:01:21,183
+and User Manual has the full
+step-by-step guide with screenshots.
+
+20
+00:01:23,086 --> 00:01:25,540
+Let us open the FAQ tab
+first. It has six questions.
+
+21
+00:01:27,268 --> 00:01:31,992
+Question one: who needs to link.
+The answer cites section 139AA(2A).
+
+22
+00:01:32,414 --> 00:01:36,655
+Every individual who was allotted a PAN as
+on 1st July 2017 and is eligible for Aadhaar
+
+23
+00:01:37,076 --> 00:01:39,375
+has to intimate their Aadhaar
+number in the prescribed manner.
+
+24
+00:01:40,713 --> 00:01:44,688
+The same answer gives the dates: the
+first deadline was 30th June 2023,
+
+25
+00:01:45,110 --> 00:01:49,298
+later extended to 31st May 2024, subject
+to a prescribed fee of Rs 1,000.
+
+26
+00:01:49,720 --> 00:01:54,068
+Question two lists who is not required
+to link. We will see that on a card.
+
+27
+00:01:54,490 --> 00:01:58,753
+Question three: how to link. Both
+registered and unregistered users can,
+
+28
+00:01:58,793 --> 00:02:00,188
+even without logging in.
+
+29
+00:02:00,610 --> 00:02:03,982
+Question four: what if you do not
+link. The PAN becomes inoperative.
+
+30
+00:02:05,046 --> 00:02:07,784
+Now the list of people for whom
+Aadhaar-PAN linkage is not compulsory.
+
+31
+00:02:08,205 --> 00:02:10,808
+First, anyone residing in the States of
+Assam, Jammu and Kashmir, and Meghalaya.
+
+32
+00:02:11,230 --> 00:02:13,826
+Second, a non-resident as per
+the Income-tax Act, 1961.
+
+33
+00:02:14,248 --> 00:02:17,547
+Third, anyone of the age of eighty years or
+more at any time during the previous year.
+
+34
+00:02:17,969 --> 00:02:19,855
+And fourth, anyone who is
+not a citizen of India.
+
+35
+00:02:20,277 --> 00:02:23,710
+Note that these exemptions are subject
+to modification by later notifications.
+
+36
+00:02:24,132 --> 00:02:26,521
+And if someone in these
+categories links voluntarily,
+
+37
+00:02:26,561 --> 00:02:27,987
+the specified fee still applies.
+
+38
+00:02:29,027 --> 00:02:31,585
+Now the important part: what happens
+when a PAN becomes inoperative.
+
+39
+00:02:32,006 --> 00:02:33,797
+The FAQ lists four consequences.
+
+40
+00:02:34,219 --> 00:02:36,181
+One: no refund of any amount
+of tax shall be made to you.
+
+41
+00:02:36,603 --> 00:02:38,977
+Two: no interest shall be payable
+on such refund for that period.
+
+42
+00:02:39,399 --> 00:02:43,276
+Three: tax deductible at source is deducted
+at the higher rate under section 206AA.
+
+43
+00:02:43,698 --> 00:02:48,182
+And four: tax collectible at source is collected
+at the higher rate under section 206CC.
+
+44
+00:02:48,604 --> 00:02:53,140
+The FAQ also says a fee of Rs 1,000 applies to
+make the PAN operative by intimating Aadhaar.
+
+45
+00:02:54,362 --> 00:02:57,543
+Now we open the user manual, where the
+whole process is written step by step.
+
+46
+00:02:58,544 --> 00:03:02,652
+Section 1, Overview, has the rule and
+the point about an inoperative PAN.
+
+47
+00:03:03,074 --> 00:03:05,442
+The manual states clearly that there
+are two main steps for linking.
+
+48
+00:03:06,710 --> 00:03:09,363
+First, payment of the Aadhaar PAN
+link fee on the e-filing portal.
+
+49
+00:03:10,346 --> 00:03:14,288
+And second, linking Aadhaar with PAN on the
+same portal. After that, the status check.
+
+50
+00:03:14,710 --> 00:03:18,720
+Section 2 lists the prerequisites:
+a valid PAN, the Aadhaar number,
+
+51
+00:03:18,760 --> 00:03:20,292
+and a valid mobile number.
+
+52
+00:03:21,332 --> 00:03:23,765
+Let us repeat what you need
+and what you have to do.
+
+53
+00:03:24,186 --> 00:03:29,003
+Three things: the PAN, the Aadhaar number,
+and a working mobile number for the OTP.
+
+54
+00:03:29,425 --> 00:03:31,094
+Step 1: pay the fee through a challan.
+
+55
+00:03:31,515 --> 00:03:36,911
+The manual says: under minor head 500 within
+the major head 0021, in a single challan.
+
+56
+00:03:37,333 --> 00:03:40,747
+Step 2: after the payment, submit the
+Link Aadhaar request on the portal.
+
+57
+00:03:41,969 --> 00:03:46,029
+Now section 3 of the manual: how to pay
+the fee. Each step has its own screenshot.
+
+58
+00:03:46,451 --> 00:03:50,584
+Step 1: on the e-Filing home page,
+click 'Link Aadhaar' in Quick Links.
+
+59
+00:03:51,005 --> 00:03:54,365
+You can also log in and use 'Link
+Aadhaar' in the Profile section.
+
+60
+00:03:54,787 --> 00:03:57,274
+Step 2: click 'Continue' in
+the 'Link Aadhar' section.
+
+61
+00:03:58,242 --> 00:04:01,392
+Step 3: enter your PAN and Aadhaar
+number and click 'Validate'.
+
+62
+00:04:02,060 --> 00:04:04,768
+Step 4: click 'Continue to
+Pay Through e-Pay Tax'.
+
+63
+00:04:05,696 --> 00:04:09,020
+Step 5: select Applicable Income
+Tax Act, 2025 and click 'Continue'.
+
+64
+00:04:09,515 --> 00:04:11,874
+Step 6: enter the PAN, confirm the PAN,
+
+65
+00:04:11,913 --> 00:04:14,764
+and any valid mobile
+number to receive the OTP.
+
+66
+00:04:15,185 --> 00:04:19,018
+Step 7: after OTP verification you are taken
+to the e-Pay Tax page; click 'Continue'.
+
+67
+00:04:19,440 --> 00:04:21,800
+Step 8: click 'Proceed'
+in the 'Income Tax' tile.
+
+68
+00:04:23,076 --> 00:04:26,385
+Step 9: select the Tax Year, Type
+of Payment as Other Receipts (500),
+
+69
+00:04:26,895 --> 00:04:30,218
+and the Sub type as 'Fee for delay in
+Linking Pan with Aadhaar', then 'Continue'.
+
+70
+00:04:30,895 --> 00:04:33,526
+Step 10: the amount is
+pre-filled against Others.
+
+71
+00:04:33,566 --> 00:04:36,033
+Click 'Continue' and the
+challan is generated.
+
+72
+00:04:36,455 --> 00:04:40,051
+On the next screen select the mode of
+payment and complete it on the bank website.
+
+73
+00:04:41,091 --> 00:04:42,815
+Let us make the fee part clear.
+
+74
+00:04:43,236 --> 00:04:46,424
+The FAQ states a prescribed fee
+of Rs 1,000 for delayed linkage.
+
+75
+00:04:46,845 --> 00:04:50,786
+Question six repeats it: a fee of one thousand
+rupees applies to make the PAN operative.
+
+76
+00:04:51,208 --> 00:04:55,332
+The payment goes under minor head 500
+within the major head 0021 on the challan.
+
+77
+00:04:55,754 --> 00:04:59,373
+And the manual notes that paying the fee is
+a pre-requisite for submitting the request.
+
+78
+00:05:00,595 --> 00:05:04,109
+Now section 4 of the manual: how to submit
+the link request after paying the fee.
+
+79
+00:05:04,776 --> 00:05:08,718
+The manual says this can be done
+both post-login and pre-login.
+
+80
+00:05:09,140 --> 00:05:13,110
+In the post-login route, the Dashboard's
+Profile section has 'Link Aadhaar to PAN',
+
+81
+00:05:13,532 --> 00:05:17,335
+click 'Link Aadhaar' there, enter the
+Aadhaar number and click 'Validate'.
+
+82
+00:05:17,757 --> 00:05:21,066
+Now the pre-login route. Step 1: click
+'Link Aadhaar' under Quick Links.
+
+83
+00:05:21,757 --> 00:05:25,972
+Step 2: 'Continue' in the Link Aadhaar section.
+Step 3: enter PAN and Aadhaar, click 'Validate'.
+
+84
+00:05:26,394 --> 00:05:29,695
+If the fee has been paid, the payment
+details are verified. Click 'Continue'.
+
+85
+00:05:30,212 --> 00:05:33,317
+Step 4: enter the mandatory
+details and click 'Link Aadhaar'.
+
+86
+00:05:33,848 --> 00:05:37,371
+Step 5: enter the 6-digit OTP received on
+the mobile number and click 'Validate'.
+
+87
+00:05:37,793 --> 00:05:42,128
+Step 6: the request has been submitted
+successfully; now the status can be checked.
+
+88
+00:05:43,168 --> 00:05:44,624
+Let us repeat the whole route in one line.
+
+89
+00:05:45,045 --> 00:05:48,569
+Quick Links, 'Link Aadhaar', 'Continue',
+enter PAN and Aadhaar, 'Validate'.
+
+90
+00:05:48,991 --> 00:05:51,595
+Then the fee payment, and after that
+the details and 'Link Aadhaar'.
+
+91
+00:05:52,016 --> 00:05:54,463
+Finally validate with the OTP,
+and the request is submitted.
+
+92
+00:05:54,885 --> 00:05:58,173
+One note from the manual: please ensure you
+link your correct Aadhaar with your PAN.
+
+93
+00:05:59,395 --> 00:06:02,985
+The manual also gives three scenarios
+that people commonly run into.
+
+94
+00:06:03,576 --> 00:06:06,301
+Scenario 1: the payment details
+are not verified on the portal.
+
+95
+00:06:07,213 --> 00:06:09,864
+A pop-up appears saying
+'Payments details not found'.
+
+96
+00:06:10,849 --> 00:06:13,435
+Then the fee has to be paid using
+'Continue To Pay Through e-Pay Tax'.
+
+97
+00:06:14,485 --> 00:06:16,203
+But if you have already paid,
+
+98
+00:06:16,243 --> 00:06:20,203
+the manual says wait 4-5 working
+days and then submit the request.
+
+99
+00:06:20,625 --> 00:06:24,669
+Scenario 2: the PAN is already linked with
+an Aadhaar, or with some other Aadhaar.
+
+100
+00:06:25,091 --> 00:06:29,724
+There you have to contact your Jurisdictional
+Assessing Officer and request delinking.
+
+101
+00:06:30,145 --> 00:06:34,237
+The officer's details are in the Know Your
+AO service, or in My Profile after login.
+
+102
+00:06:34,659 --> 00:06:37,141
+Scenario 3: the challan
+is paid and verified.
+
+103
+00:06:37,181 --> 00:06:40,111
+The pop-up reads 'Your payment
+details are verified'.
+
+104
+00:06:41,151 --> 00:06:44,795
+Now the most common problem: a mismatch
+in the name or the date of birth.
+
+105
+00:06:45,217 --> 00:06:50,650
+The FAQ says: correct the details in
+either PAN or Aadhaar so that both match.
+
+106
+00:06:51,072 --> 00:06:54,100
+To update the name in PAN,
+go to Protean or UTIITSL.
+
+107
+00:06:54,522 --> 00:06:56,909
+And to update the name
+in Aadhaar, go to UIDAI.
+
+108
+00:06:57,331 --> 00:07:00,930
+If the linking still fails, the FAQ
+advises biometric based authentication.
+
+109
+00:07:01,352 --> 00:07:04,585
+This is done at the dedicated
+centres of Protean and UTIITSL.
+
+110
+00:07:05,006 --> 00:07:10,350
+Carry the PAN, the Aadhaar and the Rs 1,000 fee
+challan; the centre's biometric charge is extra.
+
+111
+00:07:11,572 --> 00:07:15,411
+Now the last part: how to check the Link
+Aadhaar status. Section 5 of the manual.
+
+112
+00:07:15,833 --> 00:07:19,571
+Step 1: on the home page, under Quick
+Links, click 'Link Aadhaar/View Status'.
+
+113
+00:07:19,993 --> 00:07:22,518
+Step 2: click 'Continue'
+in the 'View Status' tile.
+
+114
+00:07:23,629 --> 00:07:27,198
+Step 3: enter the PAN and Aadhaar number
+and click 'View Link Aadhaar Status'.
+
+115
+00:07:27,629 --> 00:07:30,316
+After validation, a message
+with the status is displayed.
+
+116
+00:07:31,265 --> 00:07:36,539
+The manual shows both screenshots: the
+link in progress, and the link successful.
+
+117
+00:07:36,961 --> 00:07:40,708
+Section 6 gives the post-login route:
+on the Dashboard, click 'Link Aadhaar',
+
+118
+00:07:41,130 --> 00:07:43,734
+or go to 'My Profile' and 'Link
+Aadhaar Status'. If linked,
+
+119
+00:07:43,774 --> 00:07:45,168
+the Aadhaar number is displayed.
+
+120
+00:07:45,590 --> 00:07:48,593
+And if the request is pending
+with UIDAI for validation,
+
+121
+00:07:48,633 --> 00:07:50,495
+the status has to be checked later.
+
+122
+00:07:51,535 --> 00:07:53,436
+The status route once more.
+
+123
+00:07:53,858 --> 00:07:56,460
+Pre-login: Quick Links,
+'Link Aadhaar/View Status',
+
+124
+00:07:56,500 --> 00:07:58,273
+'Continue' in the View Status tile,
+
+125
+00:07:58,695 --> 00:08:00,991
+enter PAN and Aadhaar, click
+'View Link Aadhaar Status',
+
+126
+00:08:01,031 --> 00:08:02,201
+and the message is on screen.
+
+127
+00:08:02,623 --> 00:08:05,655
+Post-login: the Dashboard, or 'My
+Profile' and 'Link Aadhaar Status'.
+
+128
+00:08:06,077 --> 00:08:07,278
+If the validation fails,
+
+129
+00:08:07,318 --> 00:08:10,432
+click 'Link Aadhaar' on the
+Status page and repeat the steps.
+
+130
+00:08:11,472 --> 00:08:13,768
+Now the questions people ask the most.
+
+131
+00:08:14,190 --> 00:08:18,255
+Is login compulsory? No. Per the FAQ,
+linking works even without logging in.
+
+132
+00:08:18,676 --> 00:08:21,700
+How much is the fee? The FAQ states
+a prescribed fee of Rs 1,000.
+
+133
+00:08:22,122 --> 00:08:23,765
+Can you submit right after paying?
+
+134
+00:08:23,805 --> 00:08:27,033
+The manual says wait 4-5 working
+days if the payment is not found.
+
+135
+00:08:27,455 --> 00:08:29,560
+Applying for a new PAN? Per the manual,
+
+136
+00:08:29,600 --> 00:08:32,201
+the linking happens
+automatically at that stage.
+
+137
+00:08:32,623 --> 00:08:36,698
+Over eighty, or a non-resident? Per the
+FAQ you fall in the exempted category.
+
+138
+00:08:37,120 --> 00:08:41,471
+And remember the department's own disclaimer:
+the FAQ and manual are general guidance.
+
+139
+00:08:42,511 --> 00:08:46,344
+So that was the whole PAN-Aadhaar linking
+process, and the status check as well.
+
+140
+00:08:46,765 --> 00:08:47,946
+Before entering any detail,
+
+141
+00:08:47,986 --> 00:08:50,929
+check that the official Income Tax
+portal is open in your browser.
+
+142
+00:08:51,351 --> 00:08:54,404
+From PAN apply, correction and
+status check to a free e-PAN,
+
+143
+00:08:54,444 --> 00:08:55,950
+every video is on the channel.
+
+144
+00:08:56,372 --> 00:09:01,432
+If you liked the video, please like and share,
+and subscribe to Service Queries. Thank you!
+
