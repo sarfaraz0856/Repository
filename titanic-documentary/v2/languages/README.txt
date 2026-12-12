@@ -8,7 +8,7 @@ Folders:
   04-Tamil              Tamil audio track (WAV) + Tamil title/description/tags + thumbnail + subtitles
   05-Spanish            Spanish audio track (WAV) + Spanish title/description/tags + thumbnail + subtitles
 
-The ZIP comes in 3 parts (each under 400 MB). Extract all three into the same place: they share one folder, Titanic-v2.
+The kit comes as 5 ZIPs, one per language. Extract them all into the same place: they share one folder, Titanic-v2.
 
 Upload steps:
 1. Upload 01-Hindi-Main-Video/Titanic-Documentary-in-Hindi-1080p.mp4. Video language: Hindi.
