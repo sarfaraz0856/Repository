@@ -18,9 +18,13 @@ const OVERLAY = (ADDR) => {
   const st = document.createElement('style');
   st.textContent = `
    body{ margin-top:${ADDR}px !important; }
-   #ov-addr{display:${ADDR ? 'flex' : 'none'} !important;position:fixed;left:0;top:0;right:0;height:${ADDR}px;background:#fff;border-bottom:1px solid #DADCE0;z-index:2147483600;display:flex;align-items:center;gap:12px;padding:0 12px;font-family:Inter,Arial,sans-serif}
-   #ov-addr .nav{color:#777;font-size:16px;letter-spacing:6px}
-   #ov-addr .bar{flex:1;height:30px;border-radius:15px;background:#F1F3F4;display:flex;align-items:center;padding:0 14px;font-size:14px;color:#202124;white-space:nowrap;overflow:hidden}
+   #ov-addr{display:${ADDR ? 'flex' : 'none'} !important;position:fixed !important;left:0 !important;top:0 !important;right:0 !important;width:auto !important;height:${ADDR}px !important;background:#fff !important;border-bottom:1px solid #DADCE0 !important;z-index:2147483600 !important;align-items:center !important;justify-content:flex-start !important;gap:12px !important;margin:0 !important;padding:0 12px !important;font-family:Inter,Arial,sans-serif !important;box-sizing:border-box !important;transform:none !important;visibility:visible !important;opacity:1 !important}
+   #ov-addr .ov-nav{flex:0 0 auto !important;color:#777 !important;font-size:16px !important;line-height:1 !important;letter-spacing:6px !important;margin:0 !important;padding:0 !important;width:auto !important;visibility:visible !important}
+   #ov-addr .ov-bar{flex:1 1 auto !important;min-width:0 !important;width:auto !important;max-width:none !important;height:30px !important;border:0 !important;border-radius:15px !important;background:#F1F3F4 !important;display:flex !important;align-items:center !important;justify-content:flex-start !important;margin:0 !important;padding:0 14px !important;font-size:14px !important;color:#202124 !important;white-space:nowrap !important;overflow:hidden !important;box-sizing:border-box !important;visibility:visible !important}
+   #ov-addr .ov-bar span{display:inline-block !important;font-family:Inter,Arial,sans-serif !important;color:#202124 !important;text-indent:0 !important;text-transform:none !important;visibility:visible !important;opacity:1 !important;position:static !important;float:none !important;clip:auto !important;max-width:none !important;height:auto !important;line-height:1.2 !important}
+   #ov-addr #ov-lock{margin-right:8px !important;font-size:12px !important;flex:0 0 auto !important}
+   #ov-addr #ov-url{font-size:14px !important;overflow:hidden !important;text-overflow:clip !important}
+   #ov-addr #ov-caret{width:2px !important;height:17px !important;background:#202124 !important;margin-left:1px !important;flex:0 0 auto !important}
    #ov-cover{position:fixed;left:0;right:0;top:${ADDR}px;bottom:0;background:#fff;z-index:2147483500}
    #ov{position:fixed;inset:0;z-index:2147483646;pointer-events:none;font-family:Inter,Arial,sans-serif}
    #ov-cur{position:absolute;width:24px;height:30px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
@@ -41,7 +45,7 @@ const OVERLAY = (ADDR) => {
   // an image the site's server refused to send would show as a broken-image box and push the layout around: hide it
   for (const im of document.images) if (im.complete && !im.naturalWidth) im.style.display = 'none';
   const a = document.createElement('div'); a.id = 'ov-addr';
-  a.innerHTML = '<span class="nav">←→⟳</span><div class="bar"><span style="margin-right:8px;font-size:12px">🔒</span><span id="ov-url"></span><span id="ov-caret" style="width:2px;height:17px;background:#202124;margin-left:1px"></span></div>';
+  a.innerHTML = '<span class="ov-nav">←→⟳</span><div class="ov-bar"><span id="ov-lock">🔒</span><span id="ov-url"></span><span id="ov-caret" style="width:2px;height:17px;background:#202124;margin-left:1px"></span></div>';
   document.body.appendChild(a);
   const c = document.createElement('div'); c.id = 'ov-cover'; document.body.appendChild(c);
   const o = document.createElement('div'); o.id = 'ov';
