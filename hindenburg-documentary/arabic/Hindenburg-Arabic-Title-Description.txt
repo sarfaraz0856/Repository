@@ -1,0 +1,66 @@
+HINDENBURG – ARABIC DUB – YOUTUBE TEXT
+======================================
+Audio track: Hindenburg-Arabic-Dub.wav, 12:39, the same length as the video.
+Subtitles:   Hindenburg-Subtitles-Arabic.srt
+Thumbnail:   Hindenburg-Arabic-Thumbnail.jpg
+
+How to add it in YouTube Studio:
+1. Open the video > Languages (left menu) > Add language > Arabic.
+2. Under "Dub", click Add > upload Hindenburg-Arabic-Dub.wav.
+3. Under "Title & description", paste the Arabic title and description below and publish.
+4. Under "Subtitles", upload Hindenburg-Subtitles-Arabic.srt ("With timing").
+5. Thumbnail: if your channel shows a separate thumbnail per language, use the Arabic one; if not, the main thumbnail is used.
+   (If you upload a separate Arabic video instead, use the Arabic thumbnail as its main thumbnail.)
+
+
+1. TITLE  (Arabic)
+--------
+هيندنبورغ: 34 ثانية أنهت عصر المناطيد | فيلم وثائقي كامل (1937)
+
+Other options:
+- ماذا حدث لمنطاد هيندنبورغ؟ | القصة الكاملة لكارثة 6 مايو 1937
+- كارثة هيندنبورغ: الهيدروجين والعاصفة والنار | وثائقي كامل بالعربية
+
+
+2. DESCRIPTION  (Arabic)
+--------------
+القصة الكاملة لمنطاد هيندنبورغ (LZ 129): أكبر آلة طائرة صنعها الإنسان، فندق فاخر يطير في السماء، مملوء بالهيدروجين، احترق بالكامل في نحو 34 ثانية.
+
+في السابعة وخمس وعشرين دقيقة مساء يوم 6 مايو 1937، كانت هيندنبورغ تستعد للهبوط في ليكهرست بولاية نيوجيرسي الأمريكية، بعد رحلة عاصفة ومتأخرة من فرانكفورت. رأى الناس على الأرض لهبًا صغيرًا قرب الذيل، وخلال ثوانٍ اشتعل 200 ألف متر مكعب من الهيدروجين. من بين 97 شخصًا على متنها، نجا 62. توفي 35 على السفينة، ورجل واحد على الأرض.
+
+▶ في هذا الفيلم
+• حلم الكونت زبلن وأولى المناطيد الصلبة
+• كيف بُني عملاق طوله 245 مترًا في فريدريشسهافن
+• لماذا طارت بالهيدروجين وليس بالهيليوم
+• الفندق الطائر: الغرف، والصالون، والبيانو، وغرفة التدخين
+• رحلات الدعاية وعبور الأطلسي عام 1936
+• الرحلة الأخيرة، والعاصفة، والتأخير
+• 34 ثانية من النار، والناجون
+• تسجيل هيربرت موريسون الشهير، والتحقيقات، ونهاية عصر المناطيد
+
+⏱️ الفصول
+0:00 المقدمة
+0:36 حلم الكونت زبلن
+1:26 عملاق السماء
+2:23 الغاز: هيدروجين أم هيليوم؟
+3:15 فندق في السماء
+4:13 علامة على الذيل
+5:05 عبر الأطلسي
+5:57 الرحلة الأخيرة
+6:47 التأخير
+7:32 العاصفة
+8:21 34 ثانية
+9:12 النجاة
+10:08 "يا للإنسانية!"
+10:56 لماذا اشتعلت النار؟
+11:44 نهاية عصر
+
+هذا الفيلم إعادة بناء تاريخية سينمائية بالرسوم ثلاثية الأبعاد (CGI). التعليق الصوتي العربي مدبلج من الفيلم الوثائقي الأصلي، بصوت مُنشأ بمساعدة الذكاء الاصطناعي.
+
+#هيندنبورغ #وثائقي #تاريخ #Hindenburg #كوارث_تاريخية
+
+
+3. TAGS (optional – tags are set once for the whole video)
+-------
+هيندنبورغ, كارثة هيندنبورغ, منطاد هيندنبورغ, وثائقي هيندنبورغ, منطاد, زبلن, هيدروجين, وثائقي عربي, تاريخ, كوارث تاريخية, hindenburg, hindenburg disaster, hindenburg arabic
+
