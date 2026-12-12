@@ -41,19 +41,19 @@ Is video mein aap jaanenge:
 0:00 Intro
 0:21 Shuru karne se pehle 4 cheezein
 0:46 EPFO Portal Login
-1:05 Profile aur KYC check
-1:23 Online Claim (Form 31, 19, 10C)
-1:59 Form 31 kaise bharein
-2:24 PF Advance ke 5 kaaran
-2:49 Naye niyam: kitna aur kitni baar
-3:18 Kitna paisa nikal sakta hai
-3:35 Address bharna
-3:45 Aadhaar OTP
-3:58 Server Error aur uska solution
-4:34 Claim Submit + Receipt
-4:50 Claim Status kaise dekhein
-5:02 Paisa kitne din mein aayega
-5:19 3 zaroori baatein
+1:04 Profile aur KYC check
+1:22 Online Claim (Form 31, 19, 10C)
+1:58 Form 31 kaise bharein
+2:23 PF Advance ke 5 kaaran
+2:46 Naye niyam: kitna aur kitni baar
+3:15 Kitna paisa nikal sakta hai
+3:33 Address bharna
+3:43 Aadhaar OTP
+3:56 Server Error aur uska solution
+4:32 Claim Submit + Receipt
+4:47 Claim Status kaise dekhein
+4:58 Paisa kitne din mein aayega
+5:15 3 zaroori baatein
 
 🔗 Official EPFO Member Portal:
 https://unifiedportal-mem.epfindia.gov.in/memberinterface/
