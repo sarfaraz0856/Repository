@@ -498,7 +498,7 @@ L = [
  ("LJ", "नया पैन बनवा रहे हैं तो? मैनुअल के मुताबिक, नए अप्लिकेशन में लिंकिंग अपने आप हो जाती है।",
   "Naya PAN banwa rahe hain to? Manual ke mutabik, naye application mein linking apne aap ho jaati hai.",
   "Applying for a new PAN? Per the manual, the linking happens automatically at that stage.", None),
- ("LJ", "अस्सी साल से ऊपर हैं या नॉन रेज़िडेंट हैं? एफ ए क्यू के हिसाब से आप एग्ज़ेम्प्टेड कैटेगरी में हैं।",
+ ("LJ", "अस्सी साल से ऊपर हैं या नॉन रेज़िडेंट हैं? एफ ए क्यू के हिसाब से आप छूट वाली कैटेगरी में हैं।",
   "Assi saal se oopar hain ya non-resident hain? FAQ ke hisaab se aap exempted category mein hain.",
   "Over eighty, or a non-resident? Per the FAQ you fall in the exempted category.", None),
  ("LJ", "और डिपार्टमेंट का डिस्क्लेमर भी याद रखिए। एफ ए क्यू और मैनुअल जनरल गाइडेंस के लिए हैं।",
