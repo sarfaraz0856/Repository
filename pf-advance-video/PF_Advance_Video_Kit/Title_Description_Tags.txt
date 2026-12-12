@@ -1,41 +1,56 @@
 ==================================================================
- PF ADVANCE ONLINE APPLY  -  YOUTUBE UPLOAD KIT
+ PF ADVANCE ONLINE APPLY  -  YOUTUBE UPLOAD KIT  (Service Queries)
 ==================================================================
 
+ Research kaise kiya (Dec 2026):
+ • YouTube par is topic ke top videos ke titles dekhe. Sabse zyada
+   jo shabd chal rahe hain: "PF Advance kaise nikale", "PF ka paisa
+   kaise nikale 2026", "PF Withdrawal Process Online 2026", "Form 31",
+   "New Process 2026", "Step by Step", "mobile se".
+ • Google Trends India par 11 Dec 2026 ko "pf" aur "epf" top-10 mein
+   the - topic abhi garam hai.
+ • Zyada-tar videos sirf process dikhate hain. Hamare video ki khaas
+   baatein: (1) LIVE apply, (2) "Unable to make request to the server"
+   error ka solution, (3) paisa kitne din mein aata hai. Inhi ko
+   title/thumbnail mein use kiya hai.
+ • 19 Nov 2026 ko EPFO board ne minimum balance 25% se 10% karne ka
+   faisla liya hai, par abhi lagu (notify) nahi hua. Video mein 25%
+   bola gaya hai - isliye pinned comment mein ye update diya hai.
+
 ------------------------------------------------------------------
- 1) TITLE  (3 options - A/B test ke liye, thumbnail ke saath)
+ 1) TITLE  (3 options - test karne ke liye)
 ------------------------------------------------------------------
 
- TITLE 1  (thumbnail_1.jpg ke saath)  <-- sabse pehle ye lagaiye
- PF Advance Online Apply Kaise Kare 2026 | Form 31 Naye Niyam | PF Ka Paisa Kaise Nikale
+ TITLE 1  (thumbnail_1.jpg ke saath)  <-- isse shuru kijiye
+ PF Advance Kaise Nikale 2026 | Form 31 Online Apply Step by Step (LIVE)
 
  TITLE 2  (thumbnail_2.jpg ke saath)
- PF Ka Paisa Kaise Nikale Online 2026 | PF Advance Form 31 Step by Step | PF Withdrawal Process
+ PF Ka Paisa Kaise Nikale 2026 | PF Withdrawal Process Online | Form 31
 
  TITLE 3  (thumbnail_3.jpg ke saath)
- PF Claim Error: Unable to make request to the server | PF Advance Form 31 Online Apply 2026
+ PF Claim Error "Unable to Make Request to the Server" Solution | PF Advance 2026
 
  Test kaise karein:
- YouTube Studio > Video > "Test & compare" mein teeno thumbnail ek saath
- daal dijiye. YouTube khud bata dega kaun sa sabse zyada chala.
- Title ek hi rakhiye (Title 1). 7-10 din baad agar views kam hon to
- Title 2 laga kar dekhiye.
+ YouTube Studio > Video > "Test & compare" mein teeno thumbnail (aur
+ agar option dikhe to teeno title bhi) daal dijiye. YouTube khud
+ bata dega kaun sa sabse zyada click ho raha hai (watch time ke hisaab
+ se). Test ke dauran title/thumbnail haath se mat badaliye.
 
 ------------------------------------------------------------------
  2) DESCRIPTION  (poora copy-paste kijiye)
 ------------------------------------------------------------------
 
-PF Advance Online Apply Kaise Kare 2026 | PF ka paisa ghar baithe kaise nikale (Form 31) - is video mein EPFO Member Portal par PF Advance (Form 31) online apply karne ka poora process live step by step dikhaya gaya hai.
+PF Advance kaise nikale 2026 | PF ka paisa kaise nikale online - is video mein EPFO Member Portal par PF Advance (Form 31) online apply karne ka poora process LIVE, step by step dikhaya gaya hai. Beech mein "Unable to make request to the server" error bhi aaya, uska solution bhi dekhiye.
 
 Is video mein aap jaanenge:
-✅ PF Advance ke liye kya-kya zaroori hai (UAN, Aadhaar, Bank KYC)
-✅ EPFO Member Portal par login kaise karein
+✅ PF Advance (Form 31) ke liye kya-kya zaroori hai - UAN, Aadhaar, bank account KYC
+✅ EPFO Member Portal par UAN se login kaise karein
 ✅ Form 31, Form 19 aur Form 10C mein kya antar hai
 ✅ PF Advance ke 5 kaaran: Illness, Marriage, Education, Housing, Special Circumstances
-✅ Naye niyam: kitni naukri ke baad, kitni baar aur kitna paisa nikal sakte hain
-✅ "Unable to make request to the server" error ka solution
-✅ Claim ka status kaise check karein
-✅ PF ka paisa kitne din mein aata hai
+✅ PF withdrawal ke naye niyam 2026 - kitni baar aur kitna paisa nikal sakte hain
+✅ PF claim error "Unable to make request to the server" ka solution
+✅ PF claim status kaise check karein
+✅ PF ka paisa kitne din mein account mein aata hai
 
 ⏱️ TIMESTAMPS
 0:00 Intro
@@ -58,65 +73,72 @@ Is video mein aap jaanenge:
 🔗 Official EPFO Member Portal:
 https://unifiedportal-mem.epfindia.gov.in/memberinterface/
 
-📌 Zaroori baatein:
+📌 3 zaroori baatein:
 • Bank account wahi daalein jo PF mein verified hai
-• Naam aur date of birth Aadhaar aur PF dono mein same honi chahiye
-• Apna OTP kisi ke saath share na karein
+• Naam aur janmatithi Aadhaar aur PF dono mein same honi chahiye
+• Apna OTP kisi ke saath share na karein, claim khud bhariye
 
-⚠️ Disclaimer: Ye video sirf jaankari ke liye hai. PF ke niyam samay-samay par badalte rehte hain. Final wahi maaniye jo EPFO portal par dikhe. Video mein dikhayi gayi personal jaankari privacy ke liye blur ki gayi hai.
+💬 Koi bhi query ho to comment mein likhiye - main har comment ka reply zaroor dunga.
+🔔 Aisi hi kaam ki jaankari ke liye Service Queries channel ko Subscribe kijiye.
 
-पीएफ एडवांस ऑनलाइन अप्लाई कैसे करें, पीएफ का पैसा कैसे निकालें, फॉर्म 31 कैसे भरें, पीएफ निकालने के नए नियम 2026, पीएफ क्लेम स्टेटस कैसे चेक करें - पूरी जानकारी इस वीडियो में।
+⚠️ Disclaimer: Ye video sirf jaankari ke liye hai. PF ke niyam samay-samay par badalte rehte hain - final wahi maaniye jo EPFO portal par dikhe. Video mein personal jaankari privacy ke liye blur ki gayi hai. Narration AI voice ki madad se banaya gaya hai.
 
-#PFAdvance #PFWithdrawal #EPFO #Form31 #PFOnline
+पीएफ एडवांस कैसे निकालें 2026, पीएफ का पैसा कैसे निकालें, पीएफ विड्रॉल प्रोसेस ऑनलाइन, फॉर्म 31 कैसे भरें, पीएफ निकालने के नए नियम 2026, पीएफ क्लेम स्टेटस कैसे चेक करें, पीएफ क्लेम एरर सॉल्यूशन - पूरी जानकारी इस वीडियो में।
+
+#PFAdvance #PFKaPaisaKaiseNikale #EPFO #Form31 #PFWithdrawal
 
 ------------------------------------------------------------------
  3) TAGS  (YouTube Studio > Tags mein paste kijiye - 500 character ke andar)
 ------------------------------------------------------------------
 
-pf advance online apply,pf advance kaise nikale,pf ka paisa kaise nikale,pf withdrawal process online,pf advance form 31,form 31 kaise bhare,pf withdrawal new rules 2026,epfo new rules 2026,pf advance withdrawal process,pf kaise nikale online,pf claim kaise kare,epfo member portal,pf claim status kaise check kare,pf advance claim error,unable to make request to the server pf,pf paisa kitne din me aata hai,epf withdrawal online,uan login,pf advance for housing,pf nikalne ka tarika
+pf advance kaise nikale,pf ka paisa kaise nikale 2026,pf withdrawal process online 2026,pf advance online apply,pf advance form 31,form 31 kaise bhare,pf withdrawal new rules 2026,pf withdrawal new process 2026,epfo new rules 2026,pf kaise nikale online,pf claim kaise kare,pf claim status kaise check kare,unable to make request to the server pf,pf claim error,pf paisa kitne din me aata hai,epfo member portal,पीएफ का पैसा कैसे निकाले,service queries
 
 ------------------------------------------------------------------
- 4) HASHTAGS  (title ke upar dikhne wale 3 - testing ke liye 3 set)
+ 4) HASHTAGS  (title ke upar dikhne wale - 3 set testing ke liye)
 ------------------------------------------------------------------
 
- SET 1:  #PFAdvance #PFWithdrawal #EPFO
- SET 2:  #PFKaPaisaKaiseNikale #Form31 #EPFO
- SET 3:  #PFOnlineApply #PFAdvanceForm31 #PFNewRules2026
+ SET 1:  #PFAdvance #PFKaPaisaKaiseNikale #EPFO      <-- description mein ye laga hai
+ SET 2:  #PFWithdrawal #Form31 #EPFO
+ SET 3:  #PFClaimError #PFAdvance2026 #ServiceQueries
 
- (Description ke end mein jo 3 hashtag sabse pehle likhe hote hain,
-  wahi title ke upar dikhte hain. Ek set chuniye, 1-2 hafte baad
-  doosra laga kar dekhiye.)
+ (Description ke hashtags mein se pehle 3 title ke upar dikhte hain.
+  1-2 hafte baad doosra set laga kar dekhiye.)
 
 ------------------------------------------------------------------
- 5) UPLOAD SETTINGS
+ 5) PINNED COMMENT  (upload ke baad comment karke "Pin" kar dijiye)
 ------------------------------------------------------------------
 
- • Category: Education  (ya People & Blogs)
- • Video language: Hindi
- • Subtitles: Hindi ke liye "Subtitles_Hindi.srt", English ke liye
-   "Subtitles_English.srt" upload kijiye  (Studio > Subtitles > Add language
-   > Upload file > "With timing")
- • Altered or synthetic content: "YES" chuniye
-   (kyunki narration aapki clone ki hui awaaz mein hai - YouTube ka niyam hai)
+ PF Advance apply karte waqt koi bhi dikkat aaye to yahin comment mein
+ likhiye, main reply zaroor dunga. 🙏
+ 📢 Update: 19 Nov 2026 ko EPFO board ne PF mein minimum balance 25% se
+ ghata kar 10% karne ka faisla liya hai. Ye abhi lagu nahi hua hai -
+ notify hote hi zyada paisa nikal payenge. Portal par jo dikhe wahi final.
+ EPFO portal: https://unifiedportal-mem.epfindia.gov.in/memberinterface/
+
+------------------------------------------------------------------
+ 6) UPLOAD SETTINGS
+------------------------------------------------------------------
+
+ • Category: Education
+ • Video language + Title/description language: Hindi
+ • Subtitles: Hindi = "Subtitles_Hindi.srt", English = "Subtitles_English.srt"
+   (Studio > Subtitles > Add language > Upload file > "With timing")
+ • Altered or synthetic content: "YES"  (narration clone ki hui awaaz mein hai)
  • Audience: "No, it's not made for kids"
- • End screen: aakhri 8-10 second mein Subscribe button + ek video laga dijiye
- • Pinned comment (copy-paste):
-   "PF Advance apply karte waqt koi dikkat aaye to yahan comment mein puchhiye,
-    main jawab dunga. EPFO portal: https://unifiedportal-mem.epfindia.gov.in/memberinterface/"
+ • End screen: aakhri 10 second mein Subscribe button + ek video
+ • Cards: 3:55 ke paas (error wala hissa) apna koi related video ka card
+ • Upload ka samay: shaam 6-8 baje (log kaam se free hote hain)
+ • Pehle 1 ghante mein comments ka reply kijiye - YouTube ko signal milta hai
 
 ------------------------------------------------------------------
- 6) NIYAM (RULES) KE SOURCE  -  upload se pehle ek baar zaroor dekh lijiye
+ 7) NIYAM (RULES) KE SOURCE
 ------------------------------------------------------------------
 
- Video mein bataye gaye niyam (12 mahine membership, padhai 10 baar,
- shaadi/ghar 5-5 baar, special 2 baar saal mein, 25% balance jama,
- Rs 5 lakh tak auto settlement, 3-4 din) news/finance websites se liye
- gaye hain, EPFO ki official notification se seedhe nahi. Isiliye video mein
- bola gaya hai ki "final wahi maaniye jo portal dikhaye".
-
+ Video ke niyam news/finance websites se liye gaye hain (EPFO notification
+ se seedhe nahi), isliye video mein bola gaya hai "final wahi maaniye jo
+ portal dikhaye".
  • https://www.angelone.in/news/personal-finance/new-epf-scheme-2026-simpler-pf-withdrawal-rules-1-year-eligibility-and-25-percent-minimum-balance-explained
- • https://www.businesstoday.in/amp/personal-finance/news/story/epfos-new-pf-rules-explained-3-day-settlement-12-penalty-for-delays-says-sanjeev-sanyal-541003-2026-07-04
- • https://www.zeebiz.com/personal-finance/news-epfo-new-rules-2026-explained-what-changes-for-pf-withdrawals-and-contributions-398302
- • https://www.hdfc.bank.in/hindi/blogs/banking-services/new-rules-for-epfo-2026
  • https://www.bajajfinserv.in/investments/epf-form-31
- • https://sundayguardianlive.com/trending/epfo-new-rules-2026-how-many-times-and-how-much-can-you-withdraw-pf-money-check-new-pf-rules-282997/
+ • https://www.hdfc.bank.in/hindi/blogs/banking-services/new-rules-for-epfo-2026
+ • 10% update: https://www.deccanherald.com/business/epfo-cuts-min-pf-balance-requirement-to-10-from-25-4224594
+ • 10% update: https://www.businesstoday.in/personal-finance/story/epf-withdrawal-rules-change-how-much-more-can-you-withdraw-after-minimum-balance-falls-to-10-568572-2026-11-19
