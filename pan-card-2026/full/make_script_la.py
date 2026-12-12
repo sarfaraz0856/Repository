@@ -398,7 +398,7 @@ L = [
  ("L7", "स्क्रीन पर पॉप अप आता है, पेमेंट्स डिटेल्स नॉट फाउंड।",
   "Screen par pop-up aata hai, Payments details not found.",
   "A pop-up appears saying 'Payments details not found'.", None),
- ("L7", "तब कंटिन्यू टू पे थ्रू ई पे टैक्स से फीस देनी पड़ेगी।",
+ ("L7", "तब फीस देनी पड़ेगी, कंटिन्यू टू पे थ्रू ई पे टैक्स वाले बटन से।",
   "Tab Continue To Pay Through e-Pay Tax se fees deni padegi.",
   "Then the fee has to be paid using 'Continue To Pay Through e-Pay Tax'.", None),
  ("L7", "पर अगर फीस पहले दे चुके हैं, तो मैनुअल कहता है, चार से पांच वर्किंग डे इंतज़ार कीजिए, फिर रिक्वेस्ट डालिए।",
