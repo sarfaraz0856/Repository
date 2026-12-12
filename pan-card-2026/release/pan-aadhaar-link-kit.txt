@@ -30,20 +30,20 @@ Official user manual ke mutabik do main step hain: pehle link fee ka payment, ph
 
 ⏱ Chapters
 0:00 PAN Aadhaar link kyun zaroori hai
-0:17 Portal par 'Link Aadhaar/View Status' kahan hai
-0:34 Section 139AA / 262 – compulsory kis par hai
-1:22 FAQ: kise link karna hai
-2:04 Kin logon par linking compulsory nahi
-2:28 Inoperative PAN ke char consequences
+0:16 Portal par 'Link Aadhaar/View Status' kahan hai
+0:33 Section 139AA / 262 – compulsory kis par hai
+1:21 FAQ: kise link karna hai
+2:03 Kin logon par linking compulsory nahi
+2:27 Inoperative PAN ke char consequences
 2:53 User Manual – do main steps
-3:41 Fees payment – e-Pay Tax ke steps
+3:40 Fees payment – e-Pay Tax ke steps
 4:40 Fees Rs 1,000 – minor head 500 / major head 0021
-5:00 Link request – post-login aur pre-login
-5:59 Teen scenarios
+4:59 Link request – post-login aur pre-login
+5:58 Teen scenarios
 6:40 Name ya DOB mismatch ho to kya karein
-7:11 Link Aadhaar status check
-8:11 Common queries
-8:42 Last baatein
+7:10 Link Aadhaar status check
+8:10 Common queries
+8:41 Last baatein
 
 ✅ Steps
 1. Income Tax e-Filing portal kholein – Quick Links mein 'Link Aadhaar/View Status'

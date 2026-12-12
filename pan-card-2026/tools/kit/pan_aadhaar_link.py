@@ -6,7 +6,7 @@ Facts: the Income Tax Department's own e-Filing portal - the Link Aadhaar help p
 with its three scenarios, 5 View Link Aadhaar Status pre-login, 6 post-login) and the Link Aadhaar
 FAQ (six questions), all read on 12 December 2026."""
 from common import AI, UPLOAD_BASE
-NAME = "PAN AADHAAR LINK + LINK STATUS CHECK"; NAME_EN = "PAN Aadhaar Link and Status"; LENGTH = "9:02"
+NAME = "PAN AADHAAR LINK + LINK STATUS CHECK"; NAME_EN = "PAN Aadhaar Link and Status"; LENGTH = "9:01"
 THUMB_FILE = "pan-aadhaar-link-thumbnail-{i}.jpg"
 SUB = "रिसर्च: वेब सर्च + Income Tax e-Filing पोर्टल, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -55,20 +55,20 @@ LINKS = ["Income Tax e-Filing portal: https://www.incometax.gov.in/iec/foportal/
 RELATED = ["Instant e-PAN (free) video: [yahan iska link dalein]",
            "PAN Card online apply video: [yahan iska link dalein]"]
 CHAP = [("0:00", "PAN Aadhaar link kyun zaroori hai"),
-        ("0:17", "Portal par 'Link Aadhaar/View Status' kahan hai"),
-        ("0:34", "Section 139AA / 262 – compulsory kis par hai"),
-        ("1:22", "FAQ: kise link karna hai"),
-        ("2:04", "Kin logon par linking compulsory nahi"),
-        ("2:28", "Inoperative PAN ke char consequences"),
+        ("0:16", "Portal par 'Link Aadhaar/View Status' kahan hai"),
+        ("0:33", "Section 139AA / 262 – compulsory kis par hai"),
+        ("1:21", "FAQ: kise link karna hai"),
+        ("2:03", "Kin logon par linking compulsory nahi"),
+        ("2:27", "Inoperative PAN ke char consequences"),
         ("2:53", "User Manual – do main steps"),
-        ("3:41", "Fees payment – e-Pay Tax ke steps"),
+        ("3:40", "Fees payment – e-Pay Tax ke steps"),
         ("4:40", "Fees Rs 1,000 – minor head 500 / major head 0021"),
-        ("5:00", "Link request – post-login aur pre-login"),
-        ("5:59", "Teen scenarios"),
+        ("4:59", "Link request – post-login aur pre-login"),
+        ("5:58", "Teen scenarios"),
         ("6:40", "Name ya DOB mismatch ho to kya karein"),
-        ("7:11", "Link Aadhaar status check"),
-        ("8:11", "Common queries"),
-        ("8:42", "Last baatein")]
+        ("7:10", "Link Aadhaar status check"),
+        ("8:10", "Common queries"),
+        ("8:41", "Last baatein")]
 STEPS_HEAD = "Steps"; STEPS_NUM = True
 STEPS = ["Income Tax e-Filing portal kholein – Quick Links mein 'Link Aadhaar/View Status'",
          "Fees: Quick Links - 'Link Aadhaar' - Continue - PAN aur Aadhaar - 'Validate'",
