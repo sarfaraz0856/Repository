@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter SemiBold,40,&H00FFFFFF,&H00FFFFFF,&H3A000000,&H3A000000,0,0,0,0,100,100,0,0,3,14,0,2,300,300,34,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:12.01,Cap,,0,0,0,,{\fad(80,80)}Hello friends! You talk to Claude every day, ask questions, get code written. But have you ever wondered how Claude actually works inside?
+Dialogue: 0,0:00:12.02,0:00:24.50,Cap,,0,0,0,,{\fad(80,80)}Today, in simple words, we'll see how Claude learns, how it thinks, and how it builds your answer word by word.
+Dialogue: 0,0:00:24.51,0:00:35.46,Cap,,0,0,0,,{\fad(80,80)}We'll also see what Claude can and can't do, and how to get the best work from it. Let's begin.
+Dialogue: 0,0:00:36.26,0:00:44.25,Cap,,0,0,0,,{\fad(80,80)}First, what is Claude? Claude is an AI assistant built by a company called Anthropic.
+Dialogue: 0,0:00:44.26,0:00:56.59,Cap,,0,0,0,,{\fad(80,80)}Inside Claude is a large language model, or LLM: an AI model trained on vast amounts of text,
+Dialogue: 0,0:00:56.60,0:01:08.37,Cap,,0,0,0,,{\fad(80,80)}which is why it can write human-like text, answer questions, summarize and much more.
+Dialogue: 0,0:01:09.17,0:01:15.12,Cap,,0,0,0,,{\fad(80,80)}Claude is trained in two big steps. Step one is pretraining.
+Dialogue: 0,0:01:15.13,0:01:27.20,Cap,,0,0,0,,{\fad(80,80)}In pretraining, the model reads text on a huge scale with one job: look at the previous words and predict the next word.
+Dialogue: 0,0:01:27.21,0:01:40.91,Cap,,0,0,0,,{\fad(80,80)}For 'morning tea with hot…', the model guesses the next word is probably 'pakode' or 'samose'. Every possible word gets a probability.
+Dialogue: 0,0:01:40.92,0:01:54.32,Cap,,0,0,0,,{\fad(80,80)}But after pretraining alone, the model isn't a good assistant yet: it can continue text, but it's not good at following instructions or answering questions.
+Dialogue: 0,0:01:55.12,0:02:03.11,Cap,,0,0,0,,{\fad(80,80)}So step two is fine-tuning: further training that turns the model into a helpful assistant.
+Dialogue: 0,0:02:03.12,0:02:15.04,Cap,,0,0,0,,{\fad(80,80)}A key method is RLHF, reinforcement learning from human feedback: people compare and rank two or more answers to the same question,
+Dialogue: 0,0:02:15.05,0:02:26.71,Cap,,0,0,0,,{\fad(80,80)}and the model learns to prefer answers like the higher-ranked ones. Step by step it learns to follow instructions and be a good assistant.
+Dialogue: 0,0:02:26.72,0:02:35.23,Cap,,0,0,0,,{\fad(80,80)}Anthropic's research framework is HHH: Helpful, Honest and Harmless.
+Dialogue: 0,0:02:36.03,0:02:44.83,Cap,,0,0,0,,{\fad(80,80)}Anthropic has also written a constitution for Claude that describes the values Claude should have.
+Dialogue: 0,0:02:44.84,0:02:54.05,Cap,,0,0,0,,{\fad(80,80)}It says Claude should be four things: broadly safe, broadly ethical, compliant with Anthropic's guidelines, and genuinely helpful.
+Dialogue: 0,0:02:54.06,0:03:03.27,Cap,,0,0,0,,{\fad(80,80)}If these ever conflict, Claude generally prioritizes them in that order: safety first.
+Dialogue: 0,0:03:03.28,0:03:15.87,Cap,,0,0,0,,{\fad(80,80)}The constitution says Claude can be like a brilliant friend with the knowledge of a doctor, lawyer and financial advisor, who speaks frankly.
+Dialogue: 0,0:03:16.67,0:03:26.29,Cap,,0,0,0,,{\fad(80,80)}Now tokens. Claude doesn't read text as whole words but as small pieces called tokens.
+Dialogue: 0,0:03:26.30,0:03:39.18,Cap,,0,0,0,,{\fad(80,80)}A token can be a whole word, part of a word, or even a character. On older Claude models, a token was about 3.5 English characters.
+Dialogue: 0,0:03:39.19,0:03:47.99,Cap,,0,0,0,,{\fad(80,80)}Newer models use a new tokenizer that makes about 30% more tokens for the same text.
+Dialogue: 0,0:03:48.00,0:03:57.32,Cap,,0,0,0,,{\fad(80,80)}Tokens matter because Claude's context limit and API prices are both measured in tokens.
+Dialogue: 0,0:03:58.12,0:04:05.29,Cap,,0,0,0,,{\fad(80,80)}When you send Claude a message, your text is first turned into tokens.
+Dialogue: 0,0:04:05.30,0:04:19.41,Cap,,0,0,0,,{\fad(80,80)}Then Claude picks the next token, one at a time. Each new token joins the text before it and becomes the basis for the next. That's how the whole answer is built, token by token.
+Dialogue: 0,0:04:19.42,0:04:24.96,Cap,,0,0,0,,{\fad(80,80)}That's why the answer appears on screen gradually, as if being typed.
+Dialogue: 0,0:04:24.97,0:04:38.78,Cap,,0,0,0,,{\fad(80,80)}Also: ask the same question twice and the wording may differ slightly, because the model can pick slightly different tokens each time. That's normal.
+Dialogue: 0,0:04:39.58,0:04:45.93,Cap,,0,0,0,,{\fad(80,80)}A very important concept: the context window. It's Claude's working memory.
+Dialogue: 0,0:04:45.94,0:04:57.19,Cap,,0,0,0,,{\fad(80,80)}It holds all the text Claude can see while answering: your messages, its earlier replies, attached files, and the new reply too.
+Dialogue: 0,0:04:57.20,0:05:11.72,Cap,,0,0,0,,{\fad(80,80)}With each new message, the conversation keeps adding up in this window. On new Claude models it can be up to 1 million tokens, about 555,000 English words.
+Dialogue: 0,0:05:11.73,0:05:24.21,Cap,,0,0,0,,{\fad(80,80)}But more context isn't always better: as tokens grow, accuracy and recall can drop. This is called context rot.
+Dialogue: 0,0:05:24.22,0:05:31.91,Cap,,0,0,0,,{\fad(80,80)}So start a new chat for a new topic, and share only the files and information that matter.
+Dialogue: 0,0:05:32.71,0:05:39.88,Cap,,0,0,0,,{\fad(80,80)}For harder questions, Claude can think before it answers. This is called thinking.
+Dialogue: 0,0:05:39.89,0:05:54.00,Cap,,0,0,0,,{\fad(80,80)}While thinking, Claude works through the problem, plans, and explores approaches. In the chat you can expand a summary of its reasoning.
+Dialogue: 0,0:05:54.01,0:06:04.96,Cap,,0,0,0,,{\fad(80,80)}The effort setting decides how deeply Claude thinks: more effort means more thorough answers, but more time and usage.
+Dialogue: 0,0:06:05.76,0:06:18.24,Cap,,0,0,0,,{\fad(80,80)}Now the most powerful part: tools. Claude doesn't only write text; it can use tools like web search, running code, or connecting to your apps.
+Dialogue: 0,0:06:18.25,0:06:29.50,Cap,,0,0,0,,{\fad(80,80)}How? Based on your request and the tool's description, Claude decides by itself whether a tool is needed.
+Dialogue: 0,0:06:29.51,0:06:41.99,Cap,,0,0,0,,{\fad(80,80)}If so, Claude makes a tool call. Some tools run on Anthropic's servers, like web search and code execution; others run in your own application.
+Dialogue: 0,0:06:42.00,0:06:56.52,Cap,,0,0,0,,{\fad(80,80)}The tool's result comes back to Claude, which reads it and writes the final answer. If needed, Claude can use several tools one after another.
+Dialogue: 0,0:06:56.53,0:07:07.08,Cap,,0,0,0,,{\fad(80,80)}Claude Code is a big example: Claude codes using tools to read files, edit them and run commands.
+Dialogue: 0,0:07:07.88,0:07:15.05,Cap,,0,0,0,,{\fad(80,80)}Now the difference between memory and context: the context window works inside one chat.
+Dialogue: 0,0:07:15.06,0:07:29.58,Cap,,0,0,0,,{\fad(80,80)}But the Claude app also has a separate memory feature that remembers useful things across chats as topics. It's on by default on Free, Pro and Max.
+Dialogue: 0,0:07:29.59,0:07:38.50,Cap,,0,0,0,,{\fad(80,80)}In Settings you can view, edit, pause or delete memory. Incognito chats don't use memory.
+Dialogue: 0,0:07:39.30,0:07:48.10,Cap,,0,0,0,,{\fad(80,80)}Every Claude model has a knowledge cutoff: its training data only goes up to a certain date.
+Dialogue: 0,0:07:48.11,0:08:01.81,Cap,,0,0,0,,{\fad(80,80)}For example, Opus 5.5, Sonnet 5.5 and Haiku 5.5 were trained on data up to June 2026. The model may not know about events after that.
+Dialogue: 0,0:08:01.82,0:08:11.96,Cap,,0,0,0,,{\fad(80,80)}So for news or the latest information, ask with web search, so Claude can look it up.
+Dialogue: 0,0:08:12.76,0:08:23.60,Cap,,0,0,0,,{\fad(80,80)}Most important: Claude can make mistakes. Sometimes it writes wrong or made-up information. This is called hallucination.
+Dialogue: 0,0:08:23.61,0:08:33.64,Cap,,0,0,0,,{\fad(80,80)}A few easy ways to reduce it. First, tell Claude clearly it may say 'I don't know'.
+Dialogue: 0,0:08:33.65,0:08:44.49,Cap,,0,0,0,,{\fad(80,80)}Second, with long documents, have it pull exact quotes first and answer from them. Third, ask for a source or citation for each claim.
+Dialogue: 0,0:08:44.50,0:08:50.15,Cap,,0,0,0,,{\fad(80,80)}And for important work, always verify Claude's answer yourself.
+Dialogue: 0,0:08:50.95,0:08:55.26,Cap,,0,0,0,,{\fad(80,80)}Let's recap the whole process once.
+Dialogue: 0,0:08:55.27,0:09:05.71,Cap,,0,0,0,,{\fad(80,80)}Claude learned to predict the next word in pretraining, became a helpful assistant through fine-tuning and RLHF, and its values come from the constitution.
+Dialogue: 0,0:09:05.72,0:09:19.94,Cap,,0,0,0,,{\fad(80,80)}You send a message, it becomes tokens, joins the context window, Claude thinks and uses tools if needed, then writes the answer token by token.
+Dialogue: 0,0:09:20.74,0:09:29.14,Cap,,0,0,0,,{\fad(80,80)}Now you know how Claude works inside, and how to get better work from it.
+Dialogue: 0,0:09:29.15,0:09:42.96,Cap,,0,0,0,,{\fad(80,80)}If you liked it, like and share the video, and subscribe with the bell icon for more. See you in the next video. Thank you!

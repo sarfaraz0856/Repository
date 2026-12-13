@@ -1,0 +1,216 @@
+1
+00:00:00,400 --> 00:00:12,010
+Hello friends! You talk to Claude every day, ask questions, get code written. But have you ever wondered how Claude actually works inside?
+
+2
+00:00:12,070 --> 00:00:24,500
+Today, in simple words, we'll see how Claude learns, how it thinks, and how it builds your answer word by word.
+
+3
+00:00:24,560 --> 00:00:35,460
+We'll also see what Claude can and can't do, and how to get the best work from it. Let's begin.
+
+4
+00:00:36,310 --> 00:00:44,250
+First, what is Claude? Claude is an AI assistant built by a company called Anthropic.
+
+5
+00:00:44,310 --> 00:00:56,590
+Inside Claude is a large language model, or LLM: an AI model trained on vast amounts of text,
+
+6
+00:00:56,650 --> 00:01:08,370
+which is why it can write human-like text, answer questions, summarize and much more.
+
+7
+00:01:09,220 --> 00:01:15,120
+Claude is trained in two big steps. Step one is pretraining.
+
+8
+00:01:15,180 --> 00:01:27,200
+In pretraining, the model reads text on a huge scale with one job: look at the previous words and predict the next word.
+
+9
+00:01:27,260 --> 00:01:40,910
+For 'morning tea with hot…', the model guesses the next word is probably 'pakode' or 'samose'. Every possible word gets a probability.
+
+10
+00:01:40,970 --> 00:01:54,320
+But after pretraining alone, the model isn't a good assistant yet: it can continue text, but it's not good at following instructions or answering questions.
+
+11
+00:01:55,170 --> 00:02:03,110
+So step two is fine-tuning: further training that turns the model into a helpful assistant.
+
+12
+00:02:03,170 --> 00:02:15,040
+A key method is RLHF, reinforcement learning from human feedback: people compare and rank two or more answers to the same question,
+
+13
+00:02:15,100 --> 00:02:26,710
+and the model learns to prefer answers like the higher-ranked ones. Step by step it learns to follow instructions and be a good assistant.
+
+14
+00:02:26,770 --> 00:02:35,230
+Anthropic's research framework is HHH: Helpful, Honest and Harmless.
+
+15
+00:02:36,080 --> 00:02:44,830
+Anthropic has also written a constitution for Claude that describes the values Claude should have.
+
+16
+00:02:44,890 --> 00:02:54,050
+It says Claude should be four things: broadly safe, broadly ethical, compliant with Anthropic's guidelines, and genuinely helpful.
+
+17
+00:02:54,110 --> 00:03:03,270
+If these ever conflict, Claude generally prioritizes them in that order: safety first.
+
+18
+00:03:03,330 --> 00:03:15,870
+The constitution says Claude can be like a brilliant friend with the knowledge of a doctor, lawyer and financial advisor, who speaks frankly.
+
+19
+00:03:16,720 --> 00:03:26,290
+Now tokens. Claude doesn't read text as whole words but as small pieces called tokens.
+
+20
+00:03:26,350 --> 00:03:39,180
+A token can be a whole word, part of a word, or even a character. On older Claude models, a token was about 3.5 English characters.
+
+21
+00:03:39,240 --> 00:03:47,990
+Newer models use a new tokenizer that makes about 30% more tokens for the same text.
+
+22
+00:03:48,050 --> 00:03:57,320
+Tokens matter because Claude's context limit and API prices are both measured in tokens.
+
+23
+00:03:58,170 --> 00:04:05,290
+When you send Claude a message, your text is first turned into tokens.
+
+24
+00:04:05,350 --> 00:04:19,410
+Then Claude picks the next token, one at a time. Each new token joins the text before it and becomes the basis for the next. That's how the whole answer is built, token by token.
+
+25
+00:04:19,470 --> 00:04:24,960
+That's why the answer appears on screen gradually, as if being typed.
+
+26
+00:04:25,020 --> 00:04:38,780
+Also: ask the same question twice and the wording may differ slightly, because the model can pick slightly different tokens each time. That's normal.
+
+27
+00:04:39,630 --> 00:04:45,930
+A very important concept: the context window. It's Claude's working memory.
+
+28
+00:04:45,990 --> 00:04:57,190
+It holds all the text Claude can see while answering: your messages, its earlier replies, attached files, and the new reply too.
+
+29
+00:04:57,250 --> 00:05:11,720
+With each new message, the conversation keeps adding up in this window. On new Claude models it can be up to 1 million tokens, about 555,000 English words.
+
+30
+00:05:11,780 --> 00:05:24,210
+But more context isn't always better: as tokens grow, accuracy and recall can drop. This is called context rot.
+
+31
+00:05:24,270 --> 00:05:31,910
+So start a new chat for a new topic, and share only the files and information that matter.
+
+32
+00:05:32,760 --> 00:05:39,880
+For harder questions, Claude can think before it answers. This is called thinking.
+
+33
+00:05:39,940 --> 00:05:54,000
+While thinking, Claude works through the problem, plans, and explores approaches. In the chat you can expand a summary of its reasoning.
+
+34
+00:05:54,060 --> 00:06:04,960
+The effort setting decides how deeply Claude thinks: more effort means more thorough answers, but more time and usage.
+
+35
+00:06:05,810 --> 00:06:18,240
+Now the most powerful part: tools. Claude doesn't only write text; it can use tools like web search, running code, or connecting to your apps.
+
+36
+00:06:18,300 --> 00:06:29,500
+How? Based on your request and the tool's description, Claude decides by itself whether a tool is needed.
+
+37
+00:06:29,560 --> 00:06:41,990
+If so, Claude makes a tool call. Some tools run on Anthropic's servers, like web search and code execution; others run in your own application.
+
+38
+00:06:42,050 --> 00:06:56,520
+The tool's result comes back to Claude, which reads it and writes the final answer. If needed, Claude can use several tools one after another.
+
+39
+00:06:56,580 --> 00:07:07,080
+Claude Code is a big example: Claude codes using tools to read files, edit them and run commands.
+
+40
+00:07:07,930 --> 00:07:15,050
+Now the difference between memory and context: the context window works inside one chat.
+
+41
+00:07:15,110 --> 00:07:29,580
+But the Claude app also has a separate memory feature that remembers useful things across chats as topics. It's on by default on Free, Pro and Max.
+
+42
+00:07:29,640 --> 00:07:38,500
+In Settings you can view, edit, pause or delete memory. Incognito chats don't use memory.
+
+43
+00:07:39,350 --> 00:07:48,100
+Every Claude model has a knowledge cutoff: its training data only goes up to a certain date.
+
+44
+00:07:48,160 --> 00:08:01,810
+For example, Opus 5.5, Sonnet 5.5 and Haiku 5.5 were trained on data up to June 2026. The model may not know about events after that.
+
+45
+00:08:01,870 --> 00:08:11,960
+So for news or the latest information, ask with web search, so Claude can look it up.
+
+46
+00:08:12,810 --> 00:08:23,600
+Most important: Claude can make mistakes. Sometimes it writes wrong or made-up information. This is called hallucination.
+
+47
+00:08:23,660 --> 00:08:33,640
+A few easy ways to reduce it. First, tell Claude clearly it may say 'I don't know'.
+
+48
+00:08:33,700 --> 00:08:44,490
+Second, with long documents, have it pull exact quotes first and answer from them. Third, ask for a source or citation for each claim.
+
+49
+00:08:44,550 --> 00:08:50,150
+And for important work, always verify Claude's answer yourself.
+
+50
+00:08:51,000 --> 00:08:55,260
+Let's recap the whole process once.
+
+51
+00:08:55,320 --> 00:09:05,710
+Claude learned to predict the next word in pretraining, became a helpful assistant through fine-tuning and RLHF, and its values come from the constitution.
+
+52
+00:09:05,770 --> 00:09:19,940
+You send a message, it becomes tokens, joins the context window, Claude thinks and uses tools if needed, then writes the answer token by token.
+
+53
+00:09:20,790 --> 00:09:29,140
+Now you know how Claude works inside, and how to get better work from it.
+
+54
+00:09:29,200 --> 00:09:42,960
+If you liked it, like and share the video, and subscribe with the bell icon for more. See you in the next video. Thank you!
+

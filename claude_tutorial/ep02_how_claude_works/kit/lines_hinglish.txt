@@ -1,0 +1,54 @@
+i1	Namaste doston! Aap roz Claude se baat karte hain, sawaal poochte hain, code likhwate hain. Lekin kabhi socha hai ki Claude andar se kaam kaise karta hai?
+i2	Aaj is video mein hum bilkul aasan bhasha mein samjhenge ki Claude kaise seekhta hai, kaise sochta hai, aur aapke sawaal ka jawab shabd dar shabd kaise banata hai.
+i3	Saath mein ye bhi jaanenge ki Claude kya kar sakta hai, kya nahi, aur usse sabse achha kaam kaise karwayein. To chaliye shuru karte hain.
+w1	Sabse pehle, Claude hai kya? Claude ek AI assistant hai, jise Anthropic naam ki company ne banaya hai.
+w2	Claude ke andar ek large language model hai, jise short mein LLM kehte hain. LLM ek aisa AI model hai jise bahut saare text par train kiya gaya hai,
+w3	aur isi wajah se ye insaanon jaisi bhasha likh sakta hai, sawaalon ke jawab de sakta hai, summary bana sakta hai, aur bahut kuch kar sakta hai.
+pt1	Claude ki training do bade steps mein hoti hai. Pehla step hai pretraining.
+pt2	Pretraining mein model ko bahut bade paimaane par text padhaya jaata hai, aur uska ek hi kaam hota hai: pichhle shabdon ko dekh kar agla shabd predict karna.
+pt3	Jaise agar sentence hai, subah ki chai ke saath garam garam, to model andaaza lagata hai ki agla shabd shayad pakode ya samose hoga. Har sambhav shabd ki ek probability hoti hai.
+pt4	Lekin sirf pretraining ke baad model achha assistant nahi hota. Wo text aage badha sakta hai, par instructions follow karna ya sawaalon ka seedha jawab dena usko theek se nahi aata.
+ft1	Isliye doosra step hota hai fine-tuning. Isme model ko aage train karke ek helpful assistant banaya jaata hai.
+ft2	Iska ek important tarika hai RLHF, yaani reinforcement learning from human feedback. Isme log ek hi sawaal ke do ya zyada jawabon ko compare karke rank karte hain,
+ft3	aur model seekhta hai ki behtar rank wale jawabon jaisa jawab dena hai. Dheere dheere model instructions follow karna aur ek achha assistant banna seekh jaata hai.
+ft4	Anthropic ka ek research framework hai, HHH: Helpful, Honest aur Harmless. Yaani madadgaar, sachcha, aur nuksaan na pahunchane wala.
+cv1	Anthropic ne Claude ke liye ek constitution bhi likha hai, jo batata hai ki Claude ki values kya honi chahiye.
+cv2	Iske hisaab se Claude ko chaar cheezein honi chahiye: broadly safe, broadly ethical, Anthropic ki guidelines ke mutabiq, aur genuinely helpful.
+cv3	Aur agar kabhi inme takraav ho, to Claude aam taur par isi kram mein priority deta hai. Yaani safety sabse pehle.
+cv4	Constitution kehta hai ki Claude aisa ho jaise ek brilliant dost, jiske paas doctor, lawyer aur financial advisor jaisi knowledge ho, aur jo aapse khul kar seedhi baat kare.
+tk1	Ab samajhte hain tokens. Claude text ko seedha shabdon mein nahi, balki chhote chhote tukdon mein padhta hai, jinhe tokens kehte hain.
+tk2	Ek token poora shabd ho sakta hai, shabd ka ek hissa, ya ek character bhi. Purane Claude models par English mein ek token lagbhag saadhe teen characters ka hota tha.
+tk3	Naye models ek naya tokenizer use karte hain, jo usi text ke liye lagbhag tees percent zyada tokens banata hai.
+tk4	Tokens isliye important hain kyunki Claude ki memory ki limit aur API ki keemat, dono tokens mein hi naapi jaati hain.
+gn1	Jab aap Claude ko message bhejte hain, to pehle aapka text tokens mein badla jaata hai.
+gn2	Phir Claude ek ek karke agla token chunta hai. Har naya token pichhle saare text ke saath judkar agle token ka aadhaar banta hai. Isi tarah poora jawab token dar token banta hai.
+gn3	Isi wajah se jawab screen par dheere dheere, likhte hue dikhta hai.
+gn4	Aur ek baat: ek hi sawaal do baar poochne par jawab ke shabd thode alag ho sakte hain, kyunki model har baar thoda alag token chun sakta hai. Ye bilkul normal hai.
+cx1	Ab ek bahut important concept: context window. Context window Claude ki working memory hai.
+cx2	Isme woh saara text hota hai jise Claude jawab dete waqt dekh sakta hai: aapke messages, Claude ke purane jawab, attached files, aur naya jawab bhi.
+cx3	Har naye message ke saath conversation is window mein judti jaati hai. Naye Claude models mein ye window das lakh tokens tak ki ho sakti hai, yaani lagbhag paanch lakh pachpan hazaar English shabd.
+cx4	Lekin zyada context hamesha behtar nahi hota. Jaise jaise tokens badhte hain, model ki accuracy aur yaad rakhne ki kshamta kam ho sakti hai. Ise context rot kehte hain.
+cx5	Isliye naye topic ke liye nayi chat shuru kijiye, aur sirf zaroori files aur jaankari hi dijiye.
+th1	Kuch mushkil sawaalon par Claude jawab dene se pehle sochta bhi hai. Ise thinking kehte hain.
+th2	Thinking mein Claude problem ko chhote hisson mein todta hai, plan banata hai, aur alag alag tareeke check karta hai. Chat mein aap is soch ka ek summary khol kar dekh sakte hain.
+th3	Effort setting se aap tay kar sakte hain ki Claude kitna gehra soche. Zyada effort matlab zyada detailed jawab, lekin zyada time aur zyada usage.
+to1	Ab sabse powerful cheez: tools. Claude sirf text hi nahi likhta, wo tools bhi use kar sakta hai, jaise web search, code chalana, ya aapke apps se connect karna.
+to2	Ye kaise kaam karta hai? Aapke sawaal aur tool ke description ko dekh kar Claude khud tay karta hai ki tool ki zaroorat hai ya nahi.
+to3	Zaroorat ho to Claude ek tool call banata hai. Kuch tools Anthropic ke servers par chalte hain, jaise web search aur code execution, aur kuch aapki apni application mein.
+to4	Tool ka result wapas Claude ko milta hai, aur Claude us result ko padh kar final jawab banata hai. Zaroorat pade to Claude kai tools ek ke baad ek bhi use kar sakta hai.
+to5	Claude Code isi ka ek bada example hai, jahan Claude files padhne, edit karne aur commands chalane jaise tools use karke coding karta hai.
+mm1	Ab memory aur context ka farq samajhiye. Context window ek chat ke andar kaam karti hai.
+mm2	Lekin Claude app mein ek alag memory feature bhi hai, jo chats ke beech kaam ki baatein topics ke roop mein yaad rakhta hai. Free, Pro aur Max par ye default on hota hai.
+mm3	Aap Settings mein memory dekh, edit, pause ya delete kar sakte hain. Aur incognito chat memory ka use nahi karti.
+kc1	Har Claude model ki ek knowledge cutoff hoti hai, yaani uska training data ek tareekh tak ka hi hota hai.
+kc2	Jaise Opus 5.5, Sonnet 5.5 aur Haiku 5.5 ka training data June 2026 tak ka hai. Uske baad ki ghatnaon ke baare mein model ke paas sahi jaankari nahi bhi ho sakti.
+kc3	Isliye taaza khabron ya latest jaankari ke liye Claude se web search ke saath poochiye, taaki wo nayi jaankari dhoondh kar bata sake.
+lm1	Ab sabse zaroori baat: Claude bhi galti kar sakta hai. Kabhi kabhi ye galat ya mann gadhant jaankari likh deta hai. Ise hallucination kehte hain.
+lm2	Isse bachne ke kuch aasan tareeke hain. Pehla, Claude ko saaf boliye ki agar pata na ho to mujhe nahi pata keh de.
+lm3	Doosra, lambe documents ke saath pehle exact quotes nikalwaiye, phir unhi ke aadhaar par jawab maangiye. Teesra, har claim ke saath source ya citation maangiye.
+lm4	Aur important kaamon mein, Claude ke jawab ko hamesha khud verify kijiye.
+rc1	To chaliye ek baar poora process dobara dekhte hain.
+rc2	Claude ne pretraining mein agla shabd predict karna seekha, fine-tuning aur RLHF se ek helpful assistant bana, aur constitution se uski values tay hui.
+rc3	Aap message bhejte hain, text tokens mein badalta hai, context window mein judta hai, Claude zaroorat ho to sochta hai aur tools use karta hai, aur phir token dar token jawab likhta hai.
+o1	Ab aap jaante hain ki Claude andar se kaise kaam karta hai, aur usse behtar kaam kaise karwana hai.
+o2	Agar video pasand aaya ho to like kijiye, doston ke saath share kijiye, aur aisi hi aur videos ke liye channel subscribe karke bell icon dabaiye. Milte hain agli video mein. Dhanyavaad!
