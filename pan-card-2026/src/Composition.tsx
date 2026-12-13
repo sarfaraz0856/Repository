@@ -15,6 +15,7 @@ import { CardNA, CardNB, CardNC, CardND, CardNE, CardNF, CardNG, CardNH, CardNI,
 import { CardPA, CardPB, CardPC, CardPD, CardPE, CardPF, CardPG, CardPI, CardPJ, CardPK, CardPL, epFrames } from "./cards_ep";
 import { CardLA, CardLB, CardLC, CardLD, CardLE, CardLF, CardLG, CardLH, CardLI, CardLJ, CardLK, laFrames } from "./cards_la";
 import { CardUA, CardUB, CardUC, CardUD, CardUE, CardUF, auFrames } from "./cards_au";
+import { CardWA, CardWB, CardWC, CardWD, CardWE, CardWF, CardWG, nbFrames } from "./cards_nb";
 
 type Scene = { id: number; title: string; from: number; dur: number; beats: number[]; ends: number[]; en: string[] };
 const T = timeline as { fps: number; total: number; scenes: Scene[] };
@@ -66,6 +67,9 @@ export const MyComposition = () => {
     ))}
     {([["CardUA", CardUA, "UA"], ["CardUB", CardUB, "UB"], ["CardUC", CardUC, "UC"], ["CardUD", CardUD, "UD"], ["CardUE", CardUE, "UE"], ["CardUF", CardUF, "UF"]] as const).map(([id, C, k]) => (
       <Composition key={id} id={id} component={C} durationInFrames={auFrames(k)} fps={30} width={1920} height={1080} />
+    ))}
+    {([["CardWA", CardWA, "WA"], ["CardWB", CardWB, "WB"], ["CardWC", CardWC, "WC"], ["CardWD", CardWD, "WD"], ["CardWE", CardWE, "WE"], ["CardWF", CardWF, "WF"], ["CardWG", CardWG, "WG"]] as const).map(([id, C, k]) => (
+      <Composition key={id} id={id} component={C} durationInFrames={nbFrames(k)} fps={30} width={1920} height={1080} />
     ))}
     {[1, 2, 3].map((v) => (
       <Composition key={v} id={`Thumb${v}`} component={() => <Thumb v={v} />} durationInFrames={1} fps={30} width={1280} height={720} />

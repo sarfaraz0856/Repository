@@ -4,7 +4,21 @@
    python make_srt.py <raw.srt> <out.srt> hi|en"""
 import re, sys
 src, out, lang = sys.argv[1:4]
-HI = [# PAN address change (Aadhaar e-KYC) video
+HI = [# SBI Net Banking registration video
+      ("ऑनलाइन एस बी आई, डॉट एस बी आई, डॉट बैंक, डॉट इन", "onlinesbi.sbi.bank.in"),
+      ("न्यू यूज़र रजिस्ट्रेशन, एक्टिवेशन", "'New User Registration / Activation'"), ("न्यू यूज़र रजिस्ट्रेशन", "New User Registration"),
+      ("योनो एस बी आई नेट बैंकिंग", "YONO SBI Net-Banking"), ("योनो मोबाइल ऐप", "YONO Mobile App"), ("योनो ऐप", "YONO ऐप"),
+      ("अकाउंट आइडेंटिफिकेशन", "Account Identification"), ("डेबिट कार्ड ऑथेंटिकेशन", "Debit Card Authentication"),
+      ("अप नेक्स्ट", "'up next'"), ("स्कैन क्यू आर कोड", "Scan QR Code"), ("क्यू आर कोड", "QR कोड"),
+      ("सेट यूज़रनेम एंड पासवर्ड", "Set Username & Password"), ("व्यू अकाउंट राइट्स", "View Account Rights"),
+      ("सेल्फ अकाउंट ट्रांज़ैक्शन्स", "Self Account Transactions"), ("ऑल ट्रांज़ैक्शन्स", "All Transactions"),
+      ("रजिस्टर नाउ", "Register Now"), ("एक्टिवेट यूज़रनेम", "Activate Username"), ("लॉक, अनलॉक यूज़र", "Lock/Unlock User"),
+      ("फॉरगॉट पासवर्ड", "Forgot Password"), ("डूज़ एंड डोंट्स", "Do's & Don'ts"), ("कॉन्फिडेंशियलिटी", "Confidentiality"),
+      ("वन एट डबल ज़ीरो, वन टू थ्री फोर", "1800 1234"), ("वन एट डबल ज़ीरो, टू वन डबल ज़ीरो", "1800 2100"),
+      ("एक सौ अस्सी दिन", "180 दिन"), ("कम से कम आठ कैरेक्टर", "कम से कम 8 कैरेक्टर"), ("ज़्यादा से ज़्यादा बीस", "ज़्यादा से ज़्यादा 20"),
+      ("एस बी आई", "SBI"), ("ए टी एम", "ATM"), ("ओ टी पी", "OTP"), ("एस एम एस", "SMS"), ("पर्सनल बैंकिंग", "Personal Banking"),
+      ("ब्रांच एक्टिवेशन", "Branch Activation"), ("प्रोसीड", "Proceed"),
+      # PAN address change (Aadhaar e-KYC) video
       ("एड्रेस, मोबाइल नंबर, ईमेल आई डी अपडेट इन पैन", "'Address/Mobile number/Email ID update in PAN'"),
       ("पैन सर्विसेज़ लिंक्स", "PAN Services links"), ("अदर सर्विसेज़ में", "Other Services में"),
       ("लिंक पैन टू आधार", "Link PAN to Aadhar"), ("रीप्रिंट पैन कार्ड", "Re-print PAN Card"),

@@ -67,7 +67,7 @@ const OVERLAY = (ADDR) => {
   };
 };
 
-const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js'), ...require('./segments_v3.js'), ...require('./segments_dl.js'), ...require('./segments_st.js'), ...require('./segments_cr.js'), ...require('./segments_rp.js'), ...require('./segments_mn.js'), ...require('./segments_mf.js'), ...require('./segments_ep.js'), ...require('./segments_la.js'), ...require('./segments_au.js') };
+const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js'), ...require('./segments_v3.js'), ...require('./segments_dl.js'), ...require('./segments_st.js'), ...require('./segments_cr.js'), ...require('./segments_rp.js'), ...require('./segments_mn.js'), ...require('./segments_mf.js'), ...require('./segments_ep.js'), ...require('./segments_la.js'), ...require('./segments_au.js'), ...require('./segments_nb.js') };
 
 (async () => {
   const cfg = SEGMENTS[SEG](T.lines);
@@ -156,6 +156,7 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
         done.add(k);
         if (act.click) { const bx = await box(act.click); if (bx) { const c = { x: bx.x + (act.dx ?? bx.width / 2), y: bx.y + bx.height / 2 }; clicks.push({ at: t, ...c }); if (!act.fake) await p.mouse.click(c.x, c.y); await p.waitForTimeout(act.wait || 300); } }
         if (act.run) await act.run(p);
+        if (act.url) curUrl = act.url; // the address bar text after an in-page (single-page app) navigation
         if (act.goto) { await p.goto(act.goto, { waitUntil: 'networkidle', timeout: 120000 }); await p.waitForTimeout(600); await p.evaluate(OVERLAY, ADDR); curUrl = act.goto; scrollY = 0; if (cfg.prep) await cfg.prep(p); }
         if (act.blur) await p.evaluate((s) => { const e = document.querySelector(s); if (e) e.style.filter = 'blur(6px)'; }, act.blur);
       }
@@ -172,6 +173,8 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
         await p.evaluate((y) => window.scrollTo(0, y), scrollY);
       }
     }
+    // opt-in: undo any scrolling the page did by itself since the last frame
+    if (cfg.holdScroll) await p.evaluate((y) => { if (Math.abs(window.scrollY - y) > 1) window.scrollTo(0, y); }, scrollY);
     // typing jobs
     for (const j of jobs) {
       if (!j.started && t >= j.at) {
