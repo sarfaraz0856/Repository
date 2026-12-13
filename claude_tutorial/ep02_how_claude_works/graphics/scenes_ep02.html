@@ -56,7 +56,7 @@
   <div class="hdr" data-at="i1" data-off="0.8"><div class="sub">From training to your answer, in simple steps</div></div>
   <div style="margin-top:50px;max-width:1500px">
     <span class="chip" data-at="i2" data-off="0.4"><i></i>Training</span><span class="chip" data-at="i2" data-off="1.2"><i></i>Values</span><span class="chip" data-at="i2" data-off="2.0"><i></i>Tokens</span><span class="chip" data-at="i2" data-off="2.8"><i></i>Context window</span>
-    <span class="chip" data-at="i2" data-off="3.6"><i></i>Thinking</span><span class="chip" data-at="i3" data-off="0.2"><i></i>Tools</span><span class="chip" data-at="i3" data-off="1.0"><i></i>Memory</span><span class="chip" data-at="i3" data-off="1.8"><i></i>Limits</span>
+    <span class="chip" data-at="i2" data-off="3.6"><i></i>Thinking</span><span class="chip" data-at="i3" data-off="0.2"><i></i>Tools</span><span class="chip" data-at="i3" data-off="1.0"><i></i>Memory</span><span class="chip" data-at="i3" data-off="1.8"><i></i>Limits</span><span class="chip" data-at="i3" data-off="2.6"><i></i>Better prompts</span>
   </div>
 </div></section>
 
@@ -272,9 +272,23 @@
   <div class="card" style="margin-top:26px;border-color:var(--accent);text-align:center" data-at="lm4"><h3 style="margin:0">✓ For important work, always verify Claude's answer yourself</h3></div>
 </div></section>
 
+<!-- ============ TIPS ============ -->
+<section class="scene" data-scene="tips"><div class="content">
+  <div class="hdr" data-at="tp1"><div class="k">13 · BETTER RESULTS</div><h1>Better prompts</h1><div class="sub">Tips from Anthropic's prompting guide</div></div>
+  <div class="row" style="margin-top:40px;gap:24px;align-items:stretch">
+    <div class="card" style="flex:1" data-at="tp2" data-act="tp2"><div style="font:400 54px Newsreader;color:var(--accent)">1</div><h3>Be clear &amp; direct</h3><p>Treat Claude like a brilliant but <b>new employee</b> who lacks your context. Say what you want and in what format.</p>
+      <p class="note" style="margin-top:10px" data-at="tp2" data-off="6.0">Test: would a colleague understand your prompt?</p></div>
+    <div class="card" style="flex:1" data-at="tp3" data-act="tp3"><div style="font:400 54px Newsreader;color:var(--accent)">2</div><h3>Give context &amp; why</h3><p>Say <b>why</b> and <b>for whom</b>:</p><p style="margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:22px;color:var(--text)">“This summary is for my non-technical team.”</p></div>
+  </div>
+  <div class="row" style="margin-top:24px;gap:24px;align-items:stretch">
+    <div class="card" style="flex:1" data-at="tp4" data-act="tp4"><div style="font:400 54px Newsreader;color:var(--accent)">3</div><h3>Show examples</h3><p><b>3–5 good examples</b> steer format, tone and structure reliably</p></div>
+    <div class="card" style="flex:1" data-at="tp5" data-act="tp5"><div style="font:400 54px Newsreader;color:var(--accent)">4</div><h3>Give a role &amp; structure</h3><p>“You are an experienced Hindi teacher.” Separate instructions, documents and examples (e.g. <b>XML tags</b>).</p></div>
+  </div>
+</div></section>
+
 <!-- ============ RECAP ============ -->
 <section class="scene" data-scene="recap"><div class="content">
-  <div class="hdr" data-at="rc1"><div class="k">13 · RECAP</div><h1>The whole picture</h1></div>
+  <div class="hdr" data-at="rc1"><div class="k">14 · RECAP</div><h1>The whole picture</h1></div>
   <div class="note" style="margin-top:36px" data-at="rc2">HOW CLAUDE WAS BUILT</div>
   <div class="row" style="margin-top:12px;gap:12px">
     <div class="node" data-at="rc2" data-off="0.5">Pretraining<small>predict the next word</small></div><span class="arrow" data-at="rc2" data-off="2.5">→</span>
@@ -320,7 +334,8 @@ window.init=function(){
   document.querySelectorAll('[data-act]').forEach(e=>ACT.push(e));
   const d=document.getElementById('dots'); for(let i=0;i<34;i++){const x=document.createElement('div');x.className='dot';d.appendChild(x)}
 };
-function at(e){const id=e.dataset.at;return PH[id]?S(id)+parseFloat(e.dataset.off||0):0}
+// offsets were tuned for the short script; stretch them to the line's real length
+function at(e){const id=e.dataset.at;const p=PH[id];if(!p)return 0;const sc=p.orig_dur?(p.end-p.start)/p.orig_dur:1;return p.start+parseFloat(e.dataset.off||0)*sc}
 window.render=async function(t){
   // floating background dots (constant gentle motion)
   document.querySelectorAll('.dot').forEach((x,i)=>{const sx=(i*137)%1920, sy=(i*271)%1080;
