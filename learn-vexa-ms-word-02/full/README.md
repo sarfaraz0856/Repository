@@ -89,6 +89,8 @@ What was found and fixed:
 
 Result after cleanup: the static and clipping scan flags 0 of 98 lines, line-to-line loudness varies by about 0.3 dB, and speaker similarity averages 0.91. The final mix is -16 LUFS.
 
+Final file check (`source/scripts/finalqc.sh`): H.264 1920×1080 at 30 fps, 508.47 s, -15.8 LUFS, peak -1.6 dBFS, no clipped samples, no dropouts, no black or frozen frames, and the whole file decodes without errors. The limiter adds no measurable distortion to the voice.
+
 What remains: the clone has a slight accent on a few words (for example "टैब" can sound close to "टैप"). These are intelligible and were left as they are.
 
 To rebuild v3 from the takes: run `source/scripts/clean.py`, then `source/scripts/final3.sh` (timeline → SFX → mix → master), then render and mux.
