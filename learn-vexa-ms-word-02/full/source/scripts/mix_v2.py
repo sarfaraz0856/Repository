@@ -8,7 +8,7 @@ def mavg(x, k):
     return np.concatenate([np.full(k // 2, y[0]), y, np.full(len(x) - len(y) - k // 2, y[-1])])
 voice = np.zeros(n)
 for bid, b in TL['beats'].items():
-    w = librosa.load(f'{D}/fixed/{bid}.wav', sr=SR)[0]
+    w = librosa.load(f'{D}/clean/{bid}.wav', sr=SR)[0]
     a = int(b['s'] * SR); voice[a:a + len(w)] += w[:n - a]
 # ---- music: warm pad, 8-chord progression, soft pluck arpeggio, all lowpassed
 tt = np.arange(n) / SR

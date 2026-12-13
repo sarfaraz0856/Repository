@@ -6,7 +6,7 @@ pads = json.load(open(f'{D}/pads.json')) if os.path.exists(f'{D}/pads.json') els
 SEC = set('w1 st1 t1 ps1 nm1 hl1 co1 ed1 td1 sk1 tr1 pd1 dc1 fh1 ph1 fc1 sv1 tp1 rc1'.split())
 t = 0.6; out = {}; est = 0
 for b in beats:
-    bid = b['id']; p = f'{D}/final/{bid}.wav'
+    bid = b['id']; p = f'{D}/clean/{bid}.wav'
     if os.path.exists(p): d = sf.info(p).duration; real = True
     else: d = len(b['hi']) / 15.5; real = False; est += 1
     t += pads.get(bid + '<', 0) + (0.9 if bid in SEC else 0)

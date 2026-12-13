@@ -1,6 +1,6 @@
 # Learn Vexa – MS Word Complete Course · Video 02 (Full)
 
-**Professional Resume in MS Word, Step by Step** — about 9:36, 1920×1080, 30 fps, -16 LUFS.
+**Professional Resume in MS Word, Step by Step** — about 8:28, 1920×1080, 30 fps, -16 LUFS.
 
 The video file `LearnVexa_MSWord_EP02_FULL.mp4` is in this folder.
 
@@ -36,8 +36,8 @@ There are no subtitles, as requested. The mouse moves like a person's, with curv
 | `youtube_chapters.txt` | YouTube chapters. Paste them into the description. |
 | `voice_script_devanagari.txt` | Narration script, one line per beat (98 beats). |
 | `narration_hinglish_roman.txt` | The same script in roman Hinglish. |
-| `voice_lines/` | Final voice-clone wav for each beat. |
-| `voice_qc_report.tsv` | QC for each line: chosen take, speaker similarity, and Whisper transcript. |
+| `voice_lines/` | Final cleaned voice-clone wav for each beat (v3). |
+| `voice_qc_report.tsv` | QC for each line: final take, speaker similarity, length before and after cleanup, muted regions, and Whisper large-v3-turbo transcript. |
 | `source/` | Remotion sources (`src2/`) and the voice, QC, cleanup and mix scripts (`scripts/`). |
 
 ## Upload note
@@ -69,3 +69,26 @@ What changed (`source/scripts/mix_v2.py`):
 - The short "whoosh" at each new step is softer and duller.
 
 The voice and the picture are unchanged. Only the audio was remixed and put back on the same video. Loudness is still -16 LUFS.
+
+## Full QC (v3): voice glitches removed, dead air cut
+
+The v2 fix only treated the typing sound effect. A full check of the picture and the sound found that the remaining irritating sounds came from the voice clone itself: at the joins between phrases it sometimes adds a click, a short burst of static, a buzzing tone, or a stray syllable. These sat in the pauses and at the ends of lines.
+
+What was checked:
+
+- **Picture:** contact sheets of the whole video, one frame every few seconds. No visual defects. The misspelt "Comunication" with a red underline is deliberate; it is the spell-check demo.
+- **Words:** all 98 lines transcribed with Whisper large-v3-turbo and compared with the script.
+- **Noise:** a spectrogram of every line, viewed by eye, plus an automatic scan for static bursts and clipping.
+- **File:** resolution, frame rate, duration, loudness and peak.
+
+What was found and fixed:
+
+- **16 lines replaced.** Ten were switched to a cleaner existing take and six were regenerated with new seeds (`ph2`, `ed5`, `fh2`, `ph5`, `rc3`, `nm1`). These had a wrong or extra word, static, or clipping. The worst were in v2 at about 3:02 (`hl4`), 6:17 (`fh2`), 7:08 (`ph2`), 8:03 (`sv2`) and 9:15 (`rc3`).
+- **About 55 lines cleaned.** Clicks, static and buzz in pauses and line endings were muted with short fades (`source/scripts/clean.py`, regions in `edits.json`). No speech was cut; the transcripts before and after match.
+- **Dead air removed.** Silent stretches of 2–3.5 s inside and after lines were shortened to 0.5 s. The video was re-timed and re-rendered to the new voice, so it is now 8:28 instead of 9:36. The chapter times in `youtube_chapters.txt` are new.
+
+Result after cleanup: the static and clipping scan flags 0 of 98 lines, line-to-line loudness varies by about 0.3 dB, and speaker similarity averages 0.91. The final mix is -16 LUFS.
+
+What remains: the clone has a slight accent on a few words (for example "टैब" can sound close to "टैप"). These are intelligible and were left as they are.
+
+To rebuild v3 from the takes: run `source/scripts/clean.py`, then `source/scripts/final3.sh` (timeline → SFX → mix → master), then render and mux.
