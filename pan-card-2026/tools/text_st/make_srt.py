@@ -4,7 +4,15 @@
    python make_srt.py <raw.srt> <out.srt> hi|en"""
 import re, sys
 src, out, lang = sys.argv[1:4]
-HI = [("नो स्टेटस ऑफ पैन एप्लीकेशन", "Know Status Of PAN Application"), ("पैन न्यू या चेंज रिक्वेस्ट", "PAN - New / Change Request"),
+HI = [# PAN address change (Aadhaar e-KYC) video
+      ("एड्रेस, मोबाइल नंबर, ईमेल आई डी अपडेट इन पैन", "'Address/Mobile number/Email ID update in PAN'"),
+      ("पैन सर्विसेज़ लिंक्स", "PAN Services links"), ("अदर सर्विसेज़ में", "Other Services में"),
+      ("लिंक पैन टू आधार", "Link PAN to Aadhar"), ("रीप्रिंट पैन कार्ड", "Re-print PAN Card"),
+      ("चेंजेस ऑर करेक्शन इन पैन डेटा", "Changes or Correction in PAN Data"), ("चेंजेस ऑर करेक्शन", "Changes or Correction"),
+      ("एड्रेस फॉर कम्युनिकेशन", "address for communication"), ("एड्रेस अपडेट फैसिलिटी", "Address Update Facility"),
+      ("सेलेक्ट लैंग्वेज", "Select Language"), ("प्ले ऑडियो", "Play audio"), ("ई के वाई सी", "e-KYC"),
+      ("सुबह सात से रात ग्यारह बजे", "सुबह 7 से रात 11 बजे"), ("तीन चीज़ें", "3 चीज़ें"), ("प्रोटीन", "Protean"),
+      ("नो स्टेटस ऑफ पैन एप्लीकेशन", "Know Status Of PAN Application"), ("पैन न्यू या चेंज रिक्वेस्ट", "PAN - New / Change Request"),
       ("पी टी एन पैन", "PTNPAN"), ("पी टी एन", "PTN"), ("एस एम एस", "SMS"), ("फाइव सेवन फाइव सेवन फाइव", "57575"), ("यू टी आई", "UTI"),
       # apply + download videos
       ("प्रोटियन टेक डॉट इन", "proteantech.in"), ("एनएसडीएल", "NSDL"), ("एन एस डी एल", "NSDL"),
