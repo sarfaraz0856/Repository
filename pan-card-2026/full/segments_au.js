@@ -160,7 +160,7 @@ module.exports = {
       { a: s(L, 4, 2.0), z: e(L, 4, 0.3), sel: YEAR },
       { a: s(L, 5, 0.3), z: e(L, 5, 0.3), sel: LEFT },
       { a: s(L, 6, 0.3), z: e(L, 6, 0.3), sel: INS(5), color: GREEN },
-      { a: s(L, 7, 0.4), z: e(L, 8, 0.3), sel: CONSENT, pad: 3 },
+      // (no box round the consent: it is wider than the zoomed frame, the zoom itself points at it)
       { a: s(L, 9, 0.3), z: e(L, 9, 0.3), sel: TICK, pad: 7 },
       { a: s(L, 10, 0.3), z: e(L, 11, -1.4), sel: LANG },
       { a: e(L, 11, -1.4), z: e(L, 11, 0.3), sel: PLAY, color: GREEN },
@@ -171,7 +171,8 @@ module.exports = {
       // the month stop is a fixed point (not a selector) so the open month list and the year box are both inside the frame
       ...panz(1.45, [[s(L, 1, 0.2), PAN], [s(L, 2, 0.1), AAD], [s(L, 3, 0.1), null]], e(L, 4, 0.3)).map((w) => (w.sel ? w : { ...w, x: 215, y: 400 })),
       { a: s(L, 6, 0.3), z: e(L, 6, 0.3), sel: INS(5), k: 1.4 },
-      { a: s(L, 9, 0.3), z: e(L, 9, 0.3), sel: TICK, k: 1.45, fit: [TICK] },
+      // the consent is one wide block of small print: zoom on its left part (where each of its three points starts), then pan to the tick box
+      ...panz(1.5, [[s(L, 7, 0.7), null], [s(L, 9, 0.3), TICK]], e(L, 9, 0.3)).map((w) => (w.sel ? w : { ...w, x: 380, y: 285 })),
       { a: s(L, 10, 0.3), z: e(L, 11, 0.3), sel: PLAY, k: 1.45, fit: [LANG, PLAY, '#pauseAudio'] },
       { a: s(L, 12, 0.5), z: e(L, 13, 0.4), sel: SUBMIT, k: 1.45, fit: [CAPTCHA, SUBMIT, RESET] },
     ],

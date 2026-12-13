@@ -1,0 +1,418 @@
+1
+00:00:00,318 --> 00:00:02,192
+Does your PAN card still
+carry your old address?
+
+2
+00:00:02,614 --> 00:00:05,901
+The house or the city changed, but the
+PAN record still has the old address.
+
+3
+00:00:06,323 --> 00:00:09,898
+There is a free way to change it,
+online, with the help of Aadhaar.
+
+4
+00:00:10,320 --> 00:00:13,608
+In this video we go through the whole process
+on Protean's official portal, on screen.
+
+5
+00:00:14,030 --> 00:00:17,131
+And also who cannot use this
+option, and what to do then.
+
+6
+00:00:18,353 --> 00:00:21,112
+First, open Protean's
+official PAN services site.
+
+7
+00:00:22,716 --> 00:00:25,836
+A notice opens with the site.
+Read it and press Continue.
+
+8
+00:00:26,898 --> 00:00:30,548
+Now scroll down a little. Here is
+the list of PAN Services links.
+
+9
+00:00:31,444 --> 00:00:35,328
+The third option is 'Address/Mobile
+number/Email ID update in PAN'.
+
+10
+00:00:35,750 --> 00:00:36,716
+This is the one to click.
+
+11
+00:00:38,914 --> 00:00:40,846
+The Address Update Facility page is open.
+
+12
+00:00:42,186 --> 00:00:44,653
+Before filling the form, read
+the instructions on the right.
+
+13
+00:00:44,693 --> 00:00:46,074
+The whole process is written here.
+
+14
+00:00:46,495 --> 00:00:49,575
+First, this facility is
+completely free. There is no fee.
+
+15
+00:00:50,314 --> 00:00:54,185
+Second, it is for those whose
+PAN is linked with Aadhaar,
+
+16
+00:00:54,606 --> 00:00:58,829
+and who want to update their address
+in the PAN database as per Aadhaar.
+
+17
+00:00:59,251 --> 00:01:00,743
+Third, Aadhaar is mandatory,
+
+18
+00:01:00,783 --> 00:01:04,136
+and a mobile number or email ID
+must be registered in Aadhaar.
+
+19
+00:01:04,558 --> 00:01:08,177
+Fourth, the OTP comes on the mobile
+or email that is linked with Aadhaar.
+
+20
+00:01:08,599 --> 00:01:11,592
+That OTP is used to generate
+the Aadhaar based e-KYC.
+
+21
+00:01:12,054 --> 00:01:16,653
+Fifth, after the e-KYC, the address as per
+Aadhaar is updated in the PAN database.
+
+22
+00:01:17,075 --> 00:01:21,453
+Sixth, after the update an intimation is
+sent to your mobile number and email.
+
+23
+00:01:21,875 --> 00:01:26,505
+And seventh, the mobile number and email you
+confirm here are also updated in the PAN database.
+
+24
+00:01:27,545 --> 00:01:29,857
+So before you start, check three things.
+
+25
+00:01:30,279 --> 00:01:32,366
+One, your PAN and Aadhaar must be linked.
+
+26
+00:01:32,788 --> 00:01:36,790
+Two, a mobile number or email is registered
+in Aadhaar, and that phone is with you.
+
+27
+00:01:37,212 --> 00:01:39,148
+Three, the address in
+Aadhaar is the right one,
+
+28
+00:01:39,189 --> 00:01:41,125
+because that is the address
+that goes into PAN.
+
+29
+00:01:41,547 --> 00:01:44,893
+PAN not linked with Aadhaar? The full
+linking video is on the channel.
+
+30
+00:01:46,115 --> 00:01:48,378
+Now the form. There are just
+three things to fill in.
+
+31
+00:01:49,751 --> 00:01:51,420
+Enter your PAN in the first box.
+
+32
+00:01:53,569 --> 00:01:54,740
+The Aadhaar number in the second box.
+
+33
+00:01:57,387 --> 00:01:59,565
+Then the Date of Birth. Only the
+month and the year are asked here.
+
+34
+00:02:01,205 --> 00:02:03,147
+Select the month, and type the year.
+
+35
+00:02:05,387 --> 00:02:09,271
+Look closely: nowhere in this form
+is there a box to type an address.
+
+36
+00:02:09,693 --> 00:02:12,616
+Because you do not write the address;
+it is taken straight from Aadhaar.
+
+37
+00:02:13,329 --> 00:02:17,431
+Below is the consent: your Aadhaar details
+will be used for the address update,
+
+38
+00:02:17,853 --> 00:02:20,585
+and the authentication is
+through OTP or biometric.
+
+39
+00:02:21,125 --> 00:02:22,994
+Read it and tick the check box.
+
+40
+00:02:24,216 --> 00:02:26,281
+You can also listen to the
+consent in your own language.
+
+41
+00:02:27,671 --> 00:02:31,358
+'Select Language' has Hindi, Gujarati,
+Marathi, Tamil, Telugu and Bengali.
+
+42
+00:02:31,398 --> 00:02:32,567
+Then press 'Play audio'.
+
+43
+00:02:32,989 --> 00:02:34,504
+After that, validate the captcha.
+
+44
+00:02:36,262 --> 00:02:39,078
+And finally Submit. We are not
+pressing Submit in this video,
+
+45
+00:02:39,118 --> 00:02:40,529
+because these are demo details.
+
+46
+00:02:41,569 --> 00:02:44,812
+What happens after Submit is written
+in the instructions on that same page.
+
+47
+00:02:45,234 --> 00:02:47,545
+An OTP comes on the mobile or
+email linked with Aadhaar.
+
+48
+00:02:47,966 --> 00:02:51,149
+With that OTP the Aadhaar
+based e-KYC is generated.
+
+49
+00:02:51,571 --> 00:02:54,473
+Then the address as per Aadhaar
+is updated in the PAN database.
+
+50
+00:02:54,895 --> 00:02:57,620
+An intimation of the update is
+sent to your mobile and email.
+
+51
+00:02:58,042 --> 00:03:01,586
+And the mobile number and email you confirmed
+are also updated in the PAN database.
+
+52
+00:03:02,808 --> 00:03:06,386
+Now the question: what about those
+for whom this facility will not work?
+
+53
+00:03:06,990 --> 00:03:10,234
+For example, you want a different address
+in PAN, one that is not in Aadhaar.
+
+54
+00:03:10,808 --> 00:03:12,522
+The answer is in Protean's FAQ.
+
+55
+00:03:14,626 --> 00:03:18,282
+The question: what is the procedure to
+update only the communication address.
+
+56
+00:03:18,808 --> 00:03:21,374
+The answer says: for any
+update in PAN details,
+
+57
+00:03:21,414 --> 00:03:24,146
+fill the 'Changes or
+Correction in PAN Data' form.
+
+58
+00:03:24,568 --> 00:03:26,993
+Tick the box for 'address
+for communication'.
+
+59
+00:03:27,033 --> 00:03:29,731
+In the online application
+it is ticked by default.
+
+60
+00:03:30,153 --> 00:03:32,589
+You also indicate whether it is the
+Residence or the Office address.
+
+61
+00:03:33,789 --> 00:03:35,980
+And proof of the communication
+address is mandatory.
+
+62
+00:03:37,244 --> 00:03:40,528
+The full correction form process is shown
+in a separate video on the channel.
+
+63
+00:03:41,680 --> 00:03:43,685
+So look at both routes side by side.
+
+64
+00:03:44,106 --> 00:03:46,438
+First, the Address Update
+Facility. It is free,
+
+65
+00:03:46,478 --> 00:03:48,305
+and only the Aadhaar address goes in.
+
+66
+00:03:48,727 --> 00:03:52,992
+For it, PAN and Aadhaar must be linked, and
+a mobile or email registered in Aadhaar.
+
+67
+00:03:53,414 --> 00:03:57,932
+Second, the Changes or Correction form.
+You fill in the address yourself,
+
+68
+00:03:57,972 --> 00:03:59,555
+and give proof of address.
+
+69
+00:03:59,977 --> 00:04:01,248
+And this form carries a fee.
+
+70
+00:04:02,470 --> 00:04:05,579
+On Protean's home page, the same
+links have two more useful options.
+
+71
+00:04:06,652 --> 00:04:09,612
+'Re-print PAN Card', if you
+want the card sent again.
+
+72
+00:04:10,652 --> 00:04:14,857
+And under Other Services, 'Link PAN to
+Aadhar', for linking PAN with Aadhaar.
+
+73
+00:04:15,897 --> 00:04:18,045
+Now the questions people ask the most.
+
+74
+00:04:18,466 --> 00:04:21,822
+How much is the fee? The page says
+this facility is free of cost.
+
+75
+00:04:22,244 --> 00:04:24,047
+Can you type the address yourself? No.
+
+76
+00:04:24,087 --> 00:04:26,375
+Here the address is updated
+only as per Aadhaar.
+
+77
+00:04:26,795 --> 00:04:30,087
+How do you know which mobile
+is registered in Aadhaar?
+
+78
+00:04:30,127 --> 00:04:33,234
+The page gives the link to
+the UIDAI site for that.
+
+79
+00:04:33,655 --> 00:04:35,289
+Will a new PAN card be delivered?
+
+80
+00:04:35,329 --> 00:04:38,384
+The page only speaks of updating
+the address in the database.
+
+81
+00:04:38,805 --> 00:04:41,365
+If you want a card, 'Re-print
+PAN Card' is a separate option.
+
+82
+00:04:41,787 --> 00:04:42,950
+What if you face a problem?
+
+83
+00:04:42,990 --> 00:04:45,622
+Protean's customer care number
+is at the bottom of the page.
+
+84
+00:04:46,044 --> 00:04:49,410
+The number works every
+day, from 7 am to 11 pm.
+
+85
+00:04:50,450 --> 00:04:52,619
+So that was the whole process
+of changing the address in PAN.
+
+86
+00:04:53,041 --> 00:04:56,801
+Before entering any detail, check the
+official site's name in the address bar.
+
+87
+00:04:57,223 --> 00:05:01,138
+PAN apply, correction, reprint and Aadhaar
+link: every video is on the channel.
+
+88
+00:05:01,560 --> 00:05:06,620
+If you liked the video, please like and share,
+and subscribe to Service Queries. Thank you!
+

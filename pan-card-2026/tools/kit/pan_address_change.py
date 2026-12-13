@@ -5,7 +5,7 @@ Facts: Protean's own PAN pages - the PAN services home page, the Address Update 
 (its seven instructions and its form), the PAN FAQ on updating only the communication address and
 the guidelines page of the change request, all read on 13 December 2026."""
 from common import AI, UPLOAD_BASE
-NAME = "PAN CARD ADDRESS CHANGE (AADHAAR e-KYC)"; NAME_EN = "PAN Address Change"; LENGTH = "0:00"
+NAME = "PAN CARD ADDRESS CHANGE (AADHAAR e-KYC)"; NAME_EN = "PAN Address Change"; LENGTH = "5:07"
 THUMB_FILE = "pan-address-change-thumbnail-{i}.jpg"
 SUB = "रिसर्च: वेब सर्च + Protean के ऑफिशियल PAN पेज, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -37,7 +37,7 @@ RESEARCH_NOTE = ("इस बार भी कीवर्ड के सर्च
 
 TITLE = "PAN Card Me Address Kaise Change Kare | Aadhaar e-KYC Se Free Online | Official Process"
 ALT = ["PAN Card Address Change Online Free | Aadhaar Se Address Update | Protean Portal",
-       "PAN Card Ka Address Kaise Badle | Bina Address Proof, Aadhaar e-KYC Se | Step By Step",
+       "PAN Card Ka Address Kaise Badle | Aadhaar e-KYC Se Online | Step By Step Hindi",
        "PAN Address Update Facility | Mobile Number, Email Aur Address Update | Full Process Hindi"]
 DESC_TOP = ("PAN card ka address kaise change karein – Protean ke official PAN portal ki 'Address Update Facility' se, har step "
             "screen recording ke saath. Ye facility free hai aur address Aadhaar ke hisaab se update hota hai.\n\n"
@@ -52,7 +52,18 @@ LINKS = ["Protean PAN services (official): https://tinpan.proteantech.in/",
 RELATED = ["PAN Aadhaar link video: [yahan iska link dalein]",
            "PAN Card correction video: [yahan iska link dalein]",
            "Reprint PAN Card video: [yahan iska link dalein]"]
-CHAP = []
+CHAP = [("0:00", "PAN mein purana address?"),
+        ("0:17", "Portal par address update ka option kahan hai"),
+        ("0:38", "Address Update Facility – saaton instructions"),
+        ("1:27", "Shuru karne se pehle teen cheezein check karein"),
+        ("1:45", "Form: PAN, Aadhaar, Date of Birth"),
+        ("2:13", "Consent, language aur Play audio"),
+        ("2:41", "Submit ke baad kya hota hai"),
+        ("3:02", "Aadhaar wala address nahi chahiye to? (FAQ)"),
+        ("3:41", "Dono raaste – ek saath"),
+        ("4:02", "Re-print PAN Card aur Link PAN to Aadhar"),
+        ("4:15", "Common queries"),
+        ("4:50", "Last baatein")]
 STEPS_HEAD = "Steps"; STEPS_NUM = True
 STEPS = ["tinpan.proteantech.in kholein, notice par 'Continue' dabayein",
          "'PAN Services links' mein 'Address/Mobile number/Email ID update in PAN' par click karein",
@@ -94,7 +105,7 @@ THUMB = [("थंबनेल 1 (मेन – पहले यही लगा�
           "सबसे बड़ी सर्च सीधी थंबनेल पर है, और \"फ्री\" वाली बात Protean के पेज के पहले इंस्ट्रक्शन से है।"),
          ("थंबनेल 2 (सवाल वाला)", "पुराना एड्रेस?", "PAN में नया एड्रेस", "आधार e-KYC से अपडेट",
           "जिनका घर या शहर बदल गया है उनकी सीधी प्रॉब्लम – सवाल पढ़ते ही अपना लगता है।"),
-         ("थंबनेल 3 (आसान वाला)", "बस 3 डिटेल", "PAN ADDRESS UPDATE", "PAN • आधार • जन्म का महीना-साल",
+         ("थंबनेल 3 (आसान वाला)", "बस 3 डिटेल", "PAN ADDRESS UPDATE", "PAN • आधार • जन्म माह-साल",
           "फॉर्म में बस तीन ही चीज़ें भरनी हैं – ये स्क्रीन पर दिखाए गए ऑफिशियल फॉर्म से है।")]
 PIN = ("आपके PAN में एड्रेस पुराना है या नया? कमेंट में बताइए 👇 "
        "ऑफिशियल पेज: https://onlineservices.proteantech.in/paam/endUserAddressUpdate.html")
