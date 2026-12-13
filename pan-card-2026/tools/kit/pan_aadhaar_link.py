@@ -6,7 +6,7 @@ Facts: the Income Tax Department's own e-Filing portal - the Link Aadhaar help p
 with its three scenarios, 5 View Link Aadhaar Status pre-login, 6 post-login) and the Link Aadhaar
 FAQ (six questions), all read on 12 December 2026."""
 from common import AI, UPLOAD_BASE
-NAME = "PAN AADHAAR LINK + LINK STATUS CHECK"; NAME_EN = "PAN Aadhaar Link and Status"; LENGTH = "9:01"
+NAME = "PAN AADHAAR LINK + LINK STATUS CHECK"; NAME_EN = "PAN Aadhaar Link and Status"; LENGTH = "9:02"
 THUMB_FILE = "pan-aadhaar-link-thumbnail-{i}.jpg"
 SUB = "रिसर्च: वेब सर्च + Income Tax e-Filing पोर्टल, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"

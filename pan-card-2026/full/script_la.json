@@ -358,7 +358,7 @@
  ],
  [
   "LE",
-  "मैनुअल में लिखा है, माइनर हेड पांच सौ, मेजर हेड शून्य शून्य दो एक, एक ही सिंगल चालान में।",
+  "मैनुअल में लिखा है, माइनर हेड फाइव हंड्रेड, मेजर हेड ज़ीरो ज़ीरो टू वन, एक ही सिंगल चालान में।",
   "Manual mein likha hai, minor head 500, major head 0021, ek hi single challan mein.",
   "The manual says: under minor head 500 within the major head 0021, in a single challan.",
   "voice_laf/line_052.wav"
@@ -491,7 +491,7 @@
  ],
  [
   "LF",
-  "पेमेंट चालान में माइनर हेड पांच सौ और मेजर हेड शून्य शून्य दो एक के नीचे जाता है।",
+  "पेमेंट चालान में माइनर हेड फाइव हंड्रेड और मेजर हेड ज़ीरो ज़ीरो टू वन के नीचे जाता है।",
   "Payment challan mein minor head 500 aur major head 0021 ke neeche jata hai.",
   "The payment goes under minor head 500 within the major head 0021 on the challan.",
   "voice_laf/line_071.wav"
@@ -694,7 +694,7 @@
  ],
  [
   "LH",
-  "और आधार में नाम चेंज के लिए यू आई डी ए आई के पास।",
+  "और आधार में नाम चेंज के लिए, यू आई डी ए आई के पास।",
   "Aur Aadhaar mein naam change ke liye UIDAI ke paas.",
   "And to update the name in Aadhaar, go to UIDAI.",
   "voice_laf/line_100.wav"
