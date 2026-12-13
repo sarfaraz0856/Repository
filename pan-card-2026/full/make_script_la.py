@@ -329,7 +329,7 @@ L = [
  ("LF", "फीस का हिसाब एक बार क्लियर कर लेते हैं।",
   "Fees ka hisaab ek baar clear kar lete hain.",
   "Let us make the fee part clear.", None),
- ("LF", "एफ ए क्यू में लिखा है, लेट लिंकिंग के लिए एक हज़ार रुपए की प्रिस्क्राइब्ड फीस है।",
+ ("LF", "एफ ए क्यू में लिखा है, लेट लिंकिंग के लिए, एक हज़ार रुपए की प्रिस्क्राइब्ड फीस है।",
   "FAQ mein likha hai, late linking ke liye ek hazaar rupee ki prescribed fee hai.",
   "The FAQ states a prescribed fee of Rs 1,000 for delayed linkage.", None),
  ("LF", "और छठे सवाल में भी यही लिखा है, एक हज़ार रुपए देकर पैन ऑपरेटिव कराया जा सकता है।",
