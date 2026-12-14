@@ -330,8 +330,8 @@
  ],
  [
   "WE",
-  "यूज़रनेम में कम से कम आठ कैरेक्टर हों, और ज़्यादा से ज़्यादा बीस।",
-  "Username mein kam se kam aath character hon, aur zyada se zyada bees.",
+  "यूज़रनेम में कम से कम आठ कैरेक्टर हों, और ज़्यादा से ज़्यादा बीस कैरेक्टर।",
+  "Username mein kam se kam aath character hon, aur zyada se zyada bees character.",
   "The username must be at least 8 and at most 20 characters long.",
   "voice_nbf/line_048.wav"
  ],
@@ -386,8 +386,8 @@
  ],
  [
   "W4",
-  "पर यहां अप नेक्स्ट में लिखा है, स्कैन क्यू आर कोड।",
-  "Par yahan up next mein likha hai, Scan QR Code.",
+  "पर यहां अप नेक्स्ट में, स्कैन क्यू आर कोड लिखा है।",
+  "Par yahan up next mein, Scan QR Code likha hai.",
   "But here 'up next' reads 'Scan QR Code'.",
   "voice_nbf/line_056.wav"
  ],
@@ -449,8 +449,8 @@
  ],
  [
   "W6",
-  "लेफ्ट साइड में, नए यूज़र के लिए दो बटन हैं। रजिस्टर नाउ, और एक्टिवेट यूज़रनेम।",
-  "Left side mein, naye user ke liye do button hain. Register Now, aur Activate Username.",
+  "लेफ्ट साइड में, नए यूज़र के लिए दो बटन हैं। एक है रजिस्टर नाओ, और दूसरा है एक्टिवेट यूज़रनेम।",
+  "Left side mein, naye user ke liye do button hain. Ek hai Register Now, aur doosra hai Activate Username.",
   "On the left there are two buttons for new users: Register Now and Activate Username.",
   "voice_nbf/line_065.wav"
  ],
@@ -477,9 +477,9 @@
  ],
  [
   "W6",
-  "कॉन्फिडेंशियलिटी। एस बी आई कभी भी, पासवर्ड, पिन या ओ टी पी नहीं मांगता।",
-  "Confidentiality. SBI kabhi bhi, password, PIN ya OTP nahin maangta.",
-  "Confidentiality: SBI never asks for your password, PIN or OTP.",
+  "इस कार्ड में लिखा है, एस बी आई कभी भी, पासवर्ड, पिन या ओ टी पी नहीं मांगता।",
+  "Is card mein likha hai, SBI kabhi bhi, password, PIN ya OTP nahin maangta.",
+  "This card says: SBI never asks for your password, PIN or OTP.",
   "voice_nbf/line_069.wav"
  ],
  [

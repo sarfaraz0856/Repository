@@ -67,6 +67,7 @@ const NOTE = 'div.note-container';
 const MOB = '#inputboxs';
 const MOBROW = '#nb-mob';
 const CAP = '#mat-input-1';
+const CAPF = 'mat-form-field:has(#mat-input-1)';   // the whole captcha box (the bare input sits under its own label)
 const CAPIMG = 'img[alt="captcha"]';
 const REFRESH = 'button.iconbtn:has(img[alt="refresh"])';
 const AUDIO = 'button.iconbtn:has(img[alt="Audio captcha"])';
@@ -201,7 +202,7 @@ module.exports = {
       { a: s(L, 2, 0.2), z: e(L, 2, 0.3), sel: NOTE },
       { a: s(L, 3, 0.2), z: e(L, 3, 0.3), sel: MOBROW },
       { a: s(L, 4, 0.2), z: e(L, 4, 0.3), sel: [ACCF, MOBROW] },
-      { a: s(L, 5, 1.1), z: e(L, 5, 0.3), sel: [CAP, CAPIMG] },
+      { a: s(L, 5, 1.1), z: e(L, 5, 0.3), sel: [CAPF, CAPIMG] },
       { a: s(L, 6, 0.2), z: e(L, 6, 0.3), sel: REFRESH, pad: 5 },
       { a: s(L, 7, 0.2), z: e(L, 7, 0.3), sel: AUDIO, pad: 5 },
       { a: s(L, 8, 0.3), z: e(L, 8, 0.3), sel: PROCEED },
@@ -259,12 +260,11 @@ module.exports = {
     hl: [
       { a: s(L, 0, 0.3), z: e(L, 0, 0.15), sel: CARD(3), color: GREEN },
       { a: s(L, 1, 0.3), z: e(L, 1, 0.3), sel: UPNEXT, color: GREEN },
-      { a: s(L, 2, 0.3), z: e(L, 3, 0.3), sel: SUBH },
     ],
     zoom: [{ a: s(L, 1, 0.3), z: e(L, 1, 0.3), sel: UPNEXT, k: 1.5, fit: [UPNEXT, PROCEED] }],
     cursorStart: { x: 520, y: 420 },
     cursor: [
-      { at: 0.2, sel: CARD(3), dx: 150 }, { at: s(L, 1, 0.2), sel: UPNEXT, dy: 22 }, { at: s(L, 2, 0.2), sel: SUBH, dx: 120, dy: 30 },
+      { at: 0.2, sel: CARD(3), dx: 150 }, { at: s(L, 1, 0.2), sel: UPNEXT, dy: 22 }, { at: s(L, 2, 0.4), x: 470, y: 300 },
     ],
   }),
 
@@ -300,7 +300,7 @@ module.exports = {
     cursorStart: { x: 480, y: 400 },
     cursor: [
       { at: 0.4, sel: TAB, dx: 80, dy: 40 }, { at: s(L, 1, 0.2), sel: USER, dx: 200, dy: 30 }, { at: s(L, 2, 0.2), sel: FUSER, dx: 60, dy: 16 },
-      { at: c(L, 2, 1, 0.3), sel: FPASS, dx: 60, dy: 16 }, { at: s(L, 3, 0.3), sel: REGNOW, dy: 34 }, { at: c(L, 3, 2, 0.3), sel: ACTIVATE, dy: 34 },
+      { at: c(L, 2, 1, 0.3), sel: FPASS, dx: 60, dy: 16 }, { at: s(L, 3, 0.3), sel: REGNOW, dy: 34 }, { at: e(L, 3, -1.4), sel: ACTIVATE, dy: 34 },
       { at: s(L, 4, 0.5), sel: LOCK, dy: 18 }, { at: s(L, 6, 0.1), x: 500, y: 380 }, { at: s(L, 6, 1.6), sel: SECH, dx: 100, dy: 26 },
       { at: s(L, 7, 0.2), sel: CONF, dx: 90, dy: 60 }, { at: s(L, 8, 0.9), sel: DOS, dx: 160, dy: 30 },
       { at: s(L, 9, 0.2), sel: DO2, dx: 100, dy: 40 }, { at: s(L, 10, 0.1), sel: DONT2, dx: 100, dy: 40 },

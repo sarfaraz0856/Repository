@@ -6,7 +6,7 @@ page and its 'Account Identification' form (yonoretail.sbi.bank.in), the texts o
 itself carries them, and the YONO SBI Net-Banking login page with its 'Security Best Practices',
 "Do's & Don'ts" and 'Important Notices' - all read on 13 December 2026."""
 from common import AI, UPLOAD_BASE
-NAME = "SBI NET BANKING REGISTRATION (NEW USER)"; NAME_EN = "SBI Net Banking Registration"; LENGTH = "@LENGTH@"
+NAME = "SBI NET BANKING REGISTRATION (NEW USER)"; NAME_EN = "SBI Net Banking Registration"; LENGTH = "5:31"
 THUMB_FILE = "sbi-net-banking-thumbnail-{i}.jpg"
 SUB = "रिसर्च: सर्च पैटर्न + SBI के ऑफिशियल नेट बैंकिंग पेज, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -49,7 +49,19 @@ LINKS = ["OnlineSBI (official portal): https://onlinesbi.sbi.bank.in/",
          "SBI Contact Centre (toll free): 1800 1234 / 1800 2100"]
 RELATED = ["PAN Aadhaar link video: [yahan iska link dalein]",
            "PAN Card address change video: [yahan iska link dalein]"]
-CHAP = "@CHAP@"
+CHAP = [("0:00", "SBI Net Banking chalu karni hai?"),
+        ("0:21", "Official portal aur bank ka notice"),
+        ("0:52", "New User Registration – teen option"),
+        ("1:14", "Form bharne se pehle teen cheezein"),
+        ("1:33", "Debit Card option: Account Identification form"),
+        ("2:16", "Proceed ke baad kya hota hai"),
+        ("2:39", "Transaction rights – teen option"),
+        ("2:57", "Username aur password ke rules"),
+        ("3:21", "YONO Mobile App option"),
+        ("3:38", "Branch Activation option"),
+        ("3:54", "Login page aur security ki baatein"),
+        ("4:34", "Common queries"),
+        ("5:08", "Short mein poora process")]
 STEPS_HEAD = "Steps"; STEPS_NUM = True
 STEPS = ["Browser mein khud type karein: onlinesbi.sbi.bank.in (kisi message ya e-mail ke link se nahi)",
          "'Personal Banking' box mein 'New User Registration / Activation' par click karein",
