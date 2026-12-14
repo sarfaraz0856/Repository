@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>Claude Code Tutorial – Recording Guide (Episode 03)</title>
+<style>
+  @page { size: A4; margin: 14mm 13mm 15mm 13mm; }
+  body { font-family: Inter, "FreeSans", sans-serif; color:#1b1d23; font-size:9.6pt; line-height:1.45; }
+  h1 { font-size:20pt; margin:0 0 1mm; } h2 { font-size:13pt; margin:6mm 0 2mm; padding-bottom:1.2mm; border-bottom:2px solid #D97757; break-after:avoid; }
+  h3 { font-size:11pt; margin:4mm 0 1.5mm; break-after:avoid; }
+  .sub { color:#5a6070; margin-bottom:4mm; }
+  table { width:100%; border-collapse:collapse; font-size:8.8pt; margin:1mm 0 3mm; } tr { break-inside:avoid; }
+  th,td { text-align:left; vertical-align:top; padding:1.4mm 1.8mm; border-bottom:1px solid #e3e5ea; }
+  th { background:#f3f4f7; font-weight:700; }
+  td.n { font-weight:800; color:#D97757; white-space:nowrap; width:9mm; }
+  code, .cmd { font-family:"JetBrains Mono","FreeMono",monospace; font-size:8.6pt; background:#f3f1ec; border:1px solid #e2ded5; border-radius:1.2mm; padding:.2mm 1.2mm; }
+  .cmd { display:block; padding:1.6mm 2.4mm; margin:1mm 0; white-space:pre-wrap; }
+  .box { border:1.5px solid #e3e5ea; border-radius:3mm; padding:3mm 4mm; margin:2mm 0; break-inside:avoid; }
+  .warn { border-color:#f59e0b; background:#fffbeb; } .good { border-color:#22c55e; background:#f0fdf4; } .info { border-color:#7aa7e0; background:#f2f7fd; }
+  .say { color:#6b4b3e; font-style:italic; }
+  .tag { display:inline-block; font-size:7.6pt; font-weight:800; padding:.4mm 1.6mm; border-radius:1mm; margin-right:1mm; }
+  .rec { background:#fee2e2; color:#b91c1c; } .gfx { background:#e0e7ff; color:#3730a3; }
+  ul { margin:1mm 0 2mm 5mm; padding:0; } li { margin:.6mm 0; }
+  .pb { break-before:page; }
+  .kpis { display:flex; gap:3mm; margin:2mm 0 3mm; } .kpi { flex:1; background:#191919; color:#fff; border-radius:2.5mm; padding:2.5mm 3mm; }
+  .kpi b { display:block; font-size:12.5pt; color:#D97757; } .kpi span { font-size:8pt; color:#c6cde0; }
+</style>
+</head>
+<body>
+
+<h1>Claude Code Tutorial: Recording Guide</h1>
+<div class="sub">Episode 03 · Hindi tutorial · आप अपनी असली स्क्रीन record करेंगे, मैं edit करके English labels, zoom और आपकी आवाज़ के लिए timing वाली script दूँगा।</div>
+
+<div class="kpis">
+  <div class="kpi"><b>12 chapters</b><span>10 आप record करेंगे · 2 मैं graphics से बनाऊँगा</span></div>
+  <div class="kpi"><b>≈ 15 min</b><span>edit के बाद final video</span></div>
+  <div class="kpi"><b>Windows</b><span>PowerShell · Pro plan</span></div>
+  <div class="kpi"><b>No voice</b><span>recording में बोलना नहीं है</span></div>
+</div>
+
+<div class="box good"><b>पूरा process, 4 steps में</b>
+<ol style="margin:1mm 0 0 5mm;padding:0">
+<li>इस guide के "तैयारी" वाले हिस्से से सब कुछ set कीजिए (recording से पहले, सिर्फ़ एक बार)।</li>
+<li>हर chapter को <b>अलग file</b> में record कीजिए (जैसे <code>ch02_install.mp4</code>)। सिर्फ़ screen, आवाज़ नहीं।</li>
+<li>Files Google Drive के एक folder में upload करके मुझे folder का नाम बताइए। मैं वहाँ से उठा लूँगा (आपका Google Drive connector जुड़ा है)।</li>
+<li>मैं editing करूँगा: बेकार इंतज़ार काटना, zoom, mouse highlight, English labels, music। फिर आपकी clone voice के लिए script और timing दूँगा, पहले जैसे।</li>
+</ol></div>
+
+<div class="box info"><b>हर बात official docs से verified है</b> (code.claude.com/docs: Quickstart, Advanced setup, How Claude Code works, Permission modes, Commands, Interactive mode, Checkpointing, Memory, Best practices; 13 Dec 2026 को पढ़ा)।
+Claude Code अपडेट होता रहता है, इसलिए आपकी screen पर कुछ शब्द थोड़े अलग दिख सकते हैं। कोई फ़र्क नहीं पड़ता, जैसा दिखे वैसा ही record कीजिए।</div>
+
+<h2>1. तैयारी (recording से पहले, एक बार)</h2>
+<h3>A. ज़रूरी चीज़ें install कीजिए (इसे record नहीं करना)</h3>
+<table><tr><th>क्या</th><th>क्यों</th><th>कैसे check करें</th></tr>
+<tr><td><b>Claude Pro account</b> (आपके पास है)</td><td>Claude Code के लिए Pro, Max, Ultra, Team, Enterprise या Console account चाहिए</td><td>claude.ai पर login होता है</td></tr>
+<tr><td><b>Windows 10 (1809+) या Windows 11</b>, 4 GB+ RAM</td><td>Claude Code की system requirement</td><td>—</td></tr>
+<tr><td><b>Git for Windows</b>: git-scm.com/downloads/win</td><td>Windows पर Claude Code इसे shell के लिए use करता है, और Git वाले chapter में ज़रूरी है</td><td>PowerShell में <code>git --version</code></td></tr>
+<tr><td><b>Python</b>: python.org/downloads (install के समय <b>"Add python.exe to PATH"</b> ✔ करें)</td><td>Demo project Python में है</td><td>PowerShell में <code>python --version</code></td></tr>
+<tr><td><b>OBS Studio</b> (free): obsproject.com</td><td>Screen recording</td><td>—</td></tr></table>
+<div class="box warn"><b>Claude Code अभी install मत कीजिए।</b> Install वाला हिस्सा हम record करेंगे (Chapter 2)। अगर पहले से install है तो भी ठीक है, Chapter 2 में <code>claude --version</code> दिखा देंगे।</div>
+
+<h3>B. OBS settings</h3>
+<ul>
+<li><b>Settings → Video:</b> Base (Canvas) और Output दोनों <b>1920×1080</b>, FPS <b>30</b>।</li>
+<li><b>Settings → Output → Recording:</b> Format <b>MP4</b> (या MKV, फिर File → Remux to MP4)। Encoder x264 या hardware (NVENC/AMD/QSV)। Quality: <b>CQP/CRF 23</b> (इससे file छोटी रहती है)।</li>
+<li><b>Audio:</b> Mic और Desktop audio दोनों <b>mute</b> कीजिए। आवाज़ बाद में आपकी clone voice से आएगी।</li>
+<li><b>Source:</b> "Display Capture" (पूरी screen)। Mouse cursor दिखना चाहिए (Capture Cursor ✔)।</li>
+</ul>
+
+<h3>C. Screen तैयार कीजिए</h3>
+<ul>
+<li>Screen resolution 1920×1080 रखिए, Display scaling 100% या 125%।</li>
+<li><b>Notifications बंद</b> कीजिए (Focus / Do not disturb)। WhatsApp, email वगैरह के popups recording में नहीं आने चाहिए।</li>
+<li>Terminal: <b>Windows Terminal</b> या PowerShell। Font बड़ा कीजिए: <code>Ctrl</code> + <code>+</code> दो-तीन बार दबाइए (font size लगभग 20)। Dark theme अच्छा दिखता है।</li>
+<li>Browser में फ़ालतू tabs बंद, bookmarks bar छुपाइए (<code>Ctrl+Shift+B</code>)। Desktop साफ़ रखिए।</li>
+<li><b>Private चीज़ें:</b> login के समय आपका email दिख सकता है। उस पल recording <b>Pause</b> कर दीजिए, या बताइए, मैं editing में blur कर दूँगा।</li>
+</ul>
+
+<h3>D. Record करने का तरीका</h3>
+<ul>
+<li><b>Mouse धीरे चलाइए।</b> Click से पहले 1 second रुकिए। Mouse को बिना वजह इधर-उधर मत हिलाइए।</li>
+<li><b>Type आराम से कीजिए।</b> गलती हो जाए तो Backspace से ठीक कीजिए, या पूरा shot दोबारा कीजिए। मैं गलत हिस्सा काट दूँगा।</li>
+<li>हर command के बाद, <b>output पूरा आने तक रुकिए, फिर 3 second और</b>। Claude के सोचने का लंबा इंतज़ार मैं edit में छोटा कर दूँगा।</li>
+<li>Shot गड़बड़ हो जाए तो 3 second रुककर वही shot फिर से कीजिए। Recording बंद करने की ज़रूरत नहीं।</li>
+<li>हर chapter अलग file में: <code>ch02_install.mp4</code>, <code>ch03_project.mp4</code> … Files छोटी रहेंगी और upload आसान होगा।</li>
+</ul>
+
+<h2 class="pb">2. Shot list</h2>
+<p><span class="tag rec">RECORD</span> = आप record करेंगे &nbsp; <span class="tag gfx">GRAPHICS</span> = मैं बनाऊँगा, आपको कुछ नहीं करना।
+Commands <b>बिल्कुल वैसे ही</b> type कीजिए जैसे लिखे हैं। <span class="say">Italic</span> वाली लाइन वो बात है जो बाद में voice-over में बोली जाएगी, ताकि आपको पता रहे कि उस shot में क्या समझाया जाएगा।</p>
+
+<h3><span class="tag gfx">GRAPHICS</span> Chapter 1 · Intro: Claude Code क्या है</h3>
+<p>Title, "agentic loop" (gather context → take action → verify results) का diagram, और Claude Code कहाँ-कहाँ चलता है (Terminal, VS Code, JetBrains, Desktop app, Web)। <b>आपको कुछ record नहीं करना।</b></p>
+<p class="say">"Claude Code एक agentic coding tool है। ये आपका code पढ़ता है, files edit करता है, commands चलाता है, और काम को verify भी करता है।"</p>
+
+<h3><span class="tag rec">RECORD</span> Chapter 2 · Install (file: <code>ch02_install.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या करना है</th><th>क्या type करें</th><th>Screen पर क्या आएगा</th></tr>
+<tr><td class="n">2.1</td><td>Start पर click करें → <b>PowerShell</b> type करें → Windows PowerShell खोलें</td><td>—</td><td>नीली/काली PowerShell window, prompt <code>PS C:\Users\…&gt;</code></td></tr>
+<tr><td class="n">2.2</td><td>Install command type करें, Enter दबाएँ, ख़त्म होने तक रुकें (progress नहीं दिखता, 1–2 min लग सकते हैं)</td><td><span class="cmd">irm https://claude.ai/install.ps1 | iex</span></td><td>Install पूरा होने का message</td></tr>
+<tr><td class="n">2.3</td><td>Window बंद करें, <b>नई</b> PowerShell खोलें, version check करें</td><td><span class="cmd">claude --version</span></td><td>Version number और उसके बाद <code>(Claude Code)</code></td></tr>
+</table>
+<p class="say">"Windows पर PowerShell खोलिए और official install command चलाइए… फिर नई window में claude --version से check कीजिए।"</p>
+<div class="box warn">अगर <code>claude</code> recognize नहीं होता, तो install directory PATH में नहीं है। इसे record मत कीजिए; docs के "Troubleshoot installation" page से ठीक कीजिए, या मुझे error का screenshot भेजिए।</div>
+
+<h3><span class="tag rec">RECORD</span> Chapter 3 · Demo project (file: <code>ch03_project.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या करना है</th><th>क्या type करें</th><th>Screen पर क्या आएगा</th></tr>
+<tr><td class="n">3.1</td><td>Browser में demo project का zip download करें (link नीचे), Downloads में right-click → <b>Extract All</b> → Documents में रखें</td><td>—</td><td><code>Documents\todo-app</code> folder</td></tr>
+<tr><td class="n">3.2</td><td>File Explorer में folder खोलें, files पर mouse धीरे से घुमाएँ</td><td>—</td><td>README.md, app.py, storage.py, tasks.json</td></tr>
+<tr><td class="n">3.3</td><td>PowerShell में folder पर जाएँ और files देखें</td><td><span class="cmd">cd $HOME\Documents\todo-app</span><span class="cmd">dir</span></td><td>चारों files की list</td></tr>
+<tr><td class="n">3.4</td><td>App चलाएँ। <b>Error आएगा, ये जान-बूझकर रखा गया bug है</b></td><td><span class="cmd">python app.py</span></td><td>Traceback… <code>KeyError: 'name'</code></td></tr>
+</table>
+<div class="box info"><b>Demo project download link:</b><br><code>https://github.com/sarfaraz0856/Repository/raw/claude/bold-sagan-o4wozf/claude_tutorial/ep03_claude_code/demo/todo-app.zip</code></div>
+<p class="say">"ये एक छोटा सा todo app है… चलाते ही error देता है। अब Claude Code से इसे समझेंगे और fix करवाएँगे।"</p>
+
+<h3><span class="tag rec">RECORD</span> Chapter 4 · पहली बार चलाना और Login (file: <code>ch04_first_run.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या करना है</th><th>क्या type करें</th><th>Screen पर क्या आएगा</th></tr>
+<tr><td class="n">4.1</td><td>todo-app folder में ही Claude Code शुरू करें</td><td><span class="cmd">claude</span></td><td>पहली बार setup के सवाल (theme वगैरह) और login prompt</td></tr>
+<tr><td class="n">4.2</td><td>Login में <b>Claude subscription account</b> वाला option चुनें → browser खुलेगा → login → Authorize। <b>⚠ Email दिखे तो recording Pause कीजिए</b></td><td>—</td><td>Browser में "successful" message, फिर terminal में वापस</td></tr>
+<tr><td class="n">4.3</td><td>अगर folder पर भरोसा (trust) करने का सवाल आए तो <b>Yes</b> चुनें</td><td>—</td><td>—</td></tr>
+<tr><td class="n">4.4</td><td>Welcome screen पर mouse से धीरे-धीरे इशारा करें: version, model और folder का नाम</td><td>—</td><td>ऊपर version, model, working directory; नीचे prompt box</td></tr>
+</table>
+<p class="say">"पहली बार claude चलाने पर ये login माँगता है… login के बाद ऊपर version, model और आपका folder दिखता है।"</p>
+
+<h3><span class="tag rec">RECORD</span> Chapter 5 · सवाल पूछना (file: <code>ch05_questions.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या type करें (Enter दबाएँ, जवाब पूरा आने दें)</th><th>Screen पर क्या आएगा</th></tr>
+<tr><td class="n">5.1</td><td><span class="cmd">what does this project do?</span></td><td>Claude files पढ़कर project समझाता है</td></tr>
+<tr><td class="n">5.2</td><td><span class="cmd">explain the folder structure</span></td><td>Files का structure</td></tr>
+<tr><td class="n">5.3</td><td><code>@</code> type करें, list दिखने पर 1 second रुकें, फिर <code>storage.py</code> चुनें और बाकी लिखें:<span class="cmd">@storage.py explain this file in simple words</span></td><td>File autocomplete की list, फिर explanation</td></tr>
+</table>
+<p class="say">"आप Claude से project के बारे में आम भाषा में सवाल पूछ सकते हैं… और @ लगाकर किसी ख़ास file का नाम दे सकते हैं।"</p>
+
+<h3><span class="tag rec">RECORD</span> Chapter 6 · CLAUDE.md, project की memory (file: <code>ch06_init.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या करना है</th><th>क्या type करें</th><th>Screen पर क्या आएगा</th></tr>
+<tr><td class="n">6.1</td><td>Command चलाएँ; permission माँगे तो <b>Yes</b></td><td><span class="cmd">/init</span></td><td>Claude codebase पढ़कर <code>CLAUDE.md</code> बनाता है</td></tr>
+<tr><td class="n">6.2</td><td>File Explorer में <code>CLAUDE.md</code> को Notepad से खोलें, 5 second धीरे-धीरे scroll करें, बंद करें</td><td>—</td><td>Build/run commands और conventions</td></tr>
+</table>
+<p class="say">"/init एक CLAUDE.md file बनाता है। ये हर session की शुरुआत में load होती है, इसलिए इसमें project के ज़रूरी नियम लिखिए, और इसे छोटा रखिए।"</p>
+
+<h2 class="pb">Shot list (continued)</h2>
+<h3><span class="tag rec">RECORD</span> Chapter 7 · Permission modes (file: <code>ch07_modes.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या करना है</th><th>Screen पर क्या आएगा</th></tr>
+<tr><td class="n">7.1</td><td><code>Shift+Tab</code> एक-एक करके दबाएँ। हर mode पर <b>2 second</b> रुकें और mouse से नीचे वाले mode के नाम की तरफ़ इशारा करें</td><td>Mode indicator बदलता है: <b>Manual</b>, <b>Accept edits</b>, <b>Plan</b>, <b>Auto</b> (आपके version में क्रम थोड़ा अलग हो सकता है)</td></tr>
+<tr><td class="n">7.2</td><td>अंत में <b>Manual</b> पर रुकें (अगले chapter में approvals दिखाने के लिए)</td><td>Manual mode</td></tr>
+</table>
+<p class="say">"Shift+Tab से permission mode बदलता है। Manual में Claude हर edit और command से पहले पूछता है, Accept edits में files ख़ुद edit करता है, Plan में पहले plan बनाता है, और Auto में एक safety classifier risky actions रोकता है।"</p>
+
+<h3><span class="tag rec">RECORD</span> Chapter 8 · Bug fix (असली काम) (file: <code>ch08_bugfix.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या करना है</th><th>क्या type करें</th><th>Screen पर क्या आएगा</th></tr>
+<tr><td class="n">8.1</td><td>Manual mode में यह prompt लिखें</td><td><span class="cmd">python app.py crashes with a KeyError. Find the bug, fix it, then run the app to confirm it works.</span></td><td>Claude files पढ़ता है</td></tr>
+<tr><td class="n">8.2</td><td>Edit की permission आएगी, diff दिखेगा (<code>name</code> → <code>title</code>)। <b>3 second</b> पढ़ने दें, फिर <b>Yes</b></td><td>—</td><td>लाल/हरी lines वाला diff</td></tr>
+<tr><td class="n">8.3</td><td>Command चलाने की permission (<code>python app.py</code>) → <b>Yes</b></td><td>—</td><td>Tasks की सही list: <code>1. [x] Learn Claude Code</code></td></tr>
+<tr><td class="n">8.4</td><td>Claude का final summary पूरा आने दें, 3 second रुकें</td><td>—</td><td>—</td></tr>
+</table>
+<p class="say">"मैंने error बताया… Claude ने files पढ़ीं, bug ढूँढा, edit से पहले permission माँगी, fix किया, और app चलाकर check भी किया।"</p>
+
+<h3><span class="tag rec">RECORD</span> Chapter 9 · Plan mode: नया feature (file: <code>ch09_plan.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या करना है</th><th>क्या type करें</th><th>Screen पर क्या आएगा</th></tr>
+<tr><td class="n">9.1</td><td><code>Shift+Tab</code> से <b>Plan</b> mode पर जाएँ</td><td>—</td><td>Mode: Plan</td></tr>
+<tr><td class="n">9.2</td><td>Feature माँगें</td><td><span class="cmd">add a way to mark a task as done from the command line, for example: python app.py done 2</span></td><td>Claude files पढ़कर <b>plan</b> दिखाता है</td></tr>
+<tr><td class="n">9.3</td><td>Plan को 5 second पढ़ने दें (mouse से धीरे scroll), फिर वो option चुनें जिससे Claude काम शुरू करे और <b>edits से पहले पूछे</b>; edits पर <b>Yes</b></td><td>—</td><td>Code में नया feature</td></tr>
+<tr><td class="n">9.4</td><td>! लगाकर shell command चलाएँ (shell mode)</td><td><span class="cmd">!python app.py done 2</span><span class="cmd">!python app.py</span></td><td>Task 2 अब <code>[x]</code></td></tr>
+</table>
+<p class="say">"Plan mode में Claude पहले पूरा plan दिखाता है, आपकी मंज़ूरी के बाद ही code बदलता है। और ! लगाकर आप ख़ुद भी command चला सकते हैं।"</p>
+
+<h3><span class="tag rec">RECORD</span> Chapter 10 · Undo / Rewind (file: <code>ch10_rewind.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या करना है</th><th>Screen पर क्या आएगा</th></tr>
+<tr><td class="n">10.1</td><td>Prompt box <b>खाली</b> रखें और <code>Esc</code> दो बार जल्दी दबाएँ (या <code>/rewind</code> type करें)</td><td>Rewind menu: आपके भेजे prompts की list</td></tr>
+<tr><td class="n">10.2</td><td>Arrow keys से list में ऊपर-नीचे जाएँ, एक prompt चुनें, options 3 second दिखाएँ, फिर <code>Esc</code> से बिना बदले बाहर आएँ</td><td>Restore code / conversation जैसे options</td></tr>
+</table>
+<p class="say">"गलती हो जाए तो घबराइए मत: Esc दो बार दबाकर या /rewind से पहले वाली हालत पर वापस जा सकते हैं। और काम के बीच Claude को रोकना हो तो एक बार Esc दबाइए।"</p>
+
+<h3><span class="tag rec">RECORD</span> Chapter 11 · Git (file: <code>ch11_git.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या type करें</th><th>Screen पर क्या आएगा</th></tr>
+<tr><td class="n">11.1</td><td><span class="cmd">initialize a git repository and commit all files with a descriptive message</span>Permissions पर <b>Yes</b></td><td>git init, commit</td></tr>
+<tr><td class="n">11.2</td><td><span class="cmd">show me the last 5 commits</span></td><td>Commit list</td></tr>
+</table>
+<p class="say">"Claude Code git के साथ भी काम करता है: commit बनाना, branch बनाना, history देखना, सब बोलकर।"</p>
+
+<h3><span class="tag rec">RECORD</span> Chapter 12 · ज़रूरी commands (file: <code>ch12_commands.mp4</code>)</h3>
+<table><tr><th>#</th><th>क्या type करें</th><th>क्या करना है</th></tr>
+<tr><td class="n">12.1</td><td><span class="cmd">/help</span></td><td>List दिखाएँ, थोड़ा scroll करें, <code>Esc</code></td></tr>
+<tr><td class="n">12.2</td><td><span class="cmd">/model</span></td><td>Model list दिखाएँ; left/right arrow से effort दिखाएँ; <b>बिना बदले</b> <code>Esc</code></td></tr>
+<tr><td class="n">12.3</td><td><span class="cmd">/context</span></td><td>Context का colored grid 3 second दिखाएँ</td></tr>
+<tr><td class="n">12.4</td><td><span class="cmd">/usage</span></td><td>Plan usage दिखाएँ, <code>Esc</code></td></tr>
+<tr><td class="n">12.5</td><td><span class="cmd">/clear</span><span class="cmd">/exit</span></td><td>नई conversation, फिर बाहर</td></tr>
+</table>
+<p class="say">"/help से सारे commands दिखते हैं, /model से model और effort बदलते हैं, /context बताता है कि context कितना भरा है, /usage आपकी plan limits, /clear नई बातचीत, और /exit बाहर।"</p>
+
+<h3><span class="tag gfx">GRAPHICS</span> Chapter 13 · Tips और safety, फिर outro</h3>
+<p>Best-practice cards: साफ़ और specific prompt लिखें · Claude को check करने का तरीका दें (test/चलाने का command) · CLAUDE.md छोटा रखें · हर diff review करें · Esc से रोकें, Esc Esc से rewind · passwords/keys share न करें। फिर Like/Subscribe। <b>आपको कुछ record नहीं करना।</b></p>
+
+<h2 class="pb">3. Recording भेजना</h2>
+<div class="box good">
+<ol style="margin:0 0 0 5mm;padding:0">
+<li>Google Drive में एक folder बनाइए, जैसे <b>Claude Code Recording</b>।</li>
+<li>सारी files (<code>ch02_install.mp4</code> … <code>ch12_commands.mp4</code>) उसमें upload कीजिए।</li>
+<li>मुझे यहाँ लिखिए: "recording Drive के ‘Claude Code Recording’ folder में है"। मैं आपके Google Drive connector से files उठा लूँगा।</li>
+</ol>
+अगर Drive से न हो पाए तो हर chapter की file छोटी रखिए (30 MB से कम) और यहीं chat में upload कर दीजिए।</div>
+
+<h3>Recording के बाद मैं क्या दूँगा</h3>
+<ul>
+<li>Edit किया हुआ <b>≈15 min</b> का video: बेकार हिस्से कटे हुए, ज़रूरी जगह zoom और mouse highlight, English labels और cards, chapter titles, background music।</li>
+<li>Chapters 1 और 13 के graphics।</li>
+<li>आपकी <b>clone voice के लिए script</b>: हर line का exact start time और slot, Devanagari, Hinglish और English में, साथ में <code>add_my_voice.py</code> और prompt, पहले जैसे।</li>
+<li>Upload करने लायक parts (हर एक 25 MB से कम), thumbnail, YouTube title, description और chapters।</li>
+</ul>
+
+<h3>Checklist: record करने से पहले</h3>
+<table><tr><th>✔</th><th>काम</th></tr>
+<tr><td>☐</td><td>Git for Windows और Python install हैं (<code>git --version</code>, <code>python --version</code> चलते हैं)</td></tr>
+<tr><td>☐</td><td>OBS: 1920×1080, 30 fps, MP4, audio mute, cursor दिख रहा है</td></tr>
+<tr><td>☐</td><td>Notifications बंद, फ़ालतू windows और tabs बंद, terminal का font बड़ा</td></tr>
+<tr><td>☐</td><td>Demo project का zip link तैयार है (Chapter 3)</td></tr>
+<tr><td>☐</td><td>Login के समय email छुपाना याद है (Pause, या मुझे blur के लिए बताना)</td></tr>
+</table>
+
+<h3>Sources (official, 13 Dec 2026)</h3>
+<p style="font-size:8.4pt">code.claude.com/docs/en/: quickstart · setup (system requirements) · how-claude-code-works (agentic loop, tools, permission modes) · permission-modes (Auto is the starting mode from v2.1.283) · interactive-mode (Esc, Esc Esc, Shift+Tab, @, !) · commands (/init, /model, /context, /usage, /clear, /rewind, /help, /exit) · checkpointing (/rewind) · memory (CLAUDE.md, /init) · best-practices.</p>
+</body>
+</html>
