@@ -593,9 +593,9 @@
      3.7,
      3
     ],
-    "hinglish": "Edit ho gaya, aur CLAUDE dot md ka purana bug note bhi update hua. Ek plugin suggestion aaya, abhi Not now. Ab confirm karne ke liye app chalana hai. Yes.",
-    "devanagari": "एडिट हो गया, और क्लॉड डॉट एमडी का पुराना बग नोट भी अपडेट हुआ। एक प्लगइन सजेशन आया, अभी नॉट नाउ। अब कन्फ़र्म करने के लिए ऐप चलाना है। यस।",
-    "english": "Edit done, and the old bug note in CLAUDE.md is updated too. A plugin suggestion appears: Not now. Now it wants to run the app to confirm. Yes."
+    "hinglish": "Edit ho gaya. Ab Claude CLAUDE dot md ka purana bug note bhi update karna chahta hai. Yes. Phir fix confirm karne ke liye wo app chalana chahta hai. Ye bhi Yes.",
+    "devanagari": "एडिट हो गया। अब क्लॉड क्लॉड डॉट एमडी का पुराना बग नोट भी अपडेट करना चाहता है। यस। फिर फ़िक्स कन्फ़र्म करने के लिए वो ऐप चलाना चाहता है। ये भी यस।",
+    "english": "Edit done. Now Claude also wants to update the old bug note in CLAUDE.md. Yes. Then it wants to run the app to confirm the fix. Yes again."
    },
    {
     "id": "b4",
@@ -610,9 +610,9 @@
      3
     ],
     "maxspeed": 1.6,
-    "hinglish": "Aur result: crash fix ho gaya, app ab dono tasks dikha raha hai. Claude ne saaf bataya ki bug kya tha, aur kya badla. Yahi hai agentic loop: padho, badlo, aur verify karo.",
-    "devanagari": "और रिज़ल्ट: क्रैश फ़िक्स हो गया, ऐप अब दोनों टास्क्स दिखा रहा है। क्लॉड ने साफ़ बताया कि बग क्या था, और क्या बदला। यही है एजेंटिक लूप: पढ़ो, बदलो, और वेरीफ़ाई करो।",
-    "english": "The result: the crash is fixed and the app lists both tasks. Claude clearly explains what the bug was and what changed. That's the agentic loop: read, change, verify."
+    "hinglish": "Beech mein ek plugin suggestion aaya, abhi ke liye Not now. Aur result: crash fix ho gaya, app dono tasks dikha raha hai. Claude ne bataya bug kya tha aur kya badla. Yahi hai agentic loop: padho, badlo, verify karo.",
+    "devanagari": "बीच में एक प्लगइन सजेशन आया, अभी के लिए नॉट नाउ। और रिज़ल्ट: क्रैश फ़िक्स हो गया, ऐप दोनों टास्क्स दिखा रहा है। क्लॉड ने बताया बग क्या था और क्या बदला। यही है एजेंटिक लूप: पढ़ो, बदलो, वेरीफ़ाई करो।",
+    "english": "A plugin suggestion pops up: Not now for today. And the result: the crash is fixed and the app lists both tasks. Claude explains the bug and the change. That's the agentic loop: read, change, verify."
    }
   ],
   "plan": [
@@ -656,9 +656,9 @@
      5
     ],
     "maxspeed": 1.3,
-    "hinglish": "Plan mode mein Claude koi file nahi badalta. Pehle code padhta hai, aur phir pura plan dikhata hai: kaunsa function add hoga, arguments kaise handle honge, CLAUDE dot md mein kya badlega, aur wo kaise test karega.",
-    "devanagari": "प्लान मोड में क्लॉड कोई फ़ाइल नहीं बदलता। पहले कोड पढ़ता है, और फिर पूरा प्लान दिखाता है: कौनसा फ़ंक्शन ऐड होगा, आर्गुमेंट्स कैसे हैंडल होंगे, क्लॉड डॉट एमडी में क्या बदलेगा, और वो कैसे टेस्ट करेगा।",
-    "english": "In Plan mode Claude changes no files. It reads the code and shows the full plan: which function it adds, how arguments are handled, what changes in CLAUDE.md, and how it will test."
+    "hinglish": "Plan mode mein Claude koi file nahi badalta. Pehle code padhta hai, phir pura plan dikhata hai: kaunsa naya function banega, command line arguments kaise handle honge, aur galat number par kya hoga.",
+    "devanagari": "प्लान मोड में क्लॉड कोई फ़ाइल नहीं बदलता। पहले कोड पढ़ता है, फिर पूरा प्लान दिखाता है: कौनसा नया फ़ंक्शन बनेगा, कमांड लाइन आर्गुमेंट्स कैसे हैंडल होंगे, और ग़लत नंबर पर क्या होगा।",
+    "english": "In Plan mode Claude changes no files. It reads the code, then shows the full plan: which new function it adds, how command-line arguments are handled, and what happens with a wrong number."
    },
    {
     "id": "pl3",
@@ -696,19 +696,19 @@
     "b": [
      "dialog",
      8.8,
-     9
+     8
     ],
     "maxspeed": 2.2,
-    "hinglish": "Phir CLAUDE dot md mein naye command ki jaankari jodi. Aur end mein Claude khud test chala raha hai: sahi number, galat number, galat input, sab check. Ye command bhi pehle permission maang raha hai.",
-    "devanagari": "फिर क्लॉड डॉट एमडी में नए कमांड की जानकारी जोड़ी। और एंड में क्लॉड ख़ुद टेस्ट चला रहा है: सही नंबर, ग़लत नंबर, ग़लत इनपुट, सब चेक। ये कमांड भी पहले परमिशन माँग रहा है।",
-    "english": "Then it adds the new command to CLAUDE.md. Finally Claude runs its own tests: a valid number, a wrong number, bad input, all checked. This command also asks for permission first."
+    "hinglish": "Phir CLAUDE dot md mein naye command ki line jodi. Aur end mein Claude khud test chala raha hai: sahi number, galat number, galat input, sab check. Ye command bhi pehle permission maang raha hai.",
+    "devanagari": "फिर क्लॉड डॉट एमडी में नए कमांड की लाइन जोड़ी। और एंड में क्लॉड ख़ुद टेस्ट चला रहा है: सही नंबर, ग़लत नंबर, ग़लत इनपुट, सब चेक। ये कमांड भी पहले परमिशन माँग रहा है।",
+    "english": "Then it adds a line about the new command to CLAUDE.md. Finally Claude runs its own tests: a valid number, a wrong number, bad input. This command also asks for permission first."
    },
    {
     "id": "pl5",
     "a": [
      "dialog",
      8.8,
-     9
+     8
     ],
     "b": [
      "hold_end",
@@ -716,9 +716,9 @@
      4
     ],
     "maxspeed": 1.3,
-    "hinglish": "Feature tayyar! Claude ne bataya kya badla, aur error cases ki ek table bhi di. Aur ek samajhdaari ki baat: test ke liye tasks dot json ka backup liya, aur baad mein wapas restore kar diya.",
-    "devanagari": "फ़ीचर तैयार! क्लॉड ने बताया क्या बदला, और एरर केसेज़ की एक टेबल भी दी। और एक समझदारी की बात: टेस्ट के लिए टास्क्स डॉट जेसन का बैकअप लिया, और बाद में वापस रिस्टोर कर दिया।",
-    "english": "Feature ready! Claude explains what changed and gives a table of error cases. A smart touch: it backed up tasks.json for testing and restored it afterwards."
+    "hinglish": "Feature tayyar! Claude ne bataya kya badla, aur test results bhi: sahi number, galat number aur galat input. Aur ek samajhdaari ki baat: test se pehle tasks dot json ka backup liya, aur baad mein restore kar diya.",
+    "devanagari": "फ़ीचर तैयार! क्लॉड ने बताया क्या बदला, और टेस्ट रिज़ल्ट्स भी: सही नंबर, ग़लत नंबर और ग़लत इनपुट। और एक समझदारी की बात: टेस्ट से पहले टास्क्स डॉट जेसन का बैकअप लिया, और बाद में रिस्टोर कर दिया।",
+    "english": "Feature ready! Claude explains what changed, plus the test results: a valid number, a wrong number and bad input. A smart touch: it backed up tasks.json before testing and restored it afterwards."
    },
    {
     "id": "pl6",
@@ -815,7 +815,7 @@
     "b": [
      "dialog",
      3.7,
-     10
+     9
     ],
     "hinglish": "Ab kaam save karte hain. Maine bola: git repository initialize karo, aur saari files ek descriptive message ke saath commit karo. Pehle Claude git init chalana chahta hai. Yes.",
     "devanagari": "अब काम सेव करते हैं। मैंने बोला: गिट रिपॉज़िटरी इनिशियलाइज़ करो, और सारी फ़ाइलें एक डिस्क्रिप्टिव मैसेज के साथ कमिट करो। पहले क्लॉड गिट इनिट चलाना चाहता है। यस।",
@@ -826,12 +826,12 @@
     "a": [
      "dialog",
      3.7,
-     10
+     9
     ],
     "b": [
      "dialog",
      3.7,
-     11
+     10
     ],
     "zoom": [
      1.3,
@@ -847,7 +847,7 @@
     "a": [
      "dialog",
      3.7,
-     11
+     10
     ],
     "b": [
      "hold_end",
@@ -931,9 +931,9 @@
      "context_done",
      0
     ],
-    "hinglish": "Slash context: context window kitni bhari hai, ye dikhata hai. System prompt, tools, aur aapke messages ne kitne tokens liye. Yahan abhi sirf chaudah percent use hua hai.",
-    "devanagari": "स्लैश कॉन्टेक्स्ट: कॉन्टेक्स्ट विंडो कितनी भरी है, ये दिखाता है। सिस्टम प्रॉम्प्ट, टूल्स, और आपके मैसेजेस ने कितने टोकन्स लिए। यहाँ अभी सिर्फ़ चौदह परसेंट यूज़ हुआ है।",
-    "english": "/context shows how full the context window is: how many tokens the system prompt, tools and your messages use. Only 14% is used here."
+    "hinglish": "Slash context: context window kitni bhari hai, ye dikhata hai. System prompt, tools, aur aapke messages ne kitne tokens liye. Yahan abhi sirf terah percent use hua hai.",
+    "devanagari": "स्लैश कॉन्टेक्स्ट: कॉन्टेक्स्ट विंडो कितनी भरी है, ये दिखाता है। सिस्टम प्रॉम्प्ट, टूल्स, और आपके मैसेजेस ने कितने टोकन्स लिए। यहाँ अभी सिर्फ़ तेरह परसेंट यूज़ हुआ है।",
+    "english": "/context shows how full the context window is: how many tokens the system prompt, tools and your messages use. Only 13% is used here."
    },
    {
     "id": "h4",
