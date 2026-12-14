@@ -41,6 +41,10 @@ def zoom_at(t):
     return Z[-1][1:]
 
 bg = Image.open(spec["frame"]).convert("RGB")
+plain = Image.open(spec["bg"]).convert("RGB") if spec.get("bg") else None   # background without the window
+NF = spec.get("nframes") or len(fmap)
+fmap = (fmap + [fmap[-1]] * NF)[:NF]                                         # exact length for the timeline
+FADE = 0.35
 ovs = [(Image.open(p).convert("RGBA"), t0, t1) for p, t0, t1 in spec.get("overlays", [])]
 
 dec = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", f"{src_first / FPS:.4f}", "-i", spec["src"], "-frames:v",
@@ -64,6 +68,9 @@ for k, f in enumerate(fmap):
         if a > 0:
             o = ov if a >= 1 else Image.fromarray((np.asarray(ov) * [1, 1, 1, a]).astype(np.uint8), "RGBA")
             img.paste(o, (0, 0), o)
+    if plain is not None:                     # window fades/settles in at the start and out at the end
+        a = min(1.0, t / FADE, (NF - 1 - k) / FPS / FADE)
+        if a < 1: img = Image.blend(plain, img, max(0.0, a))
     enc.stdin.write(img.tobytes())
 enc.stdin.close(); enc.wait(); dec.kill()
 print(out, len(fmap) / FPS, "s")

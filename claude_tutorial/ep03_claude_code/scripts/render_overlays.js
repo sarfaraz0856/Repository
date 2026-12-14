@@ -8,7 +8,7 @@ const [jobsFile, outDir] = process.argv.slice(2);
   for (const j of jobs) {
     await page.goto('file://' + path.resolve(__dirname, '../graphics/term_frame.html') + '?' + j.q);
     await page.evaluate(() => document.fonts.ready);
-    await page.screenshot({ path: path.join(outDir, j.name), omitBackground: !j.q.startsWith('mode=frame') });
+    await page.screenshot({ path: path.join(outDir, j.name), omitBackground: !(j.q.startsWith('mode=frame') || j.q.startsWith('mode=bg')) });
   }
   await browser.close();
 })();

@@ -94,11 +94,14 @@ for _ in range(8):
     key("BTab"); time.sleep(1.8)
 mark("plan_on", ok=bool(re.search(r"plan mode on", pane()))); time.sleep(3)
 def choose_manual_edits(p):
-    lines = [l for l in p.splitlines() if re.match(r"\s*(❯\s*)?\d\.", l)]
+    """In the plan-approval menu pick "Yes, manually approve edits" (so every edit is still shown to us)."""
+    menu = p[p.rfind("Would you like to proceed?"):]
+    lines = [l for l in menu.splitlines() if re.match(r"\s*(❯\s*)?\d\.", l)]
     mark("plan_options", options=[l.strip() for l in lines])
-    idx = next((i for i, l in enumerate(lines) if re.search(r"manually approve", l, re.I)), 0)
-    for _ in range(idx): key("Down"); time.sleep(0.8)
-    time.sleep(1.0); key("Enter")
+    idx = next((i for i, l in enumerate(lines) if re.search(r"manually approve", l, re.I)), 1)
+    cur = next((i for i, l in enumerate(lines) if "❯" in l), 0)
+    for _ in range(idx - cur): key("Down"); time.sleep(0.9)
+    time.sleep(1.2); key("Enter")
 prompt("add a way to mark a task as done from the command line, for example: python3 app.py done 2", hold=12, choice=choose_manual_edits, think=9.0)
 mark("bang_run"); type_("!"); time.sleep(0.8); type_("python3 app.py done 2"); time.sleep(0.5); key("Enter"); time.sleep(3)
 answer_dialogs_until_idle(); time.sleep(5)
@@ -116,8 +119,7 @@ prompt("show me the commit history", hold=10)
 # ---- everyday commands ----
 mark("help"); type_("/help"); time.sleep(1.4); key("Enter"); time.sleep(9); key("Escape"); time.sleep(2)
 mark("model"); type_("/model"); time.sleep(1.4); key("Enter"); time.sleep(6); key("Right"); time.sleep(2.5); key("Left"); time.sleep(2.5); key("Escape"); time.sleep(2)
-mark("context"); type_("/context"); time.sleep(1.4); key("Enter"); time.sleep(12); mark("context_done")
-mark("usage"); type_("/usage"); time.sleep(1.4); key("Enter"); time.sleep(9); key("Escape"); time.sleep(2)
+mark("context"); type_("/context"); time.sleep(1.4); key("Enter"); time.sleep(14); mark("context_done")
 mark("clear"); type_("/clear"); time.sleep(1.2); key("Enter"); time.sleep(4)
 mark("exit"); type_("/exit"); time.sleep(1.2); key("Enter"); time.sleep(5)
 mark("end")

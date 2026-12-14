@@ -31,7 +31,9 @@
 <script>
 const q=new URLSearchParams(location.search), mode=q.get('mode')||'frame';
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-if(mode==='frame'){
+if(mode==='bg'){
+  document.body.innerHTML=`<div id="bg"></div>`;
+} else if(mode==='frame'){
   const [n,...r]=(q.get('chap')||'').split(' ');
   document.body.innerHTML=`<div id="bg"></div><div id="win"><div id="bar"><i style="background:#ED6A5E"></i><i style="background:#F4BF4F"></i><i style="background:#61C554"></i>
   <span id="ttl">demo@laptop: ~/todo-app — Claude Code</span><span id="chap"><b>${esc(n)}</b>${esc(r.join(' '))}</span></div></div>`;

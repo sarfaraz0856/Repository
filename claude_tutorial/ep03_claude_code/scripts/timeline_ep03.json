@@ -1,0 +1,1436 @@
+{
+ "total": 779.131,
+ "segments": [
+  {
+   "type": "gfx",
+   "chapter": "Intro",
+   "start": 0.6,
+   "scene": "intro",
+   "end": 32.007
+  },
+  {
+   "type": "gfx",
+   "chapter": "01 What is Claude Code",
+   "start": 32.007,
+   "scene": "what",
+   "end": 77.448
+  },
+  {
+   "type": "gfx",
+   "chapter": "02 What you need",
+   "start": 77.448,
+   "scene": "need",
+   "end": 102.744
+  },
+  {
+   "type": "gfx",
+   "chapter": "03 Install",
+   "start": 102.744,
+   "scene": "install",
+   "end": 138.679
+  },
+  {
+   "type": "term",
+   "chapter": "03 Install",
+   "start": 138.679,
+   "beats": [
+    {
+     "id": "v1",
+     "a": 1.426,
+     "b": 11.165,
+     "speed": 1.0,
+     "hold": 1.277,
+     "start": 138.679,
+     "dur": 11.016,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    }
+   ],
+   "end": 149.695
+  },
+  {
+   "type": "term",
+   "chapter": "04 The demo project",
+   "start": 149.695,
+   "beats": [
+    {
+     "id": "p1",
+     "a": 11.166,
+     "b": 26.319,
+     "speed": 1.0,
+     "hold": 0.0,
+     "start": 149.695,
+     "dur": 15.153,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "p2",
+     "a": 26.319,
+     "b": 37.102,
+     "speed": 1.0,
+     "hold": 0.0,
+     "start": 164.848,
+     "dur": 10.783,
+     "zoom": [
+      1.35,
+      0,
+      760
+     ],
+     "keys": [],
+     "notes": []
+    }
+   ],
+   "end": 175.631
+  },
+  {
+   "type": "term",
+   "chapter": "05 First launch",
+   "start": 175.631,
+   "beats": [
+    {
+     "id": "f1",
+     "a": 37.102,
+     "b": 48.396,
+     "speed": 1.0,
+     "hold": 0.854,
+     "start": 175.631,
+     "dur": 12.148,
+     "zoom": null,
+     "keys": [
+      {
+       "q": "↓+Enter|Dark mode",
+       "t0": 185.008,
+       "t1": 187.208
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "f2",
+     "a": 48.396,
+     "b": 57.812,
+     "speed": 1.0,
+     "hold": 1.978,
+     "start": 187.779,
+     "dur": 11.393,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "f3",
+     "a": 57.812,
+     "b": 69.026,
+     "speed": 1.052,
+     "hold": 0.0,
+     "start": 199.172,
+     "dur": 10.661,
+     "zoom": null,
+     "keys": [
+      {
+       "q": "↓+Enter|Yes, I trust this folder",
+       "t0": 205.732,
+       "t1": 208.132
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "f4",
+     "a": 69.026,
+     "b": 81.027,
+     "speed": 1.0,
+     "hold": 1.657,
+     "start": 209.834,
+     "dur": 13.658,
+     "zoom": [
+      1.5,
+      0,
+      300
+     ],
+     "keys": [],
+     "notes": []
+    }
+   ],
+   "end": 223.491
+  },
+  {
+   "type": "term",
+   "chapter": "06 First prompt & @ files",
+   "start": 223.491,
+   "beats": [
+    {
+     "id": "q1",
+     "a": 81.027,
+     "b": 95.931,
+     "speed": 1.188,
+     "hold": 0.0,
+     "start": 223.491,
+     "dur": 12.548,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "q2",
+     "a": 95.931,
+     "b": 111.961,
+     "speed": 1.055,
+     "hold": 0.0,
+     "start": 236.039,
+     "dur": 15.19,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "q3",
+     "a": 111.962,
+     "b": 119.736,
+     "speed": 1.0,
+     "hold": 2.11,
+     "start": 251.229,
+     "dur": 9.884,
+     "zoom": null,
+     "keys": [
+      {
+       "q": "@|mention a file",
+       "t0": 251.329,
+       "t1": 253.929
+      },
+      {
+       "q": "Tab|complete the name",
+       "t0": 254.067,
+       "t1": 256.067
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "q4",
+     "a": 119.736,
+     "b": 141.286,
+     "speed": 1.291,
+     "hold": 0.0,
+     "start": 261.113,
+     "dur": 16.699,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    }
+   ],
+   "end": 277.812
+  },
+  {
+   "type": "term",
+   "chapter": "07 /init & CLAUDE.md",
+   "start": 277.812,
+   "beats": [
+    {
+     "id": "c1",
+     "a": 141.287,
+     "b": 157.621,
+     "speed": 1.0,
+     "hold": 0.0,
+     "start": 277.812,
+     "dur": 16.334,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "c2",
+     "a": 157.621,
+     "b": 169.622,
+     "speed": 1.0,
+     "hold": 1.657,
+     "start": 294.146,
+     "dur": 13.658,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "c3",
+     "a": 169.622,
+     "b": 188.916,
+     "speed": 1.3,
+     "hold": 0.0,
+     "start": 307.804,
+     "dur": 14.841,
+     "zoom": null,
+     "keys": [
+      {
+       "q": "!|run a shell command yourself",
+       "t0": 307.881,
+       "t1": 310.481
+      }
+     ],
+     "notes": []
+    }
+   ],
+   "end": 322.645
+  },
+  {
+   "type": "gfx",
+   "chapter": "08 Permission modes",
+   "start": 322.645,
+   "scene": "modes",
+   "end": 370.424
+  },
+  {
+   "type": "term",
+   "chapter": "08 Permission modes",
+   "start": 370.424,
+   "beats": [
+    {
+     "id": "md1",
+     "a": 188.916,
+     "b": 195.533,
+     "speed": 1.0,
+     "hold": 0.0,
+     "start": 370.424,
+     "dur": 6.617,
+     "zoom": [
+      1.6,
+      0,
+      1000
+     ],
+     "keys": [
+      {
+       "q": "Shift+Tab",
+       "t0": 370.433,
+       "t1": 372.233
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "md2",
+     "a": 195.533,
+     "b": 201.342,
+     "speed": 1.0,
+     "hold": 0.0,
+     "start": 377.04,
+     "dur": 5.809,
+     "zoom": [
+      1.6,
+      0,
+      1000
+     ],
+     "keys": [
+      {
+       "q": "Shift+Tab",
+       "t0": 376.24,
+       "t1": 378.04
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "md3",
+     "a": 201.342,
+     "b": 207.153,
+     "speed": 1.162,
+     "hold": 0.0,
+     "start": 382.85,
+     "dur": 5.001,
+     "zoom": [
+      1.6,
+      0,
+      1000
+     ],
+     "keys": [
+      {
+       "q": "Shift+Tab",
+       "t0": 382.161,
+       "t1": 383.961
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "md4",
+     "a": 207.153,
+     "b": 212.965,
+     "speed": 1.162,
+     "hold": 0.0,
+     "start": 387.851,
+     "dur": 5.001,
+     "zoom": [
+      1.6,
+      0,
+      1000
+     ],
+     "keys": [
+      {
+       "q": "Shift+Tab",
+       "t0": 387.162,
+       "t1": 388.962
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "md5",
+     "a": 212.965,
+     "b": 220.475,
+     "speed": 1.0,
+     "hold": 0.109,
+     "start": 392.852,
+     "dur": 7.62,
+     "zoom": [
+      1.6,
+      0,
+      1000
+     ],
+     "keys": [
+      {
+       "q": "Shift+Tab",
+       "t0": 392.052,
+       "t1": 393.852
+      }
+     ],
+     "notes": []
+    }
+   ],
+   "end": 400.471
+  },
+  {
+   "type": "gfx",
+   "chapter": "09 How it works",
+   "start": 400.471,
+   "scene": "loop",
+   "end": 437.538
+  },
+  {
+   "type": "term",
+   "chapter": "10 Fix a real bug",
+   "start": 437.538,
+   "beats": [
+    {
+     "id": "b1",
+     "a": 220.475,
+     "b": 230.683,
+     "speed": 1.0,
+     "hold": 0.808,
+     "start": 437.538,
+     "dur": 11.016,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "b2",
+     "a": 230.683,
+     "b": 237.394,
+     "speed": 1.0,
+     "hold": 5.059,
+     "start": 448.554,
+     "dur": 11.771,
+     "zoom": [
+      1.35,
+      0,
+      760
+     ],
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "b3",
+     "a": 237.394,
+     "b": 247.813,
+     "speed": 1.0,
+     "hold": 1.352,
+     "start": 460.325,
+     "dur": 11.771,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "b4",
+     "a": 247.813,
+     "b": 271.055,
+     "speed": 1.6,
+     "hold": 0.0,
+     "start": 472.096,
+     "dur": 14.526,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    }
+   ],
+   "end": 486.622
+  },
+  {
+   "type": "term",
+   "chapter": "11 Plan mode",
+   "start": 486.622,
+   "beats": [
+    {
+     "id": "pl1",
+     "a": 271.055,
+     "b": 289.804,
+     "speed": 1.176,
+     "hold": 0.0,
+     "start": 486.622,
+     "dur": 15.944,
+     "zoom": null,
+     "keys": [
+      {
+       "q": "Shift+Tab|plan mode",
+       "t0": 489.635,
+       "t1": 492.235
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "pl2",
+     "a": 289.804,
+     "b": 310.387,
+     "speed": 1.3,
+     "hold": 0.0,
+     "start": 502.566,
+     "dur": 15.833,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "pl3",
+     "a": 310.387,
+     "b": 326.526,
+     "speed": 1.148,
+     "hold": 0.0,
+     "start": 518.399,
+     "dur": 14.058,
+     "zoom": null,
+     "keys": [
+      {
+       "q": "↓+Enter|Yes, manually approve edits",
+       "t0": 518.836,
+       "t1": 521.436
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "pl4",
+     "a": 326.526,
+     "b": 359.167,
+     "speed": 2.2,
+     "hold": 0.0,
+     "start": 532.457,
+     "dur": 14.837,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "pl5",
+     "a": 359.167,
+     "b": 379.126,
+     "speed": 1.3,
+     "hold": 0.0,
+     "start": 547.294,
+     "dur": 15.353,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "pl6",
+     "a": 379.127,
+     "b": 403.76,
+     "speed": 1.6,
+     "hold": 0.0,
+     "start": 562.647,
+     "dur": 15.396,
+     "zoom": null,
+     "keys": [
+      {
+       "q": "!|run it yourself",
+       "t0": 562.709,
+       "t1": 565.109
+      }
+     ],
+     "notes": []
+    }
+   ],
+   "end": 578.042
+  },
+  {
+   "type": "term",
+   "chapter": "12 Rewind",
+   "start": 578.042,
+   "beats": [
+    {
+     "id": "r1",
+     "a": 406.161,
+     "b": 412.761,
+     "speed": 1.0,
+     "hold": 0.642,
+     "start": 578.042,
+     "dur": 7.242,
+     "zoom": null,
+     "keys": [
+      {
+       "q": "Esc+Esc|rewind",
+       "t0": 578.642,
+       "t1": 581.042
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "r2",
+     "a": 412.761,
+     "b": 424.64,
+     "speed": 1.0,
+     "hold": 0.0,
+     "start": 585.285,
+     "dur": 11.88,
+     "zoom": null,
+     "keys": [
+      {
+       "q": "↑+↓|pick a checkpoint",
+       "t0": 585.285,
+       "t1": 590.785
+      },
+      {
+       "q": "Esc|close",
+       "t0": 593.065,
+       "t1": 594.665
+      }
+     ],
+     "notes": []
+    }
+   ],
+   "end": 597.165
+  },
+  {
+   "type": "term",
+   "chapter": "13 Git commit",
+   "start": 597.165,
+   "beats": [
+    {
+     "id": "g1",
+     "a": 425.141,
+     "b": 438.7,
+     "speed": 1.15,
+     "hold": 0.0,
+     "start": 597.165,
+     "dur": 11.793,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "g2",
+     "a": 438.7,
+     "b": 445.922,
+     "speed": 1.0,
+     "hold": 0.02,
+     "start": 608.958,
+     "dur": 7.242,
+     "zoom": [
+      1.3,
+      0,
+      700
+     ],
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "g3",
+     "a": 445.922,
+     "b": 463.962,
+     "speed": 1.6,
+     "hold": 0.0,
+     "start": 616.2,
+     "dur": 11.275,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "g4",
+     "a": 463.963,
+     "b": 485.277,
+     "speed": 1.5,
+     "hold": 0.0,
+     "start": 627.475,
+     "dur": 14.209,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    }
+   ],
+   "end": 641.685
+  },
+  {
+   "type": "term",
+   "chapter": "14 Useful commands",
+   "start": 641.685,
+   "beats": [
+    {
+     "id": "h1",
+     "a": 485.278,
+     "b": 498.111,
+     "speed": 1.204,
+     "hold": 0.0,
+     "start": 641.685,
+     "dur": 10.661,
+     "zoom": [
+      1.35,
+      0,
+      300
+     ],
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "h2",
+     "a": 498.111,
+     "b": 513.044,
+     "speed": 1.19,
+     "hold": 0.0,
+     "start": 652.346,
+     "dur": 12.548,
+     "zoom": null,
+     "keys": [
+      {
+       "q": "→+←|effort",
+       "t0": 658.564,
+       "t1": 663.564
+      }
+     ],
+     "notes": []
+    },
+    {
+     "id": "h3",
+     "a": 513.044,
+     "b": 529.081,
+     "speed": 1.25,
+     "hold": 0.0,
+     "start": 664.894,
+     "dur": 12.83,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    },
+    {
+     "id": "h4",
+     "a": 529.082,
+     "b": 541.403,
+     "speed": 1.0,
+     "hold": 0.0,
+     "start": 677.724,
+     "dur": 12.32,
+     "zoom": null,
+     "keys": [],
+     "notes": []
+    }
+   ],
+   "end": 690.044
+  },
+  {
+   "type": "gfx",
+   "chapter": "15 Best practices",
+   "start": 690.044,
+   "scene": "tips",
+   "end": 727.561
+  },
+  {
+   "type": "gfx",
+   "chapter": "16 Cheat sheet",
+   "start": 727.561,
+   "scene": "keys",
+   "end": 754.744
+  },
+  {
+   "type": "gfx",
+   "chapter": "Outro",
+   "start": 754.744,
+   "scene": "outro",
+   "end": 778.531
+  }
+ ],
+ "timings": [
+  {
+   "id": "i1",
+   "hinglish": "Namaste doston! Aaj ke video mein hum seekhenge Claude Code. Ye Anthropic ka AI coding agent hai, jo seedha aapke computer par, aapke project ke andar kaam karta hai.",
+   "devanagari": "नमस्ते दोस्तों! आज के वीडियो में हम सीखेंगे क्लॉड कोड। ये एंथ्रोपिक का AI कोडिंग एजेंट है, जो सीधा आपके कंप्यूटर पर, आपके प्रोजेक्ट के अंदर काम करता है।",
+   "english": "Hello friends! Today we learn Claude Code, Anthropic's AI coding agent that works right on your computer, inside your project.",
+   "chapter": "Intro",
+   "start": 0.6,
+   "end": 11.993,
+   "target": 10.94
+  },
+  {
+   "id": "i2",
+   "hinglish": "Main aapko ek asli session dikhaunga, shuru se aakhir tak: install, pehla prompt, at the rate se files, slash init, aur permission modes.",
+   "devanagari": "मैं आपको एक असली सेशन दिखाऊँगा, शुरू से आख़िर तक: इंस्टॉल, पहला प्रॉम्प्ट, ऐट द रेट से फ़ाइलें, स्लैश इनिट, और परमिशन मोड्स।",
+   "english": "I'll show you a real session from start to finish: install, the first prompt, @ files, /init and permission modes.",
+   "chapter": "Intro",
+   "start": 11.993,
+   "end": 21.123,
+   "target": 8.68
+  },
+  {
+   "id": "i3",
+   "hinglish": "Phir ek asli bug fix, Plan mode se naya feature, rewind, Git commit, aur end mein zaroori commands aur tips. Video end tak zaroor dekhna!",
+   "devanagari": "फिर एक असली बग फ़िक्स, प्लान मोड से नया फ़ीचर, रिवाइंड, गिट कमिट, और एंड में ज़रूरी कमांड्स और टिप्स। वीडियो एंड तक ज़रूर देखना!",
+   "english": "Then a real bug fix, a new feature with Plan mode, rewind, a Git commit, and finally the key commands and tips. Watch till the end!",
+   "chapter": "Intro",
+   "start": 21.123,
+   "end": 31.007,
+   "target": 9.43
+  },
+  {
+   "id": "w1",
+   "hinglish": "Sabse pehle samajhte hain, Claude Code hai kya? Simple bhasha mein, ye ek AI coding agent hai jo aapke project ke andar baith kar kaam karta hai.",
+   "devanagari": "सबसे पहले समझते हैं, क्लॉड कोड है क्या? सिंपल भाषा में, ये एक AI कोडिंग एजेंट है जो आपके प्रोजेक्ट के अंदर बैठ कर काम करता है।",
+   "english": "First, what is Claude Code? Simply put, it's an AI coding agent that works from inside your project.",
+   "chapter": "01 What is Claude Code",
+   "start": 32.007,
+   "end": 42.645,
+   "target": 10.19
+  },
+  {
+   "id": "w2",
+   "hinglish": "Normal Claude chat mein aap code copy karke paste karte ho, Claude changes suggest karta hai, aur phir aap khud wo code wapas laga kar chalate ho.",
+   "devanagari": "नॉर्मल क्लॉड चैट में आप कोड कॉपी करके पेस्ट करते हो, क्लॉड चेंजेस सजेस्ट करता है, और फिर आप ख़ुद वो कोड वापस लगा कर चलाते हो।",
+   "english": "In normal Claude chat you paste your code in, Claude suggests changes, and you put them back and run them yourself.",
+   "chapter": "01 What is Claude Code",
+   "start": 42.645,
+   "end": 53.284,
+   "target": 10.19
+  },
+  {
+   "id": "w3",
+   "hinglish": "Claude Code mein ye sab Claude khud karta hai. Wo aapki files khud padhta hai, code edit karta hai, commands chalata hai, aur result check karke aapko batata hai.",
+   "devanagari": "क्लॉड कोड में ये सब क्लॉड ख़ुद करता है। वो आपकी फ़ाइलें ख़ुद पढ़ता है, कोड एडिट करता है, कमांड्स चलाता है, और रिज़ल्ट चेक करके आपको बताता है।",
+   "english": "In Claude Code, Claude does it all: it reads your files, edits code, runs commands, checks the result and reports back.",
+   "chapter": "01 What is Claude Code",
+   "start": 53.284,
+   "end": 64.677,
+   "target": 10.94
+  },
+  {
+   "id": "w4",
+   "hinglish": "Aur sabse zaroori, file badalne ya command chalane se pehle wo permission maangta hai. Ye terminal, VS Code, JetBrains, desktop app aur web par milta hai. Aaj hum terminal dekhenge.",
+   "devanagari": "और सबसे ज़रूरी, फ़ाइल बदलने या कमांड चलाने से पहले वो परमिशन माँगता है। ये टर्मिनल, VS कोड, जेटब्रेन्स, डेस्कटॉप ऐप और वेब पर मिलता है। आज हम टर्मिनल देखेंगे।",
+   "english": "Most importantly, it asks permission before changing a file or running a command. It's available in the terminal, VS Code, JetBrains, the desktop app and the web. Today: the terminal.",
+   "chapter": "01 What is Claude Code",
+   "start": 64.677,
+   "end": 76.448,
+   "target": 11.32
+  },
+  {
+   "id": "n1",
+   "hinglish": "Shuru karne se pehle do cheezein chahiye. Pehli, ek account: Claude ka Pro, Max, Ultra, Team ya Enterprise plan, ya phir Claude Console ka API account. Dhyan rahe, free plan mein Claude Code nahi milta.",
+   "devanagari": "शुरू करने से पहले दो चीज़ें चाहिए। पहली, एक अकाउंट: क्लॉड का प्रो, मैक्स, अल्ट्रा, टीम या एंटरप्राइज़ प्लान, या फिर क्लॉड कंसोल का API अकाउंट। ध्यान रहे, फ़्री प्लान में क्लॉड कोड नहीं मिलता।",
+   "english": "You need two things. First, an account: a Claude Pro, Max, Ultra, Team or Enterprise plan, or a Claude Console API account. Note: the free plan doesn't include Claude Code.",
+   "chapter": "02 What you need",
+   "start": 77.448,
+   "end": 91.106,
+   "target": 13.21
+  },
+  {
+   "id": "n2",
+   "hinglish": "Doosri, ek computer: Windows 10 ya 11, macOS 13 ya usse naya, ya Ubuntu jaisa Linux, aur kam se kam 4 GB RAM. Bas itna kaafi hai.",
+   "devanagari": "दूसरी, एक कंप्यूटर: विंडोज़ 10 या 11, macOS 13 या उससे नया, या उबंटू जैसा लिनक्स, और कम से कम 4 GB रैम। बस इतना काफ़ी है।",
+   "english": "Second, a computer: Windows 10 or 11, macOS 13 or newer, or Linux such as Ubuntu, with at least 4 GB of RAM. That's all.",
+   "chapter": "02 What you need",
+   "start": 91.106,
+   "end": 101.744,
+   "target": 10.19
+  },
+  {
+   "id": "in1",
+   "hinglish": "Ab install karte hain. Windows par PowerShell kholo, ye ek line wala command paste karo aur Enter dabao. Ye Anthropic ki official site se Claude Code install kar deta hai.",
+   "devanagari": "अब इंस्टॉल करते हैं। विंडोज़ पर पावरशेल खोलो, ये एक लाइन वाला कमांड पेस्ट करो और एंटर दबाओ। ये एंथ्रोपिक की ऑफ़िशियल साइट से क्लॉड कोड इंस्टॉल कर देता है।",
+   "english": "Now let's install. On Windows, open PowerShell, paste this one-line command and press Enter. It installs Claude Code from Anthropic's official site.",
+   "chapter": "03 Install",
+   "start": 102.744,
+   "end": 114.515,
+   "target": 11.32
+  },
+  {
+   "id": "in2",
+   "hinglish": "Mac ya Linux par Terminal kholo aur ye curl wala command chalao. Bas itna hi, koi alag setup nahi chahiye.",
+   "devanagari": "मैक या लिनक्स पर टर्मिनल खोलो और ये कर्ल वाला कमांड चलाओ। बस इतना ही, कोई अलग सेटअप नहीं चाहिए।",
+   "english": "On Mac or Linux, open Terminal and run this curl command. That's it, no other setup.",
+   "chapter": "03 Install",
+   "start": 114.515,
+   "end": 122.512,
+   "target": 7.55
+  },
+  {
+   "id": "in3",
+   "hinglish": "Install ke baad check karne ke liye likho claude dash dash version. Phir apne project ke folder mein jao aur sirf claude likho. Pehli baar ye browser mein login karne ko bolega, apne Claude account se login kar lo.",
+   "devanagari": "इंस्टॉल के बाद चेक करने के लिए लिखो क्लॉड डैश डैश वर्ज़न। फिर अपने प्रोजेक्ट के फ़ोल्डर में जाओ और सिर्फ़ क्लॉड लिखो। पहली बार ये ब्राउज़र में लॉगिन करने को बोलेगा, अपने क्लॉड अकाउंट से लॉगिन कर लो।",
+   "english": "To check, type claude --version. Then go to your project folder and just type claude. The first time, it asks you to log in through the browser with your Claude account.",
+   "chapter": "03 Install",
+   "start": 122.512,
+   "end": 137.679,
+   "target": 14.72
+  },
+  {
+   "id": "v1",
+   "hinglish": "Ab asli terminal par chalte hain. Yahan Claude Code pehle se install hai. claude dash dash version chalaya, aur ye raha version: 2.1.346. Matlab installation bilkul sahi hai.",
+   "devanagari": "अब असली टर्मिनल पर चलते हैं। यहाँ क्लॉड कोड पहले से इंस्टॉल है। क्लॉड डैश डैश वर्ज़न चलाया, और ये रहा वर्ज़न: 2.1.346। मतलब इंस्टॉलेशन बिल्कुल सही है।",
+   "english": "Now to a real terminal. Claude Code is already installed here. I ran claude --version and there it is: 2.1.346. The installation works.",
+   "chapter": "03 Install",
+   "start": 138.679,
+   "end": 149.695,
+   "target": 10.57
+  },
+  {
+   "id": "p1",
+   "hinglish": "Ye hamara demo project hai, Python mein ek chhota sa todo app. ls se files dekhi: app dot py, storage dot py, tasks dot json aur README. Aur cat se app dot py ka code dekh rahe hain.",
+   "devanagari": "ये हमारा डेमो प्रोजेक्ट है, पाइथन में एक छोटा सा टूडू ऐप। ls से फ़ाइलें देखीं: ऐप डॉट पाई, स्टोरेज डॉट पाई, टास्क्स डॉट जेसन और README। और cat से ऐप डॉट पाई का कोड देख रहे हैं।",
+   "english": "This is our demo project, a small to-do app in Python. ls shows the files: app.py, storage.py, tasks.json and a README. cat shows the code of app.py.",
+   "chapter": "04 The demo project",
+   "start": 149.695,
+   "end": 164.848,
+   "target": 14.34
+  },
+  {
+   "id": "p2",
+   "hinglish": "Ab app chalate hain: python3 app dot py. Aur ye crash ho gaya! KeyError, name. Is bug ko hum thodi der mein Claude se hi fix karwayenge.",
+   "devanagari": "अब ऐप चलाते हैं: python3 ऐप डॉट पाई। और ये क्रैश हो गया! KeyError, नेम। इस बग को हम थोड़ी देर में क्लॉड से ही फ़िक्स करवाएँगे।",
+   "english": "Let's run the app: python3 app.py. And it crashes! KeyError: 'name'. We'll get Claude to fix this bug in a moment.",
+   "chapter": "04 The demo project",
+   "start": 164.848,
+   "end": 175.631,
+   "target": 10.19
+  },
+  {
+   "id": "f1",
+   "hinglish": "Screen clear karke bas likho claude, aur Enter. Pehli baar Claude Code kuch setup screens dikhata hai. Pehli hai theme, yaani text ka style. Main Dark mode choose kar raha hoon.",
+   "devanagari": "स्क्रीन क्लियर करके बस लिखो क्लॉड, और एंटर। पहली बार क्लॉड कोड कुछ सेटअप स्क्रीन्स दिखाता है। पहली है थीम, यानी टेक्स्ट का स्टाइल। मैं डार्क मोड चूज़ कर रहा हूँ।",
+   "english": "Clear the screen, type claude and press Enter. The first time, Claude Code shows a few setup screens. First the theme, the text style. I pick Dark mode.",
+   "chapter": "05 First launch",
+   "start": 175.631,
+   "end": 187.779,
+   "target": 11.7
+  },
+  {
+   "id": "f2",
+   "hinglish": "Phir security notes. Pehla, Claude galti kar sakta hai, isliye uske actions aapko review karne hain. Doosra, sirf us code par use karo jis par aap trust karte ho.",
+   "devanagari": "फिर सिक्योरिटी नोट्स। पहला, क्लॉड ग़लती कर सकता है, इसलिए उसके एक्शन्स आपको रिव्यू करने हैं। दूसरा, सिर्फ़ उस कोड पर यूज़ करो जिस पर आप ट्रस्ट करते हो।",
+   "english": "Then the security notes. One: Claude can make mistakes, so you review its actions. Two: only use it on code you trust.",
+   "chapter": "05 First launch",
+   "start": 187.779,
+   "end": 199.172,
+   "target": 10.94
+  },
+  {
+   "id": "f3",
+   "hinglish": "Ab ye poochta hai: kya aap is folder par trust karte ho? Ye hamara apna project hai, to main chunta hoon: Yes, I trust this folder.",
+   "devanagari": "अब ये पूछता है: क्या आप इस फ़ोल्डर पर ट्रस्ट करते हो? ये हमारा अपना प्रोजेक्ट है, तो मैं चुनता हूँ: यस, आई ट्रस्ट दिस फ़ोल्डर।",
+   "english": "Now it asks: do you trust this folder? It's our own project, so I choose: Yes, I trust this folder.",
+   "chapter": "05 First launch",
+   "start": 199.172,
+   "end": 209.834,
+   "target": 9.81
+  },
+  {
+   "id": "f4",
+   "hinglish": "Aur ye raha Claude Code! Upar version, model Opus 5.5, aur project ka folder. Neeche ek note hai: naye version mein Auto mode default permission mode hai. Iske baare mein aage detail mein baat karenge.",
+   "devanagari": "और ये रहा क्लॉड कोड! ऊपर वर्ज़न, मॉडल ओपस 5.5, और प्रोजेक्ट का फ़ोल्डर। नीचे एक नोट है: नए वर्ज़न में ऑटो मोड डिफ़ॉल्ट परमिशन मोड है। इसके बारे में आगे डिटेल में बात करेंगे।",
+   "english": "And here is Claude Code! At the top: the version, the model Opus 5.5 and the project folder. Below, a note: Auto mode is now the default permission mode. More on that later.",
+   "chapter": "05 First launch",
+   "start": 209.834,
+   "end": 223.491,
+   "target": 13.21
+  },
+  {
+   "id": "q1",
+   "hinglish": "Chaliye pehla sawaal poochte hain, bilkul simple English mein: what does this project do? Enter dabaya, aur Claude khud project ki files padhne laga. Maine ek bhi file attach nahi ki.",
+   "devanagari": "चलिए पहला सवाल पूछते हैं, बिल्कुल सिंपल इंग्लिश में: व्हाट डज़ दिस प्रोजेक्ट डू? एंटर दबाया, और क्लॉड ख़ुद प्रोजेक्ट की फ़ाइलें पढ़ने लगा। मैंने एक भी फ़ाइल अटैच नहीं की।",
+   "english": "Let's ask the first question in plain English: what does this project do? I press Enter and Claude starts reading the project files by itself. I didn't attach a single file.",
+   "chapter": "06 First prompt & @ files",
+   "start": 223.491,
+   "end": 236.039,
+   "target": 11.7
+  },
+  {
+   "id": "q2",
+   "hinglish": "Aur jawab dekho: ye ek chhota Python todo app hai. Har file ka kaam bataya, aur code padh kar hi bug bhi pakad liya, ki t name ki jagah t title hona chahiye. Wo bhi bina app chalaye!",
+   "devanagari": "और जवाब देखो: ये एक छोटा पाइथन टूडू ऐप है। हर फ़ाइल का काम बताया, और कोड पढ़ कर ही बग भी पकड़ लिया, कि t नेम की जगह t टाइटल होना चाहिए। वो भी बिना ऐप चलाए!",
+   "english": "Look at the answer: a small Python to-do app. It explains every file, and just by reading the code it spots the bug: t['name'] should be t['title']. Without even running the app!",
+   "chapter": "06 First prompt & @ files",
+   "start": 236.039,
+   "end": 251.229,
+   "target": 14.34
+  },
+  {
+   "id": "q3",
+   "hinglish": "Ek file ke baare mein poochna ho, to at the rate likho, naam shuru karo, aur Tab. Phir likha: explain this file in simple words.",
+   "devanagari": "एक फ़ाइल के बारे में पूछना हो, तो ऐट द रेट लिखो, नाम शुरू करो, और टैब। फिर लिखा: एक्सप्लेन दिस फ़ाइल इन सिंपल वर्ड्स।",
+   "english": "To ask about one file, type @, start the name and press Tab. Then I wrote: explain this file in simple words.",
+   "chapter": "06 First prompt & @ files",
+   "start": 251.229,
+   "end": 261.113,
+   "target": 9.43
+  },
+  {
+   "id": "q4",
+   "hinglish": "Claude ne storage dot py ko line by line samjhaya: ye file tasks ko tasks dot json mein save karti hai, aur wapas load karti hai. Aur end mein ek badhiya analogy bhi di: tasks dot json ek notebook ki tarah hai.",
+   "devanagari": "क्लॉड ने स्टोरेज डॉट पाई को लाइन बाय लाइन समझाया: ये फ़ाइल टास्क्स को टास्क्स डॉट जेसन में सेव करती है, और वापस लोड करती है। और एंड में एक बढ़िया एनालॉजी भी दी: टास्क्स डॉट जेसन एक नोटबुक की तरह है।",
+   "english": "Claude explains storage.py line by line: it saves the tasks to tasks.json and loads them back. And it ends with a nice analogy: tasks.json is like a notebook.",
+   "chapter": "06 First prompt & @ files",
+   "start": 261.113,
+   "end": 277.812,
+   "target": 15.85
+  },
+  {
+   "id": "c1",
+   "hinglish": "Ab ek bahut kaam ki command: slash init. Ye poore project ko padh kar ek CLAUDE dot md file banati hai. Auto mode on hai, isliye file likhne se pehle permission nahi maangi. Neeche likha hai: Allowed by auto mode.",
+   "devanagari": "अब एक बहुत काम की कमांड: स्लैश इनिट। ये पूरे प्रोजेक्ट को पढ़ कर एक क्लॉड डॉट एमडी फ़ाइल बनाती है। ऑटो मोड ऑन है, इसलिए फ़ाइल लिखने से पहले परमिशन नहीं माँगी। नीचे लिखा है: अलाउड बाय ऑटो मोड।",
+   "english": "Now a very useful command: /init. It reads the whole project and creates a CLAUDE.md file. Auto mode is on, so it didn't ask before writing the file; it says 'Allowed by auto mode'.",
+   "chapter": "07 /init & CLAUDE.md",
+   "start": 277.812,
+   "end": 294.146,
+   "target": 15.09
+  },
+  {
+   "id": "c2",
+   "hinglish": "CLAUDE dot md ek tarah se Claude ki project memory hai. Isme overview, app chalane ka tareeka, code ka structure aur known issues likhe hain. Har naye session mein Claude ise sabse pehle padhta hai.",
+   "devanagari": "क्लॉड डॉट एमडी एक तरह से क्लॉड की प्रोजेक्ट मेमोरी है। इसमें ओवरव्यू, ऐप चलाने का तरीक़ा, कोड का स्ट्रक्चर और नोन इश्यूज़ लिखे हैं। हर नए सेशन में क्लॉड इसे सबसे पहले पढ़ता है।",
+   "english": "CLAUDE.md is like Claude's project memory: an overview, how to run the app, the code structure and known issues. Claude reads it first in every new session.",
+   "chapter": "07 /init & CLAUDE.md",
+   "start": 294.146,
+   "end": 307.804,
+   "target": 13.21
+  },
+  {
+   "id": "c3",
+   "hinglish": "File dekhni ho to exclamation lagao. Isse aap khud ek normal shell command chala sakte ho, jaise cat CLAUDE dot md. Aur dekho, Claude ne output padh kar khud hi offer kiya: bug fix kar doon?",
+   "devanagari": "फ़ाइल देखनी हो तो एक्सक्लेमेशन लगाओ। इससे आप ख़ुद एक नॉर्मल शेल कमांड चला सकते हो, जैसे cat क्लॉड डॉट एमडी। और देखो, क्लॉड ने आउटपुट पढ़ कर ख़ुद ही ऑफ़र किया: बग फ़िक्स कर दूँ?",
+   "english": "To view the file, start with an exclamation mark: you run a normal shell command yourself, like cat CLAUDE.md. And Claude read the output and offered: shall I fix the bug?",
+   "chapter": "07 /init & CLAUDE.md",
+   "start": 307.804,
+   "end": 322.645,
+   "target": 13.58
+  },
+  {
+   "id": "m1",
+   "hinglish": "Ab ek bahut zaroori cheez, permission modes. Ye decide karte hain ki Claude bina pooche kya kar sakta hai. Shift aur Tab dabakar aap mode badal sakte ho.",
+   "devanagari": "अब एक बहुत ज़रूरी चीज़, परमिशन मोड्स। ये डिसाइड करते हैं कि क्लॉड बिना पूछे क्या कर सकता है। शिफ़्ट और टैब दबाकर आप मोड बदल सकते हो।",
+   "english": "Now something very important: permission modes. They decide what Claude may do without asking. Press Shift+Tab to switch modes.",
+   "chapter": "08 Permission modes",
+   "start": 322.645,
+   "end": 333.661,
+   "target": 10.57
+  },
+  {
+   "id": "m2",
+   "hinglish": "Manual mode mein Claude har file edit aur har command se pehle aapse poochta hai. Beginners ke liye ye sabse safe hai.",
+   "devanagari": "मैनुअल मोड में क्लॉड हर फ़ाइल एडिट और हर कमांड से पहले आपसे पूछता है। बिगिनर्स के लिए ये सबसे सेफ़ है।",
+   "english": "In Manual mode, Claude asks before every file edit and every command. It's the safest for beginners.",
+   "chapter": "08 Permission modes",
+   "start": 333.661,
+   "end": 342.413,
+   "target": 8.3
+  },
+  {
+   "id": "m3",
+   "hinglish": "Accept edits mode mein wo files khud edit kar leta hai, lekin risky commands ke liye phir bhi poochta hai.",
+   "devanagari": "एक्सेप्ट एडिट्स मोड में वो फ़ाइलें ख़ुद एडिट कर लेता है, लेकिन रिस्की कमांड्स के लिए फिर भी पूछता है।",
+   "english": "In Accept edits mode it edits files on its own, but still asks before risky commands.",
+   "chapter": "08 Permission modes",
+   "start": 342.413,
+   "end": 350.41,
+   "target": 7.55
+  },
+  {
+   "id": "m4",
+   "hinglish": "Plan mode mein Claude sirf padhta hai aur plan banata hai, kuch bhi change nahi karta.",
+   "devanagari": "प्लान मोड में क्लॉड सिर्फ़ पढ़ता है और प्लान बनाता है, कुछ भी चेंज नहीं करता।",
+   "english": "In Plan mode, Claude only reads and makes a plan; it changes nothing.",
+   "chapter": "08 Permission modes",
+   "start": 350.41,
+   "end": 356.898,
+   "target": 6.04
+  },
+  {
+   "id": "m5",
+   "hinglish": "Aur Auto mode mein ek alag safety classifier aapki jagah actions ko check karta hai. Meri salah hai, shuru mein Manual mode use karo, aur har request padh kar hi Enter dabao.",
+   "devanagari": "और ऑटो मोड में एक अलग सेफ़्टी क्लासिफ़ायर आपकी जगह एक्शन्स को चेक करता है। मेरी सलाह है, शुरू में मैनुअल मोड यूज़ करो, और हर रिक्वेस्ट पढ़ कर ही एंटर दबाओ।",
+   "english": "And in Auto mode, a separate safety classifier checks actions for you. My advice: start in Manual mode and read every request before pressing Enter.",
+   "chapter": "08 Permission modes",
+   "start": 356.898,
+   "end": 369.424,
+   "target": 12.08
+  },
+  {
+   "id": "md1",
+   "hinglish": "Ab asli terminal mein. Shift Tab dabaya, aur neeche likha aa gaya: manual mode on.",
+   "devanagari": "अब असली टर्मिनल में। शिफ़्ट टैब दबाया, और नीचे लिखा आ गया: मैनुअल मोड ऑन।",
+   "english": "Now in the real terminal. Shift+Tab, and the status line says: manual mode on.",
+   "chapter": "08 Permission modes",
+   "start": 370.424,
+   "end": 377.04,
+   "target": 5.66
+  },
+  {
+   "id": "md2",
+   "hinglish": "Phir se Shift Tab: accept edits on. Ab files bina pooche edit hongi.",
+   "devanagari": "फिर से शिफ़्ट टैब: एक्सेप्ट एडिट्स ऑन। अब फ़ाइलें बिना पूछे एडिट होंगी।",
+   "english": "Shift+Tab again: accept edits on. Now files get edited without asking.",
+   "chapter": "08 Permission modes",
+   "start": 377.04,
+   "end": 382.85,
+   "target": 4.91
+  },
+  {
+   "id": "md3",
+   "hinglish": "Ek baar aur: plan mode on. Ab Claude sirf plan banayega.",
+   "devanagari": "एक बार और: प्लान मोड ऑन। अब क्लॉड सिर्फ़ प्लान बनाएगा।",
+   "english": "Once more: plan mode on. Now Claude only plans.",
+   "chapter": "08 Permission modes",
+   "start": 382.85,
+   "end": 387.851,
+   "target": 4.15
+  },
+  {
+   "id": "md4",
+   "hinglish": "Aur ab auto mode on, jo is version mein default hai.",
+   "devanagari": "और अब ऑटो मोड ऑन, जो इस वर्ज़न में डिफ़ॉल्ट है।",
+   "english": "And now auto mode on, the default in this version.",
+   "chapter": "08 Permission modes",
+   "start": 387.851,
+   "end": 392.852,
+   "target": 4.15
+  },
+  {
+   "id": "md5",
+   "hinglish": "Aur wapas manual mode. Bug fix ke liye hum Manual mode mein hi rahenge, taaki har step dekh sakein.",
+   "devanagari": "और वापस मैनुअल मोड। बग फ़िक्स के लिए हम मैनुअल मोड में ही रहेंगे, ताकि हर स्टेप देख सकें।",
+   "english": "And back to manual mode. For the bug fix we stay in Manual mode, so we can see every step.",
+   "chapter": "08 Permission modes",
+   "start": 392.852,
+   "end": 400.471,
+   "target": 7.17
+  },
+  {
+   "id": "l1",
+   "hinglish": "Ab samjho Claude Code andar se kaam kaise karta hai. Ise kehte hain agentic loop. Pehle wo context ikattha karta hai: files padhta hai aur code search karta hai.",
+   "devanagari": "अब समझो क्लॉड कोड अंदर से काम कैसे करता है। इसे कहते हैं एजेंटिक लूप। पहले वो कॉन्टेक्स्ट इकट्ठा करता है: फ़ाइलें पढ़ता है और कोड सर्च करता है।",
+   "english": "Now, how does Claude Code work inside? It's called the agentic loop. First it gathers context: it reads files and searches the code.",
+   "chapter": "09 How it works",
+   "start": 400.471,
+   "end": 411.865,
+   "target": 10.94
+  },
+  {
+   "id": "l2",
+   "hinglish": "Phir action leta hai, jaise file edit ya command. Aur phir result verify karta hai, app ya tests chala kar. Kuch galat nikla, to loop dobara chalta hai.",
+   "devanagari": "फिर एक्शन लेता है, जैसे फ़ाइल एडिट या कमांड। और फिर रिज़ल्ट वेरीफ़ाई करता है, ऐप या टेस्ट्स चला कर। कुछ ग़लत निकला, तो लूप दोबारा चलता है।",
+   "english": "Then it takes action, like an edit or a command, and verifies the result by running the app or the tests. If something is wrong, the loop runs again.",
+   "chapter": "09 How it works",
+   "start": 411.865,
+   "end": 422.881,
+   "target": 10.57
+  },
+  {
+   "id": "l3",
+   "hinglish": "Iske liye Claude ke paas tools hote hain: files padhna aur badalna, search, shell commands, web search, aur code intelligence. Aur control hamesha aapke haath mein hai. Escape dabao, aur Claude wahin ruk jaata hai.",
+   "devanagari": "इसके लिए क्लॉड के पास टूल्स होते हैं: फ़ाइलें पढ़ना और बदलना, सर्च, शेल कमांड्स, वेब सर्च, और कोड इंटेलिजेंस। और कंट्रोल हमेशा आपके हाथ में है। एस्केप दबाओ, और क्लॉड वहीं रुक जाता है।",
+   "english": "For this Claude has tools: reading and editing files, search, shell commands, web search and code intelligence. And you're always in control: press Escape and Claude stops right there.",
+   "chapter": "09 How it works",
+   "start": 422.881,
+   "end": 436.538,
+   "target": 13.21
+  },
+  {
+   "id": "b1",
+   "hinglish": "Ab asli kaam. Maine likha: app KeyError se crash hota hai, bug dhoondo, fix karo, aur app chala kar confirm karo. Check karne ka tareeka bhi bata diya.",
+   "devanagari": "अब असली काम। मैंने लिखा: ऐप KeyError से क्रैश होता है, बग ढूँढो, फ़िक्स करो, और ऐप चला कर कन्फ़र्म करो। चेक करने का तरीक़ा भी बता दिया।",
+   "english": "Now the real work. I wrote: the app crashes with a KeyError; find the bug, fix it, and run the app to confirm. I also told it how to check.",
+   "chapter": "10 Fix a real bug",
+   "start": 437.538,
+   "end": 448.554,
+   "target": 10.57
+  },
+  {
+   "id": "b2",
+   "hinglish": "Claude ne file padhi aur edit dikhaya. Laal line purani, hari line nayi: name ki jagah title. Manual mode mein ye poochta hai, to main padh kar Yes karta hoon.",
+   "devanagari": "क्लॉड ने फ़ाइल पढ़ी और एडिट दिखाया। लाल लाइन पुरानी, हरी लाइन नई: नेम की जगह टाइटल। मैनुअल मोड में ये पूछता है, तो मैं पढ़ कर यस करता हूँ।",
+   "english": "Claude read the file and shows the edit: red is old, green is new: 'title' instead of 'name'. In Manual mode it asks, so I read it and say Yes.",
+   "chapter": "10 Fix a real bug",
+   "start": 448.554,
+   "end": 460.325,
+   "target": 11.32
+  },
+  {
+   "id": "b3",
+   "hinglish": "Edit ho gaya, aur CLAUDE dot md ka purana bug note bhi update hua. Ek plugin suggestion aaya, abhi Not now. Ab confirm karne ke liye app chalana hai. Yes.",
+   "devanagari": "एडिट हो गया, और क्लॉड डॉट एमडी का पुराना बग नोट भी अपडेट हुआ। एक प्लगइन सजेशन आया, अभी नॉट नाउ। अब कन्फ़र्म करने के लिए ऐप चलाना है। यस।",
+   "english": "Edit done, and the old bug note in CLAUDE.md is updated too. A plugin suggestion appears: Not now. Now it wants to run the app to confirm. Yes.",
+   "chapter": "10 Fix a real bug",
+   "start": 460.325,
+   "end": 472.096,
+   "target": 11.32
+  },
+  {
+   "id": "b4",
+   "hinglish": "Aur result: crash fix ho gaya, app ab dono tasks dikha raha hai. Claude ne saaf bataya ki bug kya tha, aur kya badla. Yahi hai agentic loop: padho, badlo, aur verify karo.",
+   "devanagari": "और रिज़ल्ट: क्रैश फ़िक्स हो गया, ऐप अब दोनों टास्क्स दिखा रहा है। क्लॉड ने साफ़ बताया कि बग क्या था, और क्या बदला। यही है एजेंटिक लूप: पढ़ो, बदलो, और वेरीफ़ाई करो।",
+   "english": "The result: the crash is fixed and the app lists both tasks. Claude clearly explains what the bug was and what changed. That's the agentic loop: read, change, verify.",
+   "chapter": "10 Fix a real bug",
+   "start": 472.096,
+   "end": 486.622,
+   "target": 12.45
+  },
+  {
+   "id": "pl1",
+   "hinglish": "Ab ek naya feature banwate hain, lekin is baar Plan mode mein. Shift Tab se plan mode on kiya. Aur likha: command line se task ko done mark karne ka tareeka add karo, jaise python3 app dot py done 2.",
+   "devanagari": "अब एक नया फ़ीचर बनवाते हैं, लेकिन इस बार प्लान मोड में। शिफ़्ट टैब से प्लान मोड ऑन किया। और लिखा: कमांड लाइन से टास्क को डन मार्क करने का तरीक़ा ऐड करो, जैसे python3 ऐप डॉट पाई डन 2।",
+   "english": "Now a new feature, this time in Plan mode. Shift+Tab to turn plan mode on, and I write: add a way to mark a task as done from the command line, for example python3 app.py done 2.",
+   "chapter": "11 Plan mode",
+   "start": 486.622,
+   "end": 502.566,
+   "target": 15.09
+  },
+  {
+   "id": "pl2",
+   "hinglish": "Plan mode mein Claude koi file nahi badalta. Pehle code padhta hai, aur phir pura plan dikhata hai: kaunsa function add hoga, arguments kaise handle honge, CLAUDE dot md mein kya badlega, aur wo kaise test karega.",
+   "devanagari": "प्लान मोड में क्लॉड कोई फ़ाइल नहीं बदलता। पहले कोड पढ़ता है, और फिर पूरा प्लान दिखाता है: कौनसा फ़ंक्शन ऐड होगा, आर्गुमेंट्स कैसे हैंडल होंगे, क्लॉड डॉट एमडी में क्या बदलेगा, और वो कैसे टेस्ट करेगा।",
+   "english": "In Plan mode Claude changes no files. It reads the code and shows the full plan: which function it adds, how arguments are handled, what changes in CLAUDE.md, and how it will test.",
+   "chapter": "11 Plan mode",
+   "start": 502.566,
+   "end": 518.399,
+   "target": 13.96
+  },
+  {
+   "id": "pl3",
+   "hinglish": "Plan theek laga, to maine chuna: Yes, manually approve edits, taaki har badlaav main khud dekh sakoon. Ab Claude code likh raha hai, aur poochta hai: kya app dot py ko update kar doon? Yes.",
+   "devanagari": "प्लान ठीक लगा, तो मैंने चुना: यस, मैनुअली अप्रूव एडिट्स, ताकि हर बदलाव मैं ख़ुद देख सकूँ। अब क्लॉड कोड लिख रहा है, और पूछता है: क्या ऐप डॉट पाई को अपडेट कर दूँ? यस।",
+   "english": "The plan looks good, so I choose 'Yes, manually approve edits' to see every change myself. Now Claude writes the code and asks: update app.py? Yes.",
+   "chapter": "11 Plan mode",
+   "start": 518.399,
+   "end": 532.457,
+   "target": 13.21
+  },
+  {
+   "id": "pl4",
+   "hinglish": "Phir CLAUDE dot md mein naye command ki jaankari jodi. Aur end mein Claude khud test chala raha hai: sahi number, galat number, galat input, sab check. Ye command bhi pehle permission maang raha hai.",
+   "devanagari": "फिर क्लॉड डॉट एमडी में नए कमांड की जानकारी जोड़ी। और एंड में क्लॉड ख़ुद टेस्ट चला रहा है: सही नंबर, ग़लत नंबर, ग़लत इनपुट, सब चेक। ये कमांड भी पहले परमिशन माँग रहा है।",
+   "english": "Then it adds the new command to CLAUDE.md. Finally Claude runs its own tests: a valid number, a wrong number, bad input, all checked. This command also asks for permission first.",
+   "chapter": "11 Plan mode",
+   "start": 532.457,
+   "end": 547.294,
+   "target": 13.21
+  },
+  {
+   "id": "pl5",
+   "hinglish": "Feature tayyar! Claude ne bataya kya badla, aur error cases ki ek table bhi di. Aur ek samajhdaari ki baat: test ke liye tasks dot json ka backup liya, aur baad mein wapas restore kar diya.",
+   "devanagari": "फ़ीचर तैयार! क्लॉड ने बताया क्या बदला, और एरर केसेज़ की एक टेबल भी दी। और एक समझदारी की बात: टेस्ट के लिए टास्क्स डॉट जेसन का बैकअप लिया, और बाद में वापस रिस्टोर कर दिया।",
+   "english": "Feature ready! Claude explains what changed and gives a table of error cases. A smart touch: it backed up tasks.json for testing and restored it afterwards.",
+   "chapter": "11 Plan mode",
+   "start": 547.294,
+   "end": 562.647,
+   "target": 13.58
+  },
+  {
+   "id": "pl6",
+   "hinglish": "Ab khud check karte hain. Exclamation se chalaya python3 app dot py done 2, aur jawab aaya: Marked 2 done. Phir list dekhi, aur dono tasks done! Claude ne bhi output dekh kar confirm kiya.",
+   "devanagari": "अब ख़ुद चेक करते हैं। एक्सक्लेमेशन से चलाया python3 ऐप डॉट पाई डन 2, और जवाब आया: मार्क्ड 2 डन। फिर लिस्ट देखी, और दोनों टास्क्स डन! क्लॉड ने भी आउटपुट देख कर कन्फ़र्म किया।",
+   "english": "Let's check ourselves. With ! I run python3 app.py done 2 and it says 'Marked #2 done'. Then the list: both tasks done! Claude also confirms from the output.",
+   "chapter": "11 Plan mode",
+   "start": 562.647,
+   "end": 578.042,
+   "target": 13.21
+  },
+  {
+   "id": "r1",
+   "hinglish": "Ab maan lo koi change pasand nahi aaya. Escape do baar dabao, aur Rewind menu khul jaata hai.",
+   "devanagari": "अब मान लो कोई चेंज पसंद नहीं आया। एस्केप दो बार दबाओ, और रिवाइंड मेनू खुल जाता है।",
+   "english": "Now suppose you don't like a change. Press Escape twice and the Rewind menu opens.",
+   "chapter": "12 Rewind",
+   "start": 578.042,
+   "end": 585.285,
+   "target": 6.79
+  },
+  {
+   "id": "r2",
+   "hinglish": "Har prompt ek checkpoint hai, saath mein kitni files badli. Arrow keys se pehle ke point par jaakar code ya conversation wapas la sakte ho. Abhi undo nahi, to Escape.",
+   "devanagari": "हर प्रॉम्प्ट एक चेकपॉइंट है, साथ में कितनी फ़ाइलें बदलीं। एरो कीज़ से पहले के पॉइंट पर जाकर कोड या कन्वर्सेशन वापस ला सकते हो। अभी अनडू नहीं, तो एस्केप।",
+   "english": "Every prompt is a checkpoint, showing how many files changed. Use the arrows to go back and restore the code or the conversation. No undo now, so Escape.",
+   "chapter": "12 Rewind",
+   "start": 585.285,
+   "end": 597.165,
+   "target": 11.32
+  },
+  {
+   "id": "g1",
+   "hinglish": "Ab kaam save karte hain. Maine bola: git repository initialize karo, aur saari files ek descriptive message ke saath commit karo. Pehle Claude git init chalana chahta hai. Yes.",
+   "devanagari": "अब काम सेव करते हैं। मैंने बोला: गिट रिपॉज़िटरी इनिशियलाइज़ करो, और सारी फ़ाइलें एक डिस्क्रिप्टिव मैसेज के साथ कमिट करो। पहले क्लॉड गिट इनिट चलाना चाहता है। यस।",
+   "english": "Now let's save our work: initialize a git repository and commit all files with a descriptive message. First Claude wants to run git init. Yes.",
+   "chapter": "13 Git commit",
+   "start": 597.165,
+   "end": 608.958,
+   "target": 10.94
+  },
+  {
+   "id": "g2",
+   "hinglish": "Ab commit. Message dekho: pehli line mein summary, phir detail, aur end mein Co-Authored-By Claude wali line. Yes.",
+   "devanagari": "अब कमिट। मैसेज देखो: पहली लाइन में समरी, फिर डिटेल, और एंड में को-ऑथर्ड-बाय क्लॉड वाली लाइन। यस।",
+   "english": "Now the commit. Look at the message: a summary line, then details, and a Co-Authored-By Claude line at the end. Yes.",
+   "chapter": "13 Git commit",
+   "start": 608.958,
+   "end": 616.2,
+   "target": 6.79
+  },
+  {
+   "id": "g3",
+   "hinglish": "Commit ho gaya, main branch par. Claude ne bataya ki commit mein kya kya gaya, aur kis naam se commit hua.",
+   "devanagari": "कमिट हो गया, मेन ब्रांच पर। क्लॉड ने बताया कि कमिट में क्या क्या गया, और किस नाम से कमिट हुआ।",
+   "english": "Committed on the main branch. Claude tells us what went into the commit and under which name.",
+   "chapter": "13 Git commit",
+   "start": 616.2,
+   "end": 627.475,
+   "target": 7.92
+  },
+  {
+   "id": "g4",
+   "hinglish": "Aur jab poocha, show me the commit history, to Claude ne git log chala kar poori history dikha di: commit id, author, date, message, aur kaunsi file mein kitni lines aayi.",
+   "devanagari": "और जब पूछा, शो मी द कमिट हिस्ट्री, तो क्लॉड ने गिट लॉग चला कर पूरी हिस्ट्री दिखा दी: कमिट आईडी, ऑथर, डेट, मैसेज, और कौनसी फ़ाइल में कितनी लाइन्स आईं।",
+   "english": "When I ask 'show me the commit history', Claude runs git log and shows it all: commit id, author, date, message and lines per file.",
+   "chapter": "13 Git commit",
+   "start": 627.475,
+   "end": 641.685,
+   "target": 11.7
+  },
+  {
+   "id": "h1",
+   "hinglish": "Ab kuch zaroori commands. Slash help: saare shortcuts ek jagah. Exclamation se shell, slash se commands, at the rate se files, aur Shift Tab se modes.",
+   "devanagari": "अब कुछ ज़रूरी कमांड्स। स्लैश हेल्प: सारे शॉर्टकट्स एक जगह। एक्सक्लेमेशन से शेल, स्लैश से कमांड्स, ऐट द रेट से फ़ाइलें, और शिफ़्ट टैब से मोड्स।",
+   "english": "Some essential commands. /help: all shortcuts in one place: ! for shell, / for commands, @ for files, Shift+Tab for modes.",
+   "chapter": "14 Useful commands",
+   "start": 641.685,
+   "end": 652.346,
+   "target": 9.81
+  },
+  {
+   "id": "h2",
+   "hinglish": "Slash model: yahan model chun sakte ho, Sonnet, Fable, Opus ya Haiku. Aur left right arrow se effort kam ya zyada. Kam effort matlab tez jawab, zyada effort matlab gehri soch.",
+   "devanagari": "स्लैश मॉडल: यहाँ मॉडल चुन सकते हो, सॉनेट, फ़ेबल, ओपस या हाइकू। और लेफ़्ट राइट एरो से एफ़र्ट कम या ज़्यादा। कम एफ़र्ट मतलब तेज़ जवाब, ज़्यादा एफ़र्ट मतलब गहरी सोच।",
+   "english": "/model: choose the model: Sonnet, Fable, Opus or Haiku, and use left/right arrows for effort. Less effort means faster answers, more effort means deeper thinking.",
+   "chapter": "14 Useful commands",
+   "start": 652.346,
+   "end": 664.894,
+   "target": 11.7
+  },
+  {
+   "id": "h3",
+   "hinglish": "Slash context: context window kitni bhari hai, ye dikhata hai. System prompt, tools, aur aapke messages ne kitne tokens liye. Yahan abhi sirf chaudah percent use hua hai.",
+   "devanagari": "स्लैश कॉन्टेक्स्ट: कॉन्टेक्स्ट विंडो कितनी भरी है, ये दिखाता है। सिस्टम प्रॉम्प्ट, टूल्स, और आपके मैसेजेस ने कितने टोकन्स लिए। यहाँ अभी सिर्फ़ चौदह परसेंट यूज़ हुआ है।",
+   "english": "/context shows how full the context window is: how many tokens the system prompt, tools and your messages use. Only 14% is used here.",
+   "chapter": "14 Useful commands",
+   "start": 664.894,
+   "end": 677.724,
+   "target": 10.57
+  },
+  {
+   "id": "h4",
+   "hinglish": "Naya, alag kaam shuru karna ho to slash clear se conversation saaf karo. Aur kaam khatam, to slash exit. Claude batata hai ki ye session baad mein resume kaise karein.",
+   "devanagari": "नया, अलग काम शुरू करना हो तो स्लैश क्लियर से कन्वर्सेशन साफ़ करो। और काम ख़त्म, तो स्लैश एग्ज़िट। क्लॉड बताता है कि ये सेशन बाद में रिज़्यूम कैसे करें।",
+   "english": "Starting a new, unrelated task? /clear wipes the conversation. Done? /exit. Claude even tells you how to resume this session later.",
+   "chapter": "14 Useful commands",
+   "start": 677.724,
+   "end": 690.044,
+   "target": 11.32
+  },
+  {
+   "id": "t1",
+   "hinglish": "Ab kuch best practices. Pehla, specific raho: file ka naam, error, aur kaam kab poora maana jaayega, ye saaf batao.",
+   "devanagari": "अब कुछ बेस्ट प्रैक्टिसेज़। पहला, स्पेसिफ़िक रहो: फ़ाइल का नाम, एरर, और काम कब पूरा माना जाएगा, ये साफ़ बताओ।",
+   "english": "Now some best practices. One: be specific: name the file, the error and what 'done' means.",
+   "chapter": "15 Best practices",
+   "start": 690.044,
+   "end": 698.042,
+   "target": 7.55
+  },
+  {
+   "id": "t2",
+   "hinglish": "Doosra, Claude ko check karne ka tareeka do. Jaise humne bola tha, fix karo aur phir app chala kar confirm karo. Isse Claude apna kaam khud verify karta hai.",
+   "devanagari": "दूसरा, क्लॉड को चेक करने का तरीक़ा दो। जैसे हमने बोला था, फ़िक्स करो और फिर ऐप चला कर कन्फ़र्म करो। इससे क्लॉड अपना काम ख़ुद वेरीफ़ाई करता है।",
+   "english": "Two: give Claude a way to check. Like we said: fix it, then run the app to confirm. That way Claude verifies its own work.",
+   "chapter": "15 Best practices",
+   "start": 698.042,
+   "end": 709.435,
+   "target": 10.94
+  },
+  {
+   "id": "t3",
+   "hinglish": "Teesra, bade changes ke liye pehle Plan mode use karo. Plan padho, theek lage tabhi build karne do.",
+   "devanagari": "तीसरा, बड़े चेंजेस के लिए पहले प्लान मोड यूज़ करो। प्लान पढ़ो, ठीक लगे तभी बिल्ड करने दो।",
+   "english": "Three: for big changes use Plan mode first. Read the plan, and only let it build if it looks right.",
+   "chapter": "15 Best practices",
+   "start": 709.435,
+   "end": 716.678,
+   "target": 6.79
+  },
+  {
+   "id": "t4",
+   "hinglish": "Aur chautha, context saaf rakho. CLAUDE dot md chhoti rakho, alag alag kaam ke beech slash clear karo, aur baar baar git commit karte raho.",
+   "devanagari": "और चौथा, कॉन्टेक्स्ट साफ़ रखो। क्लॉड डॉट एमडी छोटी रखो, अलग अलग काम के बीच स्लैश क्लियर करो, और बार बार गिट कमिट करते रहो।",
+   "english": "Four: keep context clean. Keep CLAUDE.md short, use /clear between unrelated tasks, and commit often.",
+   "chapter": "15 Best practices",
+   "start": 716.678,
+   "end": 726.561,
+   "target": 9.43
+  },
+  {
+   "id": "k1",
+   "hinglish": "Chaliye jaldi se sab revise kar lete hain. At the rate se file mention, exclamation se apna shell command, Shift Tab se mode change, Escape se Claude ko roko, aur do baar Escape se rewind.",
+   "devanagari": "चलिए जल्दी से सब रिवाइज़ कर लेते हैं। ऐट द रेट से फ़ाइल मेंशन, एक्सक्लेमेशन से अपना शेल कमांड, शिफ़्ट टैब से मोड चेंज, एस्केप से क्लॉड को रोको, और दो बार एस्केप से रिवाइंड।",
+   "english": "Quick revision: @ to mention a file, ! for your own shell command, Shift+Tab to change mode, Escape to stop Claude, and Escape twice to rewind.",
+   "chapter": "16 Cheat sheet",
+   "start": 727.561,
+   "end": 741.219,
+   "target": 13.21
+  },
+  {
+   "id": "k2",
+   "hinglish": "Aur commands: slash init se CLAUDE dot md, slash model se model aur effort, slash context se context window, slash usage se plan ki limit, aur slash clear, slash help, slash exit.",
+   "devanagari": "और कमांड्स: स्लैश इनिट से क्लॉड डॉट एमडी, स्लैश मॉडल से मॉडल और एफ़र्ट, स्लैश कॉन्टेक्स्ट से कॉन्टेक्स्ट विंडो, स्लैश यूसेज से प्लान की लिमिट, और स्लैश क्लियर, स्लैश हेल्प, स्लैश एग्ज़िट।",
+   "english": "And commands: /init for CLAUDE.md, /model for model and effort, /context for the context window, /usage for plan limits, plus /clear, /help and /exit.",
+   "chapter": "16 Cheat sheet",
+   "start": 741.219,
+   "end": 753.744,
+   "target": 12.08
+  },
+  {
+   "id": "o1",
+   "hinglish": "To doston, ye tha Claude Code ka poora beginner tutorial. Agle videos mein hum VS Code mein Claude Code, Skills aur MCP, aur ek poora app banana seekhenge.",
+   "devanagari": "तो दोस्तों, ये था क्लॉड कोड का पूरा बिगिनर ट्यूटोरियल। अगले वीडियोज़ में हम VS कोड में क्लॉड कोड, स्किल्स और MCP, और एक पूरा ऐप बनाना सीखेंगे।",
+   "english": "So friends, that was the complete beginner tutorial for Claude Code. Next we'll cover Claude Code in VS Code, Skills and MCP, and building a full app.",
+   "chapter": "Outro",
+   "start": 754.744,
+   "end": 765.761,
+   "target": 10.57
+  },
+  {
+   "id": "o2",
+   "hinglish": "Video achha laga ho to like karo, channel ko subscribe karo, aur bell icon zaroor dabao. Koi sawaal ho to comment mein poochho. Milte hain agle video mein. Happy coding!",
+   "devanagari": "वीडियो अच्छा लगा हो तो लाइक करो, चैनल को सब्सक्राइब करो, और बेल आइकन ज़रूर दबाओ। कोई सवाल हो तो कमेंट में पूछो। मिलते हैं अगले वीडियो में। हैप्पी कोडिंग!",
+   "english": "If you liked the video, like it, subscribe and hit the bell. Questions? Ask in the comments. See you in the next video. Happy coding!",
+   "chapter": "Outro",
+   "start": 765.761,
+   "end": 777.531,
+   "target": 11.32
+  }
+ ]
+}

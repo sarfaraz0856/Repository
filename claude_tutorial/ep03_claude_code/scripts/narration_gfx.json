@@ -1,132 +1,188 @@
 {
  "intro": [
-  {"id": "i1",
+  {
+   "id": "i1",
    "hinglish": "Namaste doston! Aaj ke video mein hum seekhenge Claude Code. Ye Anthropic ka AI coding agent hai, jo seedha aapke computer par, aapke project ke andar kaam karta hai.",
    "devanagari": "नमस्ते दोस्तों! आज के वीडियो में हम सीखेंगे क्लॉड कोड। ये एंथ्रोपिक का AI कोडिंग एजेंट है, जो सीधा आपके कंप्यूटर पर, आपके प्रोजेक्ट के अंदर काम करता है।",
-   "english": "Hello friends! Today we learn Claude Code, Anthropic's AI coding agent that works right on your computer, inside your project."},
-  {"id": "i2",
-   "hinglish": "Main aapko ek asli session dikhaunga, shuru se aakhir tak. Install karna, pehla prompt, files ko at the rate se mention karna, slash init aur CLAUDE dot md, aur permission modes.",
-   "devanagari": "मैं आपको एक असली सेशन दिखाऊँगा, शुरू से आख़िर तक। इंस्टॉल करना, पहला प्रॉम्प्ट, फ़ाइलों को ऐट द रेट से मेंशन करना, स्लैश इनिट और क्लॉड डॉट एमडी, और परमिशन मोड्स।",
-   "english": "I'll show you a real session from start to finish: installing, the first prompt, mentioning files with @, /init and CLAUDE.md, and permission modes."},
-  {"id": "i3",
-   "hinglish": "Phir hum ek asli bug fix karwayenge, Plan mode se naya feature banwayenge, rewind karna seekhenge, Git commit karwayenge, aur end mein saare zaroori commands aur tips. To video end tak zaroor dekhna!",
-   "devanagari": "फिर हम एक असली बग फ़िक्स करवाएँगे, प्लान मोड से नया फ़ीचर बनवाएँगे, रिवाइंड करना सीखेंगे, गिट कमिट करवाएँगे, और एंड में सारे ज़रूरी कमांड्स और टिप्स। तो वीडियो एंड तक ज़रूर देखना!",
-   "english": "Then we'll get a real bug fixed, build a new feature with Plan mode, learn rewind, make a Git commit, and finish with the key commands and tips. Watch till the end!"}
+   "english": "Hello friends! Today we learn Claude Code, Anthropic's AI coding agent that works right on your computer, inside your project."
+  },
+  {
+   "id": "i2",
+   "hinglish": "Main aapko ek asli session dikhaunga, shuru se aakhir tak: install, pehla prompt, at the rate se files, slash init, aur permission modes.",
+   "devanagari": "मैं आपको एक असली सेशन दिखाऊँगा, शुरू से आख़िर तक: इंस्टॉल, पहला प्रॉम्प्ट, ऐट द रेट से फ़ाइलें, स्लैश इनिट, और परमिशन मोड्स।",
+   "english": "I'll show you a real session from start to finish: install, the first prompt, @ files, /init and permission modes."
+  },
+  {
+   "id": "i3",
+   "hinglish": "Phir ek asli bug fix, Plan mode se naya feature, rewind, Git commit, aur end mein zaroori commands aur tips. Video end tak zaroor dekhna!",
+   "devanagari": "फिर एक असली बग फ़िक्स, प्लान मोड से नया फ़ीचर, रिवाइंड, गिट कमिट, और एंड में ज़रूरी कमांड्स और टिप्स। वीडियो एंड तक ज़रूर देखना!",
+   "english": "Then a real bug fix, a new feature with Plan mode, rewind, a Git commit, and finally the key commands and tips. Watch till the end!"
+  }
  ],
  "what": [
-  {"id": "w1",
+  {
+   "id": "w1",
    "hinglish": "Sabse pehle samajhte hain, Claude Code hai kya? Simple bhasha mein, ye ek AI coding agent hai jo aapke project ke andar baith kar kaam karta hai.",
    "devanagari": "सबसे पहले समझते हैं, क्लॉड कोड है क्या? सिंपल भाषा में, ये एक AI कोडिंग एजेंट है जो आपके प्रोजेक्ट के अंदर बैठ कर काम करता है।",
-   "english": "First, what is Claude Code? Simply put, it's an AI coding agent that works from inside your project."},
-  {"id": "w2",
-   "hinglish": "Normal Claude chat mein kya hota hai? Aap code copy karke chat mein paste karte ho, Claude changes suggest karta hai, aur phir aap khud wo code wapas copy karke chalate ho.",
-   "devanagari": "नॉर्मल क्लॉड चैट में क्या होता है? आप कोड कॉपी करके चैट में पेस्ट करते हो, क्लॉड चेंजेस सजेस्ट करता है, और फिर आप ख़ुद वो कोड वापस कॉपी करके चलाते हो।",
-   "english": "In normal Claude chat you paste your code in, Claude suggests changes, and you copy them back and run them yourself."},
-  {"id": "w3",
+   "english": "First, what is Claude Code? Simply put, it's an AI coding agent that works from inside your project."
+  },
+  {
+   "id": "w2",
+   "hinglish": "Normal Claude chat mein aap code copy karke paste karte ho, Claude changes suggest karta hai, aur phir aap khud wo code wapas laga kar chalate ho.",
+   "devanagari": "नॉर्मल क्लॉड चैट में आप कोड कॉपी करके पेस्ट करते हो, क्लॉड चेंजेस सजेस्ट करता है, और फिर आप ख़ुद वो कोड वापस लगा कर चलाते हो।",
+   "english": "In normal Claude chat you paste your code in, Claude suggests changes, and you put them back and run them yourself."
+  },
+  {
+   "id": "w3",
    "hinglish": "Claude Code mein ye sab Claude khud karta hai. Wo aapki files khud padhta hai, code edit karta hai, commands chalata hai, aur result check karke aapko batata hai.",
    "devanagari": "क्लॉड कोड में ये सब क्लॉड ख़ुद करता है। वो आपकी फ़ाइलें ख़ुद पढ़ता है, कोड एडिट करता है, कमांड्स चलाता है, और रिज़ल्ट चेक करके आपको बताता है।",
-   "english": "In Claude Code, Claude does it all: it reads your files, edits code, runs commands, checks the result and reports back."},
-  {"id": "w4",
-   "hinglish": "Aur sabse zaroori baat, file badalne ya command chalane se pehle wo aapse permission maangta hai. Claude Code terminal mein, VS Code aur JetBrains mein, desktop app mein, aur web par bhi milta hai. Aaj hum terminal wala version dekhenge.",
-   "devanagari": "और सबसे ज़रूरी बात, फ़ाइल बदलने या कमांड चलाने से पहले वो आपसे परमिशन माँगता है। क्लॉड कोड टर्मिनल में, VS कोड और जेटब्रेन्स में, डेस्कटॉप ऐप में, और वेब पर भी मिलता है। आज हम टर्मिनल वाला वर्ज़न देखेंगे।",
-   "english": "Most importantly, it asks your permission before changing a file or running a command. Claude Code is available in the terminal, VS Code, JetBrains, the desktop app and on the web. Today we use the terminal."}
+   "english": "In Claude Code, Claude does it all: it reads your files, edits code, runs commands, checks the result and reports back."
+  },
+  {
+   "id": "w4",
+   "hinglish": "Aur sabse zaroori, file badalne ya command chalane se pehle wo permission maangta hai. Ye terminal, VS Code, JetBrains, desktop app aur web par milta hai. Aaj hum terminal dekhenge.",
+   "devanagari": "और सबसे ज़रूरी, फ़ाइल बदलने या कमांड चलाने से पहले वो परमिशन माँगता है। ये टर्मिनल, VS कोड, जेटब्रेन्स, डेस्कटॉप ऐप और वेब पर मिलता है। आज हम टर्मिनल देखेंगे।",
+   "english": "Most importantly, it asks permission before changing a file or running a command. It's available in the terminal, VS Code, JetBrains, the desktop app and the web. Today: the terminal."
+  }
  ],
  "need": [
-  {"id": "n1",
+  {
+   "id": "n1",
    "hinglish": "Shuru karne se pehle do cheezein chahiye. Pehli, ek account: Claude ka Pro, Max, Ultra, Team ya Enterprise plan, ya phir Claude Console ka API account. Dhyan rahe, free plan mein Claude Code nahi milta.",
    "devanagari": "शुरू करने से पहले दो चीज़ें चाहिए। पहली, एक अकाउंट: क्लॉड का प्रो, मैक्स, अल्ट्रा, टीम या एंटरप्राइज़ प्लान, या फिर क्लॉड कंसोल का API अकाउंट। ध्यान रहे, फ़्री प्लान में क्लॉड कोड नहीं मिलता।",
-   "english": "You need two things. First, an account: a Claude Pro, Max, Ultra, Team or Enterprise plan, or a Claude Console API account. Note: the free plan doesn't include Claude Code."},
-  {"id": "n2",
+   "english": "You need two things. First, an account: a Claude Pro, Max, Ultra, Team or Enterprise plan, or a Claude Console API account. Note: the free plan doesn't include Claude Code."
+  },
+  {
+   "id": "n2",
    "hinglish": "Doosri, ek computer: Windows 10 ya 11, macOS 13 ya usse naya, ya Ubuntu jaisa Linux, aur kam se kam 4 GB RAM. Bas itna kaafi hai.",
    "devanagari": "दूसरी, एक कंप्यूटर: विंडोज़ 10 या 11, macOS 13 या उससे नया, या उबंटू जैसा लिनक्स, और कम से कम 4 GB रैम। बस इतना काफ़ी है।",
-   "english": "Second, a computer: Windows 10 or 11, macOS 13 or newer, or Linux such as Ubuntu, with at least 4 GB of RAM. That's all."}
+   "english": "Second, a computer: Windows 10 or 11, macOS 13 or newer, or Linux such as Ubuntu, with at least 4 GB of RAM. That's all."
+  }
  ],
  "install": [
-  {"id": "in1",
+  {
+   "id": "in1",
    "hinglish": "Ab install karte hain. Windows par PowerShell kholo, ye ek line wala command paste karo aur Enter dabao. Ye Anthropic ki official site se Claude Code install kar deta hai.",
    "devanagari": "अब इंस्टॉल करते हैं। विंडोज़ पर पावरशेल खोलो, ये एक लाइन वाला कमांड पेस्ट करो और एंटर दबाओ। ये एंथ्रोपिक की ऑफ़िशियल साइट से क्लॉड कोड इंस्टॉल कर देता है।",
-   "english": "Now let's install. On Windows, open PowerShell, paste this one-line command and press Enter. It installs Claude Code from Anthropic's official site."},
-  {"id": "in2",
+   "english": "Now let's install. On Windows, open PowerShell, paste this one-line command and press Enter. It installs Claude Code from Anthropic's official site."
+  },
+  {
+   "id": "in2",
    "hinglish": "Mac ya Linux par Terminal kholo aur ye curl wala command chalao. Bas itna hi, koi alag setup nahi chahiye.",
    "devanagari": "मैक या लिनक्स पर टर्मिनल खोलो और ये कर्ल वाला कमांड चलाओ। बस इतना ही, कोई अलग सेटअप नहीं चाहिए।",
-   "english": "On Mac or Linux, open Terminal and run this curl command. That's it, no other setup."},
-  {"id": "in3",
+   "english": "On Mac or Linux, open Terminal and run this curl command. That's it, no other setup."
+  },
+  {
+   "id": "in3",
    "hinglish": "Install ke baad check karne ke liye likho claude dash dash version. Phir apne project ke folder mein jao aur sirf claude likho. Pehli baar ye browser mein login karne ko bolega, apne Claude account se login kar lo.",
    "devanagari": "इंस्टॉल के बाद चेक करने के लिए लिखो क्लॉड डैश डैश वर्ज़न। फिर अपने प्रोजेक्ट के फ़ोल्डर में जाओ और सिर्फ़ क्लॉड लिखो। पहली बार ये ब्राउज़र में लॉगिन करने को बोलेगा, अपने क्लॉड अकाउंट से लॉगिन कर लो।",
-   "english": "To check, type claude --version. Then go to your project folder and just type claude. The first time, it asks you to log in through the browser with your Claude account."}
+   "english": "To check, type claude --version. Then go to your project folder and just type claude. The first time, it asks you to log in through the browser with your Claude account."
+  }
  ],
  "modes": [
-  {"id": "m1",
+  {
+   "id": "m1",
    "hinglish": "Ab ek bahut zaroori cheez, permission modes. Ye decide karte hain ki Claude bina pooche kya kar sakta hai. Shift aur Tab dabakar aap mode badal sakte ho.",
    "devanagari": "अब एक बहुत ज़रूरी चीज़, परमिशन मोड्स। ये डिसाइड करते हैं कि क्लॉड बिना पूछे क्या कर सकता है। शिफ़्ट और टैब दबाकर आप मोड बदल सकते हो।",
-   "english": "Now something very important: permission modes. They decide what Claude may do without asking. Press Shift+Tab to switch modes."},
-  {"id": "m2",
+   "english": "Now something very important: permission modes. They decide what Claude may do without asking. Press Shift+Tab to switch modes."
+  },
+  {
+   "id": "m2",
    "hinglish": "Manual mode mein Claude har file edit aur har command se pehle aapse poochta hai. Beginners ke liye ye sabse safe hai.",
    "devanagari": "मैनुअल मोड में क्लॉड हर फ़ाइल एडिट और हर कमांड से पहले आपसे पूछता है। बिगिनर्स के लिए ये सबसे सेफ़ है।",
-   "english": "In Manual mode, Claude asks before every file edit and every command. It's the safest for beginners."},
-  {"id": "m3",
+   "english": "In Manual mode, Claude asks before every file edit and every command. It's the safest for beginners."
+  },
+  {
+   "id": "m3",
    "hinglish": "Accept edits mode mein wo files khud edit kar leta hai, lekin risky commands ke liye phir bhi poochta hai.",
    "devanagari": "एक्सेप्ट एडिट्स मोड में वो फ़ाइलें ख़ुद एडिट कर लेता है, लेकिन रिस्की कमांड्स के लिए फिर भी पूछता है।",
-   "english": "In Accept edits mode it edits files on its own, but still asks before risky commands."},
-  {"id": "m4",
+   "english": "In Accept edits mode it edits files on its own, but still asks before risky commands."
+  },
+  {
+   "id": "m4",
    "hinglish": "Plan mode mein Claude sirf padhta hai aur plan banata hai, kuch bhi change nahi karta.",
    "devanagari": "प्लान मोड में क्लॉड सिर्फ़ पढ़ता है और प्लान बनाता है, कुछ भी चेंज नहीं करता।",
-   "english": "In Plan mode, Claude only reads and makes a plan; it changes nothing."},
-  {"id": "m5",
+   "english": "In Plan mode, Claude only reads and makes a plan; it changes nothing."
+  },
+  {
+   "id": "m5",
    "hinglish": "Aur Auto mode mein ek alag safety classifier aapki jagah actions ko check karta hai. Meri salah hai, shuru mein Manual mode use karo, aur har request padh kar hi Enter dabao.",
    "devanagari": "और ऑटो मोड में एक अलग सेफ़्टी क्लासिफ़ायर आपकी जगह एक्शन्स को चेक करता है। मेरी सलाह है, शुरू में मैनुअल मोड यूज़ करो, और हर रिक्वेस्ट पढ़ कर ही एंटर दबाओ।",
-   "english": "And in Auto mode, a separate safety classifier checks actions for you. My advice: start in Manual mode and read every request before pressing Enter."}
+   "english": "And in Auto mode, a separate safety classifier checks actions for you. My advice: start in Manual mode and read every request before pressing Enter."
+  }
  ],
  "loop": [
-  {"id": "l1",
-   "hinglish": "Bug fix dekhne se pehle samajh lo ki Claude Code andar se kaam kaise karta hai. Ise kehte hain agentic loop. Pehle wo context ikattha karta hai, yaani files padhta hai aur code search karta hai.",
-   "devanagari": "बग फ़िक्स देखने से पहले समझ लो कि क्लॉड कोड अंदर से काम कैसे करता है। इसे कहते हैं एजेंटिक लूप। पहले वो कॉन्टेक्स्ट इकट्ठा करता है, यानी फ़ाइलें पढ़ता है और कोड सर्च करता है।",
-   "english": "Before the bug fix, let's see how Claude Code works inside. It's called the agentic loop. First it gathers context: it reads files and searches the code."},
-  {"id": "l2",
-   "hinglish": "Phir action leta hai, jaise file edit karna ya command chalana. Aur phir result verify karta hai, app chala kar ya tests chala kar. Kuch galat nikla, to ye loop dobara chalta hai, jab tak kaam poora na ho jaaye.",
-   "devanagari": "फिर एक्शन लेता है, जैसे फ़ाइल एडिट करना या कमांड चलाना। और फिर रिज़ल्ट वेरीफ़ाई करता है, ऐप चला कर या टेस्ट्स चला कर। कुछ ग़लत निकला, तो ये लूप दोबारा चलता है, जब तक काम पूरा न हो जाए।",
-   "english": "Then it takes action, like editing a file or running a command, and verifies the result by running the app or the tests. If something is wrong, the loop runs again until the job is done."},
-  {"id": "l3",
+  {
+   "id": "l1",
+   "hinglish": "Ab samjho Claude Code andar se kaam kaise karta hai. Ise kehte hain agentic loop. Pehle wo context ikattha karta hai: files padhta hai aur code search karta hai.",
+   "devanagari": "अब समझो क्लॉड कोड अंदर से काम कैसे करता है। इसे कहते हैं एजेंटिक लूप। पहले वो कॉन्टेक्स्ट इकट्ठा करता है: फ़ाइलें पढ़ता है और कोड सर्च करता है।",
+   "english": "Now, how does Claude Code work inside? It's called the agentic loop. First it gathers context: it reads files and searches the code."
+  },
+  {
+   "id": "l2",
+   "hinglish": "Phir action leta hai, jaise file edit ya command. Aur phir result verify karta hai, app ya tests chala kar. Kuch galat nikla, to loop dobara chalta hai.",
+   "devanagari": "फिर एक्शन लेता है, जैसे फ़ाइल एडिट या कमांड। और फिर रिज़ल्ट वेरीफ़ाई करता है, ऐप या टेस्ट्स चला कर। कुछ ग़लत निकला, तो लूप दोबारा चलता है।",
+   "english": "Then it takes action, like an edit or a command, and verifies the result by running the app or the tests. If something is wrong, the loop runs again."
+  },
+  {
+   "id": "l3",
    "hinglish": "Iske liye Claude ke paas tools hote hain: files padhna aur badalna, search, shell commands, web search, aur code intelligence. Aur control hamesha aapke haath mein hai. Escape dabao, aur Claude wahin ruk jaata hai.",
    "devanagari": "इसके लिए क्लॉड के पास टूल्स होते हैं: फ़ाइलें पढ़ना और बदलना, सर्च, शेल कमांड्स, वेब सर्च, और कोड इंटेलिजेंस। और कंट्रोल हमेशा आपके हाथ में है। एस्केप दबाओ, और क्लॉड वहीं रुक जाता है।",
-   "english": "For this Claude has tools: reading and editing files, search, shell commands, web search and code intelligence. And you're always in control: press Escape and Claude stops right there."}
+   "english": "For this Claude has tools: reading and editing files, search, shell commands, web search and code intelligence. And you're always in control: press Escape and Claude stops right there."
+  }
  ],
  "tips": [
-  {"id": "t1",
-   "hinglish": "Ab kuch best practices, jo aapke results ko kaafi better bana dengi. Pehla, specific raho. File ka naam, error, aur kaam kab poora maana jaayega, ye sab saaf saaf batao.",
-   "devanagari": "अब कुछ बेस्ट प्रैक्टिसेज़, जो आपके रिज़ल्ट्स को काफ़ी बेहतर बना देंगी। पहला, स्पेसिफ़िक रहो। फ़ाइल का नाम, एरर, और काम कब पूरा माना जाएगा, ये सब साफ़ साफ़ बताओ।",
-   "english": "Now some best practices that make your results much better. One: be specific. Name the file, the error and what 'done' means."},
-  {"id": "t2",
+  {
+   "id": "t1",
+   "hinglish": "Ab kuch best practices. Pehla, specific raho: file ka naam, error, aur kaam kab poora maana jaayega, ye saaf batao.",
+   "devanagari": "अब कुछ बेस्ट प्रैक्टिसेज़। पहला, स्पेसिफ़िक रहो: फ़ाइल का नाम, एरर, और काम कब पूरा माना जाएगा, ये साफ़ बताओ।",
+   "english": "Now some best practices. One: be specific: name the file, the error and what 'done' means."
+  },
+  {
+   "id": "t2",
    "hinglish": "Doosra, Claude ko check karne ka tareeka do. Jaise humne bola tha, fix karo aur phir app chala kar confirm karo. Isse Claude apna kaam khud verify karta hai.",
    "devanagari": "दूसरा, क्लॉड को चेक करने का तरीक़ा दो। जैसे हमने बोला था, फ़िक्स करो और फिर ऐप चला कर कन्फ़र्म करो। इससे क्लॉड अपना काम ख़ुद वेरीफ़ाई करता है।",
-   "english": "Two: give Claude a way to check. Like we said: fix it, then run the app to confirm. That way Claude verifies its own work."},
-  {"id": "t3",
+   "english": "Two: give Claude a way to check. Like we said: fix it, then run the app to confirm. That way Claude verifies its own work."
+  },
+  {
+   "id": "t3",
    "hinglish": "Teesra, bade changes ke liye pehle Plan mode use karo. Plan padho, theek lage tabhi build karne do.",
    "devanagari": "तीसरा, बड़े चेंजेस के लिए पहले प्लान मोड यूज़ करो। प्लान पढ़ो, ठीक लगे तभी बिल्ड करने दो।",
-   "english": "Three: for big changes use Plan mode first. Read the plan, and only let it build if it looks right."},
-  {"id": "t4",
+   "english": "Three: for big changes use Plan mode first. Read the plan, and only let it build if it looks right."
+  },
+  {
+   "id": "t4",
    "hinglish": "Aur chautha, context saaf rakho. CLAUDE dot md chhoti rakho, alag alag kaam ke beech slash clear karo, aur baar baar git commit karte raho.",
    "devanagari": "और चौथा, कॉन्टेक्स्ट साफ़ रखो। क्लॉड डॉट एमडी छोटी रखो, अलग अलग काम के बीच स्लैश क्लियर करो, और बार बार गिट कमिट करते रहो।",
-   "english": "Four: keep context clean. Keep CLAUDE.md short, use /clear between unrelated tasks, and commit often."}
+   "english": "Four: keep context clean. Keep CLAUDE.md short, use /clear between unrelated tasks, and commit often."
+  }
  ],
  "keys": [
-  {"id": "k1",
+  {
+   "id": "k1",
    "hinglish": "Chaliye jaldi se sab revise kar lete hain. At the rate se file mention, exclamation se apna shell command, Shift Tab se mode change, Escape se Claude ko roko, aur do baar Escape se rewind.",
    "devanagari": "चलिए जल्दी से सब रिवाइज़ कर लेते हैं। ऐट द रेट से फ़ाइल मेंशन, एक्सक्लेमेशन से अपना शेल कमांड, शिफ़्ट टैब से मोड चेंज, एस्केप से क्लॉड को रोको, और दो बार एस्केप से रिवाइंड।",
-   "english": "Quick revision: @ to mention a file, ! for your own shell command, Shift+Tab to change mode, Escape to stop Claude, and Escape twice to rewind."},
-  {"id": "k2",
+   "english": "Quick revision: @ to mention a file, ! for your own shell command, Shift+Tab to change mode, Escape to stop Claude, and Escape twice to rewind."
+  },
+  {
+   "id": "k2",
    "hinglish": "Aur commands: slash init se CLAUDE dot md, slash model se model aur effort, slash context se context window, slash usage se plan ki limit, aur slash clear, slash help, slash exit.",
    "devanagari": "और कमांड्स: स्लैश इनिट से क्लॉड डॉट एमडी, स्लैश मॉडल से मॉडल और एफ़र्ट, स्लैश कॉन्टेक्स्ट से कॉन्टेक्स्ट विंडो, स्लैश यूसेज से प्लान की लिमिट, और स्लैश क्लियर, स्लैश हेल्प, स्लैश एग्ज़िट।",
-   "english": "And commands: /init for CLAUDE.md, /model for model and effort, /context for the context window, /usage for plan limits, plus /clear, /help and /exit."}
+   "english": "And commands: /init for CLAUDE.md, /model for model and effort, /context for the context window, /usage for plan limits, plus /clear, /help and /exit."
+  }
  ],
  "outro": [
-  {"id": "o1",
+  {
+   "id": "o1",
    "hinglish": "To doston, ye tha Claude Code ka poora beginner tutorial. Agle videos mein hum VS Code mein Claude Code, Skills aur MCP, aur ek poora app banana seekhenge.",
    "devanagari": "तो दोस्तों, ये था क्लॉड कोड का पूरा बिगिनर ट्यूटोरियल। अगले वीडियोज़ में हम VS कोड में क्लॉड कोड, स्किल्स और MCP, और एक पूरा ऐप बनाना सीखेंगे।",
-   "english": "So friends, that was the complete beginner tutorial for Claude Code. Next we'll cover Claude Code in VS Code, Skills and MCP, and building a full app."},
-  {"id": "o2",
+   "english": "So friends, that was the complete beginner tutorial for Claude Code. Next we'll cover Claude Code in VS Code, Skills and MCP, and building a full app."
+  },
+  {
+   "id": "o2",
    "hinglish": "Video achha laga ho to like karo, channel ko subscribe karo, aur bell icon zaroor dabao. Koi sawaal ho to comment mein poochho. Milte hain agle video mein. Happy coding!",
    "devanagari": "वीडियो अच्छा लगा हो तो लाइक करो, चैनल को सब्सक्राइब करो, और बेल आइकन ज़रूर दबाओ। कोई सवाल हो तो कमेंट में पूछो। मिलते हैं अगले वीडियो में। हैप्पी कोडिंग!",
-   "english": "If you liked the video, like it, subscribe and hit the bell. Questions? Ask in the comments. See you in the next video. Happy coding!"}
+   "english": "If you liked the video, like it, subscribe and hit the bell. Questions? Ask in the comments. See you in the next video. Happy coding!"
+  }
  ]
 }

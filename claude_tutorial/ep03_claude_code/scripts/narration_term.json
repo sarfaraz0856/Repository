@@ -1,0 +1,954 @@
+{
+ "order": [
+  [
+   "gfx",
+   "intro",
+   "Intro"
+  ],
+  [
+   "gfx",
+   "what",
+   "01 What is Claude Code"
+  ],
+  [
+   "gfx",
+   "need",
+   "02 What you need"
+  ],
+  [
+   "gfx",
+   "install",
+   "03 Install"
+  ],
+  [
+   "term",
+   "check",
+   "03 Install"
+  ],
+  [
+   "term",
+   "project",
+   "04 The demo project"
+  ],
+  [
+   "term",
+   "launch",
+   "05 First launch"
+  ],
+  [
+   "term",
+   "ask",
+   "06 First prompt & @ files"
+  ],
+  [
+   "term",
+   "init",
+   "07 /init & CLAUDE.md"
+  ],
+  [
+   "gfx",
+   "modes",
+   "08 Permission modes"
+  ],
+  [
+   "term",
+   "modes",
+   "08 Permission modes"
+  ],
+  [
+   "gfx",
+   "loop",
+   "09 How it works"
+  ],
+  [
+   "term",
+   "bug",
+   "10 Fix a real bug"
+  ],
+  [
+   "term",
+   "plan",
+   "11 Plan mode"
+  ],
+  [
+   "term",
+   "rewind",
+   "12 Rewind"
+  ],
+  [
+   "term",
+   "git",
+   "13 Git commit"
+  ],
+  [
+   "term",
+   "cmds",
+   "14 Useful commands"
+  ],
+  [
+   "gfx",
+   "tips",
+   "15 Best practices"
+  ],
+  [
+   "gfx",
+   "keys",
+   "16 Cheat sheet"
+  ],
+  [
+   "gfx",
+   "outro",
+   "Outro"
+  ]
+ ],
+ "beats": {
+  "check": [
+   {
+    "id": "v1",
+    "a": [
+     "start",
+     0.4
+    ],
+    "b": [
+     "shell_done",
+     0,
+     1
+    ],
+    "hinglish": "Ab asli terminal par chalte hain. Yahan Claude Code pehle se install hai. claude dash dash version chalaya, aur ye raha version: 2.1.346. Matlab installation bilkul sahi hai.",
+    "devanagari": "अब असली टर्मिनल पर चलते हैं। यहाँ क्लॉड कोड पहले से इंस्टॉल है। क्लॉड डैश डैश वर्ज़न चलाया, और ये रहा वर्ज़न: 2.1.346। मतलब इंस्टॉलेशन बिल्कुल सही है।",
+    "english": "Now to a real terminal. Claude Code is already installed here. I ran claude --version and there it is: 2.1.346. The installation works."
+   }
+  ],
+  "project": [
+   {
+    "id": "p1",
+    "a": [
+     "shell_type",
+     0,
+     2
+    ],
+    "b": [
+     "shell_done",
+     0,
+     3
+    ],
+    "hinglish": "Ye hamara demo project hai, Python mein ek chhota sa todo app. ls se files dekhi: app dot py, storage dot py, tasks dot json aur README. Aur cat se app dot py ka code dekh rahe hain.",
+    "devanagari": "ये हमारा डेमो प्रोजेक्ट है, पाइथन में एक छोटा सा टूडू ऐप। ls से फ़ाइलें देखीं: ऐप डॉट पाई, स्टोरेज डॉट पाई, टास्क्स डॉट जेसन और README। और cat से ऐप डॉट पाई का कोड देख रहे हैं।",
+    "english": "This is our demo project, a small to-do app in Python. ls shows the files: app.py, storage.py, tasks.json and a README. cat shows the code of app.py."
+   },
+   {
+    "id": "p2",
+    "a": [
+     "shell_type",
+     0,
+     4
+    ],
+    "b": [
+     "shell_done",
+     0,
+     4
+    ],
+    "zoom": [
+     1.35,
+     0,
+     760
+    ],
+    "hinglish": "Ab app chalate hain: python3 app dot py. Aur ye crash ho gaya! KeyError, name. Is bug ko hum thodi der mein Claude se hi fix karwayenge.",
+    "devanagari": "अब ऐप चलाते हैं: python3 ऐप डॉट पाई। और ये क्रैश हो गया! KeyError, नेम। इस बग को हम थोड़ी देर में क्लॉड से ही फ़िक्स करवाएँगे।",
+    "english": "Let's run the app: python3 app.py. And it crashes! KeyError: 'name'. We'll get Claude to fix this bug in a moment."
+   }
+  ],
+  "launch": [
+   {
+    "id": "f1",
+    "a": [
+     "shell_done",
+     0,
+     4
+    ],
+    "b": [
+     "security_notes",
+     0
+    ],
+    "hinglish": "Screen clear karke bas likho claude, aur Enter. Pehli baar Claude Code kuch setup screens dikhata hai. Pehli hai theme, yaani text ka style. Main Dark mode choose kar raha hoon.",
+    "devanagari": "स्क्रीन क्लियर करके बस लिखो क्लॉड, और एंटर। पहली बार क्लॉड कोड कुछ सेटअप स्क्रीन्स दिखाता है। पहली है थीम, यानी टेक्स्ट का स्टाइल। मैं डार्क मोड चूज़ कर रहा हूँ।",
+    "english": "Clear the screen, type claude and press Enter. The first time, Claude Code shows a few setup screens. First the theme, the text style. I pick Dark mode.",
+    "keys": [
+     [
+      [
+       "theme",
+       5.0
+      ],
+      "↓+Enter|Dark mode",
+      2.2
+     ]
+    ]
+   },
+   {
+    "id": "f2",
+    "a": [
+     "security_notes",
+     0
+    ],
+    "b": [
+     "trust",
+     0
+    ],
+    "hinglish": "Phir security notes. Pehla, Claude galti kar sakta hai, isliye uske actions aapko review karne hain. Doosra, sirf us code par use karo jis par aap trust karte ho.",
+    "devanagari": "फिर सिक्योरिटी नोट्स। पहला, क्लॉड ग़लती कर सकता है, इसलिए उसके एक्शन्स आपको रिव्यू करने हैं। दूसरा, सिर्फ़ उस कोड पर यूज़ करो जिस पर आप ट्रस्ट करते हो।",
+    "english": "Then the security notes. One: Claude can make mistakes, so you review its actions. Two: only use it on code you trust."
+   },
+   {
+    "id": "f3",
+    "a": [
+     "trust",
+     0
+    ],
+    "b": [
+     "welcome",
+     0
+    ],
+    "hinglish": "Ab ye poochta hai: kya aap is folder par trust karte ho? Ye hamara apna project hai, to main chunta hoon: Yes, I trust this folder.",
+    "devanagari": "अब ये पूछता है: क्या आप इस फ़ोल्डर पर ट्रस्ट करते हो? ये हमारा अपना प्रोजेक्ट है, तो मैं चुनता हूँ: यस, आई ट्रस्ट दिस फ़ोल्डर।",
+    "english": "Now it asks: do you trust this folder? It's our own project, so I choose: Yes, I trust this folder.",
+    "keys": [
+     [
+      [
+       "trust",
+       6.9
+      ],
+      "↓+Enter|Yes, I trust this folder",
+      2.4
+     ]
+    ]
+   },
+   {
+    "id": "f4",
+    "a": [
+     "welcome",
+     0
+    ],
+    "b": [
+     "type_start",
+     0,
+     1
+    ],
+    "zoom": [
+     1.5,
+     0,
+     300
+    ],
+    "hinglish": "Aur ye raha Claude Code! Upar version, model Opus 5.5, aur project ka folder. Neeche ek note hai: naye version mein Auto mode default permission mode hai. Iske baare mein aage detail mein baat karenge.",
+    "devanagari": "और ये रहा क्लॉड कोड! ऊपर वर्ज़न, मॉडल ओपस 5.5, और प्रोजेक्ट का फ़ोल्डर। नीचे एक नोट है: नए वर्ज़न में ऑटो मोड डिफ़ॉल्ट परमिशन मोड है। इसके बारे में आगे डिटेल में बात करेंगे।",
+    "english": "And here is Claude Code! At the top: the version, the model Opus 5.5 and the project folder. Below, a note: Auto mode is now the default permission mode. More on that later."
+   }
+  ],
+  "ask": [
+   {
+    "id": "q1",
+    "a": [
+     "type_start",
+     0,
+     1
+    ],
+    "b": [
+     "idle",
+     0,
+     1
+    ],
+    "hinglish": "Chaliye pehla sawaal poochte hain, bilkul simple English mein: what does this project do? Enter dabaya, aur Claude khud project ki files padhne laga. Maine ek bhi file attach nahi ki.",
+    "devanagari": "चलिए पहला सवाल पूछते हैं, बिल्कुल सिंपल इंग्लिश में: व्हाट डज़ दिस प्रोजेक्ट डू? एंटर दबाया, और क्लॉड ख़ुद प्रोजेक्ट की फ़ाइलें पढ़ने लगा। मैंने एक भी फ़ाइल अटैच नहीं की।",
+    "english": "Let's ask the first question in plain English: what does this project do? I press Enter and Claude starts reading the project files by itself. I didn't attach a single file."
+   },
+   {
+    "id": "q2",
+    "a": [
+     "idle",
+     0,
+     1
+    ],
+    "b": [
+     "hold_end",
+     0,
+     1
+    ],
+    "hinglish": "Aur jawab dekho: ye ek chhota Python todo app hai. Har file ka kaam bataya, aur code padh kar hi bug bhi pakad liya, ki t name ki jagah t title hona chahiye. Wo bhi bina app chalaye!",
+    "devanagari": "और जवाब देखो: ये एक छोटा पाइथन टूडू ऐप है। हर फ़ाइल का काम बताया, और कोड पढ़ कर ही बग भी पकड़ लिया, कि t नेम की जगह t टाइटल होना चाहिए। वो भी बिना ऐप चलाए!",
+    "english": "Look at the answer: a small Python to-do app. It explains every file, and just by reading the code it spots the bug: t['name'] should be t['title']. Without even running the app!"
+   },
+   {
+    "id": "q3",
+    "a": [
+     "at_start",
+     0
+    ],
+    "b": [
+     "sent",
+     0,
+     2
+    ],
+    "hinglish": "Ek file ke baare mein poochna ho, to at the rate likho, naam shuru karo, aur Tab. Phir likha: explain this file in simple words.",
+    "devanagari": "एक फ़ाइल के बारे में पूछना हो, तो ऐट द रेट लिखो, नाम शुरू करो, और टैब। फिर लिखा: एक्सप्लेन दिस फ़ाइल इन सिंपल वर्ड्स।",
+    "english": "To ask about one file, type @, start the name and press Tab. Then I wrote: explain this file in simple words.",
+    "keys": [
+     [
+      [
+       "at_start",
+       0.1
+      ],
+      "@|mention a file",
+      2.6
+     ],
+     [
+      [
+       "at_menu",
+       0.0
+      ],
+      "Tab|complete the name",
+      2.0
+     ]
+    ]
+   },
+   {
+    "id": "q4",
+    "a": [
+     "sent",
+     0,
+     2
+    ],
+    "b": [
+     "hold_end",
+     0,
+     2
+    ],
+    "maxspeed": 1.4,
+    "hinglish": "Claude ne storage dot py ko line by line samjhaya: ye file tasks ko tasks dot json mein save karti hai, aur wapas load karti hai. Aur end mein ek badhiya analogy bhi di: tasks dot json ek notebook ki tarah hai.",
+    "devanagari": "क्लॉड ने स्टोरेज डॉट पाई को लाइन बाय लाइन समझाया: ये फ़ाइल टास्क्स को टास्क्स डॉट जेसन में सेव करती है, और वापस लोड करती है। और एंड में एक बढ़िया एनालॉजी भी दी: टास्क्स डॉट जेसन एक नोटबुक की तरह है।",
+    "english": "Claude explains storage.py line by line: it saves the tasks to tasks.json and loads them back. And it ends with a nice analogy: tasks.json is like a notebook."
+   }
+  ],
+  "init": [
+   {
+    "id": "c1",
+    "a": [
+     "init_start",
+     0
+    ],
+    "b": [
+     "idle",
+     0,
+     3
+    ],
+    "hinglish": "Ab ek bahut kaam ki command: slash init. Ye poore project ko padh kar ek CLAUDE dot md file banati hai. Auto mode on hai, isliye file likhne se pehle permission nahi maangi. Neeche likha hai: Allowed by auto mode.",
+    "devanagari": "अब एक बहुत काम की कमांड: स्लैश इनिट। ये पूरे प्रोजेक्ट को पढ़ कर एक क्लॉड डॉट एमडी फ़ाइल बनाती है। ऑटो मोड ऑन है, इसलिए फ़ाइल लिखने से पहले परमिशन नहीं माँगी। नीचे लिखा है: अलाउड बाय ऑटो मोड।",
+    "english": "Now a very useful command: /init. It reads the whole project and creates a CLAUDE.md file. Auto mode is on, so it didn't ask before writing the file; it says 'Allowed by auto mode'."
+   },
+   {
+    "id": "c2",
+    "a": [
+     "idle",
+     0,
+     3
+    ],
+    "b": [
+     "bang_cat",
+     0
+    ],
+    "hinglish": "CLAUDE dot md ek tarah se Claude ki project memory hai. Isme overview, app chalane ka tareeka, code ka structure aur known issues likhe hain. Har naye session mein Claude ise sabse pehle padhta hai.",
+    "devanagari": "क्लॉड डॉट एमडी एक तरह से क्लॉड की प्रोजेक्ट मेमोरी है। इसमें ओवरव्यू, ऐप चलाने का तरीक़ा, कोड का स्ट्रक्चर और नोन इश्यूज़ लिखे हैं। हर नए सेशन में क्लॉड इसे सबसे पहले पढ़ता है।",
+    "english": "CLAUDE.md is like Claude's project memory: an overview, how to run the app, the code structure and known issues. Claude reads it first in every new session."
+   },
+   {
+    "id": "c3",
+    "a": [
+     "bang_cat",
+     0
+    ],
+    "b": [
+     "modes_start",
+     0
+    ],
+    "maxspeed": 1.3,
+    "hinglish": "File dekhni ho to exclamation lagao. Isse aap khud ek normal shell command chala sakte ho, jaise cat CLAUDE dot md. Aur dekho, Claude ne output padh kar khud hi offer kiya: bug fix kar doon?",
+    "devanagari": "फ़ाइल देखनी हो तो एक्सक्लेमेशन लगाओ। इससे आप ख़ुद एक नॉर्मल शेल कमांड चला सकते हो, जैसे cat क्लॉड डॉट एमडी। और देखो, क्लॉड ने आउटपुट पढ़ कर ख़ुद ही ऑफ़र किया: बग फ़िक्स कर दूँ?",
+    "english": "To view the file, start with an exclamation mark: you run a normal shell command yourself, like cat CLAUDE.md. And Claude read the output and offered: shall I fix the bug?",
+    "keys": [
+     [
+      [
+       "bang_cat",
+       0.1
+      ],
+      "!|run a shell command yourself",
+      2.6
+     ]
+    ]
+   }
+  ],
+  "modes": [
+   {
+    "id": "md1",
+    "a": [
+     "modes_start",
+     0
+    ],
+    "b": [
+     "mode",
+     0,
+     2
+    ],
+    "zoom": [
+     1.6,
+     0,
+     1000
+    ],
+    "hinglish": "Ab asli terminal mein. Shift Tab dabaya, aur neeche likha aa gaya: manual mode on.",
+    "devanagari": "अब असली टर्मिनल में। शिफ़्ट टैब दबाया, और नीचे लिखा आ गया: मैनुअल मोड ऑन।",
+    "english": "Now in the real terminal. Shift+Tab, and the status line says: manual mode on.",
+    "keys": [
+     [
+      [
+       "mode",
+       -0.8,
+       1
+      ],
+      "Shift+Tab",
+      1.8
+     ]
+    ]
+   },
+   {
+    "id": "md2",
+    "a": [
+     "mode",
+     0,
+     2
+    ],
+    "b": [
+     "mode",
+     0,
+     3
+    ],
+    "zoom": [
+     1.6,
+     0,
+     1000
+    ],
+    "hinglish": "Phir se Shift Tab: accept edits on. Ab files bina pooche edit hongi.",
+    "devanagari": "फिर से शिफ़्ट टैब: एक्सेप्ट एडिट्स ऑन। अब फ़ाइलें बिना पूछे एडिट होंगी।",
+    "english": "Shift+Tab again: accept edits on. Now files get edited without asking.",
+    "keys": [
+     [
+      [
+       "mode",
+       -0.8,
+       2
+      ],
+      "Shift+Tab",
+      1.8
+     ]
+    ]
+   },
+   {
+    "id": "md3",
+    "a": [
+     "mode",
+     0,
+     3
+    ],
+    "b": [
+     "mode",
+     0,
+     4
+    ],
+    "zoom": [
+     1.6,
+     0,
+     1000
+    ],
+    "hinglish": "Ek baar aur: plan mode on. Ab Claude sirf plan banayega.",
+    "devanagari": "एक बार और: प्लान मोड ऑन। अब क्लॉड सिर्फ़ प्लान बनाएगा।",
+    "english": "Once more: plan mode on. Now Claude only plans.",
+    "keys": [
+     [
+      [
+       "mode",
+       -0.8,
+       3
+      ],
+      "Shift+Tab",
+      1.8
+     ]
+    ]
+   },
+   {
+    "id": "md4",
+    "a": [
+     "mode",
+     0,
+     4
+    ],
+    "b": [
+     "mode",
+     0,
+     5
+    ],
+    "zoom": [
+     1.6,
+     0,
+     1000
+    ],
+    "hinglish": "Aur ab auto mode on, jo is version mein default hai.",
+    "devanagari": "और अब ऑटो मोड ऑन, जो इस वर्ज़न में डिफ़ॉल्ट है।",
+    "english": "And now auto mode on, the default in this version.",
+    "keys": [
+     [
+      [
+       "mode",
+       -0.8,
+       4
+      ],
+      "Shift+Tab",
+      1.8
+     ]
+    ]
+   },
+   {
+    "id": "md5",
+    "a": [
+     "mode",
+     0,
+     5
+    ],
+    "b": [
+     "modes_end",
+     2.5
+    ],
+    "zoom": [
+     1.6,
+     0,
+     1000
+    ],
+    "hinglish": "Aur wapas manual mode. Bug fix ke liye hum Manual mode mein hi rahenge, taaki har step dekh sakein.",
+    "devanagari": "और वापस मैनुअल मोड। बग फ़िक्स के लिए हम मैनुअल मोड में ही रहेंगे, ताकि हर स्टेप देख सकें।",
+    "english": "And back to manual mode. For the bug fix we stay in Manual mode, so we can see every step.",
+    "keys": [
+     [
+      [
+       "mode",
+       -0.8,
+       5
+      ],
+      "Shift+Tab",
+      1.8
+     ]
+    ]
+   }
+  ],
+  "bug": [
+   {
+    "id": "b1",
+    "a": [
+     "modes_end",
+     2.5
+    ],
+    "b": [
+     "sent",
+     0,
+     4
+    ],
+    "hinglish": "Ab asli kaam. Maine likha: app KeyError se crash hota hai, bug dhoondo, fix karo, aur app chala kar confirm karo. Check karne ka tareeka bhi bata diya.",
+    "devanagari": "अब असली काम। मैंने लिखा: ऐप KeyError से क्रैश होता है, बग ढूँढो, फ़िक्स करो, और ऐप चला कर कन्फ़र्म करो। चेक करने का तरीक़ा भी बता दिया।",
+    "english": "Now the real work. I wrote: the app crashes with a KeyError; find the bug, fix it, and run the app to confirm. I also told it how to check."
+   },
+   {
+    "id": "b2",
+    "a": [
+     "sent",
+     0,
+     4
+    ],
+    "b": [
+     "dialog",
+     3.7,
+     1
+    ],
+    "zoom": [
+     1.35,
+     0,
+     760
+    ],
+    "hinglish": "Claude ne file padhi aur edit dikhaya. Laal line purani, hari line nayi: name ki jagah title. Manual mode mein ye poochta hai, to main padh kar Yes karta hoon.",
+    "devanagari": "क्लॉड ने फ़ाइल पढ़ी और एडिट दिखाया। लाल लाइन पुरानी, हरी लाइन नई: नेम की जगह टाइटल। मैनुअल मोड में ये पूछता है, तो मैं पढ़ कर यस करता हूँ।",
+    "english": "Claude read the file and shows the edit: red is old, green is new: 'title' instead of 'name'. In Manual mode it asks, so I read it and say Yes."
+   },
+   {
+    "id": "b3",
+    "a": [
+     "dialog",
+     3.7,
+     1
+    ],
+    "b": [
+     "dialog",
+     3.7,
+     3
+    ],
+    "hinglish": "Edit ho gaya, aur CLAUDE dot md ka purana bug note bhi update hua. Ek plugin suggestion aaya, abhi Not now. Ab confirm karne ke liye app chalana hai. Yes.",
+    "devanagari": "एडिट हो गया, और क्लॉड डॉट एमडी का पुराना बग नोट भी अपडेट हुआ। एक प्लगइन सजेशन आया, अभी नॉट नाउ। अब कन्फ़र्म करने के लिए ऐप चलाना है। यस।",
+    "english": "Edit done, and the old bug note in CLAUDE.md is updated too. A plugin suggestion appears: Not now. Now it wants to run the app to confirm. Yes."
+   },
+   {
+    "id": "b4",
+    "a": [
+     "dialog",
+     3.7,
+     3
+    ],
+    "b": [
+     "hold_end",
+     0,
+     3
+    ],
+    "maxspeed": 1.6,
+    "hinglish": "Aur result: crash fix ho gaya, app ab dono tasks dikha raha hai. Claude ne saaf bataya ki bug kya tha, aur kya badla. Yahi hai agentic loop: padho, badlo, aur verify karo.",
+    "devanagari": "और रिज़ल्ट: क्रैश फ़िक्स हो गया, ऐप अब दोनों टास्क्स दिखा रहा है। क्लॉड ने साफ़ बताया कि बग क्या था, और क्या बदला। यही है एजेंटिक लूप: पढ़ो, बदलो, और वेरीफ़ाई करो।",
+    "english": "The result: the crash is fixed and the app lists both tasks. Claude clearly explains what the bug was and what changed. That's the agentic loop: read, change, verify."
+   }
+  ],
+  "plan": [
+   {
+    "id": "pl1",
+    "a": [
+     "hold_end",
+     0,
+     3
+    ],
+    "b": [
+     "sent",
+     0,
+     5
+    ],
+    "maxspeed": 1.2,
+    "hinglish": "Ab ek naya feature banwate hain, lekin is baar Plan mode mein. Shift Tab se plan mode on kiya. Aur likha: command line se task ko done mark karne ka tareeka add karo, jaise python3 app dot py done 2.",
+    "devanagari": "अब एक नया फ़ीचर बनवाते हैं, लेकिन इस बार प्लान मोड में। शिफ़्ट टैब से प्लान मोड ऑन किया। और लिखा: कमांड लाइन से टास्क को डन मार्क करने का तरीक़ा ऐड करो, जैसे python3 ऐप डॉट पाई डन 2।",
+    "english": "Now a new feature, this time in Plan mode. Shift+Tab to turn plan mode on, and I write: add a way to mark a task as done from the command line, for example python3 app.py done 2.",
+    "keys": [
+     [
+      [
+       "plan_on",
+       -2.6
+      ],
+      "Shift+Tab|plan mode",
+      2.6
+     ]
+    ]
+   },
+   {
+    "id": "pl2",
+    "a": [
+     "sent",
+     0,
+     5
+    ],
+    "b": [
+     "dialog",
+     8.5,
+     5
+    ],
+    "maxspeed": 1.3,
+    "hinglish": "Plan mode mein Claude koi file nahi badalta. Pehle code padhta hai, aur phir pura plan dikhata hai: kaunsa function add hoga, arguments kaise handle honge, CLAUDE dot md mein kya badlega, aur wo kaise test karega.",
+    "devanagari": "प्लान मोड में क्लॉड कोई फ़ाइल नहीं बदलता। पहले कोड पढ़ता है, और फिर पूरा प्लान दिखाता है: कौनसा फ़ंक्शन ऐड होगा, आर्गुमेंट्स कैसे हैंडल होंगे, क्लॉड डॉट एमडी में क्या बदलेगा, और वो कैसे टेस्ट करेगा।",
+    "english": "In Plan mode Claude changes no files. It reads the code and shows the full plan: which function it adds, how arguments are handled, what changes in CLAUDE.md, and how it will test."
+   },
+   {
+    "id": "pl3",
+    "a": [
+     "dialog",
+     8.5,
+     5
+    ],
+    "b": [
+     "dialog",
+     8.8,
+     6
+    ],
+    "hinglish": "Plan theek laga, to maine chuna: Yes, manually approve edits, taaki har badlaav main khud dekh sakoon. Ab Claude code likh raha hai, aur poochta hai: kya app dot py ko update kar doon? Yes.",
+    "devanagari": "प्लान ठीक लगा, तो मैंने चुना: यस, मैनुअली अप्रूव एडिट्स, ताकि हर बदलाव मैं ख़ुद देख सकूँ। अब क्लॉड कोड लिख रहा है, और पूछता है: क्या ऐप डॉट पाई को अपडेट कर दूँ? यस।",
+    "english": "The plan looks good, so I choose 'Yes, manually approve edits' to see every change myself. Now Claude writes the code and asks: update app.py? Yes.",
+    "keys": [
+     [
+      [
+       "plan_options",
+       0.0
+      ],
+      "↓+Enter|Yes, manually approve edits",
+      2.6
+     ]
+    ]
+   },
+   {
+    "id": "pl4",
+    "a": [
+     "dialog",
+     8.8,
+     6
+    ],
+    "b": [
+     "dialog",
+     8.8,
+     9
+    ],
+    "maxspeed": 2.2,
+    "hinglish": "Phir CLAUDE dot md mein naye command ki jaankari jodi. Aur end mein Claude khud test chala raha hai: sahi number, galat number, galat input, sab check. Ye command bhi pehle permission maang raha hai.",
+    "devanagari": "फिर क्लॉड डॉट एमडी में नए कमांड की जानकारी जोड़ी। और एंड में क्लॉड ख़ुद टेस्ट चला रहा है: सही नंबर, ग़लत नंबर, ग़लत इनपुट, सब चेक। ये कमांड भी पहले परमिशन माँग रहा है।",
+    "english": "Then it adds the new command to CLAUDE.md. Finally Claude runs its own tests: a valid number, a wrong number, bad input, all checked. This command also asks for permission first."
+   },
+   {
+    "id": "pl5",
+    "a": [
+     "dialog",
+     8.8,
+     9
+    ],
+    "b": [
+     "hold_end",
+     0,
+     4
+    ],
+    "maxspeed": 1.3,
+    "hinglish": "Feature tayyar! Claude ne bataya kya badla, aur error cases ki ek table bhi di. Aur ek samajhdaari ki baat: test ke liye tasks dot json ka backup liya, aur baad mein wapas restore kar diya.",
+    "devanagari": "फ़ीचर तैयार! क्लॉड ने बताया क्या बदला, और एरर केसेज़ की एक टेबल भी दी। और एक समझदारी की बात: टेस्ट के लिए टास्क्स डॉट जेसन का बैकअप लिया, और बाद में वापस रिस्टोर कर दिया।",
+    "english": "Feature ready! Claude explains what changed and gives a table of error cases. A smart touch: it backed up tasks.json for testing and restored it afterwards."
+   },
+   {
+    "id": "pl6",
+    "a": [
+     "bang_run",
+     0
+    ],
+    "b": [
+     "bang_run_done",
+     3.0
+    ],
+    "maxspeed": 1.6,
+    "hinglish": "Ab khud check karte hain. Exclamation se chalaya python3 app dot py done 2, aur jawab aaya: Marked 2 done. Phir list dekhi, aur dono tasks done! Claude ne bhi output dekh kar confirm kiya.",
+    "devanagari": "अब ख़ुद चेक करते हैं। एक्सक्लेमेशन से चलाया python3 ऐप डॉट पाई डन 2, और जवाब आया: मार्क्ड 2 डन। फिर लिस्ट देखी, और दोनों टास्क्स डन! क्लॉड ने भी आउटपुट देख कर कन्फ़र्म किया।",
+    "english": "Let's check ourselves. With ! I run python3 app.py done 2 and it says 'Marked #2 done'. Then the list: both tasks done! Claude also confirms from the output.",
+    "keys": [
+     [
+      [
+       "bang_run",
+       0.1
+      ],
+      "!|run it yourself",
+      2.4
+     ]
+    ]
+   }
+  ],
+  "rewind": [
+   {
+    "id": "r1",
+    "a": [
+     "rewind",
+     -0.6
+    ],
+    "b": [
+     "rewind",
+     6.0
+    ],
+    "hinglish": "Ab maan lo koi change pasand nahi aaya. Escape do baar dabao, aur Rewind menu khul jaata hai.",
+    "devanagari": "अब मान लो कोई चेंज पसंद नहीं आया। एस्केप दो बार दबाओ, और रिवाइंड मेनू खुल जाता है।",
+    "english": "Now suppose you don't like a change. Press Escape twice and the Rewind menu opens.",
+    "keys": [
+     [
+      [
+       "rewind",
+       0.0
+      ],
+      "Esc+Esc|rewind",
+      2.4
+     ]
+    ]
+   },
+   {
+    "id": "r2",
+    "a": [
+     "rewind",
+     6.0
+    ],
+    "b": [
+     "rewind_done",
+     2.5
+    ],
+    "hinglish": "Har prompt ek checkpoint hai, saath mein kitni files badli. Arrow keys se pehle ke point par jaakar code ya conversation wapas la sakte ho. Abhi undo nahi, to Escape.",
+    "devanagari": "हर प्रॉम्प्ट एक चेकपॉइंट है, साथ में कितनी फ़ाइलें बदलीं। एरो कीज़ से पहले के पॉइंट पर जाकर कोड या कन्वर्सेशन वापस ला सकते हो। अभी अनडू नहीं, तो एस्केप।",
+    "english": "Every prompt is a checkpoint, showing how many files changed. Use the arrows to go back and restore the code or the conversation. No undo now, so Escape.",
+    "keys": [
+     [
+      [
+       "rewind",
+       6.0
+      ],
+      "↑+↓|pick a checkpoint",
+      5.5
+     ],
+     [
+      [
+       "rewind_done",
+       -1.6
+      ],
+      "Esc|close",
+      1.6
+     ]
+    ]
+   }
+  ],
+  "git": [
+   {
+    "id": "g1",
+    "a": [
+     "type_start",
+     0,
+     5
+    ],
+    "b": [
+     "dialog",
+     3.7,
+     10
+    ],
+    "hinglish": "Ab kaam save karte hain. Maine bola: git repository initialize karo, aur saari files ek descriptive message ke saath commit karo. Pehle Claude git init chalana chahta hai. Yes.",
+    "devanagari": "अब काम सेव करते हैं। मैंने बोला: गिट रिपॉज़िटरी इनिशियलाइज़ करो, और सारी फ़ाइलें एक डिस्क्रिप्टिव मैसेज के साथ कमिट करो। पहले क्लॉड गिट इनिट चलाना चाहता है। यस।",
+    "english": "Now let's save our work: initialize a git repository and commit all files with a descriptive message. First Claude wants to run git init. Yes."
+   },
+   {
+    "id": "g2",
+    "a": [
+     "dialog",
+     3.7,
+     10
+    ],
+    "b": [
+     "dialog",
+     3.7,
+     11
+    ],
+    "zoom": [
+     1.3,
+     0,
+     700
+    ],
+    "hinglish": "Ab commit. Message dekho: pehli line mein summary, phir detail, aur end mein Co-Authored-By Claude wali line. Yes.",
+    "devanagari": "अब कमिट। मैसेज देखो: पहली लाइन में समरी, फिर डिटेल, और एंड में को-ऑथर्ड-बाय क्लॉड वाली लाइन। यस।",
+    "english": "Now the commit. Look at the message: a summary line, then details, and a Co-Authored-By Claude line at the end. Yes."
+   },
+   {
+    "id": "g3",
+    "a": [
+     "dialog",
+     3.7,
+     11
+    ],
+    "b": [
+     "hold_end",
+     0,
+     5
+    ],
+    "maxspeed": 1.6,
+    "hinglish": "Commit ho gaya, main branch par. Claude ne bataya ki commit mein kya kya gaya, aur kis naam se commit hua.",
+    "devanagari": "कमिट हो गया, मेन ब्रांच पर। क्लॉड ने बताया कि कमिट में क्या क्या गया, और किस नाम से कमिट हुआ।",
+    "english": "Committed on the main branch. Claude tells us what went into the commit and under which name."
+   },
+   {
+    "id": "g4",
+    "a": [
+     "type_start",
+     0,
+     6
+    ],
+    "b": [
+     "hold_end",
+     0,
+     6
+    ],
+    "maxspeed": 1.5,
+    "hinglish": "Aur jab poocha, show me the commit history, to Claude ne git log chala kar poori history dikha di: commit id, author, date, message, aur kaunsi file mein kitni lines aayi.",
+    "devanagari": "और जब पूछा, शो मी द कमिट हिस्ट्री, तो क्लॉड ने गिट लॉग चला कर पूरी हिस्ट्री दिखा दी: कमिट आईडी, ऑथर, डेट, मैसेज, और कौनसी फ़ाइल में कितनी लाइन्स आईं।",
+    "english": "When I ask 'show me the commit history', Claude runs git log and shows it all: commit id, author, date, message and lines per file."
+   }
+  ],
+  "cmds": [
+   {
+    "id": "h1",
+    "a": [
+     "help",
+     0
+    ],
+    "b": [
+     "model",
+     0
+    ],
+    "zoom": [
+     1.35,
+     0,
+     300
+    ],
+    "hinglish": "Ab kuch zaroori commands. Slash help: saare shortcuts ek jagah. Exclamation se shell, slash se commands, at the rate se files, aur Shift Tab se modes.",
+    "devanagari": "अब कुछ ज़रूरी कमांड्स। स्लैश हेल्प: सारे शॉर्टकट्स एक जगह। एक्सक्लेमेशन से शेल, स्लैश से कमांड्स, ऐट द रेट से फ़ाइलें, और शिफ़्ट टैब से मोड्स।",
+    "english": "Some essential commands. /help: all shortcuts in one place: ! for shell, / for commands, @ for files, Shift+Tab for modes."
+   },
+   {
+    "id": "h2",
+    "a": [
+     "model",
+     0
+    ],
+    "b": [
+     "context",
+     0
+    ],
+    "hinglish": "Slash model: yahan model chun sakte ho, Sonnet, Fable, Opus ya Haiku. Aur left right arrow se effort kam ya zyada. Kam effort matlab tez jawab, zyada effort matlab gehri soch.",
+    "devanagari": "स्लैश मॉडल: यहाँ मॉडल चुन सकते हो, सॉनेट, फ़ेबल, ओपस या हाइकू। और लेफ़्ट राइट एरो से एफ़र्ट कम या ज़्यादा। कम एफ़र्ट मतलब तेज़ जवाब, ज़्यादा एफ़र्ट मतलब गहरी सोच।",
+    "english": "/model: choose the model: Sonnet, Fable, Opus or Haiku, and use left/right arrows for effort. Less effort means faster answers, more effort means deeper thinking.",
+    "keys": [
+     [
+      [
+       "model",
+       7.4
+      ],
+      "→+←|effort",
+      5.0
+     ]
+    ]
+   },
+   {
+    "id": "h3",
+    "a": [
+     "context",
+     0
+    ],
+    "b": [
+     "context_done",
+     0
+    ],
+    "hinglish": "Slash context: context window kitni bhari hai, ye dikhata hai. System prompt, tools, aur aapke messages ne kitne tokens liye. Yahan abhi sirf chaudah percent use hua hai.",
+    "devanagari": "स्लैश कॉन्टेक्स्ट: कॉन्टेक्स्ट विंडो कितनी भरी है, ये दिखाता है। सिस्टम प्रॉम्प्ट, टूल्स, और आपके मैसेजेस ने कितने टोकन्स लिए। यहाँ अभी सिर्फ़ चौदह परसेंट यूज़ हुआ है।",
+    "english": "/context shows how full the context window is: how many tokens the system prompt, tools and your messages use. Only 14% is used here."
+   },
+   {
+    "id": "h4",
+    "a": [
+     "clear",
+     0
+    ],
+    "b": [
+     "end",
+     0
+    ],
+    "hinglish": "Naya, alag kaam shuru karna ho to slash clear se conversation saaf karo. Aur kaam khatam, to slash exit. Claude batata hai ki ye session baad mein resume kaise karein.",
+    "devanagari": "नया, अलग काम शुरू करना हो तो स्लैश क्लियर से कन्वर्सेशन साफ़ करो। और काम ख़त्म, तो स्लैश एग्ज़िट। क्लॉड बताता है कि ये सेशन बाद में रिज़्यूम कैसे करें।",
+    "english": "Starting a new, unrelated task? /clear wipes the conversation. Done? /exit. Claude even tells you how to resume this session later."
+   }
+  ]
+ }
+}
