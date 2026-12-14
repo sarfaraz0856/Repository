@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Episode 03 – Claude Code tutorial (graphics renderer)</title>
+<!--
+  Graphics renderer for Episode 03. window.render(t) draws the frame at global time t (seconds).
+  Timing comes from scripts/timeline_ep03.json (window.TIM): an element with data-at="<line id>" appears when
+  that line starts (data-off adds seconds), data-act="<id>[,<id>]" highlights it while those lines play.
+  Only the graphics scenes are drawn here; the terminal parts are real Claude Code screen recordings.
+-->
+<style>
+  @font-face{font-family:"Newsreader";src:url(newsreader-latin-400-normal.woff2) format("woff2");font-weight:400}
+  @font-face{font-family:"Newsreader";src:url(newsreader-latin-500-normal.woff2) format("woff2");font-weight:500}
+  :root{--bg:#191919;--panel:#232322;--panel2:#2A2A28;--line:#3a3936;--text:#F0EEE6;--mute:#A8A49B;--accent:#D97757;--ok:#7BC48A;--bad:#E07A6A;--warn:#E8B04B;--blue:#7AA7E0;--violet:#B79BE8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);font-family:Inter,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
+  #stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(1400px 800px at 50% 40%,#1f1f1e,#171716 70%)}
+  .dot{position:absolute;width:6px;height:6px;border-radius:2px;background:var(--accent);opacity:.10}
+  .scene{position:absolute;inset:0;display:none}
+  .content{position:absolute;inset:0;padding:80px 110px 80px;transform-origin:50% 45%;display:flex;flex-direction:column;justify-content:center}
+  .hdr .k{font:700 17px Inter;letter-spacing:.24em;color:var(--accent);margin-bottom:10px}
+  .hdr h1{font:400 84px Newsreader;letter-spacing:-.01em;line-height:1.02}
+  .hdr .sub{font:500 30px Inter;color:var(--mute);margin-top:12px}
+  .card{background:rgba(35,35,34,.97);border:1px solid var(--line);border-radius:20px;padding:30px 34px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .card h3{font:700 34px Inter;margin-bottom:10px}
+  .card p,.card li{font:400 31px Inter;color:#DCD9D0;line-height:1.42}
+  .card ul{list-style:none} .card li{padding-left:34px;position:relative;margin:6px 0}
+  .card li:before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:3px;background:var(--accent)}
+  .chip{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:12px;background:var(--panel);border:1px solid var(--line);font:600 27px Inter;margin:0 10px 12px 0}
+  .chip i{width:10px;height:10px;border-radius:3px;background:var(--accent);display:block}
+  .row{display:flex;align-items:center;gap:22px}
+  .col{display:flex;flex-direction:column;gap:18px}
+  .arrow{font:400 46px Inter;color:var(--accent)}
+  .node{flex:1;min-height:210px;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:20px 16px;border-radius:16px;background:var(--panel);border:2px solid var(--line);font:600 31px Inter;line-height:1.3}
+  .node small{display:block;font:400 24px Inter;color:var(--mute);margin-top:8px}
+  .on{border-color:var(--accent)!important;box-shadow:0 0 0 5px rgba(217,119,87,.18),0 18px 40px rgba(0,0,0,.35)}
+  .note{font:600 20px Inter;color:var(--mute);letter-spacing:.12em}
+  .code{font:500 30px "JetBrains Mono",monospace;background:#121211;border:1px solid var(--line);border-radius:12px;padding:20px 24px;color:#ECEAE3;white-space:pre}
+  .code .p{color:var(--ok)} .code .c{color:#7d7a73}
+  .kbd{display:inline-block;min-width:54px;text-align:center;padding:8px 16px;border-radius:10px;background:#2e2d2b;border:1px solid #4a4844;border-bottom-width:4px;font:600 28px "JetBrains Mono",monospace;color:#F0EEE6}
+  .big{font:400 128px Newsreader;letter-spacing:-.02em}
+  .ok{color:var(--ok)} .bad{color:var(--bad)} .acc{color:var(--accent)}
+  table.keys{border-collapse:separate;border-spacing:0 12px;width:100%}
+  table.keys td{font:400 30px Inter;color:#DCD9D0;padding:0 18px;vertical-align:middle}
+  table.keys td:first-child{width:300px;padding-left:0}
+  #sect{position:absolute;left:50%;top:26px;transform:translateX(-50%);background:rgba(35,35,34,.95);border:1px solid var(--line);padding:8px 16px;border-radius:10px;font:600 17px Inter;white-space:nowrap;opacity:0}
+  #sect b{color:var(--accent)}
+  .term{background:#141413;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+  .term .bar{height:40px;background:#232322;display:flex;align-items:center;gap:9px;padding:0 16px;border-bottom:1px solid var(--line)}
+  .term .bar i{width:13px;height:13px;border-radius:50%;display:block}
+  .term .bar span{font:500 17px Inter;color:var(--mute);margin-left:12px}
+  .term .body{padding:22px 26px;font:500 27px "JetBrains Mono",monospace;line-height:1.55;white-space:pre;color:#ECEAE3}
+</style>
+</head>
+<body>
+<div id="stage">
+<div id="dots"></div>
+
+<!-- ============ INTRO ============ -->
+<section class="scene" data-scene="intro"><div class="content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+  <div class="hdr" data-at="i1"><div class="k">CLAUDE AI SERIES · EPISODE 03</div></div>
+  <div class="big" data-at="i1" data-off="0.3"><span class="acc">Claude</span> Code</div>
+  <div class="hdr" data-at="i1" data-off="0.9"><div class="sub">Complete beginner tutorial · a real session, start to finish</div></div>
+  <div style="margin-top:50px;max-width:1560px">
+    <span class="chip" data-at="i2" data-off="0.2"><i></i>Install</span><span class="chip" data-at="i2" data-off="0.9"><i></i>First prompt</span><span class="chip" data-at="i2" data-off="1.6"><i></i>@ files</span><span class="chip" data-at="i2" data-off="2.3"><i></i>/init &amp; CLAUDE.md</span><span class="chip" data-at="i2" data-off="3.0"><i></i>Permission modes</span>
+    <span class="chip" data-at="i3" data-off="0.2"><i></i>Fix a real bug</span><span class="chip" data-at="i3" data-off="0.9"><i></i>Plan mode</span><span class="chip" data-at="i3" data-off="1.6"><i></i>Rewind</span><span class="chip" data-at="i3" data-off="2.3"><i></i>Git</span><span class="chip" data-at="i3" data-off="3.0"><i></i>Commands &amp; tips</span>
+  </div>
+</div></section>
+
+<!-- ============ WHAT ============ -->
+<section class="scene" data-scene="what"><div class="content">
+  <div class="hdr" data-at="w1"><div class="k">01 · BASICS</div><h1>What is Claude Code?</h1><div class="sub">An AI coding agent that works inside your project</div></div>
+  <div class="row" style="margin-top:50px;align-items:stretch;gap:36px">
+    <div class="card" style="flex:1" data-at="w2" data-act="w2"><div class="note">CLAUDE CHAT · claude.ai</div><h3 style="margin-top:12px">You copy &amp; paste</h3>
+      <ul><li>Paste code into the chat</li><li>Claude suggests changes</li><li>You copy them back and run them yourself</li></ul></div>
+    <div class="card" style="flex:1" data-at="w3" data-act="w3,w4"><div class="note">CLAUDE CODE · in your project</div><h3 style="margin-top:12px">Claude does the work</h3>
+      <ul><li>Reads your files itself</li><li>Edits code &amp; runs commands</li><li>Checks the result, then reports back</li><li class="ok">Asks your permission first</li></ul></div>
+  </div>
+  <div style="margin-top:34px" data-at="w4" data-off="0.6"><span class="note">AVAILABLE IN</span>&nbsp;&nbsp;
+    <span class="chip">Terminal</span><span class="chip">VS Code</span><span class="chip">JetBrains</span><span class="chip">Desktop app</span><span class="chip">Web</span></div>
+</div></section>
+
+<!-- ============ NEED ============ -->
+<section class="scene" data-scene="need"><div class="content">
+  <div class="hdr" data-at="n1"><div class="k">02 · BEFORE YOU START</div><h1>What you need</h1></div>
+  <div class="row" style="margin-top:56px;align-items:stretch;gap:36px">
+    <div class="card" style="flex:1.1" data-at="n1" data-off="0.8" data-act="n1"><div class="note">AN ACCOUNT</div><h3 style="margin-top:12px">Paid plan or Console</h3>
+      <div style="margin:18px 0"><span class="chip">Pro</span><span class="chip">Max</span><span class="chip">Ultra</span><span class="chip">Team</span><span class="chip">Enterprise</span><span class="chip">Console (API)</span></div>
+      <p class="bad" style="font-size:26px">✕ The free claude.ai plan does not include Claude Code</p></div>
+    <div class="card" style="flex:1" data-at="n2" data-act="n2"><div class="note">A COMPUTER</div><h3 style="margin-top:12px">System requirements</h3>
+      <ul><li>Windows 10 (1809+) or Windows 11</li><li>macOS 13 or newer</li><li>Ubuntu 20.04+ / Debian 10+</li><li>4 GB RAM or more</li><li>Internet connection</li></ul></div>
+  </div>
+</div></section>
+
+<!-- ============ INSTALL ============ -->
+<section class="scene" data-scene="install"><div class="content">
+  <div class="hdr" data-at="in1"><div class="k">03 · INSTALL</div><h1>Install in one command</h1></div>
+  <div class="col" style="margin-top:40px;gap:24px">
+    <div data-at="in1" data-off="0.8" data-act="in1"><div class="note" style="margin-bottom:10px">WINDOWS · PowerShell</div><div class="code"><span class="p">PS&gt;</span> irm https://claude.ai/install.ps1 | iex</div></div>
+    <div data-at="in2" data-act="in2"><div class="note" style="margin-bottom:10px">macOS · Linux · WSL · Terminal</div><div class="code"><span class="p">$</span> curl -fsSL https://claude.ai/install.sh | bash</div></div>
+    <div class="row" style="gap:30px;align-items:stretch" data-at="in3">
+      <div style="flex:1"><div class="note" style="margin-bottom:10px">CHECK IT WORKED</div><div class="code"><span class="p">$</span> claude --version</div></div>
+      <div style="flex:1.4"><div class="note" style="margin-bottom:10px">START IT IN YOUR PROJECT</div><div class="code"><span class="p">$</span> cd my-project
+<span class="p">$</span> claude   <span class="c"># first run: log in via browser</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ LOOP ============ -->
+<section class="scene" data-scene="loop"><div class="content">
+  <div class="hdr" data-at="l1"><div class="k">09 · HOW IT WORKS</div><h1>The agentic loop</h1><div class="sub">Claude repeats these steps until the task is done</div></div>
+  <div class="row" style="margin-top:56px">
+    <div class="node" data-at="l1" data-off="1.0" data-act="l1">1 · Gather context<small>read files, search code</small></div><span class="arrow" data-at="l1" data-off="1.6">→</span>
+    <div class="node" data-at="l1" data-off="2.0" data-act="l2">2 · Take action<small>edit files, run commands</small></div><span class="arrow" data-at="l1" data-off="2.6">→</span>
+    <div class="node" data-at="l1" data-off="3.0" data-act="l2">3 · Verify results<small>run it, run the tests</small></div><span class="arrow" data-at="l1" data-off="3.6">↺</span>
+  </div>
+  <div style="margin-top:44px" data-at="l3"><span class="note">TOOLS CLAUDE CAN USE</span><br><br>
+    <span class="chip"><i></i>Read &amp; edit files</span><span class="chip"><i></i>Search</span><span class="chip"><i></i>Run shell commands</span><span class="chip"><i></i>Web search &amp; fetch</span><span class="chip"><i></i>Code intelligence</span></div>
+  <div class="card" style="margin-top:20px;padding:20px 30px" data-at="l3" data-off="2.5"><p><b class="acc">You stay in control:</b> you can interrupt any time with <span class="kbd">Esc</span> and see every change it makes.</p></div>
+</div></section>
+
+<!-- ============ MODES ============ -->
+<section class="scene" data-scene="modes"><div class="content">
+  <div class="hdr" data-at="m1"><div class="k">08 · PERMISSION MODES</div><h1>Who approves what?</h1><div class="sub">Press <span class="kbd">Shift</span> + <span class="kbd">Tab</span> to switch modes</div></div>
+  <div class="row" style="margin-top:50px;align-items:stretch;gap:24px">
+    <div class="node" data-at="m1" data-off="1.0" data-act="m2">⏸ Manual<small>asks before every edit<br>and command</small></div>
+    <div class="node" data-at="m1" data-off="1.5" data-act="m3">⏵⏵ Accept edits<small>edits files on its own,<br>still asks for risky commands</small></div>
+    <div class="node" data-at="m1" data-off="2.0" data-act="m4">⏸ Plan<small>only reads &amp; plans,<br>changes nothing</small></div>
+    <div class="node" data-at="m1" data-off="2.5" data-act="m5">⏵⏵ Auto<small>a safety classifier<br>reviews actions for you</small></div>
+  </div>
+  <div class="card" style="margin-top:36px;padding:22px 30px" data-at="m5" data-off="1.5"><p>Beginners: start in <b class="acc">Manual</b> and read each request before you press Enter.</p></div>
+</div></section>
+
+<!-- ============ TIPS ============ -->
+<section class="scene" data-scene="tips"><div class="content">
+  <div class="hdr" data-at="t1"><div class="k">15 · BEST PRACTICES</div><h1>Get better results</h1></div>
+  <div class="row" style="margin-top:46px;align-items:stretch;gap:28px;flex-wrap:wrap">
+    <div class="card" style="flex:1 1 45%" data-at="t1" data-off="0.8" data-act="t1"><h3>1 · Be specific</h3><p>Name the file, the error and what “done” means.</p></div>
+    <div class="card" style="flex:1 1 45%" data-at="t2" data-act="t2"><h3>2 · Give it a check</h3><p>“…then run the app / the tests to confirm.”</p></div>
+    <div class="card" style="flex:1 1 45%" data-at="t3" data-act="t3"><h3>3 · Plan big changes</h3><p>Use Plan mode first, review, then let it build.</p></div>
+    <div class="card" style="flex:1 1 45%" data-at="t4" data-act="t4"><h3>4 · Keep context clean</h3><p>Short CLAUDE.md · <b>/clear</b> between unrelated tasks · commit often.</p></div>
+  </div>
+</div></section>
+
+<!-- ============ KEYS ============ -->
+<section class="scene" data-scene="keys"><div class="content">
+  <div class="hdr" data-at="k1"><div class="k">16 · CHEAT SHEET</div><h1>Everything from today</h1></div>
+  <div class="row" style="margin-top:36px;align-items:flex-start;gap:40px">
+    <div class="card" style="flex:1" data-at="k1" data-off="0.6"><table class="keys">
+      <tr><td><span class="kbd">@</span> file</td><td>point Claude to a file</td></tr>
+      <tr><td><span class="kbd">!</span> command</td><td>run a shell command yourself</td></tr>
+      <tr><td><span class="kbd">Shift</span>+<span class="kbd">Tab</span></td><td>switch permission mode</td></tr>
+      <tr><td><span class="kbd">Esc</span></td><td>stop Claude</td></tr>
+      <tr><td><span class="kbd">Esc</span> <span class="kbd">Esc</span></td><td>rewind to an earlier point</td></tr></table></div>
+    <div class="card" style="flex:1" data-at="k2"><table class="keys">
+      <tr><td><b>/init</b></td><td>create CLAUDE.md</td></tr>
+      <tr><td><b>/model</b></td><td>model &amp; effort</td></tr>
+      <tr><td><b>/context</b></td><td>context window usage</td></tr>
+      <tr><td><b>/usage</b></td><td>plan usage &amp; limits</td></tr>
+      <tr><td><b>/clear</b> · <b>/help</b> · <b>/exit</b></td><td>fresh start · help · quit</td></tr></table></div>
+  </div>
+</div></section>
+
+<!-- ============ OUTRO ============ -->
+<section class="scene" data-scene="outro"><div class="content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+  <div class="hdr" data-at="o1"><div class="k">CLAUDE AI SERIES · EPISODE 03</div></div>
+  <div class="big" data-at="o1" data-off="0.3"><span class="acc">Claude</span> Code</div>
+  <div style="margin-top:40px"><span class="note" data-at="o1" data-off="1.5">COMING NEXT</span><br><br>
+    <span class="chip" data-at="o1" data-off="2.0">Claude Code in VS Code</span><span class="chip" data-at="o1" data-off="2.5">Skills &amp; MCP</span><span class="chip" data-at="o1" data-off="3.0">Build a full app</span></div>
+  <div class="row" style="margin-top:36px;gap:16px">
+    <div class="chip" style="font-size:26px;padding:14px 28px" data-at="o2" data-off="0.5">👍 LIKE</div>
+    <div class="chip" id="subBtn" style="font-size:26px;padding:14px 28px;background:#CC0000;border-color:#CC0000;color:#fff" data-at="o2" data-off="2.0">▶ SUBSCRIBE 🔔</div>
+  </div>
+</div></section>
+
+<div id="sect"></div>
+</div>
+<script>
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const easeOut=x=>1-Math.pow(1-x,3);
+function win(t,a,b,d=.35){if(t<a-d||t>b+d)return 0;if(t<a)return easeOut((t-(a-d))/d);if(t>b)return 1-easeOut((t-b)/d);return 1}
+let PH={},SC=[],EL=[],ACT=[],SCENES={};
+const S=id=>PH[id].start, E=id=>PH[id].end;
+window.init=function(){
+  for(const p of TIM.timings)PH[p.id]=p; SC=TIM.segments.filter(s=>s.type==='gfx');
+  document.querySelectorAll('.scene').forEach(s=>SCENES[s.dataset.scene]=s);
+  document.querySelectorAll('[data-at]').forEach(e=>EL.push(e));
+  document.querySelectorAll('[data-act]').forEach(e=>ACT.push(e));
+  const d=document.getElementById('dots'); for(let i=0;i<34;i++){const x=document.createElement('div');x.className='dot';d.appendChild(x)}
+};
+function at(e){const p=PH[e.dataset.at];if(!p)return 0;return p.start+parseFloat(e.dataset.off||0)}
+window.render=async function(t){
+  document.querySelectorAll('.dot').forEach((x,i)=>{const sx=(i*137)%1920, sy=(i*271)%1080;
+    x.style.transform=`translate(${(sx+Math.sin(t*0.13+i)*60+ t*6*(i%3+1))%1940-10}px,${(sy+Math.cos(t*0.11+i*1.7)*50)%1100-10}px) rotate(${t*8+i*20}deg)`});
+  let cur=null;
+  for(const s of SC){const el=SCENES[s.scene]; if(!el)continue; const o=win(t,s.start+0.15,s.end-0.25,.3);
+    el.style.display=o>0?'block':'none'; el.style.opacity=o;
+    if(o>0){const pr=clamp((t-s.start)/Math.max(1,s.end-s.start),0,1); el.querySelector('.content').style.transform=`scale(${1+0.03*pr})`; if(o>0.5)cur=s}}
+  for(const e of EL){const a=at(e); let o=easeOut(clamp((t-a)/0.45,0,1));
+    e.style.opacity=o; e.style.transform=`translateY(${(1-o)*14}px)`}
+  for(const e of ACT){const ids=e.dataset.act.split(',');if(!PH[ids[0]])continue;const a=S(ids[0]),b=E(ids[ids.length-1]);e.classList.toggle('on',t>=a&&t<=b+0.2)}
+  const sb=document.getElementById('subBtn'); if(sb&&PH.o2){const t0=S('o2')+2.6; if(t>t0)sb.style.transform=`scale(${1+.05*Math.sin((t-t0)*9)*Math.exp(-(t-t0)*1.5)})`}
+  const st=document.getElementById('sect'); st.style.opacity=0;
+  return true;
+};
+</script>
+</body>
+</html>
