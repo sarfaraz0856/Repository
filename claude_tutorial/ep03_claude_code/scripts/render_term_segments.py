@@ -26,7 +26,7 @@ for i, s in enumerate(tl["segments"]):
         for k in B["keys"]: ovs.append([png("mode=key&k=" + urllib.parse.quote(k["q"])), k["t0"] - t0, k["t1"] - t0])
         for n in B["notes"]: ovs.append([png("mode=note&" + n["q"]), n["t0"] - t0, n["t1"] - t0])
     spec = {"src": f"{REC}/raw_session.mp4", "frame": frame, "bg": f"{W}/ov/bg.png", "pieces": pieces,
-            "zoom": zoom, "overlays": ovs, "nframes": f1 - f0}
+            "zoom": zoom, "overlays": ovs, "nframes": f1 - f0, "term_h": 1056}
     p = f"{W}/term_{i:02d}.json"; json.dump(spec, open(p, "w"), indent=1); specs.append((p, f"{W}/seg_{i:02d}.mp4"))
 json.dump(jobs, open(f"{W}/ov_jobs.json", "w"))
 subprocess.run(["node", f"{HERE}/render_overlays.js", f"{W}/ov_jobs.json", f"{W}/ov"], check=True)

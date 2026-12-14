@@ -48,7 +48,7 @@ FADE = 0.35
 ovs = [(Image.open(p).convert("RGBA"), t0, t1) for p, t0, t1 in spec.get("overlays", [])]
 
 dec = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", f"{src_first / FPS:.4f}", "-i", spec["src"], "-frames:v",
-                        str(src_last - src_first + 1), "-vf", f"crop={SW}:{SH}:0:0", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                        str(src_last - src_first + 1), "-vf", f"crop={SW}:{SH}:0:0" + (f",drawbox=x=0:y={spec['term_h']}:w={SW}:h={SH - spec['term_h']}:color=0x141413:t=fill" if spec.get("term_h") else ""), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                        stdout=subprocess.PIPE)
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1920x1080", "-r", str(FPS),
                         "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", "-g", "60", out],
