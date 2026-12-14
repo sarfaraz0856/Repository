@@ -15,7 +15,8 @@ import { CardNA, CardNB, CardNC, CardND, CardNE, CardNF, CardNG, CardNH, CardNI,
 import { CardPA, CardPB, CardPC, CardPD, CardPE, CardPF, CardPG, CardPI, CardPJ, CardPK, CardPL, epFrames } from "./cards_ep";
 import { CardLA, CardLB, CardLC, CardLD, CardLE, CardLF, CardLG, CardLH, CardLI, CardLJ, CardLK, laFrames } from "./cards_la";
 import { CardUA, CardUB, CardUC, CardUD, CardUE, CardUF, auFrames } from "./cards_au";
-import { CardWA, CardWB, CardWC, CardWD, CardWE, CardWF, CardWG, nbFrames } from "./cards_nb";
+import { CardWA, CardWB, CardWF, CardWG, nbFrames } from "./cards_nb";
+import { CardWC, CardWD, CardWE } from "./demo_nb";
 
 type Scene = { id: number; title: string; from: number; dur: number; beats: number[]; ends: number[]; en: string[] };
 const T = timeline as { fps: number; total: number; scenes: Scene[] };

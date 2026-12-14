@@ -179,257 +179,261 @@ Next to it you can read 'up next: Debit Card
 Authentication'. That is the next step.
 
 39
-00:02:12,560 --> 00:02:15,875
-We are not pressing Proceed in this
-demo. Here is what happens next.
+00:02:12,560 --> 00:02:16,313
+We are not pressing Proceed on the real
+site. Watch the next steps on a demo screen.
 
 40
-00:02:16,996 --> 00:02:20,220
-What happens after Proceed? These points
-are taken from the site's own text.
+00:02:17,353 --> 00:02:19,405
+This is a demo screen, not the real site.
 
 41
-00:02:20,642 --> 00:02:24,657
+00:02:19,445 --> 00:02:21,600
+Its text is taken from
+the site's own text.
+
+42
+00:02:22,022 --> 00:02:26,037
 An OTP comes on the mobile number registered
 with the bank. Enter it and proceed.
 
-42
-00:02:25,079 --> 00:02:29,560
+43
+00:02:26,459 --> 00:02:30,940
 Then Debit Card Authentication: verifying
 the account through your debit card details.
 
-43
-00:02:29,982 --> 00:02:32,367
+44
+00:02:31,362 --> 00:02:33,748
 During registration you also set
 your own username and password.
 
-44
-00:02:32,789 --> 00:02:35,704
+45
+00:02:34,170 --> 00:02:37,085
 When registration is complete, a
 success message appears on screen.
 
-45
-00:02:36,125 --> 00:02:38,955
+46
+00:02:37,506 --> 00:02:40,335
 And your username is also
 sent to you by SMS and email.
 
-46
-00:02:39,995 --> 00:02:41,895
+47
+00:02:41,375 --> 00:02:43,275
 Registration also has three
 options for transaction rights.
 
-47
-00:02:42,317 --> 00:02:47,145
+48
+00:02:43,697 --> 00:02:48,525
 First, View Account Rights: you can view
 account and card details and payment history.
 
-48
-00:02:47,566 --> 00:02:52,581
+49
+00:02:48,946 --> 00:02:53,961
 Second, Self Account Transactions: you can
 transfer funds between your own SBI accounts.
 
-49
-00:02:53,003 --> 00:02:57,224
+50
+00:02:54,383 --> 00:02:58,604
 Third, All Transactions: you can
 transfer funds to any bank account.
 
-50
-00:02:58,264 --> 00:03:01,017
+51
+00:02:59,644 --> 00:03:02,397
 Now the username and password
 rules given on the site.
 
-51
-00:03:01,439 --> 00:03:04,971
+52
+00:03:02,819 --> 00:03:06,351
 The username must be at least 8
 and at most 20 characters long.
 
-52
-00:03:05,393 --> 00:03:07,071
+53
+00:03:06,773 --> 00:03:08,451
 It should be a mix of letters and numbers.
 
-53
-00:03:07,493 --> 00:03:09,957
+54
+00:03:08,873 --> 00:03:11,337
 And the username should not
 match your account name.
 
-54
-00:03:10,379 --> 00:03:12,185
+55
+00:03:11,759 --> 00:03:13,565
 The password must be at
 least 8 characters long.
 
-55
-00:03:12,606 --> 00:03:15,537
+56
+00:03:13,986 --> 00:03:16,917
 It needs at least one capital
 letter, one small letter,
 
-56
-00:03:15,577 --> 00:03:17,535
+57
+00:03:16,957 --> 00:03:18,915
 one number and one special character.
 
-57
-00:03:17,956 --> 00:03:20,795
+58
+00:03:19,336 --> 00:03:22,175
 Do not tell this password to anyone.
 The bank never asks for it either.
 
-58
-00:03:22,017 --> 00:03:23,668
+59
+00:03:23,397 --> 00:03:25,048
 Now let us look at the
 other two options as well.
 
-59
-00:03:25,108 --> 00:03:28,804
+60
+00:03:26,488 --> 00:03:30,184
 Open the YONO Mobile App option and the
 same Account Identification page appears.
 
-60
-00:03:30,017 --> 00:03:32,295
+61
+00:03:31,397 --> 00:03:33,675
 But here 'up next' reads 'Scan QR Code'.
 
-61
-00:03:33,472 --> 00:03:37,856
+62
+00:03:34,852 --> 00:03:39,236
 So in the next step you scan the QR code with
 the scanner to authenticate the account.
 
-62
-00:03:39,078 --> 00:03:40,900
+63
+00:03:40,458 --> 00:03:42,280
 Now the third option, Branch Activation.
 
-63
-00:03:42,169 --> 00:03:44,965
+64
+00:03:43,549 --> 00:03:46,345
 Here 'up next' reads 'Set
 Username & Password'.
 
-64
-00:03:45,624 --> 00:03:49,825
+65
+00:03:47,004 --> 00:03:51,205
 In this option you get a reference
 number, which you give at the branch.
 
-65
-00:03:50,246 --> 00:03:53,249
+66
+00:03:51,626 --> 00:03:54,629
 The account is activated after you give
 the reference number at the branch.
 
-66
-00:03:54,471 --> 00:03:56,940
+67
+00:03:55,851 --> 00:03:58,320
 After registration, you
 log in from this page.
 
-67
-00:03:57,925 --> 00:04:00,540
+68
+00:03:59,305 --> 00:04:01,920
 Enter the username, password
 and captcha here, and log in.
 
-68
-00:04:00,962 --> 00:04:03,867
+69
+00:04:02,342 --> 00:04:05,247
 If you forget the username or the
 password, these two links are for that.
 
-69
-00:04:04,289 --> 00:04:08,958
+70
+00:04:05,669 --> 00:04:10,338
 On the left there are two buttons for new
 users: Register Now and Activate Username.
 
-70
-00:04:09,380 --> 00:04:11,704
+71
+00:04:10,760 --> 00:04:13,084
 Below the Login button
 is 'Lock/Unlock User'.
 
-71
-00:04:12,653 --> 00:04:16,045
+72
+00:04:14,033 --> 00:04:17,425
 With it you can lock or unlock
 your net banking access yourself.
 
-72
-00:04:16,466 --> 00:04:19,848
+73
+00:04:17,846 --> 00:04:21,228
 Now scroll down the page. The bank
 has written its security points here.
 
-73
-00:04:20,830 --> 00:04:25,114
+74
+00:04:22,210 --> 00:04:26,494
 This card says: SBI never asks
 for your password, PIN or OTP.
 
-74
-00:04:25,535 --> 00:04:27,068
+75
+00:04:26,915 --> 00:04:28,448
 And below are the Do's & Don'ts.
 
-75
-00:04:28,626 --> 00:04:30,503
+76
+00:04:30,006 --> 00:04:31,883
 Change your passwords periodically.
 
-76
-00:04:30,925 --> 00:04:33,809
+77
+00:04:32,305 --> 00:04:35,189
 And never reveal your passwords
 or card details to anyone.
 
-77
-00:04:34,849 --> 00:04:36,860
+78
+00:04:36,229 --> 00:04:38,240
 Now the questions people ask the most.
 
-78
-00:04:37,282 --> 00:04:40,384
+79
+00:04:38,662 --> 00:04:41,764
 No debit card? Then there is
 the Branch Activation option.
 
-79
-00:04:40,805 --> 00:04:43,956
+80
+00:04:42,185 --> 00:04:45,336
 Where is the account number? On the first
 page of the passbook or monthly statement.
 
-80
-00:04:44,378 --> 00:04:47,786
+81
+00:04:45,758 --> 00:04:49,166
 Mobile number changed? It has to be
 updated at the home branch first.
 
-81
-00:04:48,208 --> 00:04:51,667
+82
+00:04:49,588 --> 00:04:53,047
 Forgot the password? The login page
 has a 'Forgot Password?' link.
 
-82
-00:04:52,089 --> 00:04:54,101
+83
+00:04:53,469 --> 00:04:55,481
 When must the password be changed?
 
-83
-00:04:54,141 --> 00:04:58,085
+84
+00:04:55,521 --> 00:04:59,465
 The site says a login password
 change is mandatory after 180 days.
 
-84
-00:04:58,507 --> 00:05:07,868
+85
+00:04:59,887 --> 00:05:09,248
 Need help? SBI's toll free numbers
 are 1800 1234 and 1800 2100.
 
-85
-00:05:08,908 --> 00:05:11,714
+86
+00:05:10,288 --> 00:05:13,094
 So that was the whole SBI net
 banking registration process.
 
-86
-00:05:12,135 --> 00:05:16,168
+87
+00:05:13,515 --> 00:05:17,548
 Open the official portal, go to New User
 Registration, and choose your option.
 
-87
-00:05:16,590 --> 00:05:19,093
+88
+00:05:17,970 --> 00:05:20,473
 Fill in the account number,
 mobile number and captcha.
 
-88
-00:05:19,133 --> 00:05:20,506
+89
+00:05:20,513 --> 00:05:21,886
 Then the OTP and verification.
 
-89
-00:05:20,928 --> 00:05:25,526
+90
+00:05:22,308 --> 00:05:26,906
 And remember, never share your
 OTP, PIN or password with anyone.
 
-90
-00:05:25,948 --> 00:05:28,094
+91
+00:05:27,328 --> 00:05:29,474
 If you liked the video, like and share it,
 
-91
-00:05:28,134 --> 00:05:31,008
+92
+00:05:29,514 --> 00:05:32,388
 and subscribe to the Service
 Queries channel. Thank you!
 

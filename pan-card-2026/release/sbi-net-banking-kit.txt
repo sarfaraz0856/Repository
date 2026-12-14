@@ -16,7 +16,7 @@ SBI net banking ka registration kaise karein – SBI ke official portal (onlines
 
 Video mein: 'New User Registration / Activation' kahan milta hai, teeno option, Account Identification form mein kya bharna hai, Proceed ke baad ke step, username aur password ke rules, login page, aur bank ke apne security tips.
 
-Ye video bas demo hai – ismein koi form submit nahi kiya gaya, na OTP mangaya gaya.
+Ye video bas demo hai – real site par koi form submit nahi kiya gaya, na OTP mangaya gaya. Proceed ke baad ke step 'DEMO SCREEN' label wali demo screen par dikhaye hain (wo real site ki recording nahi hai).
 
 एसबीआई नेट बैंकिंग रजिस्ट्रेशन का पूरा प्रोसेस – स्टेप बाय स्टेप।
 
@@ -35,14 +35,14 @@ Ye video bas demo hai – ismein koi form submit nahi kiya gaya, na OTP mangaya 
 0:52 New User Registration – teen option
 1:14 Form bharne se pehle teen cheezein
 1:33 Debit Card option: Account Identification form
-2:16 Proceed ke baad kya hota hai
-2:39 Transaction rights – teen option
-2:57 Username aur password ke rules
-3:21 YONO Mobile App option
-3:38 Branch Activation option
-3:54 Login page aur security ki baatein
-4:34 Common queries
-5:08 Short mein poora process
+2:17 Proceed ke baad ke step (demo screen)
+2:41 Transaction rights – teen option
+2:59 Username aur password ke rules
+3:22 YONO Mobile App option
+3:40 Branch Activation option
+3:55 Login page aur security ki baatein
+4:35 Common queries
+5:10 Short mein poora process
 
 ✅ Steps
 1. Browser mein khud type karein: onlinesbi.sbi.bank.in (kisi message ya e-mail ke link se nahi)
@@ -74,7 +74,7 @@ Login page ke Security Best Practices mein likha hai – 'Mandatory login passwo
 Q. Koi phone karke OTP ya password maange to?
 Bank ke home page par likha hai – SBI kabhi PIN, OTP jaisi confidential information nahi maangta; aisa call fraudster ka hi ho sakta hai. Kisi ko na batayein.
 
-Note: Portal ka design aur rules badal sakte hain – registration karte time official page par jo dikhe wahi final maanein. Ye video bas demonstration hai: ismein koi form submit, OTP verify ya login nahi kiya gaya; screen par type kiye gaye account aur mobile number sample hain aur blur kiye gaye hain. Apna password, PIN ya OTP kisi ko na batayein.
+Note: Portal ka design aur rules badal sakte hain – registration karte time official page par jo dikhe wahi final maanein. Ye video bas demonstration hai: real site par koi form submit, OTP verify ya login nahi kiya gaya; Proceed ke baad ke step 'DEMO SCREEN' label wali demo screen par dikhaye hain, jo real site ki recording nahi hai; screen par type kiye gaye account aur mobile number sample hain aur blur kiye gaye hain. Apna password, PIN ya OTP kisi ko na batayein.
 
 Altered or synthetic content: Yes – video ki awaaz AI voice clone se bani hai (creator ki apni awaaz ka clone).
 Voice credit: Chatterbox Multilingual by Resemble AI (MIT License).

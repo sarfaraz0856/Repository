@@ -246,16 +246,16 @@
  ],
  [
   "W3",
-  "इस डेमो में हम प्रोसीड नहीं दबा रहे। आगे क्या होता है, वो समझ लीजिए।",
-  "Is demo mein hum Proceed nahin daba rahe. Aage kya hota hai, wo samajh lijiye.",
-  "We are not pressing Proceed in this demo. Here is what happens next.",
+  "रियल साइट पर हम प्रोसीड नहीं दबा रहे। आगे के स्टेप, डेमो स्क्रीन पर देखिए।",
+  "Real site par hum Proceed nahin daba rahe. Aage ke step, demo screen par dekhiye.",
+  "We are not pressing Proceed on the real site. Watch the next steps on a demo screen.",
   "voice_nbf/line_036.wav"
  ],
  [
   "WC",
-  "प्रोसीड के बाद क्या होता है? ये बातें साइट के अपने टेक्स्ट से ली गई हैं।",
-  "Proceed ke baad kya hota hai? Ye baatein site ke apne text se li gayi hain.",
-  "What happens after Proceed? These points are taken from the site's own text.",
+  "ये डेमो स्क्रीन है, रियल साइट नहीं। इसका टेक्स्ट, साइट के अपने टेक्स्ट से लिया गया है।",
+  "Ye demo screen hai, real site nahin. Iska text, site ke apne text se liya gaya hai.",
+  "This is a demo screen, not the real site. Its text is taken from the site's own text.",
   "voice_nbf/line_037.wav"
  ],
  [

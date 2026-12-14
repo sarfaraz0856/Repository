@@ -6,7 +6,7 @@ page and its 'Account Identification' form (yonoretail.sbi.bank.in), the texts o
 itself carries them, and the YONO SBI Net-Banking login page with its 'Security Best Practices',
 "Do's & Don'ts" and 'Important Notices' - all read on 13 December 2026."""
 from common import AI, UPLOAD_BASE
-NAME = "SBI NET BANKING REGISTRATION (NEW USER)"; NAME_EN = "SBI Net Banking Registration"; LENGTH = "5:31"
+NAME = "SBI NET BANKING REGISTRATION (NEW USER)"; NAME_EN = "SBI Net Banking Registration"; LENGTH = "5:33"
 THUMB_FILE = "sbi-net-banking-thumbnail-{i}.jpg"
 SUB = "रिसर्च: सर्च पैटर्न + SBI के ऑफिशियल नेट बैंकिंग पेज, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -41,7 +41,8 @@ DESC_TOP = ("SBI net banking ka registration kaise karein – SBI ke official po
             "recording ke saath. Registration ke teen option hain: Debit Card, YONO Mobile App aur Branch Activation.\n\n"
             "Video mein: 'New User Registration / Activation' kahan milta hai, teeno option, Account Identification form mein kya "
             "bharna hai, Proceed ke baad ke step, username aur password ke rules, login page, aur bank ke apne security tips.\n\n"
-            "Ye video bas demo hai – ismein koi form submit nahi kiya gaya, na OTP mangaya gaya.\n\n"
+            "Ye video bas demo hai – real site par koi form submit nahi kiya gaya, na OTP mangaya gaya. Proceed ke baad ke step "
+            "'DEMO SCREEN' label wali demo screen par dikhaye hain (wo real site ki recording nahi hai).\n\n"
             "एसबीआई नेट बैंकिंग रजिस्ट्रेशन का पूरा प्रोसेस – स्टेप बाय स्टेप।")
 LINKS = ["OnlineSBI (official portal): https://onlinesbi.sbi.bank.in/",
          "New User Registration: https://yonoretail.sbi.bank.in/registration/new-user-registration",
@@ -54,14 +55,14 @@ CHAP = [("0:00", "SBI Net Banking chalu karni hai?"),
         ("0:52", "New User Registration – teen option"),
         ("1:14", "Form bharne se pehle teen cheezein"),
         ("1:33", "Debit Card option: Account Identification form"),
-        ("2:16", "Proceed ke baad kya hota hai"),
-        ("2:39", "Transaction rights – teen option"),
-        ("2:57", "Username aur password ke rules"),
-        ("3:21", "YONO Mobile App option"),
-        ("3:38", "Branch Activation option"),
-        ("3:54", "Login page aur security ki baatein"),
-        ("4:34", "Common queries"),
-        ("5:08", "Short mein poora process")]
+        ("2:17", "Proceed ke baad ke step (demo screen)"),
+        ("2:41", "Transaction rights – teen option"),
+        ("2:59", "Username aur password ke rules"),
+        ("3:22", "YONO Mobile App option"),
+        ("3:40", "Branch Activation option"),
+        ("3:55", "Login page aur security ki baatein"),
+        ("4:35", "Common queries"),
+        ("5:10", "Short mein poora process")]
 STEPS_HEAD = "Steps"; STEPS_NUM = True
 STEPS = ["Browser mein khud type karein: onlinesbi.sbi.bank.in (kisi message ya e-mail ke link se nahi)",
          "'Personal Banking' box mein 'New User Registration / Activation' par click karein",
@@ -94,7 +95,8 @@ FAQ = [
        ]
 
 NOTE = ("Note: Portal ka design aur rules badal sakte hain – registration karte time official page par jo dikhe wahi final maanein. "
-        "Ye video bas demonstration hai: ismein koi form submit, OTP verify ya login nahi kiya gaya; screen par type kiye gaye account "
+        "Ye video bas demonstration hai: real site par koi form submit, OTP verify ya login nahi kiya gaya; Proceed ke baad ke step "
+        "'DEMO SCREEN' label wali demo screen par dikhaye hain, jo real site ki recording nahi hai; screen par type kiye gaye account "
         "aur mobile number sample hain aur blur kiye gaye hain. Apna password, PIN ya OTP kisi ko na batayein.")
 TAGS = ("sbi net banking registration, sbi net banking kaise chalu kare, sbi internet banking registration online, "
         "sbi net banking new user registration, onlinesbi new user registration, sbi net banking activate kaise kare, "
@@ -134,6 +136,7 @@ FACT_NOTE = ("फैक्ट्स का सोर्स (13 दिसंब�
              "Don'ts (passwords periodically change करें; passwords या card details किसी को न बताएं); Important Notices में 'Call us "
              "toll free on 1800 1234 and 1800 2100'। रिकॉर्डिंग में कुछ भी सबमिट नहीं हुआ: captcha नहीं भरा, 'Proceed' और 'Login' बटन "
              "बस हाइलाइट किए हैं, OTP नहीं मंगाया; स्क्रीन पर टाइप किए गए account और mobile नंबर सैंपल हैं और blur किए गए हैं। OTP के बाद "
-             "वाले स्टेप की स्क्रीन रिकॉर्ड नहीं की गई – वो हिस्सा इंग्लिश कार्ड पर, साइट के अपने टेक्स्ट से बताया है। रजिस्ट्रेशन का कोई "
+             "वाले स्टेप की रियल स्क्रीन रिकॉर्ड नहीं की गई – वो हिस्सा कोडिंग से बनी डेमो स्क्रीन पर है (हर फ्रेम पर 'DEMO SCREEN' लेबल, बैंक का "
+             "लोगो नहीं), जिसका टेक्स्ट साइट के अपने टेक्स्ट से लिया है; रियल स्क्रीन का लेआउट अलग हो सकता है। रजिस्ट्रेशन का कोई "
              "चार्ज, कौन सा अकाउंट eligible है, और activation में कितना टाइम लगता है – ये बातें इन पेजों पर नहीं लिखी थीं, इसलिए वीडियो में "
              "भी नहीं हैं।")

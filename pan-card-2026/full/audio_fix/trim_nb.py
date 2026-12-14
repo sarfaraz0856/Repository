@@ -2,7 +2,9 @@
 Three lines are whole takes chosen by hand after transcribing every take: 53 (voice_nbc/053_2.wav),
 60 (voice_nbc/060_1.wav - the picker kept a take that slurred one word) and
 79 (voice_nbc/079_1.wav - the only takes of the toll-free numbers that were said completely); line 80 is the
-whole first take (voice_nb/line_080.wav), because the picker cut it inside the last word:
+whole first take (voice_nb/line_080.wav), because the picker cut it inside the last word.
+Line 37 is spliced by hand: first sentence from voice_nb/line_037.wav (0.00-1.82 s, the only take that says
+'real site' cleanly), 0.30 s of silence, then the picker's second sentence (from 2.14 s of its output):
    python trim_nb.py <kit_dir>
 Found by scanning every line (energy after the last recognised word + word-level ASR).
 CUTS lists, per line, the parts of voice_nbf/line_NNN.wav that are kept; everything else is a stray
