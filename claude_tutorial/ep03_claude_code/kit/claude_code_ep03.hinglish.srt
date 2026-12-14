@@ -1,0 +1,267 @@
+1
+00:00:00,600 --> 00:00:11,940
+Namaste doston! Aaj ke video mein hum seekhenge Claude Code. Ye Anthropic ka AI coding agent hai, jo seedha aapke computer par, aapke project ke andar kaam karta hai.
+
+2
+00:00:11,993 --> 00:00:21,070
+Main aapko ek asli session dikhaunga, shuru se aakhir tak: install, pehla prompt, at the rate se files, slash init, aur permission modes.
+
+3
+00:00:21,123 --> 00:00:31,753
+Phir ek asli bug fix, Plan mode se naya feature, rewind, Git commit, aur end mein zaroori commands aur tips. Video end tak zaroor dekhna!
+
+4
+00:00:32,007 --> 00:00:42,600
+Sabse pehle samajhte hain, Claude Code hai kya? Simple bhasha mein, ye ek AI coding agent hai jo aapke project ke andar baith kar kaam karta hai.
+
+5
+00:00:42,645 --> 00:00:53,230
+Normal Claude chat mein aap code copy karke paste karte ho, Claude changes suggest karta hai, aur phir aap khud wo code wapas laga kar chalate ho.
+
+6
+00:00:53,284 --> 00:01:04,620
+Claude Code mein ye sab Claude khud karta hai. Wo aapki files khud padhta hai, code edit karta hai, commands chalata hai, aur result check karke aapko batata hai.
+
+7
+00:01:04,677 --> 00:01:17,197
+Aur sabse zaroori, file badalne ya command chalane se pehle wo permission maangta hai. Ye terminal, VS Code, JetBrains, desktop app aur web par milta hai. Aaj hum terminal dekhenge.
+
+8
+00:01:17,448 --> 00:01:31,060
+Shuru karne se pehle do cheezein chahiye. Pehli, ek account: Claude ka Pro, Max, Ultra, Team ya Enterprise plan, ya phir Claude Console ka API account. Dhyan rahe, free plan mein Claude Code nahi milta.
+
+9
+00:01:31,106 --> 00:01:42,496
+Doosri, ek computer: Windows 10 ya 11, macOS 13 ya usse naya, ya Ubuntu jaisa Linux, aur kam se kam 4 GB RAM. Bas itna kaafi hai.
+
+10
+00:01:42,744 --> 00:01:54,460
+Ab install karte hain. Windows par PowerShell kholo, ye ek line wala command paste karo aur Enter dabao. Ye Anthropic ki official site se Claude Code install kar deta hai.
+
+11
+00:01:54,515 --> 00:02:02,470
+Mac ya Linux par Terminal kholo aur ye curl wala command chalao. Bas itna hi, koi alag setup nahi chahiye.
+
+12
+00:02:02,512 --> 00:02:18,432
+Install ke baad check karne ke liye likho claude dash dash version. Phir apne project ke folder mein jao aur sirf claude likho. Pehli baar ye browser mein login karne ko bolega, apne Claude account se login kar lo.
+
+13
+00:02:18,679 --> 00:02:29,650
+Ab asli terminal par chalte hain. Yahan Claude Code pehle se install hai. claude dash dash version chalaya, aur ye raha version: 2.1.346. Matlab installation bilkul sahi hai.
+
+14
+00:02:29,695 --> 00:02:44,910
+Ye hamara demo project hai, Python mein ek chhota sa todo app. ls se files dekhi: app dot py, storage dot py, tasks dot json aur README. Aur cat se app dot py ka code dekh rahe hain.
+
+15
+00:02:44,960 --> 00:02:55,740
+Ab app chalate hain: python3 app dot py. Aur ye crash ho gaya! KeyError, name. Is bug ko hum thodi der mein Claude se hi fix karwayenge.
+
+16
+00:02:55,794 --> 00:03:07,890
+Screen clear karke bas likho claude, aur Enter. Pehli baar Claude Code kuch setup screens dikhata hai. Pehli hai theme, yaani text ka style. Main Dark mode choose kar raha hoon.
+
+17
+00:03:07,942 --> 00:03:19,280
+Phir security notes. Pehla, Claude galti kar sakta hai, isliye uske actions aapko review karne hain. Doosra, sirf us code par use karo jis par aap trust karte ho.
+
+18
+00:03:19,336 --> 00:03:29,950
+Ab ye poochta hai: kya aap is folder par trust karte ho? Ye hamara apna project hai, to main chunta hoon: Yes, I trust this folder.
+
+19
+00:03:29,997 --> 00:03:43,610
+Aur ye raha Claude Code! Upar version, model Opus 5.5, aur project ka folder. Neeche ek note hai: naye version mein Auto mode default permission mode hai. Iske baare mein aage detail mein baat karenge.
+
+20
+00:03:43,655 --> 00:03:56,160
+Chaliye pehla sawaal poochte hain, bilkul simple English mein: what does this project do? Enter dabaya, aur Claude khud project ki files padhne laga. Maine ek bhi file attach nahi ki.
+
+21
+00:03:56,203 --> 00:04:11,340
+Aur jawab dekho: ye ek chhota Python todo app hai. Har file ka kaam bataya, aur code padh kar hi bug bhi pakad liya, ki t name ki jagah t title hona chahiye. Wo bhi bina app chalaye!
+
+22
+00:04:11,392 --> 00:04:21,220
+Ek file ke baare mein poochna ho, to at the rate likho, naam shuru karo, aur Tab. Phir likha: explain this file in simple words.
+
+23
+00:04:21,276 --> 00:04:37,930
+Claude ne storage dot py ko line by line samjhaya: ye file tasks ko tasks dot json mein save karti hai, aur wapas load karti hai. Aur end mein ek badhiya analogy bhi di: tasks dot json ek notebook ki tarah hai.
+
+24
+00:04:37,975 --> 00:04:53,470
+Ab ek bahut kaam ki command: slash init. Ye poore project ko padh kar ek CLAUDE dot md file banati hai. Auto mode on hai, isliye file likhne se pehle permission nahi maangi. Neeche likha hai: Allowed by auto mode.
+
+25
+00:04:53,520 --> 00:05:07,130
+CLAUDE dot md ek tarah se Claude ki project memory hai. Isme overview, app chalane ka tareeka, code ka structure aur known issues likhe hain. Har naye session mein Claude ise sabse pehle padhta hai.
+
+26
+00:05:07,177 --> 00:05:21,920
+File dekhni ho to exclamation lagao. Isse aap khud ek normal shell command chala sakte ho, jaise cat CLAUDE dot md. Aur dekho, Claude ne output padh kar khud hi offer kiya: bug fix kar doon?
+
+27
+00:05:21,966 --> 00:05:32,940
+Ab ek bahut zaroori cheez, permission modes. Ye decide karte hain ki Claude bina pooche kya kar sakta hai. Shift aur Tab dabakar aap mode badal sakte ho.
+
+28
+00:05:32,982 --> 00:05:41,680
+Manual mode mein Claude har file edit aur har command se pehle aapse poochta hai. Beginners ke liye ye sabse safe hai.
+
+29
+00:05:41,734 --> 00:05:49,680
+Accept edits mode mein wo files khud edit kar leta hai, lekin risky commands ke liye phir bhi poochta hai.
+
+30
+00:05:49,732 --> 00:05:56,170
+Plan mode mein Claude sirf padhta hai aur plan banata hai, kuch bhi change nahi karta.
+
+31
+00:05:56,219 --> 00:06:09,499
+Aur Auto mode mein ek alag safety classifier aapki jagah actions ko check karta hai. Meri salah hai, shuru mein Manual mode use karo, aur har request padh kar hi Enter dabao.
+
+32
+00:06:09,745 --> 00:06:16,310
+Ab asli terminal mein. Shift Tab dabaya, aur neeche likha aa gaya: manual mode on.
+
+33
+00:06:16,361 --> 00:06:22,120
+Phir se Shift Tab: accept edits on. Ab files bina pooche edit hongi.
+
+34
+00:06:22,170 --> 00:06:27,120
+Ek baar aur: plan mode on. Ab Claude sirf plan banayega.
+
+35
+00:06:27,171 --> 00:06:32,120
+Aur ab auto mode on, jo is version mein default hai.
+
+36
+00:06:32,172 --> 00:06:39,740
+Aur wapas manual mode. Bug fix ke liye hum Manual mode mein hi rahenge, taaki har step dekh sakein.
+
+37
+00:06:39,792 --> 00:06:51,130
+Ab samjho Claude Code andar se kaam kaise karta hai. Ise kehte hain agentic loop. Pehle wo context ikattha karta hai: files padhta hai aur code search karta hai.
+
+38
+00:06:51,185 --> 00:07:02,160
+Phir action leta hai, jaise file edit ya command. Aur phir result verify karta hai, app ya tests chala kar. Kuch galat nikla, to loop dobara chalta hai.
+
+39
+00:07:02,201 --> 00:07:16,611
+Iske liye Claude ke paas tools hote hain: files padhna aur badalna, search, shell commands, web search, aur code intelligence. Aur control hamesha aapke haath mein hai. Escape dabao, aur Claude wahin ruk jaata hai.
+
+40
+00:07:16,859 --> 00:07:27,830
+Ab asli kaam. Maine likha: app KeyError se crash hota hai, bug dhoondo, fix karo, aur app chala kar confirm karo. Check karne ka tareeka bhi bata diya.
+
+41
+00:07:27,875 --> 00:07:39,600
+Claude ne file padhi aur edit dikhaya. Laal line purani, hari line nayi: name ki jagah title. Manual mode mein ye poochta hai, to main padh kar Yes karta hoon.
+
+42
+00:07:39,646 --> 00:07:52,120
+Edit ho gaya. Ab Claude CLAUDE dot md ka purana bug note bhi update karna chahta hai. Yes. Phir fix confirm karne ke liye wo app chalana chahta hai. Ye bhi Yes.
+
+43
+00:07:52,171 --> 00:08:08,060
+Beech mein ek plugin suggestion aaya, abhi ke liye Not now. Aur result: crash fix ho gaya, app dono tasks dikha raha hai. Claude ne bataya bug kya tha aur kya badla. Yahi hai agentic loop: padho, badlo, verify karo.
+
+44
+00:08:08,115 --> 00:08:24,000
+Ab ek naya feature banwate hain, lekin is baar Plan mode mein. Shift Tab se plan mode on kiya. Aur likha: command line se task ko done mark karne ka tareeka add karo, jaise python3 app dot py done 2.
+
+45
+00:08:24,060 --> 00:08:37,710
+Plan mode mein Claude koi file nahi badalta. Pehle code padhta hai, phir pura plan dikhata hai: kaunsa naya function banega, command line arguments kaise handle honge, aur galat number par kya hoga.
+
+46
+00:08:38,344 --> 00:08:52,350
+Plan theek laga, to maine chuna: Yes, manually approve edits, taaki har badlaav main khud dekh sakoon. Ab Claude code likh raha hai, aur poochta hai: kya app dot py ko update kar doon? Yes.
+
+47
+00:08:52,402 --> 00:09:06,410
+Phir CLAUDE dot md mein naye command ki line jodi. Aur end mein Claude khud test chala raha hai: sahi number, galat number, galat input, sab check. Ye command bhi pehle permission maang raha hai.
+
+48
+00:09:06,459 --> 00:09:21,600
+Feature tayyar! Claude ne bataya kya badla, aur test results bhi: sahi number, galat number aur galat input. Aur ek samajhdaari ki baat: test se pehle tasks dot json ka backup liya, aur baad mein restore kar diya.
+
+49
+00:09:21,649 --> 00:09:36,059
+Ab khud check karte hain. Exclamation se chalaya python3 app dot py done 2, aur jawab aaya: Marked 2 done. Phir list dekhi, aur dono tasks done! Claude ne bhi output dekh kar confirm kiya.
+
+50
+00:09:37,172 --> 00:09:44,360
+Ab maan lo koi change pasand nahi aaya. Escape do baar dabao, aur Rewind menu khul jaata hai.
+
+51
+00:09:44,414 --> 00:09:56,240
+Har prompt ek checkpoint hai, saath mein kitni files badli. Arrow keys se pehle ke point par jaakar code ya conversation wapas la sakte ho. Abhi undo nahi, to Escape.
+
+52
+00:09:56,290 --> 00:10:08,030
+Ab kaam save karte hain. Maine bola: git repository initialize karo, aur saari files ek descriptive message ke saath commit karo. Pehle Claude git init chalana chahta hai. Yes.
+
+53
+00:10:08,083 --> 00:10:15,270
+Ab commit. Message dekho: pehli line mein summary, phir detail, aur end mein Co-Authored-By Claude wali line. Yes.
+
+54
+00:10:15,326 --> 00:10:24,446
+Commit ho gaya, main branch par. Claude ne bataya ki commit mein kya kya gaya, aur kis naam se commit hua.
+
+55
+00:10:26,603 --> 00:10:39,503
+Aur jab poocha, show me the commit history, to Claude ne git log chala kar poori history dikha di: commit id, author, date, message, aur kaunsi file mein kitni lines aayi.
+
+56
+00:10:40,455 --> 00:10:51,070
+Ab kuch zaroori commands. Slash help: saare shortcuts ek jagah. Exclamation se shell, slash se commands, at the rate se files, aur Shift Tab se modes.
+
+57
+00:10:51,116 --> 00:11:03,620
+Slash model: yahan model chun sakte ho, Sonnet, Fable, Opus ya Haiku. Aur left right arrow se effort kam ya zyada. Kam effort matlab tez jawab, zyada effort matlab gehri soch.
+
+58
+00:11:03,664 --> 00:11:15,434
+Slash context: context window kitni bhari hai, ye dikhata hai. System prompt, tools, aur aapke messages ne kitne tokens liye. Yahan abhi sirf terah percent use hua hai.
+
+59
+00:11:16,564 --> 00:11:28,810
+Naya, alag kaam shuru karna ho to slash clear se conversation saaf karo. Aur kaam khatam, to slash exit. Claude batata hai ki ye session baad mein resume kaise karein.
+
+60
+00:11:28,862 --> 00:11:36,810
+Ab kuch best practices. Pehla, specific raho: file ka naam, error, aur kaam kab poora maana jaayega, ye saaf batao.
+
+61
+00:11:36,859 --> 00:11:48,200
+Doosra, Claude ko check karne ka tareeka do. Jaise humne bola tha, fix karo aur phir app chala kar confirm karo. Isse Claude apna kaam khud verify karta hai.
+
+62
+00:11:48,252 --> 00:11:55,440
+Teesra, bade changes ke liye pehle Plan mode use karo. Plan padho, theek lage tabhi build karne do.
+
+63
+00:11:55,495 --> 00:12:06,125
+Aur chautha, context saaf rakho. CLAUDE dot md chhoti rakho, alag alag kaam ke beech slash clear karo, aur baar baar git commit karte raho.
+
+64
+00:12:06,379 --> 00:12:19,990
+Chaliye jaldi se sab revise kar lete hain. At the rate se file mention, exclamation se apna shell command, Shift Tab se mode change, Escape se Claude ko roko, aur do baar Escape se rewind.
+
+65
+00:12:20,036 --> 00:12:33,316
+Aur commands: slash init se CLAUDE dot md, slash model se model aur effort, slash context se context window, slash usage se plan ki limit, aur slash clear, slash help, slash exit.
+
+66
+00:12:33,562 --> 00:12:44,530
+To doston, ye tha Claude Code ka poora beginner tutorial. Agle videos mein hum VS Code mein Claude Code, Skills aur MCP, aur ek poora app banana seekhenge.
+
+67
+00:12:44,578 --> 00:12:57,098
+Video achha laga ho to like karo, channel ko subscribe karo, aur bell icon zaroor dabao. Koi sawaal ho to comment mein poochho. Milte hain agle video mein. Happy coding!

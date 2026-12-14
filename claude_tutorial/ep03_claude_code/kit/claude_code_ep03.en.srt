@@ -1,0 +1,267 @@
+1
+00:00:00,600 --> 00:00:11,940
+Hello friends! Today we learn Claude Code, Anthropic's AI coding agent that works right on your computer, inside your project.
+
+2
+00:00:11,993 --> 00:00:21,070
+I'll show you a real session from start to finish: install, the first prompt, @ files, /init and permission modes.
+
+3
+00:00:21,123 --> 00:00:31,753
+Then a real bug fix, a new feature with Plan mode, rewind, a Git commit, and finally the key commands and tips. Watch till the end!
+
+4
+00:00:32,007 --> 00:00:42,600
+First, what is Claude Code? Simply put, it's an AI coding agent that works from inside your project.
+
+5
+00:00:42,645 --> 00:00:53,230
+In normal Claude chat you paste your code in, Claude suggests changes, and you put them back and run them yourself.
+
+6
+00:00:53,284 --> 00:01:04,620
+In Claude Code, Claude does it all: it reads your files, edits code, runs commands, checks the result and reports back.
+
+7
+00:01:04,677 --> 00:01:17,197
+Most importantly, it asks permission before changing a file or running a command. It's available in the terminal, VS Code, JetBrains, the desktop app and the web. Today: the terminal.
+
+8
+00:01:17,448 --> 00:01:31,060
+You need two things. First, an account: a Claude Pro, Max, Ultra, Team or Enterprise plan, or a Claude Console API account. Note: the free plan doesn't include Claude Code.
+
+9
+00:01:31,106 --> 00:01:42,496
+Second, a computer: Windows 10 or 11, macOS 13 or newer, or Linux such as Ubuntu, with at least 4 GB of RAM. That's all.
+
+10
+00:01:42,744 --> 00:01:54,460
+Now let's install. On Windows, open PowerShell, paste this one-line command and press Enter. It installs Claude Code from Anthropic's official site.
+
+11
+00:01:54,515 --> 00:02:02,470
+On Mac or Linux, open Terminal and run this curl command. That's it, no other setup.
+
+12
+00:02:02,512 --> 00:02:18,432
+To check, type claude --version. Then go to your project folder and just type claude. The first time, it asks you to log in through the browser with your Claude account.
+
+13
+00:02:18,679 --> 00:02:29,650
+Now to a real terminal. Claude Code is already installed here. I ran claude --version and there it is: 2.1.346. The installation works.
+
+14
+00:02:29,695 --> 00:02:44,910
+This is our demo project, a small to-do app in Python. ls shows the files: app.py, storage.py, tasks.json and a README. cat shows the code of app.py.
+
+15
+00:02:44,960 --> 00:02:55,740
+Let's run the app: python3 app.py. And it crashes! KeyError: 'name'. We'll get Claude to fix this bug in a moment.
+
+16
+00:02:55,794 --> 00:03:07,890
+Clear the screen, type claude and press Enter. The first time, Claude Code shows a few setup screens. First the theme, the text style. I pick Dark mode.
+
+17
+00:03:07,942 --> 00:03:19,280
+Then the security notes. One: Claude can make mistakes, so you review its actions. Two: only use it on code you trust.
+
+18
+00:03:19,336 --> 00:03:29,950
+Now it asks: do you trust this folder? It's our own project, so I choose: Yes, I trust this folder.
+
+19
+00:03:29,997 --> 00:03:43,610
+And here is Claude Code! At the top: the version, the model Opus 5.5 and the project folder. Below, a note: Auto mode is now the default permission mode. More on that later.
+
+20
+00:03:43,655 --> 00:03:56,160
+Let's ask the first question in plain English: what does this project do? I press Enter and Claude starts reading the project files by itself. I didn't attach a single file.
+
+21
+00:03:56,203 --> 00:04:11,340
+Look at the answer: a small Python to-do app. It explains every file, and just by reading the code it spots the bug: t['name'] should be t['title']. Without even running the app!
+
+22
+00:04:11,392 --> 00:04:21,220
+To ask about one file, type @, start the name and press Tab. Then I wrote: explain this file in simple words.
+
+23
+00:04:21,276 --> 00:04:37,930
+Claude explains storage.py line by line: it saves the tasks to tasks.json and loads them back. And it ends with a nice analogy: tasks.json is like a notebook.
+
+24
+00:04:37,975 --> 00:04:53,470
+Now a very useful command: /init. It reads the whole project and creates a CLAUDE.md file. Auto mode is on, so it didn't ask before writing the file; it says 'Allowed by auto mode'.
+
+25
+00:04:53,520 --> 00:05:07,130
+CLAUDE.md is like Claude's project memory: an overview, how to run the app, the code structure and known issues. Claude reads it first in every new session.
+
+26
+00:05:07,177 --> 00:05:21,920
+To view the file, start with an exclamation mark: you run a normal shell command yourself, like cat CLAUDE.md. And Claude read the output and offered: shall I fix the bug?
+
+27
+00:05:21,966 --> 00:05:32,940
+Now something very important: permission modes. They decide what Claude may do without asking. Press Shift+Tab to switch modes.
+
+28
+00:05:32,982 --> 00:05:41,680
+In Manual mode, Claude asks before every file edit and every command. It's the safest for beginners.
+
+29
+00:05:41,734 --> 00:05:49,680
+In Accept edits mode it edits files on its own, but still asks before risky commands.
+
+30
+00:05:49,732 --> 00:05:56,170
+In Plan mode, Claude only reads and makes a plan; it changes nothing.
+
+31
+00:05:56,219 --> 00:06:09,499
+And in Auto mode, a separate safety classifier checks actions for you. My advice: start in Manual mode and read every request before pressing Enter.
+
+32
+00:06:09,745 --> 00:06:16,310
+Now in the real terminal. Shift+Tab, and the status line says: manual mode on.
+
+33
+00:06:16,361 --> 00:06:22,120
+Shift+Tab again: accept edits on. Now files get edited without asking.
+
+34
+00:06:22,170 --> 00:06:27,120
+Once more: plan mode on. Now Claude only plans.
+
+35
+00:06:27,171 --> 00:06:32,120
+And now auto mode on, the default in this version.
+
+36
+00:06:32,172 --> 00:06:39,740
+And back to manual mode. For the bug fix we stay in Manual mode, so we can see every step.
+
+37
+00:06:39,792 --> 00:06:51,130
+Now, how does Claude Code work inside? It's called the agentic loop. First it gathers context: it reads files and searches the code.
+
+38
+00:06:51,185 --> 00:07:02,160
+Then it takes action, like an edit or a command, and verifies the result by running the app or the tests. If something is wrong, the loop runs again.
+
+39
+00:07:02,201 --> 00:07:16,611
+For this Claude has tools: reading and editing files, search, shell commands, web search and code intelligence. And you're always in control: press Escape and Claude stops right there.
+
+40
+00:07:16,859 --> 00:07:27,830
+Now the real work. I wrote: the app crashes with a KeyError; find the bug, fix it, and run the app to confirm. I also told it how to check.
+
+41
+00:07:27,875 --> 00:07:39,600
+Claude read the file and shows the edit: red is old, green is new: 'title' instead of 'name'. In Manual mode it asks, so I read it and say Yes.
+
+42
+00:07:39,646 --> 00:07:52,120
+Edit done. Now Claude also wants to update the old bug note in CLAUDE.md. Yes. Then it wants to run the app to confirm the fix. Yes again.
+
+43
+00:07:52,171 --> 00:08:08,060
+A plugin suggestion pops up: Not now for today. And the result: the crash is fixed and the app lists both tasks. Claude explains the bug and the change. That's the agentic loop: read, change, verify.
+
+44
+00:08:08,115 --> 00:08:24,000
+Now a new feature, this time in Plan mode. Shift+Tab to turn plan mode on, and I write: add a way to mark a task as done from the command line, for example python3 app.py done 2.
+
+45
+00:08:24,060 --> 00:08:37,710
+In Plan mode Claude changes no files. It reads the code, then shows the full plan: which new function it adds, how command-line arguments are handled, and what happens with a wrong number.
+
+46
+00:08:38,344 --> 00:08:52,350
+The plan looks good, so I choose 'Yes, manually approve edits' to see every change myself. Now Claude writes the code and asks: update app.py? Yes.
+
+47
+00:08:52,402 --> 00:09:06,410
+Then it adds a line about the new command to CLAUDE.md. Finally Claude runs its own tests: a valid number, a wrong number, bad input. This command also asks for permission first.
+
+48
+00:09:06,459 --> 00:09:21,600
+Feature ready! Claude explains what changed, plus the test results: a valid number, a wrong number and bad input. A smart touch: it backed up tasks.json before testing and restored it afterwards.
+
+49
+00:09:21,649 --> 00:09:36,059
+Let's check ourselves. With ! I run python3 app.py done 2 and it says 'Marked #2 done'. Then the list: both tasks done! Claude also confirms from the output.
+
+50
+00:09:37,172 --> 00:09:44,360
+Now suppose you don't like a change. Press Escape twice and the Rewind menu opens.
+
+51
+00:09:44,414 --> 00:09:56,240
+Every prompt is a checkpoint, showing how many files changed. Use the arrows to go back and restore the code or the conversation. No undo now, so Escape.
+
+52
+00:09:56,290 --> 00:10:08,030
+Now let's save our work: initialize a git repository and commit all files with a descriptive message. First Claude wants to run git init. Yes.
+
+53
+00:10:08,083 --> 00:10:15,270
+Now the commit. Look at the message: a summary line, then details, and a Co-Authored-By Claude line at the end. Yes.
+
+54
+00:10:15,326 --> 00:10:24,446
+Committed on the main branch. Claude tells us what went into the commit and under which name.
+
+55
+00:10:26,603 --> 00:10:39,503
+When I ask 'show me the commit history', Claude runs git log and shows it all: commit id, author, date, message and lines per file.
+
+56
+00:10:40,455 --> 00:10:51,070
+Some essential commands. /help: all shortcuts in one place: ! for shell, / for commands, @ for files, Shift+Tab for modes.
+
+57
+00:10:51,116 --> 00:11:03,620
+/model: choose the model: Sonnet, Fable, Opus or Haiku, and use left/right arrows for effort. Less effort means faster answers, more effort means deeper thinking.
+
+58
+00:11:03,664 --> 00:11:15,434
+/context shows how full the context window is: how many tokens the system prompt, tools and your messages use. Only 13% is used here.
+
+59
+00:11:16,564 --> 00:11:28,810
+Starting a new, unrelated task? /clear wipes the conversation. Done? /exit. Claude even tells you how to resume this session later.
+
+60
+00:11:28,862 --> 00:11:36,810
+Now some best practices. One: be specific: name the file, the error and what 'done' means.
+
+61
+00:11:36,859 --> 00:11:48,200
+Two: give Claude a way to check. Like we said: fix it, then run the app to confirm. That way Claude verifies its own work.
+
+62
+00:11:48,252 --> 00:11:55,440
+Three: for big changes use Plan mode first. Read the plan, and only let it build if it looks right.
+
+63
+00:11:55,495 --> 00:12:06,125
+Four: keep context clean. Keep CLAUDE.md short, use /clear between unrelated tasks, and commit often.
+
+64
+00:12:06,379 --> 00:12:19,990
+Quick revision: @ to mention a file, ! for your own shell command, Shift+Tab to change mode, Escape to stop Claude, and Escape twice to rewind.
+
+65
+00:12:20,036 --> 00:12:33,316
+And commands: /init for CLAUDE.md, /model for model and effort, /context for the context window, /usage for plan limits, plus /clear, /help and /exit.
+
+66
+00:12:33,562 --> 00:12:44,530
+So friends, that was the complete beginner tutorial for Claude Code. Next we'll cover Claude Code in VS Code, Skills and MCP, and building a full app.
+
+67
+00:12:44,578 --> 00:12:57,098
+If you liked the video, like it, subscribe and hit the bell. Questions? Ask in the comments. See you in the next video. Happy coding!
