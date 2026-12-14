@@ -20,7 +20,7 @@ def wait_for(rx, timeout=120):
         time.sleep(0.4)
     mark("timeout", rx=rx); return False
 BUSY = r"esc to interrupt|Esc to interrupt"
-DIALOG = r"Do you want to|Would you like to proceed|❯ 1\. Yes"
+DIALOG = r"Do you want to|Would you like to proceed|❯ 1\. |Install this LSP plugin"
 def answer_dialogs_until_idle(choice=None, timeout=420, think=2.6):
     """Wait until Claude is idle; approve each permission prompt like a person (read it, then press Enter)."""
     t0 = time.time(); idle = 0
@@ -39,78 +39,85 @@ def answer_dialogs_until_idle(choice=None, timeout=420, think=2.6):
         if idle >= 6: return True
         time.sleep(0.5)
     mark("timeout_idle"); return False
-def prompt(text, **kw):
-    mark("type_start", text=text); type_(text); time.sleep(0.6); key("Enter"); mark("sent", text=text)
-    time.sleep(2.0); answer_dialogs_until_idle(**kw); mark("idle", text=text); time.sleep(3.0)
+def prompt(text, hold=10.0, **kw):
+    """Type a prompt, approve dialogs, then HOLD on the finished answer (time for the viewer to read it)."""
+    mark("type_start", text=text); type_(text); time.sleep(0.8); key("Enter"); mark("sent", text=text)
+    time.sleep(2.0); answer_dialogs_until_idle(**kw); mark("idle", text=text); time.sleep(hold); mark("hold_end", text=text)
 def shell(cmd, wait=2.5):
-    mark("shell_type", text=cmd); type_(cmd); time.sleep(0.5); key("Enter"); time.sleep(wait); mark("shell_done", text=cmd)
+    mark("shell_type", text=cmd); type_(cmd); time.sleep(0.6); key("Enter"); time.sleep(wait); mark("shell_done", text=cmd)
+def slash(cmd, wait):
+    mark("slash", text=cmd); type_(cmd); time.sleep(1.4); key("Enter"); time.sleep(wait); mark("slash_done", text=cmd)
 
-mark("start"); time.sleep(2.5)
-# ---- Chapter 2/3: version + demo project in the plain shell ----
-shell("claude --version", 2.5); shell("ls", 2.0); shell("cat app.py", 3.5); shell("python3 app.py", 4.0)
-shell("clear", 1.0)
-# ---- Chapter 4: first run: theme, security notes, trust ----
-mark("ch4_claude"); type_("claude"); time.sleep(0.5); key("Enter")
+mark("start"); time.sleep(3.0)
+# ---- shell: version + the demo project ----
+shell("claude --version", 5.0); shell("ls", 4.0); shell("cat app.py", 9.0); shell("python3 app.py", 9.0)
+shell("clear", 1.5)
+# ---- first run: theme, security notes, trust ----
+mark("ch4_claude"); type_("claude"); time.sleep(0.6); key("Enter")
 if wait_for(r"Choose the text style", 40):
-    mark("theme"); time.sleep(3.0); key("Down"); time.sleep(1.2); key("Enter")
+    mark("theme"); time.sleep(5.0); key("Down"); time.sleep(1.5); key("Enter")
 if wait_for(r"Press Enter to continue", 30):
-    mark("security_notes"); time.sleep(5.5); key("Enter")
+    mark("security_notes"); time.sleep(9.0); key("Enter")
 for _ in range(4):   # any further onboarding screen (trust folder etc.)
-    if wait_for(r"Yes, I trust this folder|for shortcuts", 30):
+    if wait_for(r"Yes, I trust this folder|for shortcuts|shift\+tab to cycle", 30):
         p = pane()
         if "Yes, I trust this folder" in p:
-            mark("trust"); time.sleep(3.5); key("Down"); time.sleep(1.0); key("Enter"); time.sleep(3)
-        if "for shortcuts" in pane(): break
-wait_for(r"for shortcuts", 60); mark("welcome"); time.sleep(6.0)
-# ---- Chapter 5: questions ----
-prompt("what does this project do?")
-mark("at_start"); type_("@sto"); time.sleep(1.8); mark("at_menu"); key("Tab"); time.sleep(0.8)
-prompt(" explain this file in simple words")
-# ---- Chapter 6: /init + view CLAUDE.md ----
-mark("init_start"); type_("/init"); time.sleep(1.5); key("Enter"); mark("sent", text="/init"); time.sleep(2)
-answer_dialogs_until_idle(); mark("idle", text="/init"); time.sleep(3)
-mark("bang_cat"); type_("!"); time.sleep(0.8); type_("cat CLAUDE.md"); time.sleep(0.5); key("Enter"); time.sleep(5); mark("bang_cat_done"); time.sleep(3)
-# ---- Chapter 7: permission modes ----
+            mark("trust"); time.sleep(7.0); key("Down"); time.sleep(1.2); key("Enter"); time.sleep(3)
+        if re.search(r"for shortcuts|shift\+tab to cycle", pane()): break
+wait_for(r"for shortcuts|shift\+tab to cycle", 60); mark("welcome"); time.sleep(12.0)
+# ---- questions ----
+prompt("what does this project do?", hold=16)
+mark("at_start"); type_("@sto"); time.sleep(2.5); mark("at_menu"); key("Tab"); time.sleep(1.0)
+prompt(" explain this file in simple words", hold=14)
+# ---- /init + view CLAUDE.md ----
+mark("init_start"); type_("/init"); time.sleep(1.8); key("Enter"); mark("sent", text="/init"); time.sleep(2)
+answer_dialogs_until_idle(think=4.0); mark("idle", text="/init"); time.sleep(12)
+mark("bang_cat"); type_("!"); time.sleep(1.0); type_("cat CLAUDE.md"); time.sleep(0.6); key("Enter"); time.sleep(4)
+answer_dialogs_until_idle(); mark("bang_cat_done"); time.sleep(10)
+# ---- permission modes ----
 mark("modes_start")
 for i in range(6):
-    key("BTab"); time.sleep(0.6)
-    m = re.findall(r"([a-z ]+) mode on|(manual|plan|auto|accept edits)[^\n]{0,20}", pane())
-    mark("mode", label=str(m[-1]) if m else ""); time.sleep(2.6)
+    key("BTab"); time.sleep(0.8)
+    m = re.findall(r"(manual|plan|auto|accept edits)[a-z ]{0,8}on", pane())
+    mark("mode", label=m[-1] if m else ""); time.sleep(5.0)
     if i >= 3 and re.search(r"manual mode on", pane()): break
 for _ in range(6):
     if re.search(r"manual mode on", pane()): break
     key("BTab"); time.sleep(1.5)
-mark("modes_end", manual=bool(re.search(r"manual mode on", pane()))); time.sleep(2)
-# ---- Chapter 8: real bug fix with approvals (manual mode) ----
-prompt("python3 app.py crashes with a KeyError. Find the bug, fix it, then run the app to confirm it works.")
-# ---- Chapter 9: plan mode feature ----
-for _ in range(6):
+mark("modes_end", manual=bool(re.search(r"manual mode on", pane()))); time.sleep(3)
+# ---- real bug fix with approvals (manual mode) ----
+prompt("python3 app.py crashes with a KeyError. Find the bug, fix it, then run the app to confirm it works.", hold=14, think=4.0)
+answer_dialogs_until_idle()   # anything left over (e.g. a plugin suggestion)
+# ---- plan mode feature ----
+for _ in range(8):
     if re.search(r"plan mode on", pane()): break
-    key("BTab"); time.sleep(1.5)
-mark("plan_on", ok=bool(re.search(r"plan mode on", pane()))); time.sleep(2)
+    key("BTab"); time.sleep(1.8)
+mark("plan_on", ok=bool(re.search(r"plan mode on", pane()))); time.sleep(3)
 def choose_manual_edits(p):
     lines = [l for l in p.splitlines() if re.match(r"\s*(❯\s*)?\d\.", l)]
     mark("plan_options", options=[l.strip() for l in lines])
     idx = next((i for i, l in enumerate(lines) if re.search(r"manually approve", l, re.I)), 0)
-    for _ in range(idx): key("Down"); time.sleep(0.7)
-    time.sleep(0.8); key("Enter")
-prompt("add a way to mark a task as done from the command line, for example: python3 app.py done 2", choice=choose_manual_edits, think=5.0)
-mark("bang_run"); type_("!"); time.sleep(0.6); type_("python3 app.py done 2"); key("Enter"); time.sleep(4)
-type_("!"); time.sleep(0.6); type_("python3 app.py"); key("Enter"); time.sleep(4); mark("bang_run_done"); time.sleep(2)
-# ---- Chapter 10: rewind menu (look, then leave without changing anything) ----
-mark("rewind"); key("Escape"); time.sleep(0.25); key("Escape"); time.sleep(3.5)
-key("Up"); time.sleep(1.4); key("Up"); time.sleep(1.4); key("Down"); time.sleep(2.5)
+    for _ in range(idx): key("Down"); time.sleep(0.8)
+    time.sleep(1.0); key("Enter")
+prompt("add a way to mark a task as done from the command line, for example: python3 app.py done 2", hold=12, choice=choose_manual_edits, think=9.0)
+mark("bang_run"); type_("!"); time.sleep(0.8); type_("python3 app.py done 2"); time.sleep(0.5); key("Enter"); time.sleep(3)
+answer_dialogs_until_idle(); time.sleep(5)
+type_("!"); time.sleep(0.8); type_("python3 app.py"); time.sleep(0.5); key("Enter"); time.sleep(3)
+answer_dialogs_until_idle(); mark("bang_run_done"); time.sleep(6)
+# ---- rewind menu (look, then leave without changing anything) ----
+mark("rewind"); key("Escape"); time.sleep(0.25); key("Escape"); time.sleep(6)
+key("Up"); time.sleep(1.8); key("Up"); time.sleep(1.8); key("Down"); time.sleep(4)
 key("Escape"); time.sleep(1.5)
-if not re.search(r"for shortcuts", pane()): key("Escape"); time.sleep(1.5)
-mark("rewind_done"); time.sleep(2)
-# ---- Chapter 11: git ----
-prompt("initialize a git repository and commit all files with a descriptive message")
-prompt("show me the last 5 commits")
-# ---- Chapter 12: everyday commands ----
-mark("help"); type_("/help"); time.sleep(1.2); key("Enter"); time.sleep(5); key("Escape"); time.sleep(2)
-mark("model"); type_("/model"); time.sleep(1.2); key("Enter"); time.sleep(4); key("Right"); time.sleep(1.5); key("Left"); time.sleep(1.5); key("Escape"); time.sleep(2)
-mark("context"); type_("/context"); time.sleep(1.2); key("Enter"); time.sleep(8); mark("context_done")
-mark("usage"); type_("/usage"); time.sleep(1.2); key("Enter"); time.sleep(5); key("Escape"); time.sleep(2)
-mark("clear"); type_("/clear"); time.sleep(1.0); key("Enter"); time.sleep(3)
-mark("exit"); type_("/exit"); time.sleep(1.0); key("Enter"); time.sleep(4)
+if not re.search(r"for shortcuts|shift\+tab to cycle", pane()): key("Escape"); time.sleep(1.5)
+mark("rewind_done"); time.sleep(3)
+# ---- git ----
+prompt("initialize a git repository and commit all files with a descriptive message", hold=12, think=4.0)
+prompt("show me the commit history", hold=10)
+# ---- everyday commands ----
+mark("help"); type_("/help"); time.sleep(1.4); key("Enter"); time.sleep(9); key("Escape"); time.sleep(2)
+mark("model"); type_("/model"); time.sleep(1.4); key("Enter"); time.sleep(6); key("Right"); time.sleep(2.5); key("Left"); time.sleep(2.5); key("Escape"); time.sleep(2)
+mark("context"); type_("/context"); time.sleep(1.4); key("Enter"); time.sleep(12); mark("context_done")
+mark("usage"); type_("/usage"); time.sleep(1.4); key("Enter"); time.sleep(9); key("Escape"); time.sleep(2)
+mark("clear"); type_("/clear"); time.sleep(1.2); key("Enter"); time.sleep(4)
+mark("exit"); type_("/exit"); time.sleep(1.2); key("Enter"); time.sleep(5)
 mark("end")
