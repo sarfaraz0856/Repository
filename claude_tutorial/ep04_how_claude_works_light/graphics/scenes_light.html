@@ -50,7 +50,7 @@
   .b0{background:radial-gradient(circle,#FBE3D6 0%,rgba(251,227,214,0) 70%)}
   .b1{background:radial-gradient(circle,#F6ECCF 0%,rgba(246,236,207,0) 70%)}
   .b2{background:radial-gradient(circle,#E3E9F4 0%,rgba(227,233,244,0) 70%)}
-  #wipe{position:absolute;top:0;bottom:0;width:260px;left:-300px;background:linear-gradient(90deg,rgba(217,119,87,0),rgba(217,119,87,.55),rgba(217,119,87,0));opacity:0;pointer-events:none}
+  #wipe{position:absolute;top:0;bottom:0;width:90px;left:-300px;background:linear-gradient(90deg,rgba(217,119,87,0),rgba(217,119,87,.28),rgba(217,119,87,0));opacity:0;pointer-events:none}
   #vig{position:absolute;inset:0;background:radial-gradient(1500px 900px at 50% 50%,rgba(0,0,0,0) 60%,rgba(60,40,20,.08) 100%);pointer-events:none}
   .scene{will-change:transform,opacity,filter}
   .on{box-shadow:0 0 0 var(--ring,5px) rgba(217,119,87,var(--ringa,.18)),0 18px 40px rgba(60,50,40,.10)}
@@ -64,7 +64,7 @@
 
 <!-- ============ INTRO ============ -->
 <section class="scene" data-scene="intro"><div class="content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
-  <div class="hdr" data-at="i1"><div class="k">CLAUDE AI SERIES · EPISODE 02</div></div>
+  <div class="hdr" data-at="i1"><div class="k">CLAUDE AI SERIES · THE COMPLETE GUIDE</div></div>
   <div class="big" data-at="i1" data-off="0.3">How <span style="color:var(--accent)">Claude</span> Works</div>
   <div class="hdr" data-at="i1" data-off="0.8"><div class="sub">From training to your answer, in simple steps</div></div>
   <div style="margin-top:50px;max-width:1500px">
@@ -320,7 +320,7 @@
 
 <!-- ============ OUTRO ============ -->
 <section class="scene" data-scene="outro"><div class="content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
-  <div class="hdr" data-at="o1"><div class="k">CLAUDE AI SERIES · EPISODE 02</div></div>
+  <div class="hdr" data-at="o1"><div class="k">CLAUDE AI SERIES · THE COMPLETE GUIDE</div></div>
   <div class="big" data-at="o1" data-off="0.3">How <span style="color:var(--accent)">Claude</span> Works</div>
   <div style="margin-top:40px"><span class="note" style="font-size:22px" data-at="o1" data-off="1.5">COMING NEXT</span><br><br>
     <span class="chip" data-at="o1" data-off="2.0">Projects</span><span class="chip" data-at="o1" data-off="2.5">Artifacts</span><span class="chip" data-at="o1" data-off="3.0">Cowork</span><span class="chip" data-at="o1" data-off="3.5">Claude Code</span></div>
@@ -366,7 +366,7 @@ window.render=async function(t){
   let cur=null;
   // scene wipe band: sweeps across at every scene start
   const wp=document.getElementById('wipe'); let wo=0,wx=-300;
-  for(const s of SC){const k=(t-(s.start-0.35))/0.55; if(k>=0&&k<=1){wo=Math.sin(Math.PI*k);wx=-300+k*2500}}
+  for(const s of SC.slice(1)){const k=(t-(s.start-0.35))/0.45; if(k>=0&&k<=1){wo=Math.sin(Math.PI*k);wx=-300+k*2500}}
   wp.style.opacity=wo; wp.style.transform=`translateX(${wx}px) skewX(-12deg)`;
   SC.forEach((s,si)=>{const el=SCENES[s.id]; if(!el)return; const o=win(t,s.start-0.15,s.end-0.1,.35);
     el.style.display=o>0?'block':'none'; el.style.opacity=o;

@@ -1,0 +1,63 @@
+{
+ "total": 63.658,
+ "scenes": [
+  {
+   "id": "intro",
+   "chapter": "Intro",
+   "start": 0.4,
+   "end": 48.311
+  },
+  {
+   "id": "what",
+   "chapter": "01 What is Claude",
+   "start": 48.111,
+   "end": 63.658
+  }
+ ],
+ "timings": [
+  {
+   "id": "i1",
+   "scene": "intro",
+   "chapter": "Intro",
+   "start": 0.4,
+   "end": 14.44,
+   "text": "Namaste doston! Aap roz Claude se baat karte hain. Kabhi email likhwate hain, kabhi notes samajhte hain, kabhi code likhwate hain. Lekin kya aapne kabhi socha hai ki ye Claude andar se kaam kaise karta hai? Wo seekhta kaise hai, aur aapke sawaal ka jawab banata kaise hai?",
+   "en": "Hello friends! You talk to Claude every day: emails, notes, code. But have you ever wondered how Claude actually works inside: how it learns and how it builds your answer?",
+   "dev": "नमस्ते दोस्तों! आप रोज़ क्लॉड से बात करते हैं। कभी ईमेल लिखवाते हैं, कभी नोट्स समझते हैं, कभी कोड लिखवाते हैं। लेकिन क्या आपने कभी सोचा है कि ये क्लॉड अंदर से काम कैसे करता है? वो सीखता कैसे है, और आपके सवाल का जवाब बनाता कैसे है?",
+   "orig_dur": 11.37
+  },
+  {
+   "id": "i2",
+   "scene": "intro",
+   "chapter": "Intro",
+   "start": 14.69,
+   "end": 30.537,
+   "text": "Aaj is video mein hum isi sawaal ka jawab bilkul aasan bhasha mein, step by step samjhenge. Hum dekhenge ki Claude ki training kaise hoti hai, uski values kahan se aati hain, wo text ko tokens mein kaise padhta hai, context window kya hai, aur thinking ka matlab kya hai.",
+   "en": "Today we'll answer that step by step, in simple words: how Claude is trained, where its values come from, how it reads text as tokens, what the context window is, and what thinking means.",
+   "dev": "आज इस वीडियो में हम इसी सवाल का जवाब बिल्कुल आसान भाषा में, स्टेप बाय स्टेप समझेंगे। हम देखेंगे कि क्लॉड की ट्रेनिंग कैसे होती है, उसकी वैल्यूज़ कहाँ से आती हैं, वो टेक्स्ट को टोकन्स में कैसे पढ़ता है, कॉन्टेक्स्ट विंडो क्या है, और थिंकिंग का मतलब क्या है।",
+   "orig_dur": 12.19
+  },
+  {
+   "id": "i3",
+   "scene": "intro",
+   "chapter": "Intro",
+   "start": 30.787,
+   "end": 47.811,
+   "text": "Saath mein ye bhi jaanenge ki Claude tools ka use kaise karta hai, uski memory kaise kaam karti hai, uski limitations kya hain, aur aap usse sabse achha jawab kaise nikalwa sakte hain. Video thoda lamba hai, lekin end tak dekhenge to Claude ko bilkul naye nazariye se samjhenge. To chaliye shuru karte hain.",
+   "en": "We'll also see how Claude uses tools, how memory works, its limits, and how to get the best answers. It's a longer video, but watch till the end and you'll see Claude in a whole new way.",
+   "dev": "साथ में ये भी जानेंगे कि क्लॉड टूल्स का यूज़ कैसे करता है, उसकी मेमोरी कैसे काम करती है, उसकी लिमिटेशन्स क्या हैं, और आप उससे सबसे अच्छा जवाब कैसे निकलवा सकते हैं। वीडियो थोड़ा लंबा है, लेकिन एंड तक देखेंगे तो क्लॉड को बिल्कुल नए नज़रिए से समझेंगे। तो चलिए शुरू करते हैं।",
+   "orig_dur": 10.55
+  },
+  {
+   "id": "w1",
+   "scene": "what",
+   "chapter": "01 What is Claude",
+   "start": 48.411,
+   "end": 60.658,
+   "text": "Sabse pehle basic sawaal: Claude hai kya? Claude ek AI assistant hai, jise Anthropic naam ki AI company ne banaya hai. Aap ise website, mobile app, desktop app aur developers ke liye API ke through use kar sakte hain.",
+   "en": "First the basic question: what is Claude? Claude is an AI assistant built by an AI company called Anthropic. You can use it on the web, mobile and desktop apps, and through the API for developers.",
+   "dev": "सबसे पहले बेसिक सवाल: क्लॉड है क्या? क्लॉड एक ए-आई असिस्टेंट है, जिसे एंथ्रॉपिक नाम की ए-आई कंपनी ने बनाया है। आप इसे वेबसाइट, मोबाइल ऐप, डेस्कटॉप ऐप और डेवलपर्स के लिए ए-पी-आई के थ्रू यूज़ कर सकते हैं।",
+   "orig_dur": 7.7
+  }
+ ]
+}
