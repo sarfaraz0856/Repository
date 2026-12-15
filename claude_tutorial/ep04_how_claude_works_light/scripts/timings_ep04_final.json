@@ -1,0 +1,752 @@
+{
+ "total": 888.523,
+ "scenes": [
+  {
+   "id": "intro",
+   "chapter": "Intro",
+   "start": 0.4,
+   "end": 48.311
+  },
+  {
+   "id": "what",
+   "chapter": "01 What is Claude",
+   "start": 48.111,
+   "end": 88.719
+  },
+  {
+   "id": "pretrain",
+   "chapter": "02 Step 1 · Pretraining",
+   "start": 88.519,
+   "end": 157.46
+  },
+  {
+   "id": "finetune",
+   "chapter": "03 Step 2 · Fine-tuning & RLHF",
+   "start": 157.26,
+   "end": 227.894
+  },
+  {
+   "id": "values",
+   "chapter": "04 Claude's constitution",
+   "start": 227.694,
+   "end": 291.469
+  },
+  {
+   "id": "tokens",
+   "chapter": "05 Tokens",
+   "start": 291.269,
+   "end": 356.137
+  },
+  {
+   "id": "generate",
+   "chapter": "06 How a reply is made",
+   "start": 355.937,
+   "end": 408.997
+  },
+  {
+   "id": "context",
+   "chapter": "07 Context window",
+   "start": 408.797,
+   "end": 481.664
+  },
+  {
+   "id": "thinking",
+   "chapter": "08 Thinking",
+   "start": 481.464,
+   "end": 532.354
+  },
+  {
+   "id": "tools",
+   "chapter": "09 Tools",
+   "start": 532.154,
+   "end": 615.964
+  },
+  {
+   "id": "memory",
+   "chapter": "10 Memory vs context",
+   "start": 615.764,
+   "end": 658.496
+  },
+  {
+   "id": "cutoff",
+   "chapter": "11 Knowledge cutoff",
+   "start": 658.296,
+   "end": 693.681
+  },
+  {
+   "id": "limits",
+   "chapter": "12 Limits & hallucinations",
+   "start": 693.481,
+   "end": 746.943
+  },
+  {
+   "id": "tips",
+   "chapter": "13 Better prompts",
+   "start": 746.743,
+   "end": 820.886
+  },
+  {
+   "id": "recap",
+   "chapter": "14 Recap",
+   "start": 820.686,
+   "end": 857.42
+  },
+  {
+   "id": "outro",
+   "chapter": "Outro",
+   "start": 857.22,
+   "end": 888.523
+  }
+ ],
+ "timings": [
+  {
+   "id": "i1",
+   "scene": "intro",
+   "chapter": "Intro",
+   "start": 0.4,
+   "end": 14.44,
+   "text": "Namaste doston! Aap roz Claude se baat karte hain. Kabhi email likhwate hain, kabhi notes samajhte hain, kabhi code likhwate hain. Lekin kya aapne kabhi socha hai ki ye Claude andar se kaam kaise karta hai? Wo seekhta kaise hai, aur aapke sawaal ka jawab banata kaise hai?",
+   "en": "Hello friends! You talk to Claude every day: emails, notes, code. But have you ever wondered how Claude actually works inside: how it learns and how it builds your answer?",
+   "dev": "नमस्ते दोस्तों! आप रोज़ क्लॉड से बात करते हैं। कभी ईमेल लिखवाते हैं, कभी नोट्स समझते हैं, कभी कोड लिखवाते हैं। लेकिन क्या आपने कभी सोचा है कि ये क्लॉड अंदर से काम कैसे करता है? वो सीखता कैसे है, और आपके सवाल का जवाब बनाता कैसे है?",
+   "orig_dur": 11.37
+  },
+  {
+   "id": "i2",
+   "scene": "intro",
+   "chapter": "Intro",
+   "start": 14.69,
+   "end": 30.537,
+   "text": "Aaj is video mein hum isi sawaal ka jawab bilkul aasan bhasha mein, step by step samjhenge. Hum dekhenge ki Claude ki training kaise hoti hai, uski values kahan se aati hain, wo text ko tokens mein kaise padhta hai, context window kya hai, aur thinking ka matlab kya hai.",
+   "en": "Today we'll answer that step by step, in simple words: how Claude is trained, where its values come from, how it reads text as tokens, what the context window is, and what thinking means.",
+   "dev": "आज इस वीडियो में हम इसी सवाल का जवाब बिल्कुल आसान भाषा में, स्टेप बाय स्टेप समझेंगे। हम देखेंगे कि क्लॉड की ट्रेनिंग कैसे होती है, उसकी वैल्यूज़ कहाँ से आती हैं, वो टेक्स्ट को टोकन्स में कैसे पढ़ता है, कॉन्टेक्स्ट विंडो क्या है, और थिंकिंग का मतलब क्या है।",
+   "orig_dur": 12.19
+  },
+  {
+   "id": "i3",
+   "scene": "intro",
+   "chapter": "Intro",
+   "start": 30.787,
+   "end": 47.811,
+   "text": "Saath mein ye bhi jaanenge ki Claude tools ka use kaise karta hai, uski memory kaise kaam karti hai, uski limitations kya hain, aur aap usse sabse achha jawab kaise nikalwa sakte hain. Video thoda lamba hai, lekin end tak dekhenge to Claude ko bilkul naye nazariye se samjhenge. To chaliye shuru karte hain.",
+   "en": "We'll also see how Claude uses tools, how memory works, its limits, and how to get the best answers. It's a longer video, but watch till the end and you'll see Claude in a whole new way.",
+   "dev": "साथ में ये भी जानेंगे कि क्लॉड टूल्स का यूज़ कैसे करता है, उसकी मेमोरी कैसे काम करती है, उसकी लिमिटेशन्स क्या हैं, और आप उससे सबसे अच्छा जवाब कैसे निकलवा सकते हैं। वीडियो थोड़ा लंबा है, लेकिन एंड तक देखेंगे तो क्लॉड को बिल्कुल नए नज़रिए से समझेंगे। तो चलिए शुरू करते हैं।",
+   "orig_dur": 10.55
+  },
+  {
+   "id": "w1",
+   "scene": "what",
+   "chapter": "01 What is Claude",
+   "start": 48.411,
+   "end": 60.658,
+   "text": "Sabse pehle basic sawaal: Claude hai kya? Claude ek AI assistant hai, jise Anthropic naam ki AI company ne banaya hai. Aap ise website, mobile app, desktop app aur developers ke liye API ke through use kar sakte hain.",
+   "en": "First the basic question: what is Claude? Claude is an AI assistant built by an AI company called Anthropic. You can use it on the web, mobile and desktop apps, and through the API for developers.",
+   "dev": "सबसे पहले बेसिक सवाल: क्लॉड है क्या? क्लॉड एक ए-आई असिस्टेंट है, जिसे एंथ्रॉपिक नाम की ए-आई कंपनी ने बनाया है। आप इसे वेबसाइट, मोबाइल ऐप, डेस्कटॉप ऐप और डेवलपर्स के लिए ए-पी-आई के थ्रू यूज़ कर सकते हैं।",
+   "orig_dur": 7.7
+  },
+  {
+   "id": "w2",
+   "scene": "what",
+   "chapter": "01 What is Claude",
+   "start": 60.908,
+   "end": 74.548,
+   "text": "Claude ke dil mein ek large language model hai, jise short mein LLM kehte hain. LLM ek aisa AI model hota hai jisme bahut saare parameters hote hain, aur jise bahut bade paimaane par text data par train kiya jaata hai,",
+   "en": "At Claude's heart is a large language model, or LLM: an AI model with many parameters, trained on vast amounts of text data,",
+   "dev": "क्लॉड के दिल में एक लार्ज लैंग्वेज मॉडल है, जिसे शॉर्ट में एल-एल-एम कहते हैं। एल-एल-एम एक ऐसा ए-आई मॉडल होता है जिसमें बहुत सारे पैरामीटर्स होते हैं, और जिसे बहुत बड़े पैमाने पर टेक्स्ट डेटा पर ट्रेन किया जाता है,",
+   "orig_dur": 12.19
+  },
+  {
+   "id": "w3",
+   "scene": "what",
+   "chapter": "01 What is Claude",
+   "start": 74.798,
+   "end": 88.219,
+   "text": "aur isi training ki wajah se ye insaanon jaisi bhasha likh sakta hai, sawaalon ke jawab de sakta hai, lambe documents ki summary bana sakta hai, code likh sakta hai, aur bahut saare kaam kar sakta hai. Lekin ye sab hota kaise hai? Iske liye hume training samajhni hogi.",
+   "en": "which is why it can write human-like text, answer questions, summarize long documents, write code and much more. But how does that happen? For that we need to understand training.",
+   "dev": "और इसी ट्रेनिंग की वजह से ये इंसानों जैसी भाषा लिख सकता है, सवालों के जवाब दे सकता है, लंबे डॉक्यूमेंट्स की समरी बना सकता है, कोड लिख सकता है, और बहुत सारे काम कर सकता है। लेकिन ये सब होता कैसे है? इसके लिए हमें ट्रेनिंग समझनी होगी।",
+   "orig_dur": 11.37
+  },
+  {
+   "id": "pt1",
+   "scene": "pretrain",
+   "chapter": "02 Step 1 · Pretraining",
+   "start": 88.819,
+   "end": 94.32,
+   "text": "Claude ki training do bade steps mein hoti hai. Pehla step hai pretraining, aur ye sabse buniyadi step hai.",
+   "en": "Claude is trained in two big steps. Step one, pretraining, is the most fundamental.",
+   "dev": "क्लॉड की ट्रेनिंग दो बड़े स्टेप्स में होती है। पहला स्टेप है प्रीट्रेनिंग, और ये सबसे बुनियादी स्टेप है।",
+   "orig_dur": 5.66
+  },
+  {
+   "id": "pt2",
+   "scene": "pretrain",
+   "chapter": "02 Step 1 · Pretraining",
+   "start": 94.57,
+   "end": 115.337,
+   "text": "Pretraining mein model ko bahut bade paimaane par text padhaya jaata hai. Is text par koi label nahi hota, koi teacher nahi batata ki sahi kya hai. Model ka bas ek hi kaam hota hai: ab tak ke shabdon ko dekh kar agla shabd predict karna. Aur ye kaam wo arbon baar karta hai, jisse use bhasha, tathya aur soch ke pattern samajh aane lagte hain.",
+   "en": "In pretraining, the model reads text on a huge scale. The text is unlabeled; no teacher marks right answers. Its one job is to predict the next word from the words so far, done again and again, which teaches it patterns of language, facts and reasoning.",
+   "dev": "प्रीट्रेनिंग में मॉडल को बहुत बड़े पैमाने पर टेक्स्ट पढ़ाया जाता है। इस टेक्स्ट पर कोई लेबल नहीं होता, कोई टीचर नहीं बताता कि सही क्या है। मॉडल का बस एक ही काम होता है: अब तक के शब्दों को देखकर अगला शब्द प्रेडिक्ट करना। और ये काम वो अरबों बार करता है, जिससे उसे भाषा, तथ्य और सोच के पैटर्न समझ आने लगते हैं।",
+   "orig_dur": 11.78
+  },
+  {
+   "id": "pt3",
+   "scene": "pretrain",
+   "chapter": "02 Step 1 · Pretraining",
+   "start": 115.587,
+   "end": 136.082,
+   "text": "Ek example se samajhte hain. Agar sentence hai, subah ki chai ke saath garam garam, to model andaaza lagata hai ki agla shabd shayad pakode hoga, ya samose, ya biscuit. Har sambhav shabd ki ek probability hoti hai. Jitna zyada wo shabd aise sentences ke baad aata hai, utni zyada uski probability. Screen par jo percentages hain, wo sirf samjhane ke liye example hain.",
+   "en": "An example: for 'morning tea with hot…', the model guesses 'pakode', 'samose' or 'biscuit'. Each possible word gets a probability: the more often it follows such sentences, the higher. The percentages on screen are just an illustration.",
+   "dev": "एक एग्ज़ाम्पल से समझते हैं। अगर सेंटेंस है, सुबह की चाय के साथ गरम गरम, तो मॉडल अंदाज़ा लगाता है कि अगला शब्द शायद पकौड़े होगा, या समोसे, या बिस्किट। हर संभव शब्द की एक प्रोबेबिलिटी होती है। जितना ज़्यादा वो शब्द ऐसे सेंटेंसेस के बाद आता है, उतनी ज़्यादा उसकी प्रोबेबिलिटी। स्क्रीन पर जो परसेंटेज हैं, वो सिर्फ़ समझाने के लिए एग्ज़ाम्पल हैं।",
+   "orig_dur": 13.41
+  },
+  {
+   "id": "pt4",
+   "scene": "pretrain",
+   "chapter": "02 Step 1 · Pretraining",
+   "start": 136.332,
+   "end": 156.96,
+   "text": "Lekin dhyaan dijiye, sirf pretraining ke baad model ek achha assistant nahi hota. Wo text ko aage badha sakta hai, lekin instructions follow karna ya aapke sawaal ka seedha jawab dena usko theek se nahi aata. Pretrained model se kaam karwane ke liye bahut chalaak prompting chahiye hoti hai. Isliye training ka doosra step zaroori hai.",
+   "en": "But after pretraining alone, the model isn't a good assistant: it can continue text, but isn't good at following instructions or answering directly; it needs very skilled prompting. That's why step two matters.",
+   "dev": "लेकिन ध्यान दीजिए, सिर्फ़ प्रीट्रेनिंग के बाद मॉडल एक अच्छा असिस्टेंट नहीं होता। वो टेक्स्ट को आगे बढ़ा सकता है, लेकिन इंस्ट्रक्शन्स फ़ॉलो करना या आपके सवाल का सीधा जवाब देना उसको ठीक से नहीं आता। प्रीट्रेन्ड मॉडल से काम करवाने के लिए बहुत चालाक प्रॉम्प्टिंग चाहिए होती है। इसलिए ट्रेनिंग का दूसरा स्टेप ज़रूरी है।",
+   "orig_dur": 13.0
+  },
+  {
+   "id": "ft1",
+   "scene": "finetune",
+   "chapter": "03 Step 2 · Fine-tuning & RLHF",
+   "start": 157.56,
+   "end": 169.793,
+   "text": "Doosra step hai fine-tuning. Fine-tuning ka matlab hai pretrained model ko kuch aur data par aage train karna, taaki wo ek khaas tarah se behave karna seekhe. Claude ke case mein, use ek helpful assistant banne ke liye fine-tune kiya gaya hai.",
+   "en": "Step two is fine-tuning: training the pretrained model further on more data so it learns to behave a certain way. Claude was fine-tuned to be a helpful assistant.",
+   "dev": "दूसरा स्टेप है फाइन ट्यूनिंग, यानी प्रीट्रेन किए हुए मॉडल को कुछ और डेटा पर आगे ट्रेन करना, ताकि वो एक ख़ास तरह से बिहेव करना सीखे। क्लॉड को इसी तरह, एक हेल्पफ़ुल असिस्टेंट बनने के लिए फाइन ट्यून किया गया है।",
+   "orig_dur": 7.7
+  },
+  {
+   "id": "ft2",
+   "scene": "finetune",
+   "chapter": "03 Step 2 · Fine-tuning & RLHF",
+   "start": 170.043,
+   "end": 188.515,
+   "text": "Iska ek bahut important tarika hai RLHF, yaani reinforcement learning from human feedback. Isme log ek hi sawaal ke do ya usse zyada jawab dekhte hain, aur unhe rank karte hain, ki kaunsa jawab behtar hai aur kaunsa kam achha. Jaise screen par photosynthesis ke do jawab hain: ek simple aur saaf, doosra bahut technical,",
+   "en": "A very important method is RLHF, reinforcement learning from human feedback: people look at two or more answers to the same question and rank them. On screen, two answers about photosynthesis: one simple and clear, one very technical,",
+   "dev": "इसका एक बहुत इम्पॉर्टेंट तरीक़ा है आर-एल-एच-एफ़, यानी रीइनफ़ोर्समेंट लर्निंग फ़्रॉम ह्यूमन फ़ीडबैक। इसमें लोग एक ही सवाल के दो या उससे ज़्यादा जवाब देखते हैं, और उन्हें रैंक करते हैं, कि कौनसा जवाब बेहतर है और कौनसा कम अच्छा। जैसे स्क्रीन पर फ़ोटोसिंथेसिस के दो जवाब हैं: एक सिंपल और साफ़, दूसरा बहुत टेक्निकल,",
+   "orig_dur": 11.78
+  },
+  {
+   "id": "ft3",
+   "scene": "finetune",
+   "chapter": "03 Step 2 · Fine-tuning & RLHF",
+   "start": 188.765,
+   "end": 206.493,
+   "text": "aur jab sawaal simple bhasha mein samjhane ka ho, to pehla jawab behtar rank paata hai. Reinforcement learning ka process model ko aise jawab dene ki taraf dhakelta hai jo upar rank wale jawabon jaise hon. Dheere dheere model instructions follow karna, saaf jawab dena aur ek achhe assistant ki tarah behave karna seekh jaata hai.",
+   "en": "and when the request is to explain simply, the first ranks higher. The reinforcement learning process pushes the model toward answers like the higher-ranked ones, so it gradually learns to follow instructions, answer clearly and act like a good assistant.",
+   "dev": "और जब सवाल सिंपल भाषा में समझाने का हो, तो पहला जवाब बेहतर रैंक पाता है। रीइनफ़ोर्समेंट लर्निंग का प्रोसेस मॉडल को ऐसे जवाब देने की तरफ़ धकेलता है जो ऊपर रैंक वाले जवाबों जैसे हों। धीरे धीरे मॉडल इंस्ट्रक्शन्स फ़ॉलो करना, साफ़ जवाब देना और एक अच्छे असिस्टेंट की तरह बिहेव करना सीख जाता है।",
+   "orig_dur": 11.37
+  },
+  {
+   "id": "ft4",
+   "scene": "finetune",
+   "chapter": "03 Step 2 · Fine-tuning & RLHF",
+   "start": 206.743,
+   "end": 227.394,
+   "text": "Anthropic ka ek research framework bhi hai jise HHH kehte hain: Helpful, Honest aur Harmless. Helpful matlab apni poori kshamta se kaam karna aur kaam ki jaankari dena. Honest matlab sahi jaankari dena, mann gadhant baatein na banana, aur apni seemaon ko maanna. Aur Harmless matlab khatarnak ya galat kaam mein madad na karna, aur vinamrata se mana karke uski wajah batana.",
+   "en": "Anthropic's research framework is HHH: Helpful (do the task as well as possible, give useful information), Honest (accurate, no made-up claims, admits limits), and Harmless (won't help with dangerous or unethical acts, politely refuses and explains why).",
+   "dev": "एंथ्रॉपिक का एक रिसर्च फ़्रेमवर्क भी है जिसे एच-एच-एच कहते हैं: हेल्पफ़ुल, ऑनेस्ट और हार्मलेस। हेल्पफ़ुल मतलब अपनी पूरी क्षमता से काम करना और काम की जानकारी देना। ऑनेस्ट मतलब सही जानकारी देना, मनगढ़ंत बातें न बनाना, और अपनी सीमाओं को मानना। और हार्मलेस मतलब ख़तरनाक या ग़लत काम में मदद न करना, और विनम्रता से मना करके उसकी वजह बताना।",
+   "orig_dur": 8.11
+  },
+  {
+   "id": "cv1",
+   "scene": "values",
+   "chapter": "04 Claude's constitution",
+   "start": 227.994,
+   "end": 237.721,
+   "text": "Training ke saath saath, Anthropic ne Claude ke liye ek constitution bhi likha hai. Ye ek detailed document hai jo batata hai ki Claude ki values kya honi chahiye, wo kaise soche, aur mushkil situations mein kaise faisla le.",
+   "en": "Alongside training, Anthropic has written a constitution for Claude: a detailed document describing the values Claude should have, how it should think, and how it should decide in hard situations.",
+   "dev": "ट्रेनिंग के साथ साथ, एंथ्रॉपिक ने क्लॉड के लिए एक कॉन्स्टिट्यूशन भी लिखा है। ये एक डिटेल्ड डॉक्यूमेंट है जो बताता है कि क्लॉड की वैल्यूज़ क्या होनी चाहिए, वो कैसे सोचे, और मुश्किल सिचुएशन्स में कैसे फ़ैसला ले।",
+   "orig_dur": 8.51
+  },
+  {
+   "id": "cv2",
+   "scene": "values",
+   "chapter": "04 Claude's constitution",
+   "start": 237.971,
+   "end": 257.497,
+   "text": "Constitution ke hisaab se Claude ko chaar cheezein honi chahiye. Pehli, broadly safe, yaani AI par insaanon ki zaroori nigraani ko kamzor na karna. Doosri, broadly ethical, yaani achhi values rakhna aur sachcha hona. Teesri, Anthropic ki guidelines ke mutabiq chalna. Aur chauthi, genuinely helpful hona, yaani logon ki sach mein madad karna.",
+   "en": "According to the constitution, Claude should be four things: broadly safe (not undermining appropriate human oversight of AI), broadly ethical (good values, honest), compliant with Anthropic's guidelines, and genuinely helpful.",
+   "dev": "कॉन्स्टिट्यूशन के हिसाब से क्लॉड को चार चीज़ें होनी चाहिए। पहली, ब्रॉडली सेफ़, यानी ए-आई पर इंसानों की ज़रूरी निगरानी को कमज़ोर न करना। दूसरी, ब्रॉडली एथिकल, यानी अच्छी वैल्यूज़ रखना और सच्चा होना। तीसरी, एंथ्रॉपिक की गाइडलाइन्स के मुताबिक़ चलना। और चौथी, जेन्युइनली हेल्पफ़ुल होना, यानी लोगों की सच में मदद करना।",
+   "orig_dur": 8.92
+  },
+  {
+   "id": "cv3",
+   "scene": "values",
+   "chapter": "04 Claude's constitution",
+   "start": 257.747,
+   "end": 276.103,
+   "text": "Aur agar kabhi in chaaron mein takraav ho jaaye, to Claude aam taur par isi kram mein priority deta hai, yaani safety sabse pehle. Constitution khud kehta hai ki iska matlab ye nahi ki safety ethics se zyada important hai, balki ye ki aaj ke AI models se galtiyan ho sakti hain, isliye insaanon ka unhe check aur sudhar paana zaroori hai.",
+   "en": "If these ever conflict, Claude generally prioritizes them in this order: safety first. The constitution explains this isn't because safety matters more than ethics, but because today's models can make mistakes, so humans must be able to check and correct them.",
+   "dev": "और अगर कभी इन चारों में टकराव हो जाए, तो क्लॉड आम तौर पर इसी क्रम में प्रायोरिटी देता है, यानी सेफ़्टी सबसे पहले। कॉन्स्टिट्यूशन ख़ुद कहता है कि इसका मतलब ये नहीं कि सेफ़्टी एथिक्स से ज़्यादा इम्पॉर्टेंट है, बल्कि ये कि आज के ए-आई मॉडल्स से ग़लतियाँ हो सकती हैं, इसलिए इंसानों का उन्हें चेक और सुधार पाना ज़रूरी है।",
+   "orig_dur": 8.92
+  },
+  {
+   "id": "cv4",
+   "scene": "values",
+   "chapter": "04 Claude's constitution",
+   "start": 276.353,
+   "end": 290.969,
+   "text": "Constitution ka ek bahut sundar vichaar hai: Claude ek aise brilliant dost jaisa ho sakta hai, jiske paas doctor, lawyer aur financial advisor jaisi knowledge ho, aur jo aapse khul kar, seedhi baat kare. Yaani darr ke maare gol mol jawab nahi, balki sach mein kaam ki madad.",
+   "en": "A lovely idea from the constitution: Claude can be like a brilliant friend with the knowledge of a doctor, lawyer and financial advisor, who speaks frankly: not vague answers out of caution, but genuinely useful help.",
+   "dev": "कॉन्स्टिट्यूशन का एक बहुत सुंदर विचार है: क्लॉड एक ऐसे ब्रिलियंट दोस्त जैसा हो सकता है, जिसके पास डॉक्टर, लॉयर और फ़ाइनेंशियल एडवाइज़र जैसी नॉलेज हो, और जो आपसे खुलकर, सीधी बात करे। यानी डर के मारे गोल मोल जवाब नहीं, बल्कि सच में काम की मदद।",
+   "orig_dur": 12.19
+  },
+  {
+   "id": "tk1",
+   "scene": "tokens",
+   "chapter": "05 Tokens",
+   "start": 291.569,
+   "end": 312.881,
+   "text": "Ab aate hain ek technical lekin bahut zaroori concept par: tokens. Claude text ko seedha poore shabdon mein nahi padhta. Wo text ko chhote chhote tukdon mein todta hai, jinhe tokens kehte hain. Screen par dekhiye, ek sentence ko tokens mein toda gaya hai. Ye sirf ek example hai, asli tokenizer thoda alag tareeke se tod sakta hai.",
+   "en": "Now a technical but very important concept: tokens. Claude doesn't read text as whole words; it splits text into small pieces called tokens. On screen, a sentence split into tokens. It's an illustration; a real tokenizer may split it differently.",
+   "dev": "अब आते हैं एक टेक्निकल लेकिन बहुत ज़रूरी कॉन्सेप्ट पर: टोकन्स। क्लॉड टेक्स्ट को सीधा पूरे शब्दों में नहीं पढ़ता। वो टेक्स्ट को छोटे छोटे टुकड़ों में तोड़ता है, जिन्हें टोकन्स कहते हैं। स्क्रीन पर देखिए, एक सेंटेंस को टोकन्स में तोड़ा गया है। ये सिर्फ़ एक एग्ज़ाम्पल है, असली टोकनाइज़र थोड़ा अलग तरीक़े से तोड़ सकता है।",
+   "orig_dur": 9.33
+  },
+  {
+   "id": "tk2",
+   "scene": "tokens",
+   "chapter": "05 Tokens",
+   "start": 313.131,
+   "end": 328.843,
+   "text": "Ek token poora shabd ho sakta hai, shabd ka ek hissa, ya sirf ek character bhi. Common shabd aksar ek hi token hote hain, jabki naye ya ajeeb shabd kai tokens mein toot jaate hain. Purane Claude models par, English mein ek token lagbhag saadhe teen characters ke barabar hota tha.",
+   "en": "A token can be a whole word, part of a word, or a single character. Common words are often one token; new or unusual words break into several. On older Claude models, a token was about 3.5 English characters.",
+   "dev": "एक टोकन पूरा शब्द हो सकता है, शब्द का एक हिस्सा, या सिर्फ़ एक कैरेक्टर भी। कॉमन शब्द अक्सर एक ही टोकन होते हैं, जबकि नए या अजीब शब्द कई टोकन्स में टूट जाते हैं। पुराने क्लॉड मॉडल्स पर, इंग्लिश में एक टोकन लगभग साढ़े तीन कैरेक्टर्स के बराबर होता था।",
+   "orig_dur": 12.59
+  },
+  {
+   "id": "tk3",
+   "scene": "tokens",
+   "chapter": "05 Tokens",
+   "start": 329.093,
+   "end": 343.757,
+   "text": "Naye Claude models ek naya tokenizer use karte hain, jo usi text ke liye lagbhag tees percent zyada tokens banata hai. Aur ek baat, alag alag bhashaon mein ek hi baat ke liye tokens ki ginti alag ho sakti hai. Exact ginti jaanni ho to developers token counting ka feature use karte hain.",
+   "en": "Newer Claude models use a new tokenizer that makes about 30% more tokens for the same text. Token counts also differ by language. For exact counts, developers use token counting.",
+   "dev": "नए क्लॉड मॉडल्स एक नया टोकनाइज़र यूज़ करते हैं, जो उसी टेक्स्ट के लिए लगभग तीस परसेंट ज़्यादा टोकन्स बनाता है। और एक बात, अलग अलग भाषाओं में एक ही बात के लिए टोकन्स की गिनती अलग हो सकती है। एग्ज़ैक्ट गिनती जाननी हो तो डेवलपर्स टोकन काउंटिंग का फ़ीचर यूज़ करते हैं।",
+   "orig_dur": 8.51
+  },
+  {
+   "id": "tk4",
+   "scene": "tokens",
+   "chapter": "05 Tokens",
+   "start": 344.007,
+   "end": 355.637,
+   "text": "Tokens isliye important hain, kyunki Claude kitna text ek saath dekh sakta hai, wo limit tokens mein naapi jaati hai, aur developers ke liye API ki keemat bhi tokens ke hisaab se hoti hai. Yaani tokens Claude ki duniya ki currency jaise hain.",
+   "en": "Tokens matter because the limit on how much text Claude can see at once is measured in tokens, and API prices for developers are per token. Tokens are like the currency of Claude's world.",
+   "dev": "टोकन्स इसलिए इम्पॉर्टेंट हैं, क्योंकि क्लॉड कितना टेक्स्ट एक साथ देख सकता है, वो लिमिट टोकन्स में नापी जाती है, और डेवलपर्स के लिए ए-पी-आई की क़ीमत भी टोकन्स के हिसाब से होती है। यानी टोकन्स क्लॉड की दुनिया की करेंसी जैसे हैं।",
+   "orig_dur": 8.92
+  },
+  {
+   "id": "gn1",
+   "scene": "generate",
+   "chapter": "06 How a reply is made",
+   "start": 356.237,
+   "end": 364.09,
+   "text": "Ab dekhte hain ki jab aap Claude ko message bhejte hain, to asal mein kya hota hai. Sabse pehle aapka poora message tokens mein badla jaata hai, taaki model use process kar sake.",
+   "en": "Now, what actually happens when you send Claude a message? First, your whole message is turned into tokens so the model can process it.",
+   "dev": "अब देखते हैं कि जब आप क्लॉड को मैसेज भेजते हैं, तो असल में क्या होता है। सबसे पहले आपका पूरा मैसेज टोकन्स में बदला जाता है, ताकि मॉडल उसे प्रोसेस कर सके।",
+   "orig_dur": 6.88
+  },
+  {
+   "id": "gn2",
+   "scene": "generate",
+   "chapter": "06 How a reply is made",
+   "start": 364.34,
+   "end": 384.991,
+   "text": "Phir Claude jawab ek saath nahi likhta. Wo ek ek karke agla token chunta hai. Pehla token chuna, phir wo token pichhle saare text ke saath jud gaya, aur us poore text ko dekh kar agla token chuna gaya. Phir uske baad wala, phir uske baad wala. Isi tarah poora jawab token dar token banta hai. Ye wahi skill hai jo pretraining mein seekhi thi: agla hissa predict karna.",
+   "en": "Claude doesn't write the answer all at once. It picks one token, that token joins all the previous text, and the next token is chosen by looking at it all, then the next, and the next. The whole answer is built token by token, the same skill learned in pretraining.",
+   "dev": "फिर क्लॉड जवाब एक साथ नहीं लिखता। वो एक एक करके अगला टोकन चुनता है। पहला टोकन चुना, फिर वो टोकन पिछले सारे टेक्स्ट के साथ जुड़ गया, और उस पूरे टेक्स्ट को देखकर अगला टोकन चुना गया। फिर उसके बाद वाला, फिर उसके बाद वाला। इसी तरह पूरा जवाब टोकन दर टोकन बनता है। ये वही स्किल है जो प्रीट्रेनिंग में सीखी थी: अगला हिस्सा प्रेडिक्ट करना।",
+   "orig_dur": 13.82
+  },
+  {
+   "id": "gn3",
+   "scene": "generate",
+   "chapter": "06 How a reply is made",
+   "start": 385.241,
+   "end": 392.946,
+   "text": "Isi wajah se Claude ka jawab screen par ek saath nahi aata, balki dheere dheere, jaise koi type kar raha ho, waise dikhta hai. Aap jawab ko banta hua dekh rahe hote hain.",
+   "en": "That's why Claude's answer doesn't appear all at once but gradually, as if someone were typing: you watch it being built.",
+   "dev": "इसी वजह से क्लॉड का जवाब स्क्रीन पर एक साथ नहीं आता, बल्कि धीरे धीरे, जैसे कोई टाइप कर रहा हो, वैसे दिखता है। आप जवाब को बनता हुआ देख रहे होते हैं।",
+   "orig_dur": 5.25
+  },
+  {
+   "id": "gn4",
+   "scene": "generate",
+   "chapter": "06 How a reply is made",
+   "start": 393.196,
+   "end": 408.497,
+   "text": "Aur ek dilchasp baat: agar aap ek hi sawaal do baar poochte hain, to jawab ka matlab same ho sakta hai lekin shabd thode alag ho sakte hain. Aisa isliye, kyunki model har baar thoda alag token chun sakta hai. Ye koi galti nahi, ye bilkul normal hai. Isi se Claude ke jawabon mein variety aati hai.",
+   "en": "Interesting: ask the same question twice and the meaning may match while the wording differs, because the model can pick slightly different tokens each time. That's not a bug; it's normal, and it gives Claude's answers variety.",
+   "dev": "और एक दिलचस्प बात: अगर आप एक ही सवाल दो बार पूछते हैं, तो जवाब का मतलब सेम हो सकता है लेकिन शब्द थोड़े अलग हो सकते हैं। ऐसा इसलिए, क्योंकि मॉडल हर बार थोड़ा अलग टोकन चुन सकता है। ये कोई ग़लती नहीं, ये बिल्कुल नॉर्मल है। इसी से क्लॉड के जवाबों में वैरायटी आती है।",
+   "orig_dur": 13.41
+  },
+  {
+   "id": "cx1",
+   "scene": "context",
+   "chapter": "07 Context window",
+   "start": 409.097,
+   "end": 418.623,
+   "text": "Ab ek aisa concept jo har Claude user ko pata hona chahiye: context window. Context window ko aap Claude ki working memory samajh sakte hain. Ye uski training wale gyaan se alag cheez hai.",
+   "en": "A concept every Claude user should know: the context window. Think of it as Claude's working memory, separate from the knowledge it learned in training.",
+   "dev": "अब एक ऐसा कॉन्सेप्ट जो हर क्लॉड यूज़र को पता होना चाहिए: कॉन्टेक्स्ट विंडो। कॉन्टेक्स्ट विंडो को आप क्लॉड की वर्किंग मेमोरी समझ सकते हैं। ये उसकी ट्रेनिंग वाले ज्ञान से अलग चीज़ है।",
+   "orig_dur": 6.06
+  },
+  {
+   "id": "cx2",
+   "scene": "context",
+   "chapter": "07 Context window",
+   "start": 418.873,
+   "end": 431.7,
+   "text": "Context window mein woh saara text hota hai jise Claude jawab dete waqt dekh sakta hai. Aapke saare messages, Claude ke pichhle saare jawab, aapki attach ki hui files, aur jo naya jawab wo likh raha hai, wo bhi isi window mein jagah leta hai.",
+   "en": "It holds all the text Claude can see while answering: all your messages, all its earlier replies, your attached files, and the new reply it's writing also takes space here.",
+   "dev": "कॉन्टेक्स्ट विंडो में वो सारा टेक्स्ट होता है जिसे क्लॉड जवाब देते वक़्त देख सकता है। आपके सारे मैसेजेस, क्लॉड के पिछले सारे जवाब, आपकी अटैच की हुई फ़ाइल्स, और जो नया जवाब वो लिख रहा है, वो भी इसी विंडो में जगह लेता है।",
+   "orig_dur": 10.96
+  },
+  {
+   "id": "cx3",
+   "scene": "context",
+   "chapter": "07 Context window",
+   "start": 431.95,
+   "end": 449.492,
+   "text": "Har naye message ke saath conversation is window mein judti jaati hai, aur pichhli baatein bhi saath chalti hain. Naye Claude models mein ye window das lakh tokens tak ki ho sakti hai, jo lagbhag paanch lakh pachpan hazaar English shabdon ke barabar hai. Ye kai moti kitaabon jitna text hai. Aur Claude ki chat app lambi conversation mein context ko khud manage bhi kar sakti hai.",
+   "en": "With each message the conversation keeps adding up, earlier turns included. On new Claude models the window can be up to 1 million tokens, about 555,000 English words: many thick books. The Claude chat app can also manage context itself in long conversations.",
+   "dev": "हर नए मैसेज के साथ कन्वर्सेशन इस विंडो में जुड़ती जाती है, और पिछली बातें भी साथ चलती हैं। नए क्लॉड मॉडल्स में ये विंडो दस लाख टोकन्स तक की हो सकती है, जो लगभग पाँच लाख पचपन हज़ार इंग्लिश शब्दों के बराबर है। ये कई मोटी किताबों जितना टेक्स्ट है। और क्लॉड की चैट ऐप लंबी कन्वर्सेशन में कॉन्टेक्स्ट को ख़ुद मैनेज भी कर सकती है।",
+   "orig_dur": 14.23
+  },
+  {
+   "id": "cx4",
+   "scene": "context",
+   "chapter": "07 Context window",
+   "start": 449.742,
+   "end": 467.457,
+   "text": "Lekin yahan ek bahut important baat hai: zyada context hamesha behtar nahi hota. Jaise jaise window mein tokens badhte hain, model ki accuracy aur purani baatein yaad rakhne ki kshamta kam ho sakti hai. Isko context rot kehte hain. Isliye window mein kya hai, ye utna hi zaroori hai jitna ki window kitni badi hai.",
+   "en": "But here's a key point: more context isn't always better. As tokens grow, accuracy and recall of earlier details can drop. This is called context rot. What's in the window matters as much as how big it is.",
+   "dev": "लेकिन यहाँ एक बहुत इम्पॉर्टेंट बात है: ज़्यादा कॉन्टेक्स्ट हमेशा बेहतर नहीं होता। जैसे जैसे विंडो में टोकन्स बढ़ते हैं, मॉडल की एक्यूरेसी और पुरानी बातें याद रखने की क्षमता कम हो सकती है। इसको कॉन्टेक्स्ट रॉट कहते हैं। इसलिए विंडो में क्या है, ये उतना ही ज़रूरी है जितना कि विंडो कितनी बड़ी है।",
+   "orig_dur": 12.19
+  },
+  {
+   "id": "cx5",
+   "scene": "context",
+   "chapter": "07 Context window",
+   "start": 467.707,
+   "end": 481.164,
+   "text": "To practical tip ye hai: jab bhi topic badle, nayi chat shuru kijiye. Ek hi chat mein das alag kaam mat ghusaiye. Aur sirf wahi files aur jaankari dijiye jo us kaam ke liye zaroori hai. Isse Claude zyada focused aur sahi jawab dega.",
+   "en": "Practical tip: whenever the topic changes, start a new chat. Don't cram ten tasks into one chat, and share only the files and details the task needs. Claude will be more focused.",
+   "dev": "तो प्रैक्टिकल टिप ये है: जब भी टॉपिक बदले, नई चैट शुरू कीजिए। एक ही चैट में दस अलग काम मत घुसाइए। और सिर्फ़ वही फ़ाइल्स और जानकारी दीजिए जो उस काम के लिए ज़रूरी है। इससे क्लॉड ज़्यादा फ़ोकस्ड और सही जवाब देगा।",
+   "orig_dur": 7.29
+  },
+  {
+   "id": "th1",
+   "scene": "thinking",
+   "chapter": "08 Thinking",
+   "start": 481.764,
+   "end": 497.201,
+   "text": "Ab baat karte hain thinking ki. Kuch sawaal aasan hote hain, lekin kuch mushkil, jaise koi bada plan banana, maths ka sawaal, ya complex coding. Aise sawaalon par Claude jawab dene se pehle sochta bhi hai. Is feature ko thinking kehte hain.",
+   "en": "Now thinking. Some questions are easy; others are hard, like big plans, maths or complex coding. On those, Claude can think before answering. This feature is called thinking.",
+   "dev": "अब बात करते हैं थिंकिंग की। कुछ सवाल आसान होते हैं, लेकिन कुछ मुश्किल, जैसे कोई बड़ा प्लान बनाना, मैथ्स का सवाल, या कॉम्प्लेक्स कोडिंग। ऐसे सवालों पर क्लॉड जवाब देने से पहले सोचता भी है। इस फ़ीचर को थिंकिंग कहते हैं।",
+   "orig_dur": 6.88
+  },
+  {
+   "id": "th2",
+   "scene": "thinking",
+   "chapter": "08 Thinking",
+   "start": 497.451,
+   "end": 513.669,
+   "text": "Thinking mein Claude problem ko chhote hisson mein todta hai, ek plan banata hai, aur alag alag tareekon ko check karta hai, aur uske baad final jawab likhta hai. Jaise screen par Jaipur trip ka example hai. Chat mein jawab ke upar aap is soch ka ek summary khol kar dekh sakte hain, ki Claude ne kaise socha.",
+   "en": "While thinking, Claude breaks the problem down, makes a plan, checks different approaches, then writes the final answer, like the Jaipur trip example on screen. Above the reply in chat, you can expand a summary of how it reasoned.",
+   "dev": "थिंकिंग में क्लॉड प्रॉब्लम को छोटे हिस्सों में तोड़ता है, एक प्लान बनाता है, और अलग अलग तरीक़ों को चेक करता है, और उसके बाद फ़ाइनल जवाब लिखता है। जैसे स्क्रीन पर जयपुर ट्रिप का एग्ज़ाम्पल है। चैट में जवाब के ऊपर आप इस सोच का एक समरी खोलकर देख सकते हैं, कि क्लॉड ने कैसे सोचा।",
+   "orig_dur": 13.82
+  },
+  {
+   "id": "th3",
+   "scene": "thinking",
+   "chapter": "08 Thinking",
+   "start": 513.919,
+   "end": 531.854,
+   "text": "Aur model selector mein effort ki setting hoti hai, jisse aap tay karte hain ki Claude kitna gehra soche: Low, Medium, High, Extra high aur Max. Zyada effort matlab zyada detailed aur soch samajh kar diya gaya jawab, lekin usme time bhi zyada lagta hai aur usage bhi zyada hota hai. Rozana ke kaam ke liye default setting kaafi hoti hai.",
+   "en": "In the model selector, the effort setting decides how deeply Claude thinks: Low, Medium, High, Extra high, Max. More effort means a more thorough answer, but more time and usage. For everyday work, the default is enough.",
+   "dev": "और मॉडल सिलेक्टर में एफ़र्ट की सेटिंग होती है, जिससे आप तय करते हैं कि क्लॉड कितना गहरा सोचे: लो, मीडियम, हाई, एक्स्ट्रा हाई और मैक्स। ज़्यादा एफ़र्ट मतलब ज़्यादा डिटेल्ड और सोच समझकर दिया गया जवाब, लेकिन उसमें टाइम भी ज़्यादा लगता है और यूज़ेज भी ज़्यादा होता है। रोज़ाना के काम के लिए डिफ़ॉल्ट सेटिंग काफ़ी होती है।",
+   "orig_dur": 10.55
+  },
+  {
+   "id": "to1",
+   "scene": "tools",
+   "chapter": "09 Tools",
+   "start": 532.454,
+   "end": 551.795,
+   "text": "Ab aata hai Claude ka sabse powerful hissa: tools. Claude sirf apni training ke gyaan se text hi nahi likhta, wo tools bhi use kar sakta hai. Jaise web par search karna, code chala kar calculation ya data analysis karna, ya connectors ke through aapke doosre apps se jud kar jaankari lena.",
+   "en": "Now Claude's most powerful part: tools. Claude doesn't only write from its training; it can use tools, like searching the web, running code for calculations or data analysis, or connecting to your other apps through connectors.",
+   "dev": "अब आता है क्लॉड का सबसे पावरफ़ुल हिस्सा: टूल्स। क्लॉड सिर्फ़ अपनी ट्रेनिंग के ज्ञान से टेक्स्ट ही नहीं लिखता, वो टूल्स भी यूज़ कर सकता है। जैसे वेब पर सर्च करना, कोड चलाकर कैलकुलेशन या डेटा एनालिसिस करना, या कनेक्टर्स के थ्रू आपके दूसरे ऐप्स से जुड़कर जानकारी लेना।",
+   "orig_dur": 12.19
+  },
+  {
+   "id": "to2",
+   "scene": "tools",
+   "chapter": "09 Tools",
+   "start": 552.045,
+   "end": 565.476,
+   "text": "Ye kaam kaise karta hai? Har tool ka ek naam aur description hota hai. Aapka sawaal aur tool ka description dekh kar Claude khud tay karta hai ki is sawaal ke liye tool ki zaroorat hai ya nahi. Jaise aaj ki khabar poochi, to web search ki zaroorat hai.",
+   "en": "How does it work? Every tool has a name and description. From your request and the tool's description, Claude decides by itself whether a tool is needed, like web search for today's news.",
+   "dev": "ये काम कैसे करता है? हर टूल का एक नाम और डिस्क्रिप्शन होता है। आपका सवाल और टूल का डिस्क्रिप्शन देखकर क्लॉड ख़ुद तय करता है कि इस सवाल के लिए टूल की ज़रूरत है या नहीं। जैसे आज की ख़बर पूछी, तो वेब सर्च की ज़रूरत है।",
+   "orig_dur": 10.96
+  },
+  {
+   "id": "to3",
+   "scene": "tools",
+   "chapter": "09 Tools",
+   "start": 565.726,
+   "end": 584.008,
+   "text": "Agar zaroorat hai, to Claude ek tool call banata hai, jisme likha hota hai ki kaunsa tool chahiye aur kis input ke saath. Kuch tools Anthropic ke servers par hi chalte hain, jaise web search aur code execution, inhe server tools kehte hain. Aur kuch tools developer ki apni application mein chalte hain, inhe client tools kehte hain.",
+   "en": "If needed, Claude makes a tool call naming the tool and its input. Some tools run on Anthropic's servers, like web search and code execution: server tools. Others run in the developer's own application: client tools.",
+   "dev": "अगर ज़रूरत है, तो क्लॉड एक टूल कॉल बनाता है, जिसमें लिखा होता है कि कौनसा टूल चाहिए और किस इनपुट के साथ। कुछ टूल्स एंथ्रॉपिक के सर्वर्स पर ही चलते हैं, जैसे वेब सर्च और कोड एग्ज़ीक्यूशन, इन्हें सर्वर टूल्स कहते हैं। और कुछ टूल्स डेवलपर की अपनी एप्लिकेशन में चलते हैं, इन्हें क्लाइंट टूल्स कहते हैं।",
+   "orig_dur": 12.19
+  },
+  {
+   "id": "to4",
+   "scene": "tools",
+   "chapter": "09 Tools",
+   "start": 584.258,
+   "end": 599.484,
+   "text": "Tool chalne ke baad uska result wapas Claude ko diya jaata hai. Claude us result ko padhta hai, samajhta hai, aur phir aapke liye final jawab likhta hai. Aur zaroorat pade to Claude ek ke baad ek kai tools bhi use kar sakta hai, jaise pehle search, phir code se calculation, phir jawab.",
+   "en": "After the tool runs, its result goes back to Claude, which reads it and writes your final answer. If needed, it can use several tools in a row: search first, then a calculation in code, then the answer.",
+   "dev": "टूल चलने के बाद उसका रिज़ल्ट वापस क्लॉड को दिया जाता है। क्लॉड उस रिज़ल्ट को पढ़ता है, समझता है, और फिर आपके लिए फ़ाइनल जवाब लिखता है। और ज़रूरत पड़े तो क्लॉड एक के बाद एक कई टूल्स भी यूज़ कर सकता है, जैसे पहले सर्च, फिर कोड से कैलकुलेशन, फिर जवाब।",
+   "orig_dur": 14.23
+  },
+  {
+   "id": "to5",
+   "scene": "tools",
+   "chapter": "09 Tools",
+   "start": 599.734,
+   "end": 615.464,
+   "text": "Claude Code isi idea ka sabse bada example hai. Wahan Claude files padhne, unhe edit karne, aur terminal mein commands chalane jaise tools ka use karke poora coding ka kaam karta hai. Screen par ek asli Claude Code session ka hissa dikh raha hai, jahan Claude ne ek bug dhoondh kar fix kiya.",
+   "en": "Claude Code is the biggest example: Claude does whole coding tasks using tools to read files, edit them and run terminal commands. On screen is part of a real Claude Code session where Claude found and fixed a bug.",
+   "dev": "क्लॉड कोड इसी आइडिया का सबसे बड़ा एग्ज़ाम्पल है। वहाँ क्लॉड फ़ाइल्स पढ़ने, उन्हें एडिट करने, और टर्मिनल में कमांड्स चलाने जैसे टूल्स का यूज़ करके पूरा कोडिंग का काम करता है। स्क्रीन पर एक असली क्लॉड कोड सेशन का हिस्सा दिख रहा है, जहाँ क्लॉड ने एक बग ढूँढकर फ़िक्स किया।",
+   "orig_dur": 10.15
+  },
+  {
+   "id": "mm1",
+   "scene": "memory",
+   "chapter": "10 Memory vs context",
+   "start": 616.064,
+   "end": 625.784,
+   "text": "Ab ek confusion door karte hain: memory aur context window ka farq. Context window sirf ek chat ke andar kaam karti hai. Nayi chat shuru ki, to nayi context window shuru hui.",
+   "en": "Let's clear up a confusion: memory versus the context window. The context window works only inside one chat; a new chat starts a new context window.",
+   "dev": "अब एक कन्फ़्यूज़न दूर करते हैं: मेमोरी और कॉन्टेक्स्ट विंडो का फ़र्क़। कॉन्टेक्स्ट विंडो सिर्फ़ एक चैट के अंदर काम करती है। नई चैट शुरू की, तो नई कॉन्टेक्स्ट विंडो शुरू हुई।",
+   "orig_dur": 6.88
+  },
+  {
+   "id": "mm2",
+   "scene": "memory",
+   "chapter": "10 Memory vs context",
+   "start": 626.034,
+   "end": 640.099,
+   "text": "Lekin Claude ki apps mein ek alag memory feature bhi hai. Ye feature chats ke beech aapki kaam ki baatein alag alag topics ke roop mein yaad rakhta hai, taaki agli baar aapko sab dobara na batana pade. Free, Pro aur Max plans par ye default roop se on hota hai.",
+   "en": "But Claude's apps also have a separate memory feature that remembers useful details across chats as topics, so you don't have to repeat everything. It's on by default on Free, Pro and Max plans.",
+   "dev": "लेकिन क्लॉड की ऐप्स में एक अलग मेमोरी फ़ीचर भी है। ये फ़ीचर चैट्स के बीच आपकी काम की बातें अलग अलग टॉपिक्स के रूप में याद रखता है, ताकि अगली बार आपको सब दोबारा न बताना पड़े। फ़्री, प्रो और मैक्स प्लान्स पर ये डिफ़ॉल्ट रूप से ऑन होता है।",
+   "orig_dur": 14.23
+  },
+  {
+   "id": "mm3",
+   "scene": "memory",
+   "chapter": "10 Memory vs context",
+   "start": 640.349,
+   "end": 657.996,
+   "text": "Aapka is par poora control hai. Settings mein jaakar aap memory dekh sakte hain, edit kar sakte hain, pause kar sakte hain ya delete kar sakte hain. Aur agar aap chahte hain ki koi baat yaad hi na rahe, to incognito chat use kijiye, kyunki incognito chat memory ka use nahi karti.",
+   "en": "You're in control: in Settings you can view, edit, pause or delete memory. If you don't want something remembered at all, use an incognito chat; incognito chats don't use memory.",
+   "dev": "आपका इस पर पूरा कंट्रोल है। सेटिंग्स में जाकर आप मेमोरी देख सकते हैं, एडिट कर सकते हैं, पॉज़ कर सकते हैं या डिलीट कर सकते हैं। और अगर आप चाहते हैं कि कोई बात याद ही न रहे, तो इनकॉग्निटो चैट यूज़ कीजिए, क्योंकि इनकॉग्निटो चैट मेमोरी का यूज़ नहीं करती।",
+   "orig_dur": 8.51
+  },
+  {
+   "id": "kc1",
+   "scene": "cutoff",
+   "chapter": "11 Knowledge cutoff",
+   "start": 658.596,
+   "end": 669.372,
+   "text": "Ab ek aur zaroori baat: knowledge cutoff. Har Claude model ka training data ek khaas tareekh tak ka hi hota hai. Us tareekh ke baad duniya mein jo hua, wo model ki training mein shaamil nahi hota.",
+   "en": "Another important point: the knowledge cutoff. Each Claude model's training data only goes up to a certain date; what happened after isn't in its training.",
+   "dev": "अब एक और ज़रूरी बात: नॉलेज कटऑफ़। हर क्लॉड मॉडल का ट्रेनिंग डेटा एक ख़ास तारीख़ तक का ही होता है। उस तारीख़ के बाद दुनिया में जो हुआ, वो मॉडल की ट्रेनिंग में शामिल नहीं होता।",
+   "orig_dur": 8.51
+  },
+  {
+   "id": "kc2",
+   "scene": "cutoff",
+   "chapter": "11 Knowledge cutoff",
+   "start": 669.622,
+   "end": 683.488,
+   "text": "Jaise Claude Opus 5.5, Sonnet 5.5 aur Haiku 5.5 ka training data June 2026 tak ka hai. Iska matlab, uske baad ki ghatnaon ya nayi jaankari ke baare mein model ke paas sahi jaankari nahi bhi ho sakti, ya wo puraani jaankari bata sakta hai.",
+   "en": "For example, Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5 were trained on data up to June 2026, so for later events the model may not have accurate information, or may give outdated details.",
+   "dev": "जैसे क्लॉड ओपस फ़ाइव पॉइंट फ़ाइव, सॉनेट फ़ाइव पॉइंट फ़ाइव और हाइकू फ़ाइव पॉइंट फ़ाइव का ट्रेनिंग डेटा जून दो हज़ार छब्बीस तक का है। इसका मतलब, उसके बाद की घटनाओं या नई जानकारी के बारे में मॉडल के पास सही जानकारी नहीं भी हो सकती, या वो पुरानी जानकारी बता सकता है।",
+   "orig_dur": 13.41
+  },
+  {
+   "id": "kc3",
+   "scene": "cutoff",
+   "chapter": "11 Knowledge cutoff",
+   "start": 683.738,
+   "end": 693.181,
+   "text": "Isliye taaza khabron, aaj ke rates, ya kisi bhi latest jaankari ke liye Claude se web search ke saath poochiye. Tab Claude internet par dhoondh kar, sources ke saath nayi jaankari bata sakta hai.",
+   "en": "So for news, today's prices or any latest information, ask with web search; Claude can then look it up and answer with sources.",
+   "dev": "इसलिए ताज़ा ख़बरों, आज के रेट्स, या किसी भी लेटेस्ट जानकारी के लिए क्लॉड से वेब सर्च के साथ पूछिए। तब क्लॉड इंटरनेट पर ढूँढकर, सोर्सेज़ के साथ नई जानकारी बता सकता है।",
+   "orig_dur": 9.74
+  },
+  {
+   "id": "lm1",
+   "scene": "limits",
+   "chapter": "12 Limits & hallucinations",
+   "start": 693.781,
+   "end": 708.128,
+   "text": "Ab sabse zaroori baat, jise kabhi mat bhooliye: Claude bhi galti kar sakta hai. Kabhi kabhi wo bilkul vishwaas ke saath galat ya mann gadhant jaankari likh deta hai. Ise hallucination kehte hain. Ye sabse advanced AI models ke saath bhi ho sakta hai.",
+   "en": "The most important point, never forget it: Claude can make mistakes. Sometimes it confidently writes wrong or made-up information. This is called hallucination, and it can happen even with the most advanced models.",
+   "dev": "अब सबसे ज़रूरी बात, जिसे कभी मत भूलिए: क्लॉड भी ग़लती कर सकता है। कभी कभी वो बिल्कुल विश्वास के साथ ग़लत या मनगढ़ंत जानकारी लिख देता है। इसे हैलुसिनेशन कहते हैं। ये सबसे एडवांस्ड ए-आई मॉडल्स के साथ भी हो सकता है।",
+   "orig_dur": 10.55
+  },
+  {
+   "id": "lm2",
+   "scene": "limits",
+   "chapter": "12 Limits & hallucinations",
+   "start": 708.378,
+   "end": 719.43,
+   "text": "Lekin iske kuch aasan upaay hain. Pehla, Claude ko saaf permission dijiye ki agar use kisi baat ka pakka pata na ho, to wo seedha keh de ki mujhe nahi pata. Ye chhota sa instruction galat jaankari ko kaafi kam kar sakta hai.",
+   "en": "There are easy fixes. First, explicitly allow Claude to say 'I don't know' when it isn't sure. This small instruction can greatly reduce false information.",
+   "dev": "लेकिन इसके कुछ आसान उपाय हैं। पहला, क्लॉड को साफ़ परमिशन दीजिए कि अगर उसे किसी बात का पक्का पता न हो, तो वो सीधा कह दे कि मुझे नहीं पता। ये छोटा सा इंस्ट्रक्शन ग़लत जानकारी को काफ़ी कम कर सकता है।",
+   "orig_dur": 9.74
+  },
+  {
+   "id": "lm3",
+   "scene": "limits",
+   "chapter": "12 Limits & hallucinations",
+   "start": 719.68,
+   "end": 734.942,
+   "text": "Doosra, jab aap lamba document dete hain, to pehle Claude se usme se exact quotes nikalwaiye, aur phir unhi quotes ke aadhaar par jawab maangiye. Teesra, Claude se har claim ke saath source ya citation maangiye, taaki aap khud check kar sakein ki baat kahan se aayi.",
+   "en": "Second, with long documents, have Claude extract exact quotes first, then answer based on them. Third, ask for a source or citation for each claim so you can check where it came from.",
+   "dev": "दूसरा, जब आप लंबा डॉक्यूमेंट देते हैं, तो पहले क्लॉड से उसमें से एग्ज़ैक्ट क्वोट्स निकलवाइए, और फिर उन्हीं क्वोट्स के आधार पर जवाब माँगिए। तीसरा, क्लॉड से हर क्लेम के साथ सोर्स या साइटेशन माँगिए, ताकि आप ख़ुद चेक कर सकें कि बात कहाँ से आई।",
+   "orig_dur": 10.55
+  },
+  {
+   "id": "lm4",
+   "scene": "limits",
+   "chapter": "12 Limits & hallucinations",
+   "start": 735.192,
+   "end": 746.443,
+   "text": "Aur sabse zaroori, padhai, health, paise ya kaam se jude important faislon mein, Claude ke jawab ko hamesha khud verify kijiye. Claude ek bahut achha sahayak hai, lekin aakhri faisla aapka hona chahiye.",
+   "en": "Most important: for decisions about studies, health, money or work, always verify Claude's answer yourself. Claude is a great helper, but the final decision should be yours.",
+   "dev": "और सबसे ज़रूरी, पढ़ाई, हेल्थ, पैसे या काम से जुड़े इम्पॉर्टेंट फ़ैसलों में, क्लॉड के जवाब को हमेशा ख़ुद वेरिफ़ाई कीजिए। क्लॉड एक बहुत अच्छा सहायक है, लेकिन आख़िरी फ़ैसला आपका होना चाहिए।",
+   "orig_dur": 5.25
+  },
+  {
+   "id": "tp1",
+   "scene": "tips",
+   "chapter": "13 Better prompts",
+   "start": 747.043,
+   "end": 755.469,
+   "text": "Ab jab aap jaante hain ki Claude kaise kaam karta hai, to chaliye dekhte hain ki usse sabse achha jawab kaise nikalwayein. Ye tips Anthropic ki apni prompting guide se hain.",
+   "en": "Now that you know how Claude works, let's see how to get the best answers. These tips come from Anthropic's own prompting guide.",
+   "dev": "अब जब आप जानते हैं कि क्लॉड कैसे काम करता है, तो चलिए देखते हैं कि उससे सबसे अच्छा जवाब कैसे निकलवाएँ। ये टिप्स एंथ्रॉपिक की अपनी प्रॉम्प्टिंग गाइड से हैं।",
+   "orig_dur": 10.990000000000009
+  },
+  {
+   "id": "tp2",
+   "scene": "tips",
+   "chapter": "13 Better prompts",
+   "start": 755.719,
+   "end": 777.902,
+   "text": "Pehli tip: saaf aur seedha likhiye. Anthropic kehta hai ki Claude ko ek bahut smart lekin naye employee ki tarah samjhiye, jise aapke kaam ka context nahi pata. Jitna saaf aap bataenge ki kya chahiye, kis format mein chahiye, utna behtar result milega. Ek test bhi hai: apna prompt kisi colleague ko dikhaiye, agar wo confuse ho, to Claude bhi hoga.",
+   "en": "Tip one: be clear and direct. Anthropic says to think of Claude as a brilliant but new employee who lacks your context. The more precisely you say what you want and in what format, the better. A test: show your prompt to a colleague; if they'd be confused, Claude will be too.",
+   "dev": "पहली टिप: साफ़ और सीधा लिखिए। एंथ्रॉपिक कहता है कि क्लॉड को एक बहुत स्मार्ट लेकिन नए एम्प्लॉई की तरह समझिए, जिसे आपके काम का कॉन्टेक्स्ट नहीं पता। जितना साफ़ आप बताएँगे कि क्या चाहिए, किस फ़ॉर्मेट में चाहिए, उतना बेहतर रिज़ल्ट मिलेगा। एक टेस्ट भी है: अपना प्रॉम्प्ट किसी कलीग को दिखाइए, अगर वो कन्फ़्यूज़ हो, तो क्लॉड भी होगा।",
+   "orig_dur": 21.33000000000004
+  },
+  {
+   "id": "tp3",
+   "scene": "tips",
+   "chapter": "13 Better prompts",
+   "start": 778.152,
+   "end": 790.379,
+   "text": "Doosri tip: context aur wajah bataiye. Sirf ye mat kahiye ki kya karna hai, ye bhi bataiye ki kyun karna hai, aur kiske liye. Jaise, ye summary meri team ke liye hai jo technical nahi hai. Isse Claude aapka goal samajh kar zyada sateek jawab deta hai.",
+   "en": "Tip two: give context and the reason. Say not just what to do but why and for whom, like 'this summary is for my non-technical team'. Claude then understands your goal and gives a more targeted answer.",
+   "dev": "दूसरी टिप: कॉन्टेक्स्ट और वजह बताइए। सिर्फ़ ये मत कहिए कि क्या करना है, ये भी बताइए कि क्यों करना है, और किसके लिए। जैसे, ये समरी मेरी टीम के लिए है जो टेक्निकल नहीं है। इससे क्लॉड आपका गोल समझकर ज़्यादा सटीक जवाब देता है।",
+   "orig_dur": 16.50999999999999
+  },
+  {
+   "id": "tp4",
+   "scene": "tips",
+   "chapter": "13 Better prompts",
+   "start": 790.629,
+   "end": 804.812,
+   "text": "Teesri tip: examples dijiye. Agar aapko ek khaas style ya format chahiye, to teen se paanch achhe examples dikhaiye. Anthropic ke hisaab se examples Claude ke format, tone aur structure ko control karne ka sabse bharosemand tareeka hain.",
+   "en": "Tip three: give examples. For a particular style or format, show three to five good examples. Anthropic calls examples one of the most reliable ways to steer format, tone and structure.",
+   "dev": "तीसरी टिप: एग्ज़ाम्पल्स दीजिए। अगर आपको एक ख़ास स्टाइल या फ़ॉर्मेट चाहिए, तो तीन से पाँच अच्छे एग्ज़ाम्पल्स दिखाइए। एंथ्रॉपिक के हिसाब से एग्ज़ाम्पल्स क्लॉड के फ़ॉर्मेट, टोन और स्ट्रक्चर को कंट्रोल करने का सबसे भरोसेमंद तरीक़ा हैं।",
+   "orig_dur": 13.399999999999977
+  },
+  {
+   "id": "tp5",
+   "scene": "tips",
+   "chapter": "13 Better prompts",
+   "start": 805.062,
+   "end": 820.386,
+   "text": "Aur chauthi tip: Claude ko ek role dijiye, jaise tum ek experienced Hindi teacher ho. Aur lambe prompts mein instructions, documents aur examples ko alag alag hisson mein, jaise XML tags mein, rakhiye, taaki Claude saaf samajh sake ki kya kya hai.",
+   "en": "Tip four: give Claude a role, like 'you are an experienced Hindi teacher'. In long prompts, separate instructions, documents and examples, for example with XML tags, so Claude can tell them apart.",
+   "dev": "और चौथी टिप: क्लॉड को एक रोल दीजिए, जैसे तुम एक एक्सपीरियंस्ड हिंदी टीचर हो। और लंबे प्रॉम्प्ट्स में इंस्ट्रक्शन्स, डॉक्यूमेंट्स और एग्ज़ाम्पल्स को अलग अलग हिस्सों में, जैसे एक्स-एम-एल टैग्स में, रखिए, ताकि क्लॉड साफ़ समझ सके कि क्या क्या है।",
+   "orig_dur": 14.779999999999973
+  },
+  {
+   "id": "rc1",
+   "scene": "recap",
+   "chapter": "14 Recap",
+   "start": 820.986,
+   "end": 824.379,
+   "text": "To chaliye, ek baar poora process shuru se aakhir tak dobara dekhte hain.",
+   "en": "Let's go over the whole process once more, start to finish.",
+   "dev": "तो चलिए, एक बार पूरा प्रोसेस शुरू से आख़िर तक दोबारा देखते हैं।",
+   "orig_dur": 4.02
+  },
+  {
+   "id": "rc2",
+   "scene": "recap",
+   "chapter": "14 Recap",
+   "start": 824.629,
+   "end": 841.098,
+   "text": "Pehle Claude ne pretraining mein bahut saara text padh kar agla shabd predict karna seekha. Phir fine-tuning aur RLHF se wo ek helpful assistant bana. Aur constitution se uski values tay hui: safe, ethical, guidelines ke mutabiq, aur sach mein helpful.",
+   "en": "First, Claude learned to predict the next word by reading lots of text in pretraining. Fine-tuning and RLHF made it a helpful assistant, and the constitution sets its values: safe, ethical, following guidelines, and genuinely helpful.",
+   "dev": "पहले क्लॉड ने प्रीट्रेनिंग में बहुत सारा टेक्स्ट पढ़कर अगला शब्द प्रेडिक्ट करना सीखा। फिर फ़ाइन-ट्यूनिंग और आर-एल-एच-एफ़ से वो एक हेल्पफ़ुल असिस्टेंट बना। और कॉन्स्टिट्यूशन से उसकी वैल्यूज़ तय हुईं: सेफ़, एथिकल, गाइडलाइन्स के मुताबिक़, और सच में हेल्पफ़ुल।",
+   "orig_dur": 10.15
+  },
+  {
+   "id": "rc3",
+   "scene": "recap",
+   "chapter": "14 Recap",
+   "start": 841.348,
+   "end": 856.92,
+   "text": "Aur jab aap message bhejte hain, to aapka text tokens mein badalta hai, context window mein judta hai, Claude zaroorat ho to sochta hai aur tools use karta hai, aur phir token dar token aapka jawab likhta hai. Bas yahi hai Claude ke kaam karne ka poora raaz.",
+   "en": "And when you send a message, it becomes tokens, joins the context window, Claude thinks and uses tools if needed, then writes your answer token by token. That's the whole secret of how Claude works.",
+   "dev": "और जब आप मैसेज भेजते हैं, तो आपका टेक्स्ट टोकन्स में बदलता है, कॉन्टेक्स्ट विंडो में जुड़ता है, क्लॉड ज़रूरत हो तो सोचता है और टूल्स यूज़ करता है, और फिर टोकन दर टोकन आपका जवाब लिखता है। बस यही है क्लॉड के काम करने का पूरा राज़।",
+   "orig_dur": 13.82
+  },
+  {
+   "id": "o1",
+   "scene": "outro",
+   "chapter": "Outro",
+   "start": 857.52,
+   "end": 871.568,
+   "text": "To doston, ab aap jaante hain ki Claude andar se kaise kaam karta hai, uski taakat kya hai, uski seemaayein kya hain, aur usse behtar kaam kaise karwana hai. Agli videos mein hum Projects, Artifacts, Cowork aur Claude Code ko detail mein seekhenge.",
+   "en": "So friends, now you know how Claude works inside, its strengths and limits, and how to get better work from it. In the next videos we'll learn Projects, Artifacts, Cowork and Claude Code in detail.",
+   "dev": "तो दोस्तों, अब आप जानते हैं कि क्लॉड अंदर से कैसे काम करता है, उसकी ताक़त क्या है, उसकी सीमाएँ क्या हैं, और उससे बेहतर काम कैसे करवाना है। अगली वीडियोज़ में हम प्रोजेक्ट्स, आर्टिफ़ैक्ट्स, कोवर्क और क्लॉड कोड को डिटेल में सीखेंगे।",
+   "orig_dur": 8.11
+  },
+  {
+   "id": "o2",
+   "scene": "outro",
+   "chapter": "Outro",
+   "start": 871.818,
+   "end": 885.523,
+   "text": "Agar ye video aapko pasand aaya ho aur kuch naya seekhne ko mila ho, to video ko like kijiye, apne doston ke saath share kijiye, aur aisi hi videos ke liye channel ko subscribe karke bell icon zaroor dabaiye. Milte hain agli video mein. Dhanyavaad!",
+   "en": "If you liked this video and learned something new, like it, share it with friends, and subscribe with the bell icon for more. See you in the next video. Thank you!",
+   "dev": "अगर ये वीडियो आपको पसंद आया हो और कुछ नया सीखने को मिला हो, तो वीडियो को लाइक कीजिए, अपने दोस्तों के साथ शेयर कीजिए, और ऐसी ही वीडियोज़ के लिए चैनल को सब्सक्राइब करके बेल आइकन ज़रूर दबाइए। मिलते हैं अगली वीडियो में। धन्यवाद!",
+   "orig_dur": 13.41
+  }
+ ]
+}

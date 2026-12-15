@@ -1,0 +1,235 @@
+1
+00:00:00,400 --> 00:00:14,740
+Hello friends! You talk to Claude every day: emails, notes, code. But have you ever wondered how Claude actually works inside: how it learns and how it builds your answer?
+
+2
+00:00:14,690 --> 00:00:30,837
+Today we'll answer that step by step, in simple words: how Claude is trained, where its values come from, how it reads text as tokens, what the context window is, and what thinking means.
+
+3
+00:00:30,787 --> 00:00:48,111
+We'll also see how Claude uses tools, how memory works, its limits, and how to get the best answers. It's a longer video, but watch till the end and you'll see Claude in a whole new way.
+
+4
+00:00:48,411 --> 00:01:00,958
+First the basic question: what is Claude? Claude is an AI assistant built by an AI company called Anthropic. You can use it on the web, mobile and desktop apps, and through the API for developers.
+
+5
+00:01:00,908 --> 00:01:14,848
+At Claude's heart is a large language model, or LLM: an AI model with many parameters, trained on vast amounts of text data,
+
+6
+00:01:14,798 --> 00:01:28,519
+which is why it can write human-like text, answer questions, summarize long documents, write code and much more. But how does that happen? For that we need to understand training.
+
+7
+00:01:28,819 --> 00:01:34,620
+Claude is trained in two big steps. Step one, pretraining, is the most fundamental.
+
+8
+00:01:34,570 --> 00:01:55,637
+In pretraining, the model reads text on a huge scale. The text is unlabeled; no teacher marks right answers. Its one job is to predict the next word from the words so far, done again and again, which teaches it patterns of language, facts and reasoning.
+
+9
+00:01:55,587 --> 00:02:16,382
+An example: for 'morning tea with hot…', the model guesses 'pakode', 'samose' or 'biscuit'. Each possible word gets a probability: the more often it follows such sentences, the higher. The percentages on screen are just an illustration.
+
+10
+00:02:16,332 --> 00:02:37,260
+But after pretraining alone, the model isn't a good assistant: it can continue text, but isn't good at following instructions or answering directly; it needs very skilled prompting. That's why step two matters.
+
+11
+00:02:37,560 --> 00:02:50,093
+Step two is fine-tuning: training the pretrained model further on more data so it learns to behave a certain way. Claude was fine-tuned to be a helpful assistant.
+
+12
+00:02:50,043 --> 00:03:08,815
+A very important method is RLHF, reinforcement learning from human feedback: people look at two or more answers to the same question and rank them. On screen, two answers about photosynthesis: one simple and clear, one very technical,
+
+13
+00:03:08,765 --> 00:03:26,793
+and when the request is to explain simply, the first ranks higher. The reinforcement learning process pushes the model toward answers like the higher-ranked ones, so it gradually learns to follow instructions, answer clearly and act like a good assistant.
+
+14
+00:03:26,743 --> 00:03:47,694
+Anthropic's research framework is HHH: Helpful (do the task as well as possible, give useful information), Honest (accurate, no made-up claims, admits limits), and Harmless (won't help with dangerous or unethical acts, politely refuses and explains why).
+
+15
+00:03:47,994 --> 00:03:58,021
+Alongside training, Anthropic has written a constitution for Claude: a detailed document describing the values Claude should have, how it should think, and how it should decide in hard situations.
+
+16
+00:03:57,971 --> 00:04:17,797
+According to the constitution, Claude should be four things: broadly safe (not undermining appropriate human oversight of AI), broadly ethical (good values, honest), compliant with Anthropic's guidelines, and genuinely helpful.
+
+17
+00:04:17,747 --> 00:04:36,403
+If these ever conflict, Claude generally prioritizes them in this order: safety first. The constitution explains this isn't because safety matters more than ethics, but because today's models can make mistakes, so humans must be able to check and correct them.
+
+18
+00:04:36,353 --> 00:04:51,269
+A lovely idea from the constitution: Claude can be like a brilliant friend with the knowledge of a doctor, lawyer and financial advisor, who speaks frankly: not vague answers out of caution, but genuinely useful help.
+
+19
+00:04:51,569 --> 00:05:13,181
+Now a technical but very important concept: tokens. Claude doesn't read text as whole words; it splits text into small pieces called tokens. On screen, a sentence split into tokens. It's an illustration; a real tokenizer may split it differently.
+
+20
+00:05:13,131 --> 00:05:29,143
+A token can be a whole word, part of a word, or a single character. Common words are often one token; new or unusual words break into several. On older Claude models, a token was about 3.5 English characters.
+
+21
+00:05:29,093 --> 00:05:44,057
+Newer Claude models use a new tokenizer that makes about 30% more tokens for the same text. Token counts also differ by language. For exact counts, developers use token counting.
+
+22
+00:05:44,007 --> 00:05:55,937
+Tokens matter because the limit on how much text Claude can see at once is measured in tokens, and API prices for developers are per token. Tokens are like the currency of Claude's world.
+
+23
+00:05:56,237 --> 00:06:04,390
+Now, what actually happens when you send Claude a message? First, your whole message is turned into tokens so the model can process it.
+
+24
+00:06:04,340 --> 00:06:25,291
+Claude doesn't write the answer all at once. It picks one token, that token joins all the previous text, and the next token is chosen by looking at it all, then the next, and the next. The whole answer is built token by token, the same skill learned in pretraining.
+
+25
+00:06:25,241 --> 00:06:33,246
+That's why Claude's answer doesn't appear all at once but gradually, as if someone were typing: you watch it being built.
+
+26
+00:06:33,196 --> 00:06:48,797
+Interesting: ask the same question twice and the meaning may match while the wording differs, because the model can pick slightly different tokens each time. That's not a bug; it's normal, and it gives Claude's answers variety.
+
+27
+00:06:49,097 --> 00:06:58,923
+A concept every Claude user should know: the context window. Think of it as Claude's working memory, separate from the knowledge it learned in training.
+
+28
+00:06:58,873 --> 00:07:12,000
+It holds all the text Claude can see while answering: all your messages, all its earlier replies, your attached files, and the new reply it's writing also takes space here.
+
+29
+00:07:11,950 --> 00:07:29,792
+With each message the conversation keeps adding up, earlier turns included. On new Claude models the window can be up to 1 million tokens, about 555,000 English words: many thick books. The Claude chat app can also manage context itself in long conversations.
+
+30
+00:07:29,742 --> 00:07:47,757
+But here's a key point: more context isn't always better. As tokens grow, accuracy and recall of earlier details can drop. This is called context rot. What's in the window matters as much as how big it is.
+
+31
+00:07:47,707 --> 00:08:01,464
+Practical tip: whenever the topic changes, start a new chat. Don't cram ten tasks into one chat, and share only the files and details the task needs. Claude will be more focused.
+
+32
+00:08:01,764 --> 00:08:17,501
+Now thinking. Some questions are easy; others are hard, like big plans, maths or complex coding. On those, Claude can think before answering. This feature is called thinking.
+
+33
+00:08:17,451 --> 00:08:33,969
+While thinking, Claude breaks the problem down, makes a plan, checks different approaches, then writes the final answer, like the Jaipur trip example on screen. Above the reply in chat, you can expand a summary of how it reasoned.
+
+34
+00:08:33,919 --> 00:08:52,154
+In the model selector, the effort setting decides how deeply Claude thinks: Low, Medium, High, Extra high, Max. More effort means a more thorough answer, but more time and usage. For everyday work, the default is enough.
+
+35
+00:08:52,454 --> 00:09:12,095
+Now Claude's most powerful part: tools. Claude doesn't only write from its training; it can use tools, like searching the web, running code for calculations or data analysis, or connecting to your other apps through connectors.
+
+36
+00:09:12,045 --> 00:09:25,776
+How does it work? Every tool has a name and description. From your request and the tool's description, Claude decides by itself whether a tool is needed, like web search for today's news.
+
+37
+00:09:25,726 --> 00:09:44,308
+If needed, Claude makes a tool call naming the tool and its input. Some tools run on Anthropic's servers, like web search and code execution: server tools. Others run in the developer's own application: client tools.
+
+38
+00:09:44,258 --> 00:09:59,784
+After the tool runs, its result goes back to Claude, which reads it and writes your final answer. If needed, it can use several tools in a row: search first, then a calculation in code, then the answer.
+
+39
+00:09:59,734 --> 00:10:15,764
+Claude Code is the biggest example: Claude does whole coding tasks using tools to read files, edit them and run terminal commands. On screen is part of a real Claude Code session where Claude found and fixed a bug.
+
+40
+00:10:16,064 --> 00:10:26,084
+Let's clear up a confusion: memory versus the context window. The context window works only inside one chat; a new chat starts a new context window.
+
+41
+00:10:26,034 --> 00:10:40,399
+But Claude's apps also have a separate memory feature that remembers useful details across chats as topics, so you don't have to repeat everything. It's on by default on Free, Pro and Max plans.
+
+42
+00:10:40,349 --> 00:10:58,296
+You're in control: in Settings you can view, edit, pause or delete memory. If you don't want something remembered at all, use an incognito chat; incognito chats don't use memory.
+
+43
+00:10:58,596 --> 00:11:09,672
+Another important point: the knowledge cutoff. Each Claude model's training data only goes up to a certain date; what happened after isn't in its training.
+
+44
+00:11:09,622 --> 00:11:23,788
+For example, Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5 were trained on data up to June 2026, so for later events the model may not have accurate information, or may give outdated details.
+
+45
+00:11:23,738 --> 00:11:33,481
+So for news, today's prices or any latest information, ask with web search; Claude can then look it up and answer with sources.
+
+46
+00:11:33,781 --> 00:11:48,428
+The most important point, never forget it: Claude can make mistakes. Sometimes it confidently writes wrong or made-up information. This is called hallucination, and it can happen even with the most advanced models.
+
+47
+00:11:48,378 --> 00:11:59,730
+There are easy fixes. First, explicitly allow Claude to say 'I don't know' when it isn't sure. This small instruction can greatly reduce false information.
+
+48
+00:11:59,680 --> 00:12:15,242
+Second, with long documents, have Claude extract exact quotes first, then answer based on them. Third, ask for a source or citation for each claim so you can check where it came from.
+
+49
+00:12:15,192 --> 00:12:26,743
+Most important: for decisions about studies, health, money or work, always verify Claude's answer yourself. Claude is a great helper, but the final decision should be yours.
+
+50
+00:12:27,043 --> 00:12:35,769
+Now that you know how Claude works, let's see how to get the best answers. These tips come from Anthropic's own prompting guide.
+
+51
+00:12:35,719 --> 00:12:58,202
+Tip one: be clear and direct. Anthropic says to think of Claude as a brilliant but new employee who lacks your context. The more precisely you say what you want and in what format, the better. A test: show your prompt to a colleague; if they'd be confused, Claude will be too.
+
+52
+00:12:58,152 --> 00:13:10,679
+Tip two: give context and the reason. Say not just what to do but why and for whom, like 'this summary is for my non-technical team'. Claude then understands your goal and gives a more targeted answer.
+
+53
+00:13:10,629 --> 00:13:25,112
+Tip three: give examples. For a particular style or format, show three to five good examples. Anthropic calls examples one of the most reliable ways to steer format, tone and structure.
+
+54
+00:13:25,062 --> 00:13:40,686
+Tip four: give Claude a role, like 'you are an experienced Hindi teacher'. In long prompts, separate instructions, documents and examples, for example with XML tags, so Claude can tell them apart.
+
+55
+00:13:40,986 --> 00:13:44,679
+Let's go over the whole process once more, start to finish.
+
+56
+00:13:44,629 --> 00:14:01,398
+First, Claude learned to predict the next word by reading lots of text in pretraining. Fine-tuning and RLHF made it a helpful assistant, and the constitution sets its values: safe, ethical, following guidelines, and genuinely helpful.
+
+57
+00:14:01,348 --> 00:14:17,220
+And when you send a message, it becomes tokens, joins the context window, Claude thinks and uses tools if needed, then writes your answer token by token. That's the whole secret of how Claude works.
+
+58
+00:14:17,520 --> 00:14:31,868
+So friends, now you know how Claude works inside, its strengths and limits, and how to get better work from it. In the next videos we'll learn Projects, Artifacts, Cowork and Claude Code in detail.
+
+59
+00:14:31,818 --> 00:14:45,823
+If you liked this video and learned something new, like it, share it with friends, and subscribe with the bell icon for more. See you in the next video. Thank you!

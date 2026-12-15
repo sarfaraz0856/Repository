@@ -1,0 +1,235 @@
+1
+00:00:00,400 --> 00:00:14,740
+Namaste doston! Aap roz Claude se baat karte hain. Kabhi email likhwate hain, kabhi notes samajhte hain, kabhi code likhwate hain. Lekin kya aapne kabhi socha hai ki ye Claude andar se kaam kaise karta hai? Wo seekhta kaise hai, aur aapke sawaal ka jawab banata kaise hai?
+
+2
+00:00:14,690 --> 00:00:30,837
+Aaj is video mein hum isi sawaal ka jawab bilkul aasan bhasha mein, step by step samjhenge. Hum dekhenge ki Claude ki training kaise hoti hai, uski values kahan se aati hain, wo text ko tokens mein kaise padhta hai, context window kya hai, aur thinking ka matlab kya hai.
+
+3
+00:00:30,787 --> 00:00:48,111
+Saath mein ye bhi jaanenge ki Claude tools ka use kaise karta hai, uski memory kaise kaam karti hai, uski limitations kya hain, aur aap usse sabse achha jawab kaise nikalwa sakte hain. Video thoda lamba hai, lekin end tak dekhenge to Claude ko bilkul naye nazariye se samjhenge. To chaliye shuru karte hain.
+
+4
+00:00:48,411 --> 00:01:00,958
+Sabse pehle basic sawaal: Claude hai kya? Claude ek AI assistant hai, jise Anthropic naam ki AI company ne banaya hai. Aap ise website, mobile app, desktop app aur developers ke liye API ke through use kar sakte hain.
+
+5
+00:01:00,908 --> 00:01:14,848
+Claude ke dil mein ek large language model hai, jise short mein LLM kehte hain. LLM ek aisa AI model hota hai jisme bahut saare parameters hote hain, aur jise bahut bade paimaane par text data par train kiya jaata hai,
+
+6
+00:01:14,798 --> 00:01:28,519
+aur isi training ki wajah se ye insaanon jaisi bhasha likh sakta hai, sawaalon ke jawab de sakta hai, lambe documents ki summary bana sakta hai, code likh sakta hai, aur bahut saare kaam kar sakta hai. Lekin ye sab hota kaise hai? Iske liye hume training samajhni hogi.
+
+7
+00:01:28,819 --> 00:01:34,620
+Claude ki training do bade steps mein hoti hai. Pehla step hai pretraining, aur ye sabse buniyadi step hai.
+
+8
+00:01:34,570 --> 00:01:55,637
+Pretraining mein model ko bahut bade paimaane par text padhaya jaata hai. Is text par koi label nahi hota, koi teacher nahi batata ki sahi kya hai. Model ka bas ek hi kaam hota hai: ab tak ke shabdon ko dekh kar agla shabd predict karna. Aur ye kaam wo arbon baar karta hai, jisse use bhasha, tathya aur soch ke pattern samajh aane lagte hain.
+
+9
+00:01:55,587 --> 00:02:16,382
+Ek example se samajhte hain. Agar sentence hai, subah ki chai ke saath garam garam, to model andaaza lagata hai ki agla shabd shayad pakode hoga, ya samose, ya biscuit. Har sambhav shabd ki ek probability hoti hai. Jitna zyada wo shabd aise sentences ke baad aata hai, utni zyada uski probability. Screen par jo percentages hain, wo sirf samjhane ke liye example hain.
+
+10
+00:02:16,332 --> 00:02:37,260
+Lekin dhyaan dijiye, sirf pretraining ke baad model ek achha assistant nahi hota. Wo text ko aage badha sakta hai, lekin instructions follow karna ya aapke sawaal ka seedha jawab dena usko theek se nahi aata. Pretrained model se kaam karwane ke liye bahut chalaak prompting chahiye hoti hai. Isliye training ka doosra step zaroori hai.
+
+11
+00:02:37,560 --> 00:02:50,093
+Doosra step hai fine-tuning. Fine-tuning ka matlab hai pretrained model ko kuch aur data par aage train karna, taaki wo ek khaas tarah se behave karna seekhe. Claude ke case mein, use ek helpful assistant banne ke liye fine-tune kiya gaya hai.
+
+12
+00:02:50,043 --> 00:03:08,815
+Iska ek bahut important tarika hai RLHF, yaani reinforcement learning from human feedback. Isme log ek hi sawaal ke do ya usse zyada jawab dekhte hain, aur unhe rank karte hain, ki kaunsa jawab behtar hai aur kaunsa kam achha. Jaise screen par photosynthesis ke do jawab hain: ek simple aur saaf, doosra bahut technical,
+
+13
+00:03:08,765 --> 00:03:26,793
+aur jab sawaal simple bhasha mein samjhane ka ho, to pehla jawab behtar rank paata hai. Reinforcement learning ka process model ko aise jawab dene ki taraf dhakelta hai jo upar rank wale jawabon jaise hon. Dheere dheere model instructions follow karna, saaf jawab dena aur ek achhe assistant ki tarah behave karna seekh jaata hai.
+
+14
+00:03:26,743 --> 00:03:47,694
+Anthropic ka ek research framework bhi hai jise HHH kehte hain: Helpful, Honest aur Harmless. Helpful matlab apni poori kshamta se kaam karna aur kaam ki jaankari dena. Honest matlab sahi jaankari dena, mann gadhant baatein na banana, aur apni seemaon ko maanna. Aur Harmless matlab khatarnak ya galat kaam mein madad na karna, aur vinamrata se mana karke uski wajah batana.
+
+15
+00:03:47,994 --> 00:03:58,021
+Training ke saath saath, Anthropic ne Claude ke liye ek constitution bhi likha hai. Ye ek detailed document hai jo batata hai ki Claude ki values kya honi chahiye, wo kaise soche, aur mushkil situations mein kaise faisla le.
+
+16
+00:03:57,971 --> 00:04:17,797
+Constitution ke hisaab se Claude ko chaar cheezein honi chahiye. Pehli, broadly safe, yaani AI par insaanon ki zaroori nigraani ko kamzor na karna. Doosri, broadly ethical, yaani achhi values rakhna aur sachcha hona. Teesri, Anthropic ki guidelines ke mutabiq chalna. Aur chauthi, genuinely helpful hona, yaani logon ki sach mein madad karna.
+
+17
+00:04:17,747 --> 00:04:36,403
+Aur agar kabhi in chaaron mein takraav ho jaaye, to Claude aam taur par isi kram mein priority deta hai, yaani safety sabse pehle. Constitution khud kehta hai ki iska matlab ye nahi ki safety ethics se zyada important hai, balki ye ki aaj ke AI models se galtiyan ho sakti hain, isliye insaanon ka unhe check aur sudhar paana zaroori hai.
+
+18
+00:04:36,353 --> 00:04:51,269
+Constitution ka ek bahut sundar vichaar hai: Claude ek aise brilliant dost jaisa ho sakta hai, jiske paas doctor, lawyer aur financial advisor jaisi knowledge ho, aur jo aapse khul kar, seedhi baat kare. Yaani darr ke maare gol mol jawab nahi, balki sach mein kaam ki madad.
+
+19
+00:04:51,569 --> 00:05:13,181
+Ab aate hain ek technical lekin bahut zaroori concept par: tokens. Claude text ko seedha poore shabdon mein nahi padhta. Wo text ko chhote chhote tukdon mein todta hai, jinhe tokens kehte hain. Screen par dekhiye, ek sentence ko tokens mein toda gaya hai. Ye sirf ek example hai, asli tokenizer thoda alag tareeke se tod sakta hai.
+
+20
+00:05:13,131 --> 00:05:29,143
+Ek token poora shabd ho sakta hai, shabd ka ek hissa, ya sirf ek character bhi. Common shabd aksar ek hi token hote hain, jabki naye ya ajeeb shabd kai tokens mein toot jaate hain. Purane Claude models par, English mein ek token lagbhag saadhe teen characters ke barabar hota tha.
+
+21
+00:05:29,093 --> 00:05:44,057
+Naye Claude models ek naya tokenizer use karte hain, jo usi text ke liye lagbhag tees percent zyada tokens banata hai. Aur ek baat, alag alag bhashaon mein ek hi baat ke liye tokens ki ginti alag ho sakti hai. Exact ginti jaanni ho to developers token counting ka feature use karte hain.
+
+22
+00:05:44,007 --> 00:05:55,937
+Tokens isliye important hain, kyunki Claude kitna text ek saath dekh sakta hai, wo limit tokens mein naapi jaati hai, aur developers ke liye API ki keemat bhi tokens ke hisaab se hoti hai. Yaani tokens Claude ki duniya ki currency jaise hain.
+
+23
+00:05:56,237 --> 00:06:04,390
+Ab dekhte hain ki jab aap Claude ko message bhejte hain, to asal mein kya hota hai. Sabse pehle aapka poora message tokens mein badla jaata hai, taaki model use process kar sake.
+
+24
+00:06:04,340 --> 00:06:25,291
+Phir Claude jawab ek saath nahi likhta. Wo ek ek karke agla token chunta hai. Pehla token chuna, phir wo token pichhle saare text ke saath jud gaya, aur us poore text ko dekh kar agla token chuna gaya. Phir uske baad wala, phir uske baad wala. Isi tarah poora jawab token dar token banta hai. Ye wahi skill hai jo pretraining mein seekhi thi: agla hissa predict karna.
+
+25
+00:06:25,241 --> 00:06:33,246
+Isi wajah se Claude ka jawab screen par ek saath nahi aata, balki dheere dheere, jaise koi type kar raha ho, waise dikhta hai. Aap jawab ko banta hua dekh rahe hote hain.
+
+26
+00:06:33,196 --> 00:06:48,797
+Aur ek dilchasp baat: agar aap ek hi sawaal do baar poochte hain, to jawab ka matlab same ho sakta hai lekin shabd thode alag ho sakte hain. Aisa isliye, kyunki model har baar thoda alag token chun sakta hai. Ye koi galti nahi, ye bilkul normal hai. Isi se Claude ke jawabon mein variety aati hai.
+
+27
+00:06:49,097 --> 00:06:58,923
+Ab ek aisa concept jo har Claude user ko pata hona chahiye: context window. Context window ko aap Claude ki working memory samajh sakte hain. Ye uski training wale gyaan se alag cheez hai.
+
+28
+00:06:58,873 --> 00:07:12,000
+Context window mein woh saara text hota hai jise Claude jawab dete waqt dekh sakta hai. Aapke saare messages, Claude ke pichhle saare jawab, aapki attach ki hui files, aur jo naya jawab wo likh raha hai, wo bhi isi window mein jagah leta hai.
+
+29
+00:07:11,950 --> 00:07:29,792
+Har naye message ke saath conversation is window mein judti jaati hai, aur pichhli baatein bhi saath chalti hain. Naye Claude models mein ye window das lakh tokens tak ki ho sakti hai, jo lagbhag paanch lakh pachpan hazaar English shabdon ke barabar hai. Ye kai moti kitaabon jitna text hai. Aur Claude ki chat app lambi conversation mein context ko khud manage bhi kar sakti hai.
+
+30
+00:07:29,742 --> 00:07:47,757
+Lekin yahan ek bahut important baat hai: zyada context hamesha behtar nahi hota. Jaise jaise window mein tokens badhte hain, model ki accuracy aur purani baatein yaad rakhne ki kshamta kam ho sakti hai. Isko context rot kehte hain. Isliye window mein kya hai, ye utna hi zaroori hai jitna ki window kitni badi hai.
+
+31
+00:07:47,707 --> 00:08:01,464
+To practical tip ye hai: jab bhi topic badle, nayi chat shuru kijiye. Ek hi chat mein das alag kaam mat ghusaiye. Aur sirf wahi files aur jaankari dijiye jo us kaam ke liye zaroori hai. Isse Claude zyada focused aur sahi jawab dega.
+
+32
+00:08:01,764 --> 00:08:17,501
+Ab baat karte hain thinking ki. Kuch sawaal aasan hote hain, lekin kuch mushkil, jaise koi bada plan banana, maths ka sawaal, ya complex coding. Aise sawaalon par Claude jawab dene se pehle sochta bhi hai. Is feature ko thinking kehte hain.
+
+33
+00:08:17,451 --> 00:08:33,969
+Thinking mein Claude problem ko chhote hisson mein todta hai, ek plan banata hai, aur alag alag tareekon ko check karta hai, aur uske baad final jawab likhta hai. Jaise screen par Jaipur trip ka example hai. Chat mein jawab ke upar aap is soch ka ek summary khol kar dekh sakte hain, ki Claude ne kaise socha.
+
+34
+00:08:33,919 --> 00:08:52,154
+Aur model selector mein effort ki setting hoti hai, jisse aap tay karte hain ki Claude kitna gehra soche: Low, Medium, High, Extra high aur Max. Zyada effort matlab zyada detailed aur soch samajh kar diya gaya jawab, lekin usme time bhi zyada lagta hai aur usage bhi zyada hota hai. Rozana ke kaam ke liye default setting kaafi hoti hai.
+
+35
+00:08:52,454 --> 00:09:12,095
+Ab aata hai Claude ka sabse powerful hissa: tools. Claude sirf apni training ke gyaan se text hi nahi likhta, wo tools bhi use kar sakta hai. Jaise web par search karna, code chala kar calculation ya data analysis karna, ya connectors ke through aapke doosre apps se jud kar jaankari lena.
+
+36
+00:09:12,045 --> 00:09:25,776
+Ye kaam kaise karta hai? Har tool ka ek naam aur description hota hai. Aapka sawaal aur tool ka description dekh kar Claude khud tay karta hai ki is sawaal ke liye tool ki zaroorat hai ya nahi. Jaise aaj ki khabar poochi, to web search ki zaroorat hai.
+
+37
+00:09:25,726 --> 00:09:44,308
+Agar zaroorat hai, to Claude ek tool call banata hai, jisme likha hota hai ki kaunsa tool chahiye aur kis input ke saath. Kuch tools Anthropic ke servers par hi chalte hain, jaise web search aur code execution, inhe server tools kehte hain. Aur kuch tools developer ki apni application mein chalte hain, inhe client tools kehte hain.
+
+38
+00:09:44,258 --> 00:09:59,784
+Tool chalne ke baad uska result wapas Claude ko diya jaata hai. Claude us result ko padhta hai, samajhta hai, aur phir aapke liye final jawab likhta hai. Aur zaroorat pade to Claude ek ke baad ek kai tools bhi use kar sakta hai, jaise pehle search, phir code se calculation, phir jawab.
+
+39
+00:09:59,734 --> 00:10:15,764
+Claude Code isi idea ka sabse bada example hai. Wahan Claude files padhne, unhe edit karne, aur terminal mein commands chalane jaise tools ka use karke poora coding ka kaam karta hai. Screen par ek asli Claude Code session ka hissa dikh raha hai, jahan Claude ne ek bug dhoondh kar fix kiya.
+
+40
+00:10:16,064 --> 00:10:26,084
+Ab ek confusion door karte hain: memory aur context window ka farq. Context window sirf ek chat ke andar kaam karti hai. Nayi chat shuru ki, to nayi context window shuru hui.
+
+41
+00:10:26,034 --> 00:10:40,399
+Lekin Claude ki apps mein ek alag memory feature bhi hai. Ye feature chats ke beech aapki kaam ki baatein alag alag topics ke roop mein yaad rakhta hai, taaki agli baar aapko sab dobara na batana pade. Free, Pro aur Max plans par ye default roop se on hota hai.
+
+42
+00:10:40,349 --> 00:10:58,296
+Aapka is par poora control hai. Settings mein jaakar aap memory dekh sakte hain, edit kar sakte hain, pause kar sakte hain ya delete kar sakte hain. Aur agar aap chahte hain ki koi baat yaad hi na rahe, to incognito chat use kijiye, kyunki incognito chat memory ka use nahi karti.
+
+43
+00:10:58,596 --> 00:11:09,672
+Ab ek aur zaroori baat: knowledge cutoff. Har Claude model ka training data ek khaas tareekh tak ka hi hota hai. Us tareekh ke baad duniya mein jo hua, wo model ki training mein shaamil nahi hota.
+
+44
+00:11:09,622 --> 00:11:23,788
+Jaise Claude Opus 5.5, Sonnet 5.5 aur Haiku 5.5 ka training data June 2026 tak ka hai. Iska matlab, uske baad ki ghatnaon ya nayi jaankari ke baare mein model ke paas sahi jaankari nahi bhi ho sakti, ya wo puraani jaankari bata sakta hai.
+
+45
+00:11:23,738 --> 00:11:33,481
+Isliye taaza khabron, aaj ke rates, ya kisi bhi latest jaankari ke liye Claude se web search ke saath poochiye. Tab Claude internet par dhoondh kar, sources ke saath nayi jaankari bata sakta hai.
+
+46
+00:11:33,781 --> 00:11:48,428
+Ab sabse zaroori baat, jise kabhi mat bhooliye: Claude bhi galti kar sakta hai. Kabhi kabhi wo bilkul vishwaas ke saath galat ya mann gadhant jaankari likh deta hai. Ise hallucination kehte hain. Ye sabse advanced AI models ke saath bhi ho sakta hai.
+
+47
+00:11:48,378 --> 00:11:59,730
+Lekin iske kuch aasan upaay hain. Pehla, Claude ko saaf permission dijiye ki agar use kisi baat ka pakka pata na ho, to wo seedha keh de ki mujhe nahi pata. Ye chhota sa instruction galat jaankari ko kaafi kam kar sakta hai.
+
+48
+00:11:59,680 --> 00:12:15,242
+Doosra, jab aap lamba document dete hain, to pehle Claude se usme se exact quotes nikalwaiye, aur phir unhi quotes ke aadhaar par jawab maangiye. Teesra, Claude se har claim ke saath source ya citation maangiye, taaki aap khud check kar sakein ki baat kahan se aayi.
+
+49
+00:12:15,192 --> 00:12:26,743
+Aur sabse zaroori, padhai, health, paise ya kaam se jude important faislon mein, Claude ke jawab ko hamesha khud verify kijiye. Claude ek bahut achha sahayak hai, lekin aakhri faisla aapka hona chahiye.
+
+50
+00:12:27,043 --> 00:12:35,769
+Ab jab aap jaante hain ki Claude kaise kaam karta hai, to chaliye dekhte hain ki usse sabse achha jawab kaise nikalwayein. Ye tips Anthropic ki apni prompting guide se hain.
+
+51
+00:12:35,719 --> 00:12:58,202
+Pehli tip: saaf aur seedha likhiye. Anthropic kehta hai ki Claude ko ek bahut smart lekin naye employee ki tarah samjhiye, jise aapke kaam ka context nahi pata. Jitna saaf aap bataenge ki kya chahiye, kis format mein chahiye, utna behtar result milega. Ek test bhi hai: apna prompt kisi colleague ko dikhaiye, agar wo confuse ho, to Claude bhi hoga.
+
+52
+00:12:58,152 --> 00:13:10,679
+Doosri tip: context aur wajah bataiye. Sirf ye mat kahiye ki kya karna hai, ye bhi bataiye ki kyun karna hai, aur kiske liye. Jaise, ye summary meri team ke liye hai jo technical nahi hai. Isse Claude aapka goal samajh kar zyada sateek jawab deta hai.
+
+53
+00:13:10,629 --> 00:13:25,112
+Teesri tip: examples dijiye. Agar aapko ek khaas style ya format chahiye, to teen se paanch achhe examples dikhaiye. Anthropic ke hisaab se examples Claude ke format, tone aur structure ko control karne ka sabse bharosemand tareeka hain.
+
+54
+00:13:25,062 --> 00:13:40,686
+Aur chauthi tip: Claude ko ek role dijiye, jaise tum ek experienced Hindi teacher ho. Aur lambe prompts mein instructions, documents aur examples ko alag alag hisson mein, jaise XML tags mein, rakhiye, taaki Claude saaf samajh sake ki kya kya hai.
+
+55
+00:13:40,986 --> 00:13:44,679
+To chaliye, ek baar poora process shuru se aakhir tak dobara dekhte hain.
+
+56
+00:13:44,629 --> 00:14:01,398
+Pehle Claude ne pretraining mein bahut saara text padh kar agla shabd predict karna seekha. Phir fine-tuning aur RLHF se wo ek helpful assistant bana. Aur constitution se uski values tay hui: safe, ethical, guidelines ke mutabiq, aur sach mein helpful.
+
+57
+00:14:01,348 --> 00:14:17,220
+Aur jab aap message bhejte hain, to aapka text tokens mein badalta hai, context window mein judta hai, Claude zaroorat ho to sochta hai aur tools use karta hai, aur phir token dar token aapka jawab likhta hai. Bas yahi hai Claude ke kaam karne ka poora raaz.
+
+58
+00:14:17,520 --> 00:14:31,868
+To doston, ab aap jaante hain ki Claude andar se kaise kaam karta hai, uski taakat kya hai, uski seemaayein kya hain, aur usse behtar kaam kaise karwana hai. Agli videos mein hum Projects, Artifacts, Cowork aur Claude Code ko detail mein seekhenge.
+
+59
+00:14:31,818 --> 00:14:45,823
+Agar ye video aapko pasand aaya ho aur kuch naya seekhne ko mila ho, to video ko like kijiye, apne doston ke saath share kijiye, aur aisi hi videos ke liye channel ko subscribe karke bell icon zaroor dabaiye. Milte hain agli video mein. Dhanyavaad!
