@@ -367,73 +367,247 @@ And never reveal your passwords
 or card details to anyone.
 
 78
-00:04:36,229 --> 00:04:38,240
-Now the questions people ask the most.
+00:04:36,229 --> 00:04:39,954
+After registration, what is inside net
+banking? Watch this on demo screens too.
 
 79
-00:04:38,662 --> 00:04:41,764
+00:04:40,375 --> 00:04:43,790
+On the login page enter your username,
+password and captcha, and press Login.
+
+80
+00:04:44,212 --> 00:04:47,860
+Inside there are options such as Account
+Summary, Payments & Transfers and Profile.
+
+81
+00:04:48,282 --> 00:04:51,337
+For the safety of your account, you
+set up security questions here.
+
+82
+00:04:51,759 --> 00:04:54,155
+You have to answer at least
+three of the questions.
+
+83
+00:04:54,577 --> 00:04:56,415
+Choose answers that only you know.
+
+84
+00:04:57,455 --> 00:05:00,784
+Now, sending money. Under Send Money
+there is an Add New Payee option.
+
+85
+00:05:01,205 --> 00:05:03,318
+The payee is the person
+you are sending money to.
+
+86
+00:05:03,358 --> 00:05:05,647
+Enter the payee's account
+number and choose the bank.
+
+87
+00:05:06,069 --> 00:05:08,704
+Then use the Verify option to
+check the account holder's name.
+
+88
+00:05:09,125 --> 00:05:11,765
+Because the fund transfer is
+based only on the account number.
+
+89
+00:05:12,187 --> 00:05:14,610
+You can also set a nickname and a
+per-transaction limit for the payee.
+
+90
+00:05:15,032 --> 00:05:18,019
+The site's text says a cooling
+period applies to a new payee.
+
+91
+00:05:18,441 --> 00:05:21,115
+And for four days the transfer limit
+is a maximum of five lakh rupees.
+
+92
+00:05:21,536 --> 00:05:25,524
+A payee added after 8 p.m. is
+activated the next day after 6 a.m.
+
+93
+00:05:25,945 --> 00:05:28,652
+Until then you can send up to
+50,000 rupees by Quick Transfer.
+
+94
+00:05:29,692 --> 00:05:32,382
+Now the transfer. Under Send Money,
+select the payee and enter the amount.
+
+95
+00:05:32,804 --> 00:05:34,307
+You can also add remarks and a purpose.
+
+96
+00:05:34,729 --> 00:05:36,837
+Then check all the details
+once on the review screen.
+
+97
+00:05:37,259 --> 00:05:41,304
+To pay right away, use Pay Now. For a
+later date there is a Schedule option.
+
+98
+00:05:41,725 --> 00:05:44,067
+The status of the transaction
+shows in Transaction History.
+
+99
+00:05:44,489 --> 00:05:47,683
+To send money to other people you
+need the All Transactions rights.
+
+100
+00:05:48,105 --> 00:05:52,719
+To change the rights, Profile has a
+Manage Transaction Rights option.
+
+101
+00:05:53,141 --> 00:05:55,879
+And for limits: Profile,
+Settings, then Manage Limits.
+
+102
+00:05:56,919 --> 00:06:00,522
+Now the account statement. For this there
+is an Email/Download Statement option.
+
+103
+00:06:00,944 --> 00:06:04,305
+Select the date range: Current Month,
+Last 3 Months or a Custom Date Range.
+
+104
+00:06:04,726 --> 00:06:06,522
+Then select the format, PDF or Excel.
+
+105
+00:06:06,944 --> 00:06:10,550
+The statement can be downloaded, or
+sent to your registered email ID.
+
+106
+00:06:10,972 --> 00:06:13,300
+The statement file is password protected.
+
+107
+00:06:13,722 --> 00:06:16,701
+You can take a maximum of five
+statements per account in a day.
+
+108
+00:06:17,741 --> 00:06:19,610
+One more useful thing
+is the e-Secure Lock.
+
+109
+00:06:20,032 --> 00:06:23,131
+When you lock an account with it, fund
+transfer cannot be done from that account.
+
+110
+00:06:23,553 --> 00:06:25,950
+It is under Profile,
+in Update My Security.
+
+111
+00:06:26,372 --> 00:06:28,102
+When you are done, log out.
+
+112
+00:06:28,524 --> 00:06:29,571
+All these screens are demos.
+
+113
+00:06:29,611 --> 00:06:32,212
+On the real portal the options may
+sit in slightly different places.
+
+114
+00:06:33,252 --> 00:06:35,263
+Now the questions people ask the most.
+
+115
+00:06:35,685 --> 00:06:38,786
 No debit card? Then there is
 the Branch Activation option.
 
-80
-00:04:42,185 --> 00:04:45,336
+116
+00:06:39,208 --> 00:06:42,359
 Where is the account number? On the first
 page of the passbook or monthly statement.
 
-81
-00:04:45,758 --> 00:04:49,166
+117
+00:06:42,781 --> 00:06:46,189
 Mobile number changed? It has to be
 updated at the home branch first.
 
-82
-00:04:49,588 --> 00:04:53,047
+118
+00:06:46,611 --> 00:06:50,070
 Forgot the password? The login page
 has a 'Forgot Password?' link.
 
-83
-00:04:53,469 --> 00:04:55,481
+119
+00:06:50,492 --> 00:06:52,504
 When must the password be changed?
 
-84
-00:04:55,521 --> 00:04:59,465
+120
+00:06:52,544 --> 00:06:56,488
 The site says a login password
 change is mandatory after 180 days.
 
-85
-00:04:59,887 --> 00:05:09,248
+121
+00:06:56,910 --> 00:07:06,271
 Need help? SBI's toll free numbers
 are 1800 1234 and 1800 2100.
 
-86
-00:05:10,288 --> 00:05:13,094
+122
+00:07:07,311 --> 00:07:10,116
 So that was the whole SBI net
 banking registration process.
 
-87
-00:05:13,515 --> 00:05:17,548
+123
+00:07:10,538 --> 00:07:14,571
 Open the official portal, go to New User
 Registration, and choose your option.
 
-88
-00:05:17,970 --> 00:05:20,473
+124
+00:07:14,993 --> 00:07:17,496
 Fill in the account number,
 mobile number and captcha.
 
-89
-00:05:20,513 --> 00:05:21,886
+125
+00:07:17,536 --> 00:07:18,909
 Then the OTP and verification.
 
-90
-00:05:22,308 --> 00:05:26,906
+126
+00:07:19,331 --> 00:07:23,929
 And remember, never share your
 OTP, PIN or password with anyone.
 
-91
-00:05:27,328 --> 00:05:29,474
+127
+00:07:24,351 --> 00:07:26,497
 If you liked the video, like and share it,
 
-92
-00:05:29,514 --> 00:05:32,388
+128
+00:07:26,537 --> 00:07:29,411
 and subscribe to the Service
 Queries channel. Thank you!
 

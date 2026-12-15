@@ -1,6 +1,6 @@
 """Script for the "SBI Net Banking registration" video.
    Writes script_nb.json and a TTS text file that holds ONLY the new lines.
-   python3 make_script_nb.py [tts_text_file_for_new_lines]
+   python3 make_script_nb.py [tts_text_file_for_new_lines [tts_text_file_for_after_login_lines]]
 
 Every fact below is taken from State Bank of India's own pages and from the text those pages
 load (read 13 December 2026). Nothing else is stated in the video.
@@ -291,6 +291,110 @@ L = [
  ("W6", "और पासवर्ड या कार्ड की डिटेल्स, कभी किसी को मत बताइए।",
   "Aur password ya card ki details, kabhi kisi ko mat bataiye.",
   "And never reveal your passwords or card details to anyone.", None),
+ # ---------------------------------------------------------------- WH-WL  after login (coded demo screens, labelled);
+ #   voice files are numbered separately (voice_ncf) so the lines above and below keep their numbers
+ ("WH", "रजिस्ट्रेशन के बाद, नेट बैंकिंग में क्या क्या है? ये भी डेमो स्क्रीन पर देखिए।",
+  "Registration ke baad, net banking mein kya kya hai? Ye bhi demo screen par dekhiye.",
+  "After registration, what is inside net banking? Watch this on demo screens too.", "voice_ncf/line_001.wav"),
+ ("WH", "लॉगिन पेज पर यूज़रनेम, पासवर्ड और कैप्चा डालिए, और लॉगिन दबाइए।",
+  "Login page par username, password aur captcha daaliye, aur Login dabaiye.",
+  "On the login page enter your username, password and captcha, and press Login.", "voice_ncf/line_002.wav"),
+ ("WH", "अंदर अकाउंट समरी, पेमेंट्स एंड ट्रांसफर्स, और प्रोफाइल जैसे ऑप्शन हैं।",
+  "Andar Account Summary, Payments & Transfers, aur Profile jaise option hain.",
+  "Inside there are options such as Account Summary, Payments & Transfers and Profile.", "voice_ncf/line_003.wav"),
+ ("WH", "अकाउंट की सेफ्टी के लिए यहां, सिक्योरिटी क्वेश्चन्स सेट करने होते हैं।",
+  "Account ki safety ke liye yahan, Security Questions set karne hote hain.",
+  "For the safety of your account, you set up security questions here.", "voice_ncf/line_004.wav"),
+ ("WH", "इनमें से कम से कम तीन क्वेश्चन के आंसर देने होते हैं।",
+  "Inmein se kam se kam teen question ke answer dene hote hain.",
+  "You have to answer at least three of the questions.", "voice_ncf/line_005.wav"),
+ ("WH", "आंसर ऐसे रखिए, जो बस आपको पता हों।",
+  "Answer aise rakhiye, jo bas aapko pata hon.",
+  "Choose answers that only you know.", "voice_ncf/line_006.wav"),
+ ("WI", "अब पैसे भेजने की बात। सेंड मनी में, ऐड न्यू पेयी का ऑप्शन है।",
+  "Ab paise bhejne ki baat. Send Money mein, Add New Payee ka option hai.",
+  "Now, sending money. Under Send Money there is an Add New Payee option.", "voice_ncf/line_007.wav"),
+ ("WI", "पेयी, यानी जिसे पैसे भेजने हैं। उसका अकाउंट नंबर डालिए, और बैंक चुनिए।",
+  "Payee, yaani jise paise bhejne hain. Uska account number daaliye, aur bank chuniye.",
+  "The payee is the person you are sending money to. Enter the payee's account number and choose the bank.", "voice_ncf/line_008.wav"),
+ ("WI", "फिर वेरिफाई ऑप्शन से, अकाउंट होल्डर का नाम चेक कीजिए।",
+  "Phir Verify option se, account holder ka naam check kijiye.",
+  "Then use the Verify option to check the account holder's name.", "voice_ncf/line_009.wav"),
+ ("WI", "क्योंकि फंड ट्रांसफर, बस अकाउंट नंबर के हिसाब से होता है।",
+  "Kyunki fund transfer, bas account number ke hisaab se hota hai.",
+  "Because the fund transfer is based only on the account number.", "voice_ncf/line_010.wav"),
+ ("WI", "पेयी का निकनेम, और पर ट्रांज़ैक्शन लिमिट भी सेट कर सकते हैं।",
+  "Payee ka nickname, aur per transaction limit bhi set kar sakte hain.",
+  "You can also set a nickname and a per-transaction limit for the payee.", "voice_ncf/line_011.wav"),
+ ("WI", "साइट के टेक्स्ट में लिखा है, नए पेयी पर कूलिंग पीरियड लगता है।",
+  "Site ke text mein likha hai, naye payee par cooling period lagta hai.",
+  "The site's text says a cooling period applies to a new payee.", "voice_ncf/line_012.wav"),
+ ("WI", "और चार दिन तक, ट्रांसफर लिमिट मैक्सिमम पांच लाख रहती है।",
+  "Aur chaar din tak, transfer limit maximum paanch lakh rehti hai.",
+  "And for four days the transfer limit is a maximum of five lakh rupees.", "voice_ncf/line_013.wav"),
+ ("WI", "रात आठ बजे के बाद ऐड किया पेयी, अगले दिन सुबह छह बजे के बाद एक्टिवेट होता है।",
+  "Raat aath baje ke baad add kiya payee, agle din subah chhah baje ke baad activate hota hai.",
+  "A payee added after 8 p.m. is activated the next day after 6 a.m.", "voice_ncf/line_014.wav"),
+ ("WI", "तब तक, क्विक ट्रांसफर से पचास हज़ार तक भेज सकते हैं।",
+  "Tab tak, Quick Transfer se pachaas hazaar tak bhej sakte hain.",
+  "Until then you can send up to 50,000 rupees by Quick Transfer.", "voice_ncf/line_015.wav"),
+ ("WJ", "अब ट्रांसफर। सेंड मनी में पेयी चुनिए, और अमाउंट डालिए।",
+  "Ab transfer. Send Money mein payee chuniye, aur amount daaliye.",
+  "Now the transfer. Under Send Money, select the payee and enter the amount.", "voice_ncf/line_016.wav"),
+ ("WJ", "रिमार्क्स और पर्पस भी लिख सकते हैं।",
+  "Remarks aur purpose bhi likh sakte hain.",
+  "You can also add remarks and a purpose.", "voice_ncf/line_017.wav"),
+ ("WJ", "फिर रिव्यू स्क्रीन पर, सारी डिटेल्स एक बार चेक कीजिए।",
+  "Phir review screen par, saari details ek baar check kijiye.",
+  "Then check all the details once on the review screen.", "voice_ncf/line_018.wav"),
+ ("WJ", "पेमेंट अभी करना है, तो पे नाओ। बाद की डेट के लिए, शेड्यूल का ऑप्शन है।",
+  "Payment abhi karna hai, to Pay Now. Baad ki date ke liye, Schedule ka option hai.",
+  "To pay right away, use Pay Now. For a later date there is a Schedule option.", "voice_ncf/line_019.wav"),
+ ("WJ", "ट्रांज़ैक्शन का स्टेटस, ट्रांज़ैक्शन हिस्ट्री में दिखता है।",
+  "Transaction ka status, Transaction History mein dikhta hai.",
+  "The status of the transaction shows in Transaction History.", "voice_ncf/line_020.wav"),
+ ("WJ", "दूसरों को पैसे भेजने के लिए, ऑल ट्रांज़ैक्शन्स वाले राइट्स चाहिए।",
+  "Doosron ko paise bhejne ke liye, All Transactions wale rights chahiye.",
+  "To send money to other people you need the All Transactions rights.", "voice_ncf/line_021.wav"),
+ ("WJ", "राइट्स चेंज करने हों, तो प्रोफाइल में, मैनेज ट्रांज़ैक्शन राइट्स का ऑप्शन है।",
+  "Rights change karne hon, to Profile mein, Manage Transaction Rights ka option hai.",
+  "To change the rights, Profile has a Manage Transaction Rights option.", "voice_ncf/line_022.wav"),
+ ("WJ", "और लिमिट के लिए, प्रोफाइल, सेटिंग्स, फिर मैनेज लिमिट्स।",
+  "Aur limit ke liye, Profile, Settings, phir Manage Limits.",
+  "And for limits: Profile, Settings, then Manage Limits.", "voice_ncf/line_023.wav"),
+ ("WK", "अब अकाउंट स्टेटमेंट। इसके लिए, ईमेल या डाउनलोड स्टेटमेंट का ऑप्शन है।",
+  "Ab account statement. Iske liye, Email/Download Statement ka option hai.",
+  "Now the account statement. For this there is an Email/Download Statement option.", "voice_ncf/line_024.wav"),
+ ("WK", "डेट रेंज चुनिए। करंट मंथ, लास्ट थ्री मंथ्स, या कस्टम डेट रेंज।",
+  "Date range chuniye. Current Month, Last 3 Months, ya Custom Date Range.",
+  "Select the date range: Current Month, Last 3 Months or a Custom Date Range.", "voice_ncf/line_025.wav"),
+ ("WK", "फिर फॉर्मेट चुनिए, पी डी एफ या एक्सेल।",
+  "Phir format chuniye, PDF ya Excel.",
+  "Then select the format, PDF or Excel.", "voice_ncf/line_026.wav"),
+ ("WK", "स्टेटमेंट डाउनलोड भी हो सकता है, और रजिस्टर्ड ईमेल पर भी जा सकता है।",
+  "Statement download bhi ho sakta hai, aur registered email par bhi ja sakta hai.",
+  "The statement can be downloaded, or sent to your registered email ID.", "voice_ncf/line_027.wav"),
+ ("WK", "स्टेटमेंट की फाइल, पासवर्ड प्रोटेक्टेड होती है।",
+  "Statement ki file, password protected hoti hai.",
+  "The statement file is password protected.", "voice_ncf/line_028.wav"),
+ ("WK", "एक अकाउंट के लिए एक दिन में, मैक्सिमम पांच स्टेटमेंट निकाल सकते हैं।",
+  "Ek account ke liye ek din mein, maximum paanch statement nikaal sakte hain.",
+  "You can take a maximum of five statements per account in a day.", "voice_ncf/line_029.wav"),
+ ("WL", "एक और काम की चीज़ है, ई सिक्योर लॉक।",
+  "Ek aur kaam ki cheez hai, e-Secure Lock.",
+  "One more useful thing is the e-Secure Lock.", "voice_ncf/line_030.wav"),
+ ("WL", "इससे कोई अकाउंट लॉक करने पर, उस अकाउंट से फंड ट्रांसफर नहीं होता।",
+  "Isse koi account lock karne par, us account se fund transfer nahin hota.",
+  "When you lock an account with it, fund transfer cannot be done from that account.", "voice_ncf/line_031.wav"),
+ ("WL", "ये प्रोफाइल में, अपडेट माय सिक्योरिटी के अंदर है।",
+  "Ye Profile mein, Update My Security ke andar hai.",
+  "It is under Profile, in Update My Security.", "voice_ncf/line_032.wav"),
+ ("WL", "काम पूरा होने पर, लॉगआउट कर दीजिए।",
+  "Kaam poora hone par, Logout kar dijiye.",
+  "When you are done, log out.", "voice_ncf/line_033.wav"),
+ ("WL", "ये सारी स्क्रीन डेमो हैं। रियल पोर्टल पर, ऑप्शन थोड़ी अलग जगह हो सकते हैं।",
+  "Ye saari screen demo hain. Real portal par, option thodi alag jagah ho sakte hain.",
+  "All these screens are demos. On the real portal the options may sit in slightly different places.", "voice_ncf/line_034.wav"),
  # ---------------------------------------------------------------- WF  common queries (card)
  ("WF", "अब वो सवाल, जो लोग सबसे ज़्यादा पूछते हैं।",
   "Ab wo sawaal, jo log sabse zyada poochhte hain.",
@@ -331,17 +435,21 @@ L = [
   "If you liked the video, like and share it, and subscribe to the Service Queries channel. Thank you!", "voice_dlf/line_045.wav"),
 ]
 
-out, new, k = [], {}, 0
+out, new, new2, k = [], {}, {}, 0
 for seg, d, h, e, wav in L:
     if wav is None:
         k += 1
         wav = f"{V}/line_{k:03d}.wav"
     if wav.startswith(V + "/"):
         new[int(wav[-7:-4])] = d
+    if wav.startswith("voice_ncf/"):
+        new2[int(wav[-7:-4])] = d
     out.append([seg, d, h, e, wav])
 json.dump(out, open(f"{HERE}/script_nb.json", "w"), ensure_ascii=False, indent=1)
 if len(sys.argv) > 1:
     open(sys.argv[1], "w", encoding="utf-8").write("\n".join(new[i] for i in sorted(new)) + "\n")
+if len(sys.argv) > 2:   # second file: the after-login lines (voice_nc*)
+    open(sys.argv[2], "w", encoding="utf-8").write("\n".join(new2[i] for i in sorted(new2)) + "\n")
 segs = []
 for s, *_ in out:
     if not segs or segs[-1][0] != s:

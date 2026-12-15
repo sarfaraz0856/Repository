@@ -40,7 +40,14 @@ CUTS = {
     78:  [(0.0, 6.64)],   # ends 6.48, -15 dB blip 6.90-7.00 (dur 7.04)
     80:  [(0.0, 3.13)],   # whole first take; last word ends 3.10, -36 dB noise 3.40-3.65
 }
-for d, cuts, gap in (('voice_nbf', CUTS, 0.0),):
+# The after-login part (pick_dl.py with PFX=nc, lines numbered from 1 in voice_ncf). Two lines are whole takes chosen
+# by hand: 21 (voice_nc/line_021.wav - the only take that says "all transactions" clearly) and 30 (voice_ncc/030_2.wav).
+CUTS_NC = {
+    5:   [(0.0, 2.68)],                # ends 2.52, noise rising from -41 to -29 dB over 2.80-3.38
+    8:   [(0.0, 2.20), (2.85, 5.28)],  # -21 dB stray sound 2.30-2.60 between the sentences; blip 5.40-5.55 after the end (5.12)
+    30:  [(0.0, 2.10)],                # ends 1.94, noise rising to -28 dB up to 2.91
+}
+for d, cuts, gap in (('voice_nbf', CUTS, 0.0), ('voice_ncf', CUTS_NC, 0.3)):
     for n, parts in cuts.items():
         f = f'{K}/{d}/line_{n:03d}.wav'
         if not os.path.exists(f + '.orig'): shutil.copy(f, f + '.orig')

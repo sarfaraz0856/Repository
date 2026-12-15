@@ -7,11 +7,16 @@ import TL from "./nb_timeline.json";
    All on-screen text is in English. Every statement shown here is taken from State Bank of
    India's own pages (onlinesbi.sbi.bank.in and the YONO SBI Net-Banking registration / login
    pages) and from the text those pages load. The debit card drawing is a plain SAMPLE
-   illustration with no bank branding; the number on it is not a real card number. */
+   illustration in SBI's colours; the number on it is not a real card number. */
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const ease = Easing.bezier(0.16, 1, 0.3, 1);
-const O = "#F27A12";
+/* SBI colours, sampled from the bank's own pages: navy of onlinesbi.sbi.bank.in, with a brighter blue and
+   the cyan of the SBI mark as accents (the demo screens in demo_nb.tsx use the purple of the YONO pages) */
+const O = "#1466B8";      // accent (was orange)
+const NAVY = "#0B2F66";
+const CYAN = "#19B5EE";
+const HERO = `linear-gradient(135deg,${NAVY} 0%,#0F4C97 55%,#1466B8 100%)`;
 const INK = "#16202E";
 const GREEN = "#0B7A3E";
 const RED = "#C62828";
@@ -33,21 +38,21 @@ const useOn = (a: number, z: number) => {
   return interpolate(f, [a, a + 8, z - 8, z], [0, 1, 1, 0], clamp);
 };
 const card = (on: number, extra?: React.CSSProperties): React.CSSProperties => ({
-  background: "#fff", border: `3px solid rgba(242,122,18,${0.22 + on * 0.78})`,
-  boxShadow: `0 14px 40px rgba(242,122,18,${0.22 * on})`, borderRadius: 22, ...extra,
+  background: "#fff", border: `3px solid rgba(20,102,184,${0.22 + on * 0.78})`,
+  boxShadow: `0 14px 40px rgba(20,102,184,${0.22 * on})`, borderRadius: 22, ...extra,
 });
 
 const Frame: React.FC<{ kicker: string; title: string; children: React.ReactNode; dur: number }> = ({ kicker, title, children, dur }) => {
   const f = useCurrentFrame();
   const fade = interpolate(f, [0, 10, dur - 10, dur], [0, 1, 1, 0], clamp);
   return (
-    <AbsoluteFill style={{ background: "#FFF8F0", fontFamily: FONT, color: INK }}>
-      <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: 22, background: O }} />
+    <AbsoluteFill style={{ background: "#F1F6FC", fontFamily: FONT, color: INK }}>
+      <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: 22, background: NAVY }} />
       <AbsoluteFill style={{ opacity: fade, padding: "70px 110px 70px 120px" }}>
         <div style={{ fontSize: 28, fontWeight: 800, color: O, letterSpacing: 2 }}>{kicker}</div>
-        <div style={{ fontSize: 64, fontWeight: 900, marginTop: 8, letterSpacing: -1 }}>{title}</div>
+        <div style={{ fontSize: 64, fontWeight: 900, marginTop: 8, letterSpacing: -1, color: NAVY }}>{title}</div>
         <div style={{ marginTop: 30, flex: 1, position: "relative", display: "flex", flexDirection: "column", justifyContent: "center", paddingBottom: 26 }}>{children}</div>
-        <div style={{ position: "absolute", right: 60, bottom: 40, fontSize: 24, fontWeight: 800, color: "#9A6A3A" }}>Service Queries</div>
+        <div style={{ position: "absolute", right: 60, bottom: 40, fontSize: 24, fontWeight: 800, color: "#5B7594" }}>Service Queries</div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
@@ -111,19 +116,27 @@ const Lock: React.FC<{ size?: number; color?: string }> = ({ size = 48, color = 
   </svg>
 );
 
-/* SAMPLE debit card illustration: no bank name, no logo, not a real number */
+/* SAMPLE debit card illustration in SBI's colours with the bank's name in plain lettering. It is a drawing, not a
+   copy of a real card: no logo artwork, no card network mark, and the number on it is not a real card number. */
 export const SampleDebit: React.FC<{ scale?: number; rotate?: number }> = ({ scale = 1, rotate = 0 }) => (
-  <div style={{ width: 560, height: 350, scale: String(scale), rotate: `${rotate}deg`, borderRadius: 26, background: "linear-gradient(135deg,#1E2B4A 0%,#32487A 100%)", color: "#fff", position: "relative", boxShadow: "0 26px 60px rgba(0,0,0,.35)", fontFamily: FONT, overflow: "hidden" }}>
-    <div style={{ position: "absolute", right: -70, top: -70, width: 260, height: 260, borderRadius: "50%", background: "rgba(255,255,255,0.07)" }} />
-    <div style={{ position: "absolute", left: 34, top: 28, fontSize: 30, fontWeight: 900, letterSpacing: 2 }}>DEBIT CARD</div>
+  <div style={{ width: 560, height: 350, scale: String(scale), rotate: `${rotate}deg`, borderRadius: 26, background: "linear-gradient(135deg,#0A2A5E 0%,#12509E 55%,#19B5EE 130%)", color: "#fff", position: "relative", border: "3px solid rgba(255,255,255,0.6)", boxShadow: "0 26px 60px rgba(0,0,0,.45)", fontFamily: FONT, overflow: "hidden" }}>
+    <div style={{ position: "absolute", right: -80, bottom: -110, width: 320, height: 320, borderRadius: "50%", background: "rgba(25,181,238,0.22)" }} />
+    <div style={{ position: "absolute", left: 34, top: 24, display: "flex", alignItems: "center", gap: 14 }}>
+      <div style={{ width: 46, height: 46, borderRadius: 23, background: "#19B5EE" }} />
+      <div>
+        <div style={{ fontSize: 40, fontWeight: 900, letterSpacing: 2, lineHeight: 1 }}>SBI</div>
+        <div style={{ fontSize: 15, fontWeight: 700, letterSpacing: 1.2, opacity: 0.9, marginTop: 3 }}>STATE BANK OF INDIA</div>
+      </div>
+    </div>
     <div style={{ position: "absolute", right: 30, top: 30, fontSize: 22, fontWeight: 900, letterSpacing: 2, background: "#FFD23F", color: INK, padding: "4px 14px", borderRadius: 8 }}>SAMPLE</div>
-    <div style={{ position: "absolute", left: 36, top: 104, width: 78, height: 58, borderRadius: 10, background: "linear-gradient(135deg,#F5D27A,#C99A2E)" }}>
+    <div style={{ position: "absolute", left: 36, top: 118, width: 78, height: 58, borderRadius: 10, background: "linear-gradient(135deg,#F5D27A,#C99A2E)" }}>
       <div style={{ position: "absolute", left: 0, right: 0, top: 19, height: 2, background: "rgba(0,0,0,.25)" }} />
       <div style={{ position: "absolute", left: 0, right: 0, top: 37, height: 2, background: "rgba(0,0,0,.25)" }} />
       <div style={{ position: "absolute", top: 0, bottom: 0, left: 26, width: 2, background: "rgba(0,0,0,.25)" }} />
       <div style={{ position: "absolute", top: 0, bottom: 0, left: 50, width: 2, background: "rgba(0,0,0,.25)" }} />
     </div>
-    <div style={{ position: "absolute", left: 36, top: 196, fontSize: 35, fontWeight: 800, letterSpacing: 3, whiteSpace: "nowrap", fontVariantNumeric: "tabular-nums" }}>XXXX XXXX XXXX 0000</div>
+    <div style={{ position: "absolute", right: 36, top: 132, fontSize: 24, fontWeight: 800, letterSpacing: 2, opacity: 0.95 }}>DEBIT CARD</div>
+    <div style={{ position: "absolute", left: 36, top: 202, fontSize: 35, fontWeight: 800, letterSpacing: 3, whiteSpace: "nowrap", fontVariantNumeric: "tabular-nums" }}>XXXX XXXX XXXX 0000</div>
     <div style={{ position: "absolute", left: 36, bottom: 30, fontSize: 22, fontWeight: 700, opacity: 0.9, whiteSpace: "nowrap" }}>CARD HOLDER NAME</div>
     <div style={{ position: "absolute", right: 34, bottom: 30, fontSize: 22, fontWeight: 700, opacity: 0.9, whiteSpace: "nowrap" }}>VALID THRU XX/XX</div>
   </div>
@@ -145,8 +158,8 @@ export const CardWA: React.FC = () => {
   const cardIn = a(beat("WA", 0, 0.6));
   const demo = a(beat("WA", 5, 1.4));
   return (
-    <AbsoluteFill style={{ background: "linear-gradient(135deg,#FF9A1F 0%,#F26B0F 100%)", fontFamily: FONT, color: "#fff", justifyContent: "center", paddingLeft: 120, opacity: fade }}>
-      <div style={{ opacity: a(4), fontSize: 30, fontWeight: 800, letterSpacing: 3, background: "rgba(0,0,0,0.18)", alignSelf: "flex-start", padding: "8px 20px", borderRadius: 10 }}>ON SBI&apos;S OFFICIAL PORTAL</div>
+    <AbsoluteFill style={{ background: HERO, fontFamily: FONT, color: "#fff", justifyContent: "center", paddingLeft: 120, opacity: fade }}>
+      <div style={{ opacity: a(4), fontSize: 30, fontWeight: 800, letterSpacing: 3, background: CYAN, color: NAVY, alignSelf: "flex-start", padding: "8px 20px", borderRadius: 10 }}>ON SBI&apos;S OFFICIAL PORTAL</div>
       <div style={{ opacity: a(10), translate: `0px ${(1 - a(10)) * 24}px`, fontSize: 104, fontWeight: 900, lineHeight: 1.02, marginTop: 26, letterSpacing: -2 }}>
         SBI Net Banking
         <br />
@@ -154,7 +167,7 @@ export const CardWA: React.FC = () => {
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 16, marginTop: 38, width: 900 }}>
         {chips.map((c) => (
-          <div key={c.t} style={{ opacity: a(c.at), translate: `0px ${(1 - a(c.at)) * 18}px`, background: "dark" in c ? INK : "#fff", color: "dark" in c ? "#fff" : INK, fontWeight: 800, fontSize: 31, padding: "11px 24px", borderRadius: 14 }}>{c.t}</div>
+          <div key={c.t} style={{ opacity: a(c.at), translate: `0px ${(1 - a(c.at)) * 18}px`, background: "dark" in c ? CYAN : "#fff", color: NAVY, fontWeight: 800, fontSize: 31, padding: "11px 24px", borderRadius: 14 }}>{c.t}</div>
         ))}
       </div>
       <div style={{ position: "absolute", right: 90, top: 250, opacity: cardIn, translate: `${(1 - cardIn) * 60}px 0px` }}>
@@ -223,8 +236,8 @@ export const CardWG: React.FC = () => {
     { t: "Account number, mobile number, captcha → OTP", at: b(2, 0.3) },
   ];
   return (
-    <AbsoluteFill style={{ background: "linear-gradient(135deg,#FF9A1F 0%,#F26B0F 100%)", fontFamily: FONT, color: "#fff", padding: "80px 110px", opacity: fade }}>
-      <div style={{ opacity: a(4), fontSize: 30, fontWeight: 800, letterSpacing: 3, background: "rgba(0,0,0,0.18)", alignSelf: "flex-start", padding: "8px 20px", borderRadius: 10 }}>IN SHORT</div>
+    <AbsoluteFill style={{ background: HERO, fontFamily: FONT, color: "#fff", padding: "80px 110px", opacity: fade }}>
+      <div style={{ opacity: a(4), fontSize: 30, fontWeight: 800, letterSpacing: 3, background: CYAN, color: NAVY, alignSelf: "flex-start", padding: "8px 20px", borderRadius: 10 }}>IN SHORT</div>
       <div style={{ opacity: a(10), fontSize: 84, fontWeight: 900, marginTop: 20, lineHeight: 1.05, letterSpacing: -2 }}>SBI Net Banking registration</div>
       <div style={{ marginTop: 34, display: "flex", flexDirection: "column", gap: 18, width: 1060 }}>
         {rows.map((r) => (

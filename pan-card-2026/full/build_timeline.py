@@ -22,7 +22,7 @@ CARDS = {"A", "F", "F2", "I", "PH", "DA", "DN", "DP", "DT", "DI", "SA", "SN", "S
           "PA", "PB", "PC", "PD", "PE", "PF", "PG", "PI", "PJ", "PK", "PL",
           "LA", "LB", "LC", "LD", "LE", "LF", "LG", "LH", "LI", "LJ", "LK",
           "UA", "UB", "UC", "UD", "UE", "UF",
-          "WA", "WB", "WC", "WD", "WE", "WF", "WG"}
+          "WA", "WB", "WC", "WD", "WE", "WF", "WG", "WH", "WI", "WJ", "WK", "WL"}
 MIN_SLOT = {  # seconds from a line's start to the next line's start (room for on-screen actions)
     "B": {0: 2.8}, "C": {0: 1.8}, "D": {0: 1.5},
     "E": {1: 2.3, 2: 2.9, 4: 4.7, 5: 1.2, 8: 5.1, 10: 1.7, 11: 2.3, 13: 1.4},

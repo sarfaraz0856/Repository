@@ -2,9 +2,10 @@ SBI NET BANKING REGISTRATION (NEW USER) – अपलोड किट (Service Q
 ====================================================
 
 टाइटल (रिसर्च के हिसाब से – यही लगाएं)
-SBI Net Banking Registration Kaise Kare | New User Registration Online | Official Process
+SBI Net Banking Registration Kaise Kare | Add Payee, Money Transfer, Statement Download | Full Guide
 
 टाइटल के और ऑप्शन
+• SBI Net Banking Registration Kaise Kare | New User Registration Online | Official Process
 • SBI Net Banking Kaise Chalu Kare | Debit Card, YONO App Ya Branch Se | Step By Step Hindi
 • SBI Internet Banking New User Registration | Username Password Kaise Banaye | Hindi
 • YONO SBI Net-Banking Registration | Naya Portal, Teeno Option | Full Process Hindi
@@ -14,9 +15,9 @@ SBI Net Banking Registration Kaise Kare | New User Registration Online | Officia
 ----------------------------------------------------
 SBI net banking ka registration kaise karein – SBI ke official portal (onlinesbi.sbi.bank.in) par, har step screen recording ke saath. Registration ke teen option hain: Debit Card, YONO Mobile App aur Branch Activation.
 
-Video mein: 'New User Registration / Activation' kahan milta hai, teeno option, Account Identification form mein kya bharna hai, Proceed ke baad ke step, username aur password ke rules, login page, aur bank ke apne security tips.
+Video mein: 'New User Registration / Activation' kahan milta hai, teeno option, Account Identification form mein kya bharna hai, Proceed ke baad ke step, username aur password ke rules, login page, aur bank ke apne security tips. Phir login ke baad: Security Questions, Add New Payee, Send Money, Statement download aur e-Secure Lock.
 
-Ye video bas demo hai – real site par koi form submit nahi kiya gaya, na OTP mangaya gaya. Proceed ke baad ke step 'DEMO SCREEN' label wali demo screen par dikhaye hain (wo real site ki recording nahi hai).
+Ye video bas demo hai – real site par koi form submit, OTP ya login nahi kiya gaya. Proceed ke baad ke step aur login ke baad ka hissa 'DEMO SCREEN' label wali demo screen par hai (real site ki recording nahi).
 
 एसबीआई नेट बैंकिंग रजिस्ट्रेशन का पूरा प्रोसेस – स्टेप बाय स्टेप।
 
@@ -41,40 +42,44 @@ Ye video bas demo hai – real site par koi form submit nahi kiya gaya, na OTP m
 3:22 YONO Mobile App option
 3:40 Branch Activation option
 3:55 Login page aur security ki baatein
-4:35 Common queries
-5:10 Short mein poora process
+4:35 Login ke baad: Security Questions (demo screen)
+4:57 Add New Payee – naya payee kaise jodein
+5:29 Send Money, transaction rights aur limit
+5:56 Account statement download
+6:17 e-Secure Lock aur Logout
+6:32 Common queries
+7:06 Short mein poora process
 
 ✅ Steps
-1. Browser mein khud type karein: onlinesbi.sbi.bank.in (kisi message ya e-mail ke link se nahi)
+1. Browser mein khud type karein: onlinesbi.sbi.bank.in (message ke link se nahi)
 2. 'Personal Banking' box mein 'New User Registration / Activation' par click karein
 3. Teen option mein se ek chunein: Debit Card, YONO Mobile App ya Branch Activation
 4. 'Account Identification' mein Account Number daalein (passbook ya statement ke pehle page par)
 5. Bank mein registered Mobile Number daalein
-6. Captcha bharein (audio captcha aur refresh ke button saath mein hain) aur 'Proceed' dabayein
+6. Captcha bharein aur 'Proceed' dabayein
 7. Registered mobile par aaya OTP daalein
-8. Debit Card option: debit card ki details se account verify karein (YONO option: QR code scan; Branch option: reference number branch mein dein)
+8. Debit card ki details se account verify karein (YONO: QR code scan; Branch: reference number branch mein dein)
 9. Transaction rights chunein, phir username aur password banayein
 10. Login page par username, password aur captcha se login karein
+11. Login ke baad Security Questions set karein (kam se kam 3 answer)
+12. Paise bhejna: Send Money > Add New Payee, phir payee aur amount chunkar 'Pay Now'
+13. Statement: 'Email/Download Statement' mein date range aur format chunein
 
 ❓ FAQ
 Q. Debit card / ATM card nahi hai to registration kaise hoga?
 Registration page par teesra option 'Branch Activation' hai – 'Register account by visiting the Branch'. Ismein username aur password set karne ke baad ek reference number milta hai, jo branch mein dena hota hai.
-Q. Account number kahan milega?
-Form ke neeche likha hai – 'Found on the first page of your passbook or monthly statement.'
 Q. Mobile number badal gaya hai to?
 Site ke mutabik agar aapka mobile number SBI ke record se alag hai to mobile number update karane ke liye Home Branch jaana hota hai.
-Q. Username kaisa hona chahiye?
-Site ke rules: letters aur numbers ka mix, 8 se 20 characters, aur account ke naam jaisa nahi.
-Q. Password kaisa hona chahiye?
-Site ke rules: kam se kam 8 characters – ek capital letter, ek small letter, ek number aur ek special character; pichhle paanch password se alag.
-Q. Password bhool gaye to?
-Login page par 'Forgot Password?' aur 'Forgot Username?' ke link hain.
-Q. Password kitne din mein badalna hota hai?
-Login page ke Security Best Practices mein likha hai – 'Mandatory login password change after 180 days for added security.'
+Q. Kya profile password bhi banana hota hai?
+Naye portal ke text mein 'profile password' nahi mila – wahan 'Security Questions' hain (kam se kam 3 answer).
+Q. Naya payee add karte hi paise bhej sakte hain?
+Portal ka text: 'Cooling period of 60 mins applicable. Transfer limit of maximum Rs. 5 lakhs applicable for 4 days.' 
+Q. Statement kahan se download hota hai?
+'Email/Download Statement' se – PDF ya Excel. Ek account ke liye ek din mein maximum 5 statement.
 Q. Koi phone karke OTP ya password maange to?
 Bank ke home page par likha hai – SBI kabhi PIN, OTP jaisi confidential information nahi maangta; aisa call fraudster ka hi ho sakta hai. Kisi ko na batayein.
 
-Note: Portal ka design aur rules badal sakte hain – registration karte time official page par jo dikhe wahi final maanein. Ye video bas demonstration hai: real site par koi form submit, OTP verify ya login nahi kiya gaya; Proceed ke baad ke step 'DEMO SCREEN' label wali demo screen par dikhaye hain, jo real site ki recording nahi hai; screen par type kiye gaye account aur mobile number sample hain aur blur kiye gaye hain. Apna password, PIN ya OTP kisi ko na batayein.
+Note: Portal ka design aur rules badal sakte hain – official page par jo dikhe wahi final maanein. Ye video bas demonstration hai: real site par koi form submit, OTP verify ya login nahi kiya gaya, aur kisi real account se koi transaction nahi hua. Proceed ke baad ke step aur login ke baad ka hissa 'DEMO SCREEN' label wali demo screen par hai, jo real site ki recording nahi hai. Screen par dikhe account aur mobile number sample hain. Apna password, PIN ya OTP kisi ko na batayein.
 
 Altered or synthetic content: Yes – video ki awaaz AI voice clone se bani hai (creator ki apni awaaz ka clone).
 Voice credit: Chatterbox Multilingual by Resemble AI (MIT License).
@@ -86,7 +91,7 @@ Like, share aur subscribe karein – Service Queries
 ----------------------------------------------------
 टैग (कॉपी करके पेस्ट करें)
 ----------------------------------------------------
-sbi net banking registration, sbi net banking kaise chalu kare, sbi internet banking registration online, sbi net banking new user registration, onlinesbi new user registration, sbi net banking activate kaise kare, sbi net banking username password, sbi net banking without atm card, yono sbi net banking, sbi net banking login, sbi net banking forgot password, sbi online banking registration, एसबीआई नेट बैंकिंग रजिस्ट्रेशन, एसबीआई नेट बैंकिंग कैसे चालू करें
+sbi net banking registration, sbi net banking kaise chalu kare, sbi internet banking registration online, sbi net banking new user registration, onlinesbi new user registration, sbi net banking username password, sbi net banking without atm card, sbi net banking login, sbi net banking add payee, sbi add beneficiary, sbi net banking fund transfer, sbi net banking statement download, एसबीआई नेट बैंकिंग रजिस्ट्रेशन, एसबीआई नेट बैंकिंग कैसे चालू करें
 
 ----------------------------------------------------
 थंबनेल
@@ -127,7 +132,8 @@ sbi net banking registration, sbi net banking kaise chalu kare, sbi internet ban
 3. "बिना ATM कार्ड के" वाली सर्च का जवाब भी साइट पर है – 'Branch Activation' ऑप्शन। वीडियो और Common Queries दोनों में है।
 4. सिक्योरिटी वाली बातें (PIN/OTP कोई नहीं मांगता, पासवर्ड चेंज करते रहें) बैंक के अपने पेज से पढ़कर दिखाई हैं – इस टॉपिक पर फ्रॉड बहुत होते हैं, इसलिए ये हिस्सा वीडियो में रखा है।
 5. वीडियो में बस वही बोला है जो SBI के पेज पर लिखा है। चार्ज, "फ्री", या "ब्रांच जाना नहीं पड़ेगा" जैसी कोई बात पेज पर नहीं लिखी थी, इसलिए वीडियो में भी नहीं है।
-6. आपके कहने के हिसाब से वीडियो के अंदर का सारा टेक्स्ट इंग्लिश में है, और टाइटल/टैग/थंबनेल में साल नहीं डाला है।
+6. लॉगिन के बाद का हिस्सा (Security Questions, Add Payee, Send Money, Statement, e-Secure Lock) डेमो स्क्रीन पर है, क्योंकि असली पोर्टल में लॉगिन बिना असली अकाउंट और OTP के नहीं होता। 'Profile password' नए पोर्टल के टेक्स्ट में नहीं मिला – वहां Security Questions हैं।
+7. आपके कहने के हिसाब से वीडियो के अंदर का सारा टेक्स्ट इंग्लिश में है, और टाइटल/टैग/थंबनेल में साल नहीं डाला है।
 
 लोग ये टॉपिक ऐसे सर्च करते हैं (सर्च के नंबर इस बार नहीं मिल पाए)
 • sbi net banking registration
@@ -141,6 +147,9 @@ sbi net banking registration, sbi net banking kaise chalu kare, sbi internet ban
 • yono sbi net banking registration
 • sbi net banking forgot password
 • sbi net banking login
+• sbi net banking add beneficiary
+• sbi net banking se paise kaise bheje
+• sbi net banking statement download
 
 इस टॉपिक पर ऊपर आने वाले पेज
 • OnlineSBI portal - 'New User Registration / Activation' (official)

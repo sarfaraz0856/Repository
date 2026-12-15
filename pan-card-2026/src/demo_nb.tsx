@@ -14,16 +14,16 @@ import { SampleDebit } from "./cards_nb";
    registration pages themselves load (see the fact list in full/make_script_nb.py); the layout is
    ours. Everything typed is a masked sample. */
 
-const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const ease = Easing.bezier(0.16, 1, 0.3, 1);
-const P = "#4A2A80";      // heading / button purple
-const PL = "#EFEAF8";     // light purple panel
-const INK = "#1D2330";
-const GREY = "#667085";
-const GREEN = "#0B7A3E";
-const RED = "#C62828";
-const O = "#F27A12";
-const FPS = 30;
+export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const ease = Easing.bezier(0.16, 1, 0.3, 1);
+export const P = "#4A2A80";      // heading / button purple
+export const PL = "#EFEAF8";     // light purple panel
+export const INK = "#1D2330";
+export const GREY = "#667085";
+export const GREEN = "#0B7A3E";
+export const RED = "#C62828";
+export const O = "#F27A12";
+export const FPS = 30;
 
 type Seg = { dur: number; lines: { start: number; end: number }[] };
 const seg = (k: string) => (TL as unknown as { segments: Record<string, Seg> }).segments[k];
@@ -31,7 +31,7 @@ const frames = (k: string) => Math.round(seg(k).dur * FPS);
 const beat = (k: string, i: number, off = 0) => Math.round((seg(k).lines[i].start + off) * FPS);
 
 /* ---------------------------------------------------------------- shell */
-const Shell: React.FC<{ dur: number; children: React.ReactNode }> = ({ dur, children }) => {
+export const Shell: React.FC<{ dur: number; note?: string; children: React.ReactNode }> = ({ dur, note, children }) => {
   const f = useCurrentFrame();
   const fade = interpolate(f, [0, 10, dur - 10, dur], [0, 1, 1, 0], clamp);
   const pulse = interpolate(f, [8, 22, 36, 50, 64], [1, 1.08, 1, 1.08, 1], clamp);
@@ -44,17 +44,17 @@ const Shell: React.FC<{ dur: number; children: React.ReactNode }> = ({ dur, chil
       </div>
       <AbsoluteFill style={{ opacity: fade }}>{children}</AbsoluteFill>
       <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 60, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 23, fontWeight: 700, color: "#5E5873" }}>
-        The wording is taken from SBI&apos;s registration pages. The layout is a demo — the real screen may look different.
+        {note ?? "The wording is taken from SBI's registration pages. The layout is a demo — the real screen may look different."}
       </div>
     </AbsoluteFill>
   );
 };
 
 /* white screen panel: 1620 x 850 at (150, 118) */
-const PX = 150, PY = 118, PW = 1620, PH = 850, BAR = 124;
+export const PX = 150, PY = 118, PW = 1620, PH = 850, BAR = 124;
 const BTN = { x: PX + PW - 60 - 150, y: PY + PH - BAR / 2 };   // centre of the Proceed / Submit button
 
-const Screen: React.FC<{ from: number; to: number; children: React.ReactNode }> = ({ from, to, children }) => {
+export const Screen: React.FC<{ from: number; to: number; children: React.ReactNode }> = ({ from, to, children }) => {
   const f = useCurrentFrame();
   if (f < from - 2 || f > to + 2) return null;
   const p = interpolate(f, [from, from + 10, to - 6, to], [0, 1, 1, 0], clamp);
@@ -117,7 +117,7 @@ const Bottom: React.FC<{ next?: string; btn: string; press?: number; note?: Reac
 };
 
 /* underlined input like a material form field; `chars` = how many sample characters are shown */
-const Field: React.FC<{ label: string; value: string; chars?: number; hint?: string; w?: number; mask?: boolean; prefix?: string }> = ({ label, value, chars, hint, w = 860, mask, prefix }) => {
+export const Field: React.FC<{ label: string; value: string; chars?: number; hint?: string; w?: number; mask?: boolean; prefix?: string }> = ({ label, value, chars, hint, w = 860, mask, prefix }) => {
   const f = useCurrentFrame();
   const n = chars === undefined ? value.length : Math.max(0, Math.min(value.length, chars));
   const shown = mask ? "●".repeat(n) : value.slice(0, n);
@@ -134,10 +134,10 @@ const Field: React.FC<{ label: string; value: string; chars?: number; hint?: str
     </div>
   );
 };
-const typed = (f: number, from: number, per = 3) => Math.floor((f - from) / per);
+export const typed = (f: number, from: number, per = 3) => Math.floor((f - from) / per);
 
 /* mouse pointer that glides between points and shows a ring on each click */
-const Cursor: React.FC<{ path: { f: number; x: number; y: number }[]; clicks: number[] }> = ({ path, clicks }) => {
+export const Cursor: React.FC<{ path: { f: number; x: number; y: number }[]; clicks: number[] }> = ({ path, clicks }) => {
   const f = useCurrentFrame();
   const fs = path.map((p) => p.f);
   const x = interpolate(f, fs, path.map((p) => p.x), { ...clamp, easing: Easing.inOut(Easing.cubic) });
