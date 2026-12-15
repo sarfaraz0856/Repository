@@ -21,9 +21,12 @@ for m in re.finditer(r'<(?:div|span)[^>]*class="([^"]*)"[^>]*>', H):
     ac = re.search(r'data-act="([^"]+)"', tag)
     if ac and ac.group(1).split(',')[0] in PH: ticks.append(round(PH[ac.group(1).split(',')[0]]['start'], 3))
 sc = T['scenes']
-cues = {"duration": T['total'], "terminal": [sc[9]['start'] - 0.02, sc[9]['end'] - 0.03],
+tools = next((s for s in sc if s['id'] == 'tools'), None)
+term = [tools['start'] - 0.02, tools['end'] - 0.03] if tools else [T['total'] + 10, T['total'] + 11]
+cues = {"duration": T['total'], "terminal": term,
         "whooshes": [round(s['start'] - 0.45, 3) for s in sc[1:]],
         "clicks": [], "pops": sorted(set(pops)), "chips": sorted(set(chips)), "ticks": sorted(set(ticks)),
-        "end_shimmer": sc[-1]['start'], "ding": PH['o2']['start'] + 2.6 if 'o2' in PH else sc[-1]['start'] + 10}
+        "end_shimmer": sc[-1]['start'], "ding": PH['o2']['start'] + 2.6 if 'o2' in PH else T['total'] + 10}
+if 'outro' not in [s['id'] for s in sc]: cues['end_shimmer'] = T['total'] + 10
 json.dump(cues, open(sys.argv[3], 'w'), indent=1)
 print({k: (len(v) if isinstance(v, list) else v) for k, v in cues.items()})

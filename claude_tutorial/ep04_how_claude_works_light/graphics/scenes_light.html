@@ -351,7 +351,7 @@ window.init=function(){
   // remember any authored inline transform so the animation can compose with it
   for(const e of [...EL,...ACT]) if(!e.dataset.tf) e.dataset.tf=e.style.transform||'';
 };
-function at(e){const id=e.dataset.at;const p=PH[id];if(!p)return 0;const sc=p.orig_dur?(p.end-p.start)/p.orig_dur:1;return p.start+parseFloat(e.dataset.off||0)*sc}
+function at(e){const id=e.dataset.at;const p=PH[id];if(!p)return 1e9;const sc=p.orig_dur?(p.end-p.start)/p.orig_dur:1;return p.start+parseFloat(e.dataset.off||0)*sc}
 // layout position (ignores transforms) of an element's centre inside the 1920x1080 stage
 function centre(e){if(POS.has(e))return POS.get(e);let x=e.offsetWidth/2,y=e.offsetHeight/2,n=e;
   while(n&&n.id!=='stage'&&!n.classList.contains('scene')){x+=n.offsetLeft;y+=n.offsetTop;n=n.offsetParent}
@@ -373,7 +373,7 @@ window.render=async function(t){
     if(o>0){const len=Math.max(1,s.end-s.start), pr=clamp((t-s.start)/len,0,1);
       const [dx,dy,ks]=KB[si%KB.length]; let k=1+(ks-1)*pr, tx=dx*pr, ty=dy*pr;
       // camera push toward the element being talked about
-      let px=0,py=0,pz=0; for(const e of ACT){ if(!el.contains(e))continue; const ids=e.dataset.act.split(',');const a=S(ids[0]),b=E(ids[ids.length-1]);
+      let px=0,py=0,pz=0; for(const e of ACT){ if(!el.contains(e))continue; const ids=e.dataset.act.split(','); if(!PH[ids[0]]||!PH[ids[ids.length-1]])continue;const a=S(ids[0]),b=E(ids[ids.length-1]);
         if(t>=a&&t<=b+0.2){const w=easeOut(clamp((t-a)/0.8,0,1))*(1-easeOut(clamp((t-b-0.2+0.6)/0.6,0,1)));const [cx,cy]=centre(e);
           if(w>pz){pz=w;px=cx;py=cy}}}
       if(pz>0){const z=0.035*pz;k*=1+z;tx+=(960-px)*z*0.6;ty+=(540-py)*z*0.6}
@@ -397,7 +397,7 @@ window.render=async function(t){
   for(const b of BARS){const a=at(b); let w=parseFloat(b.dataset.w)*easeOut(clamp((t-a)/0.9,0,1));
     if(b.dataset.at2&&PH[b.dataset.at2]){const a2=S(b.dataset.at2);w+= (parseFloat(b.dataset.w2)-parseFloat(b.dataset.w))*ease(clamp((t-a2)/Math.max(1,E(b.dataset.at2)-a2),0,1))}
     b.style.width=w+'%'}
-  for(const e of ACT){const ids=e.dataset.act.split(',');const a=S(ids[0]),b=E(ids[ids.length-1]);const on=t>=a&&t<=b+0.2;e.classList.toggle('on',on);
+  for(const e of ACT){const ids=e.dataset.act.split(',');if(!PH[ids[0]]||!PH[ids[ids.length-1]]){e.classList.remove('on');continue}const a=S(ids[0]),b=E(ids[ids.length-1]);const on=t>=a&&t<=b+0.2;e.classList.toggle('on',on);
     if(on){const k=clamp((t-a)/0.5,0,1);const ring=5+14*Math.sin(Math.PI*k)*(1-k*0.3);e.style.setProperty('--ring',ring+'px');e.style.setProperty('--ringa',(0.18+0.25*Math.sin(Math.PI*k)).toFixed(3));
       const pop=1+0.025*Math.sin(Math.PI*k); if(!EL.includes(e)) e.style.transform=((e.dataset.tf||'')+` scale(${pop})`).trim(); else if(k<1) e.style.transform+=` scale(${pop})`}
     else if(!EL.includes(e)) e.style.transform=e.dataset.tf||''}
