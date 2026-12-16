@@ -1,0 +1,49 @@
+1
+00:00:00,318 --> 00:00:04,324
+Want to apply for a PAN card online?
+Here is the whole process in six steps.
+
+2
+00:00:04,745 --> 00:00:06,673
+Step one. Open Protean's official website.
+
+3
+00:00:07,095 --> 00:00:10,475
+Step two. Choose Form No. 93,
+the Indian Citizen option.
+
+4
+00:00:10,897 --> 00:00:14,731
+Step three. Fill in your name, date of
+birth, email and mobile number, and submit.
+
+5
+00:00:15,153 --> 00:00:18,329
+As soon as you submit, you get
+a token number. Note it down.
+
+6
+00:00:18,751 --> 00:00:22,965
+Step four. Fill in the rest of the
+form: address, AO code and documents.
+
+7
+00:00:23,387 --> 00:00:26,538
+Then step five. Upload your
+photo, signature and documents.
+
+8
+00:00:26,960 --> 00:00:29,738
+Step six. Pay the fee and
+e-Sign with the Aadhaar OTP.
+
+9
+00:00:30,160 --> 00:00:34,059
+After that you get a 15-digit acknowledgement
+number. The status is checked with it.
+
+10
+00:00:34,481 --> 00:00:36,785
+To watch the full video,
+click the link below.
+

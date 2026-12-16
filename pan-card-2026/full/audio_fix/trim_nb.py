@@ -47,7 +47,14 @@ CUTS_NC = {
     8:   [(0.0, 2.20), (2.85, 5.28)],  # -21 dB stray sound 2.30-2.60 between the sentences; blip 5.40-5.55 after the end (5.12)
     30:  [(0.0, 2.10)],                # ends 1.94, noise rising to -28 dB up to 2.91
 }
-for d, cuts, gap in (('voice_nbf', CUTS, 0.0), ('voice_ncf', CUTS_NC, 0.3)):
+# The two PAN-apply Shorts (pick_dl.py with PFX=sh). Whole takes chosen by hand after transcribing every take:
+# 1 (voice_shc/001_2), 6 (006_2), 7 (007_1), 12 (012_1), 13 (013_2), 14 (014_2).
+CUTS_SH = {
+    6:   [(0.0, 4.68)],   # ends 4.52, -20 dB sound after it (dur 4.98)
+    13:  [(0.0, 3.42)],   # ends 3.26, 1.4 s of low noise after it
+    14:  [(0.0, 4.23)],   # ends 4.18, stray syllable 4.25-4.55
+}
+for d, cuts, gap in (('voice_nbf', CUTS, 0.0), ('voice_ncf', CUTS_NC, 0.3), ('voice_shf', CUTS_SH, 0.0)):
     for n, parts in cuts.items():
         f = f'{K}/{d}/line_{n:03d}.wav'
         if not os.path.exists(f + '.orig'): shutil.copy(f, f + '.orig')
