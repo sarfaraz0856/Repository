@@ -14,3 +14,5 @@
 - Mouse cursor in videos must look like a real human is using it, never robotic straight lines: curved/arched paths, speed that starts slow, speeds up and slows down near the target, a small overshoot then correction, tiny idle drift/jitter while waiting, a short pause before each click, and click points slightly off-centre (not always the exact middle of a cell/button).
 - No mouse-click / keyboard-typing sound effects ("kat kat" sounds) in videos: keep only voice + soft music (set the SFX track weight to 0).
 - English narration in the brother's voice: generate it directly with the F5 Hindi model by writing the English words in Devanagari (e.g. "नाउ प्रेस कंट्रोल प्लस टी"), not Kokoro + Seed-VC conversion (that sounds robotic). Check takes with English ASR.
+- All on-screen text in videos (cards, typed text, messages, labels) must be in English; only the narration is Hindi.
+- Excel screen recreation must look like real Microsoft 365 Excel: proper title bar, tabs (File, Home, Insert...), ribbon groups with real-style colour icons and correct button labels (Segoe-style font).
