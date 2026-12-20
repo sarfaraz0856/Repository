@@ -17,7 +17,7 @@ SBI net banking ka registration kaise karein – SBI ke official portal (onlines
 
 Video mein: 'New User Registration / Activation' kahan milta hai, teeno option, Account Identification form mein kya bharna hai, Proceed ke baad ke step, username aur password ke rules, login page, aur bank ke apne security tips. Phir login ke baad: Security Questions, Add New Payee, Send Money, Statement download aur e-Secure Lock.
 
-Ye video bas demo hai – real site par koi form submit, OTP ya login nahi kiya gaya. Proceed ke baad ke step aur login ke baad ka hissa 'DEMO SCREEN' label wali demo screen par hai (real site ki recording nahi).
+Ye video bas demo hai – real site par koi form submit, OTP ya login nahi kiya gaya. Proceed ke baad ke step aur login ke baad ka hissa 'DEMO' tag wali demo screen par hai (real site ki recording nahi).
 
 एसबीआई नेट बैंकिंग रजिस्ट्रेशन का पूरा प्रोसेस – स्टेप बाय स्टेप।
 
@@ -79,7 +79,7 @@ Q. Statement kahan se download hota hai?
 Q. Koi phone karke OTP ya password maange to?
 Bank ke home page par likha hai – SBI kabhi PIN, OTP jaisi confidential information nahi maangta; aisa call fraudster ka hi ho sakta hai. Kisi ko na batayein.
 
-Note: Portal ka design aur rules badal sakte hain – official page par jo dikhe wahi final maanein. Ye video bas demonstration hai: real site par koi form submit, OTP verify ya login nahi kiya gaya, aur kisi real account se koi transaction nahi hua. Proceed ke baad ke step aur login ke baad ka hissa 'DEMO SCREEN' label wali demo screen par hai, jo real site ki recording nahi hai. Screen par dikhe account aur mobile number sample hain. Apna password, PIN ya OTP kisi ko na batayein.
+Note: Portal ka design aur rules badal sakte hain – official page par jo dikhe wahi final maanein. Ye video bas demonstration hai: real site par koi form submit, OTP verify ya login nahi kiya gaya, aur kisi real account se koi transaction nahi hua. Proceed ke baad ke step aur login ke baad ka hissa 'DEMO' tag wali demo screen par hai, jo real site ki recording nahi hai. Screen par dikhe account aur mobile number sample hain. Apna password, PIN ya OTP kisi ko na batayein.
 
 Altered or synthetic content: Yes – video ki awaaz AI voice clone se bani hai (creator ki apni awaaz ka clone).
 Voice credit: Chatterbox Multilingual by Resemble AI (MIT License).

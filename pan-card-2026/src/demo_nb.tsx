@@ -9,7 +9,7 @@ import { SampleDebit } from "./cards_nb";
 
    These are NOT recordings of the bank's site and are not meant to pass as one: Proceed cannot be
    pressed on the real site without a real account, a real OTP and a solved captcha. So the later
-   steps are drawn here, and every frame carries a "DEMO SCREEN" bar saying it is a recreation.
+   steps are drawn here, and every frame carries a small "DEMO" tag in the top bar.
    There is no bank logo and no address bar. Headings, labels and messages are the wording the
    registration pages themselves load (see the fact list in full/make_script_nb.py); the layout is
    ours. Everything typed is a masked sample. */
@@ -34,18 +34,14 @@ const beat = (k: string, i: number, off = 0) => Math.round((seg(k).lines[i].star
 export const Shell: React.FC<{ dur: number; note?: string; children: React.ReactNode }> = ({ dur, note, children }) => {
   const f = useCurrentFrame();
   const fade = interpolate(f, [0, 10, dur - 10, dur], [0, 1, 1, 0], clamp);
-  const pulse = interpolate(f, [8, 22, 36, 50, 64], [1, 1.08, 1, 1.08, 1], clamp);
   return (
     <AbsoluteFill style={{ background: "#F4F2F9", fontFamily: FONT, color: INK }}>
       <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 88, background: P, display: "flex", alignItems: "center", padding: "0 44px", gap: 22 }}>
-        <div style={{ background: "#FFD23F", color: INK, fontWeight: 900, fontSize: 30, letterSpacing: 2, padding: "7px 20px", borderRadius: 10, scale: String(pulse) }}>DEMO SCREEN</div>
-        <div style={{ color: "#fff", fontSize: 28, fontWeight: 700 }}>Recreated for explanation — this is not the real SBI website</div>
+        <div style={{ border: "2px solid rgba(255,255,255,0.85)", color: "#fff", fontWeight: 800, fontSize: 22, letterSpacing: 2, padding: "3px 14px", borderRadius: 8 }}>DEMO</div>
+        <div style={{ color: "#fff", fontSize: 30, fontWeight: 800 }}>SBI Net Banking</div>
         <div style={{ marginLeft: "auto", color: "#fff", fontSize: 26, fontWeight: 800, opacity: 0.9 }}>Service Queries</div>
       </div>
       <AbsoluteFill style={{ opacity: fade }}>{children}</AbsoluteFill>
-      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 60, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 23, fontWeight: 700, color: "#5E5873" }}>
-        {note ?? "The wording is taken from SBI's registration pages. The layout is a demo — the real screen may look different."}
-      </div>
     </AbsoluteFill>
   );
 };

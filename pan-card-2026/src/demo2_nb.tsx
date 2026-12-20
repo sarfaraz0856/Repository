@@ -8,7 +8,7 @@ import { Shell, Screen, Field, Cursor, typed, clamp, ease, P, PL, INK, GREY, GRE
    questions, add payee, send money, account statement, e-Secure Lock and logout.
 
    Like demo_nb.tsx these are NOT recordings of the bank's portal - nobody logged in for this video.
-   Every frame carries the "DEMO SCREEN" bar, there is no bank logo and no address bar, and all values
+   Every frame carries the small "DEMO" tag, there is no bank logo and no address bar, and all values
    are masked samples. Button names, labels, notes and messages are the wording the portal itself loads
    (its label file, read on 13 December 2026); where things sit on the screen is our own layout, which is
    why the narration and the last screen say the real portal may place the options differently. */

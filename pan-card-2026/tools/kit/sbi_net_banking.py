@@ -48,7 +48,7 @@ DESC_TOP = ("SBI net banking ka registration kaise karein – SBI ke official po
             "bharna hai, Proceed ke baad ke step, username aur password ke rules, login page, aur bank ke apne security tips. "
             "Phir login ke baad: Security Questions, Add New Payee, Send Money, Statement download aur e-Secure Lock.\n\n"
             "Ye video bas demo hai – real site par koi form submit, OTP ya login nahi kiya gaya. Proceed ke baad ke step aur login ke "
-            "baad ka hissa 'DEMO SCREEN' label wali demo screen par hai (real site ki recording nahi).\n\n"
+            "baad ka hissa 'DEMO' tag wali demo screen par hai (real site ki recording nahi).\n\n"
             "एसबीआई नेट बैंकिंग रजिस्ट्रेशन का पूरा प्रोसेस – स्टेप बाय स्टेप।")
 LINKS = ["OnlineSBI (official portal): https://onlinesbi.sbi.bank.in/",
          "New User Registration: https://yonoretail.sbi.bank.in/registration/new-user-registration",
@@ -106,7 +106,7 @@ FAQ = [
 
 NOTE = ("Note: Portal ka design aur rules badal sakte hain – official page par jo dikhe wahi final maanein. Ye video bas demonstration "
         "hai: real site par koi form submit, OTP verify ya login nahi kiya gaya, aur kisi real account se koi transaction nahi hua. "
-        "Proceed ke baad ke step aur login ke baad ka hissa 'DEMO SCREEN' label wali demo screen par hai, jo real site ki recording "
+        "Proceed ke baad ke step aur login ke baad ka hissa 'DEMO' tag wali demo screen par hai, jo real site ki recording "
         "nahi hai. Screen par dikhe account aur mobile number sample hain. Apna password, PIN ya OTP kisi ko na batayein.")
 TAGS = ("sbi net banking registration, sbi net banking kaise chalu kare, sbi internet banking registration online, "
         "sbi net banking new user registration, onlinesbi new user registration, "
@@ -147,7 +147,7 @@ FACT_NOTE = ("फैक्ट्स का सोर्स (13 दिसंब�
              "Don'ts (passwords periodically change करें; passwords या card details किसी को न बताएं); Important Notices में 'Call us "
              "toll free on 1800 1234 and 1800 2100'। रिकॉर्डिंग में कुछ भी सबमिट नहीं हुआ: captcha नहीं भरा, 'Proceed' और 'Login' बटन "
              "बस हाइलाइट किए हैं, OTP नहीं मंगाया; स्क्रीन पर टाइप किए गए account और mobile नंबर सैंपल हैं और blur किए गए हैं। OTP के बाद "
-             "वाले स्टेप की रियल स्क्रीन रिकॉर्ड नहीं की गई – वो हिस्सा कोडिंग से बनी डेमो स्क्रीन पर है (हर फ्रेम पर 'DEMO SCREEN' लेबल, बैंक का "
+             "वाले स्टेप की रियल स्क्रीन रिकॉर्ड नहीं की गई – वो हिस्सा कोडिंग से बनी डेमो स्क्रीन पर है (हर फ्रेम पर ऊपर 'DEMO' टैग, बैंक का "
              "लोगो नहीं), जिसका टेक्स्ट साइट के अपने टेक्स्ट से लिया है; रियल स्क्रीन का लेआउट अलग हो सकता है। रजिस्ट्रेशन का कोई "
              "(5) लॉगिन के बाद वाला हिस्सा: असली पोर्टल में लॉगिन नहीं किया गया (उसके लिए असली अकाउंट, OTP और captcha चाहिए), इसलिए "
              "वो पूरा हिस्सा डेमो स्क्रीन पर है। उसका टेक्स्ट पोर्टल के अपने टेक्स्ट से है: 'Answer atleast 3 of the security questions "
