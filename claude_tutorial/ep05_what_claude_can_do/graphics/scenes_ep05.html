@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Episode 05 – What can Claude do? (Learn Vexa, renderer)</title>
+<!--
+  Explainer renderer for "What can Claude do?". window.render(t) draws the frame at time t (seconds).
+  Timing comes from window.TIM: every element with data-at="<line id>" appears when that line starts
+  (data-off = tenths of that line, since every line has orig_dur 10), data-out="<line id>" hides it,
+  data-act="<id>[,<id>]" highlights it while those lines are spoken. class="type" text is typed out.
+  All on-screen text is English; examples marked "illustrative" are made-up examples.
+-->
+<style>
+  @font-face{font-family:"Newsreader";src:url(newsreader-latin-400-normal.woff2) format("woff2");font-weight:400}
+  @font-face{font-family:"Newsreader";src:url(newsreader-latin-500-normal.woff2) format("woff2");font-weight:500}
+  :root{--bg:#F4F2EB;--panel:#FFFFFF;--panel2:#F7F5EE;--line:#E2DFD4;--text:#1F1E1B;--mute:#6E6A61;--accent:#D97757;--ok:#3E8E55;--bad:#C4503A;--warn:#B07A12;--blue:#3B6FB6;--violet:#7A5EBF}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);font-family:Inter,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
+  #stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(1400px 800px at 50% 40%,#FDFBF5,#F1EFE7 70%)}
+  .dot{position:absolute;width:6px;height:6px;border-radius:2px;background:var(--accent);opacity:.14}
+  .scene{position:absolute;inset:0;display:none}
+  .content{position:absolute;inset:0;padding:100px 110px 100px;transform-origin:50% 45%}
+  .hdr .k{font:700 17px Inter;letter-spacing:.24em;color:var(--accent);margin-bottom:10px}
+  .hdr h1{font:400 88px Newsreader;letter-spacing:-.01em;line-height:1.02}
+  .hdr .sub{font:500 30px Inter;color:var(--mute);margin-top:12px}
+  .card{background:rgba(255,255,255,.96);border:1px solid var(--line);border-radius:20px;padding:32px 36px;box-shadow:0 20px 50px rgba(60,50,40,.10)}
+  .card h3{font:700 36px Inter;margin-bottom:8px}
+  .card p{font:400 29px Inter;color:#3A3833;line-height:1.4}
+  .chip{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:12px;background:var(--panel);border:1px solid var(--line);font:600 28px Inter;margin:0 10px 12px 0}
+  .chip i{width:10px;height:10px;border-radius:3px;background:var(--accent);display:block}
+  .row{display:flex;align-items:center;gap:22px}
+  .col{display:flex;flex-direction:column;gap:18px}
+  .arrow{font:400 46px Inter;color:var(--accent)}
+  .node{flex:1;min-height:180px;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:20px 16px;border-radius:16px;background:var(--panel);border:2px solid var(--line);font:600 30px Inter;line-height:1.3;transition:none}
+  .node small{display:block;font:400 22px Inter;color:var(--mute);margin-top:6px}
+  .on{border-color:var(--accent)!important;box-shadow:0 0 0 5px rgba(217,119,87,.18),0 18px 40px rgba(60,50,40,.10)}
+  .note{font:500 22px Inter;color:var(--mute)}
+  .tok{display:inline-block;padding:12px 8px;margin:5px 3px;border-radius:10px;font:500 50px "JetBrains Mono",monospace;white-space:pre}
+  .t0{background:rgba(217,119,87,.22)} .t1{background:rgba(122,167,224,.22)} .t2{background:rgba(123,196,138,.22)} .t3{background:rgba(232,176,75,.22)} .t4{background:rgba(183,155,232,.22)}
+  .bar{height:46px;border-radius:10px;background:linear-gradient(90deg,#D97757,#E8A07F);width:0}
+  .barbg{background:#ECEAE2;border:1px solid var(--line);border-radius:12px;padding:4px}
+  .ok{color:var(--ok)} .bad{color:var(--bad)}
+  .big{font:400 120px Newsreader;letter-spacing:-.02em}
+  #sect{position:absolute;left:50%;top:26px;transform:translateX(-50%);background:rgba(255,255,255,.95);border:1px solid var(--line);padding:8px 16px;border-radius:10px;font:600 17px Inter;white-space:nowrap;opacity:0}
+  #sect b{color:var(--accent)}
+  .cursor{display:inline-block;width:14px;height:40px;background:var(--accent);vertical-align:middle;margin-left:4px}
+
+  /* ---- effects layer ---- */
+  #blobs{position:absolute;inset:0;overflow:hidden}
+  .blob{position:absolute;width:900px;height:900px;border-radius:50%;filter:blur(90px);opacity:.55;mix-blend-mode:multiply}
+  .b0{background:radial-gradient(circle,#FBE3D6 0%,rgba(251,227,214,0) 70%)}
+  .b1{background:radial-gradient(circle,#F6ECCF 0%,rgba(246,236,207,0) 70%)}
+  .b2{background:radial-gradient(circle,#E3E9F4 0%,rgba(227,233,244,0) 70%)}
+  #wipe{position:absolute;top:0;bottom:0;width:90px;left:-300px;background:linear-gradient(90deg,rgba(217,119,87,0),rgba(217,119,87,.28),rgba(217,119,87,0));opacity:0;pointer-events:none}
+  #vig{position:absolute;inset:0;background:radial-gradient(1500px 900px at 50% 50%,rgba(0,0,0,0) 60%,rgba(60,40,20,.08) 100%);pointer-events:none}
+  .scene{will-change:transform,opacity,filter}
+  .on{box-shadow:0 0 0 var(--ring,5px) rgba(217,119,87,var(--ringa,.18)),0 18px 40px rgba(60,50,40,.10)}
+  .hdr h1,.big{will-change:clip-path,transform}
+
+  /* ---- ep05 additions ---- */
+  .hdr h1{font-size:80px}
+  .content{padding-top:135px}
+  .g2{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;margin-top:32px;align-items:start}
+  .col{gap:20px}
+  .card{padding:26px 32px}
+  .who{font:700 17px Inter;letter-spacing:.16em;color:var(--mute);margin-bottom:8px}
+  .ask{background:#FBEDE6;border:1px solid #F0CDBD;border-radius:22px 22px 6px 22px;padding:22px 28px;font:500 31px Inter;line-height:1.35;box-shadow:0 14px 34px rgba(60,50,40,.08)}
+  .ask .who{color:#B5654A}
+  .ask .cursor{width:10px;height:30px}
+  .file{display:inline-flex;align-items:center;gap:12px;padding:12px 20px 12px 12px;border-radius:12px;background:var(--panel);border:1px solid var(--line);font:600 26px Inter}
+  .file b{display:flex;align-items:center;justify-content:center;width:54px;height:62px;border-radius:8px;color:#fff;font:700 15px Inter;letter-spacing:.04em}
+  .li{display:flex;align-items:center;gap:16px;padding:14px 18px;margin-top:12px;border-radius:14px;background:var(--panel2);border:1px solid var(--line);font:600 28px Inter}
+  .li b{flex:0 0 44px;height:44px;border-radius:12px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font:700 22px Inter}
+  .ph{height:10px;border-radius:5px;background:#E2DFD4;margin:10px auto 0}
+  .bill{font:500 26px "JetBrains Mono",monospace;background:var(--panel2);border:1px dashed #CFCBBE;border-radius:10px;padding:14px 20px}
+  .bill div{display:flex;justify-content:space-between;padding:4px 0}
+  .bill .tot{border-top:2px solid var(--text);margin-top:8px;padding-top:10px;font-weight:700}
+  .pic{flex:0 0 150px;height:110px;border-radius:14px;background:linear-gradient(160deg,#CFE0F3 0 55%,#9CC59B 55% 100%);border:1px solid var(--line);position:relative;overflow:hidden}
+  .pic:after{content:"";position:absolute;right:20px;top:16px;width:28px;height:28px;border-radius:50%;background:#F2C24B}
+  .code{font:500 25px "JetBrains Mono",monospace;line-height:1.5;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:12px;white-space:pre}
+  .fld{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;margin-top:12px;border:1px solid var(--line);border-radius:12px;font:500 26px Inter;color:var(--mute)}
+  .fld b{font:600 28px Inter;color:var(--text)}
+  .tb{width:100%;border-collapse:collapse;margin-top:6px;font:500 24px Inter}
+  .tb th{font:700 22px Inter;color:var(--mute);text-align:left;padding:8px 10px}
+  .tb td{padding:9px 10px;border-top:1px solid var(--line)} .tb td:not(:first-child){color:var(--accent);letter-spacing:.1em}
+  .grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:44px}
+  .grid6 .node{min-height:170px;font-size:28px} .grid6 .node em{display:block;font:400 44px Newsreader;font-style:normal;color:var(--accent);margin-bottom:4px}
+</style>
+</head>
+<body>
+<div id="stage">
+<div id="blobs"><div class="blob b0"></div><div class="blob b1"></div><div class="blob b2"></div></div>
+<div id="dots"></div>
+
+<!-- ============ INTRO ============ -->
+<section class="scene" data-scene="intro"><div class="content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+  <div class="hdr" data-at="i1"><div class="k">LEARN VEXA · CLAUDE AI SERIES</div></div>
+  <div class="big" data-at="i1" data-off="0.3">What can <span style="color:var(--accent)">Claude</span> do?</div>
+  <div class="hdr" data-at="i1" data-off="1.2"><div class="sub">12 real jobs you can hand to Claude AI, with examples</div></div>
+  <div class="row" style="margin-top:34px;gap:18px;justify-content:center">
+    <span class="chip" style="margin:0;color:var(--mute)" data-at="i1" data-off="2.6">Just a chatbot?</span>
+    <span class="arrow" data-at="i1" data-off="6.0">→</span>
+    <span class="chip" style="margin:0;border-color:var(--accent);color:var(--accent)" data-at="i1" data-off="6.6">Hours of work, done in minutes</span>
+  </div>
+  <div style="margin-top:40px;max-width:1560px">
+    <span class="chip" data-at="i2" data-off="4.3"><i></i>Writing</span><span class="chip" data-at="i2" data-off="4.9"><i></i>Learning</span><span class="chip" data-at="i2" data-off="5.4"><i></i>Translation</span><span class="chip" data-at="i2" data-off="6.1"><i></i>Photos &amp; documents</span><span class="chip" data-at="i2" data-off="7.2"><i></i>Excel &amp; data</span>
+    <span class="chip" data-at="i2" data-off="7.9"><i></i>Coding</span><span class="chip" data-at="i2" data-off="8.4"><i></i>Build apps</span><span class="chip" data-at="i2" data-off="8.9"><i></i>Research</span><span class="chip" data-at="i2" data-off="9.4"><i></i>…and more</span>
+  </div>
+  <div class="row" style="margin-top:22px;gap:18px;justify-content:center">
+    <span class="chip" style="margin:0" data-at="i3" data-off="1.0">✓ An easy example for every job</span>
+    <span class="chip" style="margin:0" data-at="i3" data-off="6.0">⚠ Important cautions at the end</span>
+  </div>
+</div></section>
+
+<!-- ============ 01 WRITING ============ -->
+<section class="scene" data-scene="writing"><div class="content">
+  <div class="hdr" data-at="wr1"><div class="k">01 · WRITING</div><h1>Write anything</h1><div class="sub">The first and most common job</div></div>
+  <div class="g2">
+    <div class="col">
+      <div class="ask" data-at="wr2" data-off="4.6" data-act="wr2"><div class="who">YOU · EXAMPLE (ILLUSTRATIVE)</div><span class="type" data-at="wr2" data-off="5.0" data-cps="26">Write a polite email to my manager asking for 2 days of leave.</span><span class="cursor blink"></span></div>
+      <div class="card" data-at="wr2" data-off="8.3"><div class="who">CLAUDE</div>
+        <p style="color:var(--text)"><b>Subject:</b> Leave request for two days</p>
+        <p style="margin-top:8px">Dear Sir, I would like to request two days of leave. I will make sure my pending work is completed before I go…</p>
+        <div class="note" style="margin-top:12px">Ready in a few seconds</div></div>
+    </div>
+    <div class="col">
+      <div class="card" data-at="wr1" data-off="3.6" data-act="wr1"><div class="who">CLAUDE CAN WRITE</div>
+        <div style="margin-top:6px"><span class="chip" data-at="wr1" data-off="4.6"><i></i>Emails</span><span class="chip" data-at="wr1" data-off="5.2"><i></i>Letters</span><span class="chip" data-at="wr1" data-off="5.8"><i></i>Applications</span><span class="chip" data-at="wr1" data-off="6.6"><i></i>Resumes</span><span class="chip" data-at="wr1" data-off="7.4"><i></i>Social media posts</span><span class="chip" data-at="wr1" data-off="8.6"><i></i>Video scripts</span></div></div>
+      <div class="card" data-at="wr3" data-off="0.4" data-act="wr3"><div class="who">YOUR PERSONAL EDITOR</div><h3>Give it your own text</h3>
+        <div style="margin-top:10px"><span class="chip" data-at="wr3" data-off="4.6"><i></i>Fix the grammar</span><span class="chip" data-at="wr3" data-off="5.8"><i></i>Make it shorter</span><span class="chip" data-at="wr3" data-off="6.8"><i></i>More professional</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ 02 DOCUMENTS ============ -->
+<section class="scene" data-scene="docs"><div class="content">
+  <div class="hdr" data-at="dc1"><div class="k">02 · DOCUMENTS</div><h1>Understand long documents</h1><div class="sub">Upload it, then just ask</div></div>
+  <div class="g2">
+    <div class="col">
+      <div class="card" data-at="dc1" data-off="3.2" data-act="dc1"><div class="who">UPLOAD</div>
+        <div class="row" style="gap:14px;margin-top:8px"><span class="file" data-at="dc1" data-off="4.4"><b style="background:#C4503A">PDF</b>PDF</span><span class="file" data-at="dc1" data-off="5.2"><b style="background:#3B6FB6">DOC</b>Word file</span><span class="file" data-at="dc1" data-off="6.0"><b style="background:#6E6A61">TXT</b>Long report</span>
+          <span class="arrow" data-at="dc1" data-off="8.0">→</span><span class="chip" style="margin:0;border-color:var(--accent);color:var(--accent)" data-at="dc1" data-off="8.6">Summary</span></div></div>
+      <div class="card" data-at="dc3" data-off="0.4" data-act="dc3"><div class="who">COMPARE SEVERAL FILES</div>
+        <div class="row" style="gap:16px;margin-top:10px"><div class="node" style="min-height:110px" data-at="dc3" data-off="4.6">Quotation A</div><div style="font:700 26px Inter;color:var(--mute)">vs</div><div class="node" style="min-height:110px" data-at="dc3" data-off="5.2">Quotation B</div></div>
+        <div style="margin-top:14px"><span class="chip" data-at="dc3" data-off="6.0">Which is cheaper and better?</span><span class="chip" style="border-color:var(--ok);color:var(--ok)" data-at="dc3" data-off="8.2">Saves a lot of reading time</span></div></div>
+    </div>
+    <div class="col">
+      <div class="card" data-at="dc2" data-off="0.6" data-act="dc2"><div class="who">EXAMPLE (ILLUSTRATIVE)</div>
+        <div class="row" style="gap:18px;margin:8px 0 16px"><span class="file"><b style="background:#C4503A">PDF</b>Agreement</span><span style="font:600 28px Inter;color:var(--mute)">50 pages</span></div>
+        <div class="ask" style="margin-bottom:12px" data-at="dc2" data-off="3.4">What are the payment terms?</div>
+        <div class="ask" data-at="dc2" data-off="5.2">Is there anything risky for me?</div>
+        <div class="row" style="margin-top:18px;gap:14px" data-at="dc2" data-off="8.0"><span class="arrow">↳</span><p style="font:500 28px Inter;color:var(--text)">Claude reads the <b>whole document</b> and answers your question directly</p></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ 03 LEARNING ============ -->
+<section class="scene" data-scene="learning"><div class="content">
+  <div class="hdr" data-at="ln1"><div class="k">03 · LEARNING</div><h1>A teacher that never gets tired</h1><div class="sub">Study and learn at your own pace</div></div>
+  <div class="g2">
+    <div class="col">
+      <div class="card" data-at="ln1" data-off="3.0" data-act="ln1"><div class="who">YOUR TEACHER</div><h3>Ask as many times as you like</h3>
+        <div style="margin-top:10px"><span class="chip" data-at="ln1" data-off="5.6"><i></i>Never gets tired</span><span class="chip" data-at="ln1" data-off="7.4"><i></i>Unlimited questions</span></div></div>
+      <div class="ask" data-at="ln2" data-off="2.6" data-act="ln2"><div class="who">YOU · EXAMPLE (ILLUSTRATIVE)</div><span class="type" data-at="ln2" data-off="3.0" data-cps="24">Explain this like I'm a class 10 student.</span><span class="cursor blink"></span></div>
+      <div class="row" style="gap:12px">
+        <div class="node" style="min-height:120px" data-at="ln2" data-off="6.6">Simple language</div><span class="arrow" data-at="ln2" data-off="7.3">→</span>
+        <div class="node" style="min-height:120px" data-at="ln2" data-off="7.6">Examples</div><span class="arrow" data-at="ln2" data-off="8.4">→</span>
+        <div class="node" style="min-height:120px" data-at="ln2" data-off="8.7">Step by step</div></div>
+    </div>
+    <div class="col">
+      <div class="card" data-at="ln3" data-off="0.3" data-act="ln3"><div class="who">PRACTISE WITH CLAUDE</div>
+        <div class="li" data-at="ln3" data-off="1.2"><b>1</b>Quiz made from your own notes</div>
+        <div class="li" data-at="ln3" data-off="3.0"><b>2</b>Practice questions for exams</div>
+        <div class="li" data-at="ln3" data-off="5.2"><b>3</b>Interview preparation</div>
+        <div class="li" style="border-color:var(--ok)" data-at="ln3" data-off="7.2"><b style="background:var(--ok)">✓</b>Checks your answers and shows the mistake</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ 04 TRANSLATION ============ -->
+<section class="scene" data-scene="translate"><div class="content">
+  <div class="hdr" data-at="tr1"><div class="k">04 · TRANSLATION</div><h1>Translate with meaning</h1><div class="sub">Not just word for word</div></div>
+  <div class="card" style="margin-top:36px" data-at="tr1" data-off="1.6" data-act="tr1"><div class="row" style="gap:10px;flex-wrap:wrap">
+    <span class="chip" style="margin:0" data-at="tr1" data-off="2.2"><i></i>Hindi</span><span class="chip" style="margin:0" data-at="tr1" data-off="2.8"><i></i>English</span><span class="chip" style="margin:0" data-at="tr1" data-off="3.4"><i></i>Bengali</span><span class="chip" style="margin:0" data-at="tr1" data-off="4.2"><i></i>…and many more languages</span>
+    <span style="flex:1"></span><span class="chip" style="margin:0;border-color:var(--accent);color:var(--accent)" data-at="tr1" data-off="7.4">Understands meaning and tone</span></div></div>
+  <div class="row" style="margin-top:30px;gap:30px;align-items:stretch">
+    <div class="card" style="flex:1" data-at="tr2" data-off="0.4" data-act="tr2"><div class="who">HINDI → ENGLISH</div>
+      <div class="row" style="gap:16px;margin-top:10px"><div class="node" style="min-height:150px" data-at="tr2" data-off="0.8">Your message<small>written in Hindi</small><div class="ph" style="width:70%"></div><div class="ph" style="width:50%"></div></div><span class="arrow" data-at="tr2" data-off="2.6">→</span>
+        <div class="node" style="min-height:150px;border-color:var(--accent)" data-at="tr2" data-off="3.2">Professional English<small>“I will not be able to attend tomorrow's meeting.”</small></div></div></div>
+    <div class="card" style="flex:1" data-at="tr2" data-off="4.6"><div class="who">ENGLISH → HINDI</div>
+      <div class="row" style="gap:16px;margin-top:10px"><div class="node" style="min-height:150px" data-at="tr2" data-off="5.0">An English letter<small>hard to follow</small><div class="ph" style="width:70%"></div><div class="ph" style="width:50%"></div></div><span class="arrow" data-at="tr2" data-off="5.8">→</span>
+        <div class="node" style="min-height:150px;border-color:var(--accent)" data-at="tr2" data-off="6.2">Its meaning<small>in simple Hindi</small></div></div></div>
+  </div>
+  <div style="margin-top:24px;text-align:center"><span class="chip" style="border-color:var(--ok);color:var(--ok)" data-at="tr2" data-off="7.6">Very useful if English is not your strong point</span></div>
+</div></section>
+
+<!-- ============ 05 IMAGES ============ -->
+<section class="scene" data-scene="vision"><div class="content">
+  <div class="hdr" data-at="vs1"><div class="k">05 · IMAGES</div><h1>Read photos &amp; screenshots</h1><div class="sub">Few people know this one</div></div>
+  <div class="g2" style="grid-template-columns:1fr 1.15fr">
+    <div class="col">
+      <div class="card" data-at="vs2" data-off="0.4" data-act="vs2"><div class="who">PHOTO OF A BILL · EXAMPLE (ILLUSTRATIVE)</div>
+        <div class="bill"><div><span>Item A</span><span>₹540</span></div><div><span>Item B</span><span>₹400</span></div><div><span>Service charge</span><span>₹900</span></div><div class="tot"><span>TOTAL</span><span>₹1,840</span></div></div>
+        <div class="ask" style="margin-top:14px;font-size:26px" data-at="vs2" data-off="2.6">What is the total? Which charge is the highest?</div>
+        <div class="row" style="margin-top:12px;gap:10px" data-at="vs2" data-off="5.0"><span class="arrow" style="font-size:34px">↳</span><p style="font:600 26px Inter;color:var(--text)">Total ₹1,840 · highest: service charge ₹900</p></div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card" data-at="vs1" data-off="4.0" data-act="vs1"><div class="row" style="gap:20px"><div class="pic"></div><div><div class="who">UPLOAD ANY IMAGE, THEN ASK</div><div style="margin-top:6px"><span class="chip" data-at="vs1" data-off="4.6"><i></i>Photos</span><span class="chip" data-at="vs1" data-off="5.2"><i></i>Screenshots</span></div></div></div></div>
+      <div class="row" style="gap:14px"><div class="node" style="min-height:120px;font-family:'Newsreader';font-style:italic;font-size:34px" data-at="vs2" data-off="6.4">Handwritten notes</div><span class="arrow" data-at="vs2" data-off="8.0">→</span><div class="node" style="min-height:120px;font-family:'JetBrains Mono',monospace;font-size:26px" data-at="vs2" data-off="8.4">Typed text</div></div>
+      <div class="card" data-at="vs3" data-off="0.2" data-act="vs3"><div><span class="chip" data-at="vs3" data-off="0.3"><i></i>Charts</span><span class="chip" data-at="vs3" data-off="0.8"><i></i>Graphs</span><span class="chip" data-at="vs3" data-off="1.3"><i></i>Tables</span><span class="chip" data-at="vs3" data-off="2.0"><i></i>Error screenshots</span></div>
+        <p style="margin-top:6px" data-at="vs3" data-off="5.0"><b style="color:var(--warn)">Remember:</b> Claude <b>understands</b> images. Creating photo-like pictures is not its main job.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ 06 DATA ============ -->
+<section class="scene" data-scene="data"><div class="content">
+  <div class="hdr" data-at="dt1"><div class="k">06 · DATA &amp; FILES</div><h1>Excel &amp; data analysis</h1><div class="sub">Upload a sheet and ask in plain words</div></div>
+  <div class="g2">
+    <div class="col">
+      <div class="row" style="gap:14px"><span class="file" data-at="dt1" data-off="2.4"><b style="background:#3E8E55">XLS</b>Excel file</span><span class="file" data-at="dt1" data-off="3.0"><b style="background:#6E6A61">CSV</b>CSV file</span></div>
+      <div class="ask" data-at="dt1" data-off="4.4" data-act="dt1"><div class="who">YOU · EXAMPLE (ILLUSTRATIVE)</div><span class="type" data-at="dt1" data-off="4.8" data-cps="24">Analyze this month's sales. Which product sold the most?</span><span class="cursor blink"></span></div>
+      <div class="card" data-at="dt2" data-off="5.6" data-act="dt2"><div class="who">DON'T KNOW THE FORMULA? DESCRIBE WHAT YOU NEED</div>
+        <div style="font:500 30px 'JetBrains Mono',monospace;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:10px">=SUMIF(A:A, "Tea", C:C)</div>
+        <div class="note" style="margin-top:10px">Illustrative · Claude writes the formula and explains it</div></div>
+    </div>
+    <div class="col">
+      <div class="card" data-at="dt2" data-off="0.3"><div class="who">SALES BY PRODUCT · ILLUSTRATIVE</div>
+        <div class="col" style="gap:10px;margin-top:10px">
+          <div class="row"><div style="width:150px;font:600 24px Inter">Product A</div><div class="barbg" style="flex:1"><div class="bar" style="height:34px" data-at="dt2" data-off="0.8" data-w="88"></div></div></div>
+          <div class="row"><div style="width:150px;font:600 24px Inter">Product B</div><div class="barbg" style="flex:1"><div class="bar" style="height:34px" data-at="dt2" data-off="1.2" data-w="56"></div></div></div>
+          <div class="row"><div style="width:150px;font:600 24px Inter">Product C</div><div class="barbg" style="flex:1"><div class="bar" style="height:34px" data-at="dt2" data-off="1.6" data-w="33"></div></div></div></div>
+        <div style="margin-top:14px"><span class="chip" data-at="dt2" data-off="2.0">Totals</span><span class="chip" data-at="dt2" data-off="2.6">Averages</span><span class="chip" data-at="dt2" data-off="3.2">Trends</span><span class="chip" data-at="dt2" data-off="4.2">Charts</span></div></div>
+      <div class="card" data-at="dt3" data-off="0.3" data-act="dt3"><div class="who">CLAUDE CAN ALSO CREATE NEW FILES</div>
+        <div class="row" style="gap:12px;margin-top:8px;flex-wrap:wrap"><span class="file" data-at="dt3" data-off="4.0"><b style="background:#3E8E55">XLS</b>Excel</span><span class="file" data-at="dt3" data-off="4.8"><b style="background:#3B6FB6">DOC</b>Word</span><span class="file" data-at="dt3" data-off="5.6"><b style="background:#D97757">PPT</b>PowerPoint</span><span class="file" data-at="dt3" data-off="7.0"><b style="background:#C4503A">PDF</b>PDF</span></div>
+        <div class="note" style="margin-top:10px" data-at="dt3" data-off="8.0">↓ Download them directly</div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ 07 CODING ============ -->
+<section class="scene" data-scene="coding"><div class="content">
+  <div class="hdr" data-at="cd1"><div class="k">07 · CODING</div><h1>Write &amp; fix code</h1><div class="sub">Claude is known for being strong at coding</div></div>
+  <div class="g2">
+    <div class="col">
+      <div class="card" data-at="cd1" data-off="3.4" data-act="cd1"><div class="who">WRITES CODE IN</div>
+        <div style="margin-top:6px"><span class="chip" data-at="cd1" data-off="5.4"><i></i>Python</span><span class="chip" data-at="cd1" data-off="6.2"><i></i>JavaScript</span><span class="chip" data-at="cd1" data-off="7.0"><i></i>HTML</span><span class="chip" data-at="cd1" data-off="8.0"><i></i>…almost every popular language</span></div>
+        <pre class="code" data-at="cd1" data-off="4.4"><span style="color:#7A5EBF">def</span> <span style="color:#3B6FB6">total_price</span>(items):
+    <span style="color:#7A5EBF">return</span> sum(i.price <span style="color:#7A5EBF">for</span> i <span style="color:#7A5EBF">in</span> items)</pre></div>
+      <div class="card" data-at="cd3" data-off="0.4" data-act="cd3"><div class="who">FOR DEVELOPERS</div><h3>Claude Code</h3><p>A separate tool: on your computer it reads the whole project, then writes and fixes code itself</p>
+        <span class="chip" style="margin-top:12px" data-at="cd3" data-off="8.2">▶ We have a full video on it</span></div>
+    </div>
+    <div class="col">
+      <div class="card" data-at="cd2" data-off="0.3" data-act="cd2"><div class="who">GOT AN ERROR? PASTE IT · ILLUSTRATIVE</div>
+        <pre class="code" style="color:var(--bad)" data-at="cd2" data-off="1.8">TypeError: unsupported operand type(s)
+for +: 'int' and 'str'</pre>
+        <div class="row" style="gap:12px;margin-top:16px">
+          <div class="node" style="min-height:110px" data-at="cd2" data-off="3.6">Where<small>is the mistake</small></div>
+          <div class="node" style="min-height:110px" data-at="cd2" data-off="4.4">Why<small>it happens</small></div>
+          <div class="node" style="min-height:110px" data-at="cd2" data-off="5.0">How<small>to fix it</small></div></div>
+        <div style="margin-top:16px"><span class="chip" data-at="cd2" data-off="7.4">“What does this code do?” → a clear explanation</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ 08 ARTIFACTS ============ -->
+<section class="scene" data-scene="artifacts"><div class="content">
+  <div class="hdr" data-at="ar1"><div class="k">08 · BUILD APPS</div><h1>Build small apps, no coding</h1><div class="sub">The most fun one · the feature is called <b style="color:var(--accent)">Artifacts</b></div></div>
+  <div class="g2" style="grid-template-columns:1fr 1.1fr">
+    <div class="col">
+      <div><span class="chip" data-at="ar1" data-off="3.0">✓ No need to learn coding</span><span class="chip" style="border-color:var(--accent);color:var(--accent)" data-at="ar1" data-off="7.6">Artifacts</span></div>
+      <div class="ask" data-at="ar2" data-off="1.0" data-act="ar2"><div class="who">YOU · EXAMPLE (ILLUSTRATIVE)</div><span class="type" data-at="ar2" data-off="1.4" data-cps="22">Build me an EMI calculator.</span><span class="cursor blink"></span></div>
+      <div class="card" data-at="ar3" data-off="0.3" data-act="ar3"><div class="who">YOU CAN ALSO BUILD</div>
+        <div style="margin-top:6px"><span class="chip" data-at="ar3" data-off="1.2"><i></i>Games</span><span class="chip" data-at="ar3" data-off="1.7"><i></i>Quizzes</span><span class="chip" data-at="ar3" data-off="2.2"><i></i>Web pages</span><span class="chip" data-at="ar3" data-off="2.8"><i></i>Diagrams</span><span class="chip" data-at="ar3" data-off="3.4"><i></i>Dashboards</span></div>
+        <div style="margin-top:4px"><span class="chip" data-at="ar3" data-off="5.4">“Change the colour”</span><span class="chip" data-at="ar3" data-off="6.0">“Add this button”</span><span class="chip" style="border-color:var(--ok);color:var(--ok)" data-at="ar3" data-off="8.6">Share it with others</span></div></div>
+    </div>
+    <div class="card" style="padding:0;overflow:hidden" data-at="ar2" data-off="4.4">
+      <div style="padding:14px 24px;border-bottom:1px solid var(--line);background:var(--panel2);font:600 20px Inter;color:var(--mute);letter-spacing:.08em">ARTIFACT · NEXT TO THE CHAT · ILLUSTRATIVE</div>
+      <div style="padding:26px 32px">
+        <h3>EMI Calculator</h3>
+        <div class="fld"><span>Loan amount</span><b>₹5,00,000</b></div>
+        <div class="fld"><span>Interest rate (per year)</span><b>9%</b></div>
+        <div class="fld"><span>Tenure</span><b>5 years</b></div>
+        <div class="row" style="justify-content:space-between;margin-top:18px;padding:18px 22px;border-radius:14px;background:#FBEDE6" data-at="ar2" data-off="6.4"><span style="font:600 26px Inter">Monthly EMI</span><span style="font:400 56px Newsreader;color:var(--accent)">₹10,379</span></div>
+        <div class="note" style="margin-top:12px">A working tool you can use right there</div>
+      </div></div>
+  </div>
+</div></section>
+
+<!-- ============ 09 RESEARCH ============ -->
+<section class="scene" data-scene="research"><div class="content">
+  <div class="hdr" data-at="rs1"><div class="k">09 · RESEARCH</div><h1>Research with web search</h1><div class="sub">Fresh information, with links to the sources</div></div>
+  <div class="row" style="margin-top:34px;gap:14px" data-act="rs1">
+    <div class="node" style="min-height:120px" data-at="rs1" data-off="1.4">Your question</div><span class="arrow" data-at="rs1" data-off="2.2">→</span>
+    <div class="node" style="min-height:120px" data-at="rs1" data-off="2.6">Web search<small>latest information</small></div><span class="arrow" data-at="rs1" data-off="5.0">→</span>
+    <div class="node" style="min-height:120px;border-color:var(--accent)" data-at="rs1" data-off="5.6">Answer + source links<small>so you can check it yourself</small></div></div>
+  <div class="g2" style="margin-top:26px">
+    <div class="col">
+      <div class="ask" data-at="rs2" data-off="0.8" data-act="rs2"><div class="who">YOU · EXAMPLE (ILLUSTRATIVE)</div><span class="type" data-at="rs2" data-off="1.2" data-cps="24">Best phone under ₹20,000? Compare and tell me.</span><span class="cursor blink"></span></div>
+      <div class="card" style="padding:22px 30px" data-at="rs2" data-off="6.4"><div class="who">A CLEAN COMPARISON · ILLUSTRATIVE</div>
+        <table class="tb"><tr><th></th><th>Phone A</th><th>Phone B</th><th>Phone C</th></tr>
+          <tr><td>Camera</td><td>●●●●</td><td>●●●</td><td>●●●●●</td></tr><tr><td>Battery</td><td>●●●●●</td><td>●●●●</td><td>●●●</td></tr><tr><td>Sources</td><td colspan="3" style="color:var(--blue)">link · link · link</td></tr></table></div>
+    </div>
+    <div class="card" data-at="rs3" data-off="0.3" data-act="rs3"><div class="who">FOR DEEP RESEARCH</div><h3>Research mode</h3>
+      <div class="li" data-at="rs3" data-off="3.0"><b>1</b>Works for several minutes</div>
+      <div class="li" data-at="rs3" data-off="4.2"><b>2</b>Digs through many sources</div>
+      <div class="li" data-at="rs3" data-off="5.6"><b>3</b>Builds a complete report</div>
+      <div style="margin-top:14px"><span class="chip" data-at="rs3" data-off="7.0"><i></i>Market research</span><span class="chip" data-at="rs3" data-off="8.0"><i></i>Study of a topic</span></div></div>
+  </div>
+</div></section>
+
+<!-- ============ 10 PROJECTS ============ -->
+<section class="scene" data-scene="projects"><div class="content">
+  <div class="hdr" data-at="pj1"><div class="k">10 · PROJECTS</div><h1>Organize your work</h1><div class="sub">A feature called <b style="color:var(--accent)">Projects</b></div></div>
+  <div class="g2">
+    <div class="card" data-at="pj1" data-off="3.6" data-act="pj1"><div class="who">ONE PROJECT = EVERYTHING FOR ONE JOB</div>
+      <div class="li" data-at="pj1" data-off="6.4"><b>💬</b>All related chats</div>
+      <div class="li" data-at="pj1" data-off="7.2"><b>📄</b>Files</div>
+      <div class="li" data-at="pj1" data-off="7.9"><b>✎</b>Instructions</div>
+      <div class="note" style="margin-top:14px" data-at="pj1" data-off="8.8">All kept in one place</div></div>
+    <div class="card" data-at="pj2" data-off="0.4" data-act="pj2"><div class="who">EXAMPLE (ILLUSTRATIVE)</div><h3>Project: My Business</h3>
+      <div class="row" style="gap:12px;margin-top:12px"><span class="file" data-at="pj2" data-off="3.0"><b style="background:#3E8E55">XLS</b>Price list</span><span class="file" data-at="pj2" data-off="3.8"><b style="background:#3B6FB6">DOC</b>Company info</span></div>
+      <div class="row" style="gap:14px;margin-top:20px" data-at="pj2" data-off="5.4"><span class="arrow">↳</span><p style="font:500 28px Inter;color:var(--text)">In every chat of this project, Claude <b>already knows</b> all of it</p></div>
+      <span class="chip" style="margin-top:18px;border-color:var(--ok);color:var(--ok)" data-at="pj2" data-off="8.0">No need to explain again and again</span></div>
+  </div>
+</div></section>
+
+<!-- ============ 11 CONNECT ============ -->
+<section class="scene" data-scene="connect"><div class="content">
+  <div class="hdr" data-at="cn1"><div class="k">11 · CONNECTORS &amp; AGENTS</div><h1>Connect your other apps</h1><div class="sub">With the help of <b style="color:var(--accent)">Connectors</b></div></div>
+  <div class="g2">
+    <div class="col">
+      <div class="card" data-at="cn1" data-off="3.0" data-act="cn1"><div class="row" style="gap:18px"><div class="node" style="flex:0 0 190px;min-height:150px;border-color:var(--accent);font:400 44px Newsreader">Claude</div><span class="arrow">⇄</span>
+        <div style="flex:1"><span class="chip" data-at="cn1" data-off="5.4"><i></i>Gmail</span><span class="chip" data-at="cn1" data-off="6.2"><i></i>Google Calendar</span><span class="chip" data-at="cn1" data-off="7.2"><i></i>Google Drive</span><span class="chip" data-at="cn1" data-off="8.4"><i></i>…many other tools</span></div></div></div>
+      <div class="ask" style="font-size:27px" data-at="cn2" data-off="1.2">What meetings do I have today?</div>
+      <div class="ask" style="font-size:27px" data-at="cn2" data-off="3.4">Summarize last week's important emails.</div>
+      <div><span class="chip" style="border-color:var(--ok);color:var(--ok)" data-at="cn2" data-off="6.4" data-act="cn2">🔒 Only with your permission</span></div>
+    </div>
+    <div class="card" data-at="cn3" data-off="0.3" data-act="cn3"><div class="who">CLAUDE AS AN AGENT</div><h3>You give one big task</h3><p>It completes it on its own, in many steps</p>
+      <div class="li" data-at="cn3" data-off="6.4"><b>1</b>Reads the files</div>
+      <div class="li" data-at="cn3" data-off="7.4"><b>2</b>Builds the report</div>
+      <div class="li" data-at="cn3" data-off="8.4"><b>3</b>Shows you the result</div></div>
+  </div>
+</div></section>
+
+<!-- ============ 12 BUSINESS ============ -->
+<section class="scene" data-scene="business"><div class="content">
+  <div class="hdr" data-at="bz1"><div class="k">12 · BUSINESS &amp; DAILY LIFE</div><h1>Help for business and life</h1><div class="sub">From a small shop to a big company</div></div>
+  <div class="row" style="margin-top:38px;gap:26px;align-items:stretch">
+    <div class="card" style="flex:1" data-at="bz1" data-off="2.0" data-act="bz1"><div class="who">SELLING</div><h3>Get it written</h3>
+      <div class="li" data-at="bz1" data-off="6.0"><b>1</b>Product descriptions</div>
+      <div class="li" data-at="bz1" data-off="7.0"><b>2</b>Advertising lines</div>
+      <div class="li" data-at="bz1" data-off="8.0"><b>3</b>Replies to customer messages</div></div>
+    <div class="card" style="flex:1" data-at="bz2" data-off="0.3" data-act="bz2"><div class="who">LIKE AN ASSISTANT</div><h3>Drafts and notes</h3>
+      <div style="margin-top:10px"><span class="chip" data-at="bz2" data-off="1.0">Business plan</span><span class="chip" data-at="bz2" data-off="1.8">Proposal</span><span class="chip" data-at="bz2" data-off="2.6">Quotation draft</span></div>
+      <div class="li" data-at="bz2" data-off="4.4"><b>✎</b>Meeting notes in</div>
+      <div class="li" style="border-color:var(--ok)" data-at="bz2" data-off="6.0"><b style="background:var(--ok)">✓</b>Summary + to-do list out</div></div>
+    <div class="card" style="flex:1" data-at="bz3" data-off="0.3" data-act="bz3"><div class="who">EVERYDAY LIFE</div><h3>Plan things</h3>
+      <div class="li" data-at="bz3" data-off="2.2"><b>✈</b>Trip plan</div>
+      <div class="li" data-at="bz3" data-off="3.4"><b>🍽</b>Diet chart for the week</div>
+      <div class="li" data-at="bz3" data-off="4.8"><b>₹</b>Budget</div>
+      <div class="li" data-at="bz3" data-off="6.6"><b>±</b>Pros and cons before a big decision</div></div>
+  </div>
+</div></section>
+
+<!-- ============ 13 CARE ============ -->
+<section class="scene" data-scene="care"><div class="content">
+  <div class="hdr" data-at="lm1"><div class="k">13 · USE IT WISELY</div><h1>Three important cautions</h1></div>
+  <div class="row" style="margin-top:44px;gap:26px;align-items:stretch">
+    <div class="card" style="flex:1" data-at="lm1" data-off="2.4" data-act="lm1"><div style="font:400 72px Newsreader;color:var(--warn)">1</div><h3>Check it yourself</h3><p>Claude can sometimes give wrong information. Always verify important <b>facts, numbers and dates</b>.</p></div>
+    <div class="card" style="flex:1" data-at="lm2" data-off="0.3" data-act="lm2"><div style="font:400 72px Newsreader;color:var(--warn)">2</div><h3>Ask an expert</h3><p>For big <b>health, legal and money</b> decisions, use Claude for information, but take the final advice from an expert.</p></div>
+    <div class="card" style="flex:1" data-at="lm3" data-off="0.3" data-act="lm3"><div style="font:400 72px Newsreader;color:var(--bad)">3</div><h3>Keep secrets out</h3><p>Never put <b>passwords, OTPs or bank details</b> into any AI chat.</p></div>
+  </div>
+  <div style="margin-top:30px;text-align:center"><span class="chip" style="font-size:30px;border-color:var(--ok);color:var(--ok)" data-at="lm3" data-off="6.4">The clearer your question, the better the answer</span></div>
+</div></section>
+
+<!-- ============ 14 RECAP ============ -->
+<section class="scene" data-scene="recap"><div class="content">
+  <div class="hdr" data-at="rc1"><div class="k">14 · RECAP</div><h1>Everything Claude can do</h1></div>
+  <div class="grid6">
+    <div class="node" data-at="rc1" data-off="4.0"><em>01</em>Writing</div><div class="node" data-at="rc1" data-off="5.0"><em>02</em>Documents</div><div class="node" data-at="rc1" data-off="6.4"><em>03</em>Learning</div>
+    <div class="node" data-at="rc1" data-off="7.4"><em>04</em>Translation</div><div class="node" data-at="rc1" data-off="8.6"><em>05</em>Images</div><div class="node" data-at="rc2" data-off="0.6"><em>06</em>Data &amp; files</div>
+    <div class="node" data-at="rc2" data-off="1.8"><em>07</em>Coding</div><div class="node" data-at="rc2" data-off="2.4"><em>08</em>Build apps</div><div class="node" data-at="rc2" data-off="3.1"><em>09</em>Research</div>
+    <div class="node" data-at="rc2" data-off="3.7"><em>10</em>Projects</div><div class="node" data-at="rc2" data-off="4.6"><em>11</em>Connectors</div><div class="node" data-at="rc2" data-off="5.8"><em>12</em>Business</div>
+  </div>
+  <div style="margin-top:34px;text-align:center" data-at="rc2" data-off="7.2"><span style="font:400 54px Newsreader">Not just a chatbot. <span style="color:var(--accent)">A complete work partner.</span></span></div>
+</div></section>
+
+<!-- ============ OUTRO ============ -->
+<section class="scene" data-scene="outro"><div class="content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+  <div class="hdr" data-at="o1"><div class="k">LEARN VEXA · CLAUDE AI SERIES</div></div>
+  <div class="big" data-at="o1" data-off="0.3">Try <span style="color:var(--accent)">one</span> today</div>
+  <div style="margin-top:36px"><span class="chip" style="font-size:30px" data-at="o1" data-off="5.0">💬 Comment: which feature is most useful for you?</span></div>
+  <div class="row" style="margin-top:36px;gap:16px">
+    <div class="chip" style="font-size:26px;padding:14px 28px" data-at="o2" data-off="3.6">👍 LIKE</div>
+    <div class="chip" style="font-size:26px;padding:14px 28px" data-at="o2" data-off="4.4">↗ SHARE</div>
+    <div class="chip" id="subBtn" style="font-size:26px;padding:14px 28px;background:#CC0000;border-color:#CC0000;color:#fff" data-at="o2" data-off="6.6">▶ SUBSCRIBE 🔔</div>
+  </div>
+  <div style="margin-top:26px;font:400 48px Newsreader" data-at="o2" data-off="6.0">Learn Vexa</div>
+</div></section>
+
+<div id="vig"></div><div id="wipe"></div>
+<div id="sect"></div>
+</div>
+<script>
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const easeOut=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.70158,c3=c+1;return 1+c3*Math.pow(x-1,3)+c*Math.pow(x-1,2)}; // overshoot
+function win(t,a,b,d=.35){if(t<a-d||t>b+d)return 0;if(t<a)return easeOut((t-(a-d))/d);if(t>b)return 1-easeOut((t-b)/d);return 1}
+let PH={},SC=[],EL=[],BARS=[],ACT=[],TYPES=[],SCENES={},POS=new Map();
+const S=id=>PH[id].start, E=id=>PH[id].end;
+window.init=function(){
+  for(const p of TIM.timings)PH[p.id]=p; SC=TIM.scenes;
+  document.querySelectorAll('.scene').forEach(s=>SCENES[s.dataset.scene]=s);
+  document.querySelectorAll('[data-at]').forEach(e=>{ if(e.classList.contains('bar'))return; if(e.classList.contains('type')){e.dataset.full=e.textContent;TYPES.push(e);return} EL.push(e) });
+  document.querySelectorAll('.bar').forEach(e=>BARS.push(e));
+  document.querySelectorAll('[data-act]').forEach(e=>ACT.push(e));
+  const d=document.getElementById('dots'); for(let i=0;i<34;i++){const x=document.createElement('div');x.className='dot';d.appendChild(x)}
+  // remember any authored inline transform so the animation can compose with it
+  for(const e of [...EL,...ACT]) if(!e.dataset.tf) e.dataset.tf=e.style.transform||'';
+};
+function at(e){const id=e.dataset.at;const p=PH[id];if(!p)return 1e9;const sc=p.orig_dur?(p.end-p.start)/p.orig_dur:1;return p.start+parseFloat(e.dataset.off||0)*sc}
+// layout position (ignores transforms) of an element's centre inside the 1920x1080 stage
+function centre(e){if(POS.has(e))return POS.get(e);let x=e.offsetWidth/2,y=e.offsetHeight/2,n=e;
+  while(n&&n.id!=='stage'&&!n.classList.contains('scene')){x+=n.offsetLeft;y+=n.offsetTop;n=n.offsetParent}
+  if(e.offsetWidth>0){POS.set(e,[x,y]);return [x,y]}return [960,540]}
+const KB=[[-22,-12,1.05],[20,-8,1.045],[-16,14,1.055],[18,12,1.05]]; // Ken Burns drift (px) + end scale per scene
+window.render=async function(t){
+  // drifting colour blobs + floating dots
+  const bl=document.querySelectorAll('.blob'); bl.forEach((b,i)=>{const sp=[0.07,0.05,0.06][i];
+    b.style.transform=`translate(${[-200,1000,400][i]+Math.sin(t*sp+i*2)*260}px,${[-300,200,500][i]+Math.cos(t*sp*0.8+i)*200}px) scale(${1+0.12*Math.sin(t*0.09+i)})`});
+  document.querySelectorAll('.dot').forEach((x,i)=>{const sx=(i*137)%1920, sy=(i*271)%1080;
+    x.style.transform=`translate(${(sx+Math.sin(t*0.13+i)*60+ t*6*(i%3+1))%1940-10}px,${(sy+Math.cos(t*0.11+i*1.7)*50)%1100-10}px) rotate(${t*8+i*20}deg)`});
+  let cur=null;
+  // scene wipe band: sweeps across at every scene start
+  const wp=document.getElementById('wipe'); let wo=0,wx=-300;
+  for(const s of SC.slice(1)){const k=(t-(s.start-0.35))/0.45; if(k>=0&&k<=1){wo=Math.sin(Math.PI*k);wx=-300+k*2500}}
+  wp.style.opacity=wo; wp.style.transform=`translateX(${wx}px) skewX(-12deg)`;
+  SC.forEach((s,si)=>{const el=SCENES[s.id]; if(!el)return; const o=win(t,s.start-0.15,s.end-0.1,.35);
+    el.style.display=o>0?'block':'none'; el.style.opacity=o;
+    if(o>0){const len=Math.max(1,s.end-s.start), pr=clamp((t-s.start)/len,0,1);
+      const [dx,dy,ks]=KB[si%KB.length]; let k=1+(ks-1)*pr, tx=dx*pr, ty=dy*pr;
+      // camera push toward the element being talked about
+      let px=0,py=0,pz=0; for(const e of ACT){ if(!el.contains(e))continue; const ids=e.dataset.act.split(','); if(!PH[ids[0]]||!PH[ids[ids.length-1]])continue;const a=S(ids[0]),b=E(ids[ids.length-1]);
+        if(t>=a&&t<=b+0.2){const w=easeOut(clamp((t-a)/0.8,0,1))*(1-easeOut(clamp((t-b-0.2+0.6)/0.6,0,1)));const [cx,cy]=centre(e);
+          if(w>pz){pz=w;px=cx;py=cy}}}
+      if(pz>0){const z=0.035*pz;k*=1+z;tx+=(960-px)*z*0.6;ty+=(540-py)*z*0.6}
+      // entry: slide + scale + blur in; exit: scale up + blur out
+      const ein=1-o; const dir=si%2?1:-1; const entering=t<s.start+0.5;
+      const sx=entering?dir*70*ein:0, sc=entering?1-0.06*ein:1+0.05*ein;
+      el.querySelector('.content').style.transform=`translate(${tx+sx}px,${ty}px) scale(${k*sc})`;
+      el.style.filter=ein>0.02?`blur(${ein*7}px)`:'none';
+      if(o>0.5)cur=s}});
+  for(const e of EL){const a=at(e); let o=clamp((t-a)/0.55,0,1); const eo=easeOut(o), eb=back(o);
+    if(e.dataset.out&&PH[e.dataset.out]){const b=S(e.dataset.out); o*=1-easeOut(clamp((t-b+0.2)/0.4,0,1))}
+    if(e.classList.contains('tok'))e.style.display=o>0?'inline-block':'none';
+    e.style.opacity=eo*(e.dataset.out?o/(o||1):1);
+    const base=e.dataset.tf||''; let tf;
+    if(e.classList.contains('chip')||e.classList.contains('arrow')) tf=`translateX(${(1-eb)*-60}px) scale(${0.7+0.3*eb})`;
+    else if(e.classList.contains('card')||e.classList.contains('node')) tf=`translateY(${(1-eo)*60}px) scale(${0.88+0.12*eb})`;
+    else if(e.classList.contains('hdr')||e.classList.contains('big')) tf=`translateX(${(1-eo)*-40}px)`;
+    else tf=`translateY(${(1-eo)*26}px) scale(${0.96+0.04*eb})`;
+    e.style.transform=(base+' '+tf).trim();
+    if(e.classList.contains('hdr')||e.classList.contains('big')){const r=clamp((t-a)/0.7,0,1);e.style.clipPath=r<1?`inset(-20px ${(1-easeOut(r))*100}% -20px -20px)`:'none'}}
+  for(const e of TYPES){const f=e.dataset.full,n=clamp(Math.floor((t-at(e))*parseFloat(e.dataset.cps||24)),0,f.length);if(e._n!==n){e._n=n;e.textContent='';e.append(f.slice(0,n));const r=document.createElement('span');r.style.opacity=0;r.textContent=f.slice(n);e.append(r)}}
+  for(const b of BARS){const a=at(b); let w=parseFloat(b.dataset.w)*easeOut(clamp((t-a)/0.9,0,1));
+    if(b.dataset.at2&&PH[b.dataset.at2]){const a2=S(b.dataset.at2);w+= (parseFloat(b.dataset.w2)-parseFloat(b.dataset.w))*ease(clamp((t-a2)/Math.max(1,E(b.dataset.at2)-a2),0,1))}
+    b.style.width=w+'%'}
+  for(const e of ACT){const ids=e.dataset.act.split(',');if(!PH[ids[0]]||!PH[ids[ids.length-1]]){e.classList.remove('on');continue}const a=S(ids[0]),b=E(ids[ids.length-1]);const on=t>=a&&t<=b+0.2;e.classList.toggle('on',on);
+    if(on){const k=clamp((t-a)/0.5,0,1);const ring=5+14*Math.sin(Math.PI*k)*(1-k*0.3);e.style.setProperty('--ring',ring+'px');e.style.setProperty('--ringa',(0.18+0.25*Math.sin(Math.PI*k)).toFixed(3));
+      const pop=1+0.025*Math.sin(Math.PI*k); if(!EL.includes(e)) e.style.transform=((e.dataset.tf||'')+` scale(${pop})`).trim(); else if(k<1) e.style.transform+=` scale(${pop})`}
+    else if(!EL.includes(e)) e.style.transform=e.dataset.tf||''}
+  document.querySelectorAll('.blink').forEach(c=>c.style.opacity=(Math.floor(t*2)%2)?0.2:1);
+  const sb=document.getElementById('subBtn'); if(sb&&PH.o2){const t0=at(sb)+0.6; if(t>t0) sb.style.transform=`scale(${1+.05*Math.sin((t-t0)*9)*Math.exp(-(t-t0)*1.5)})`}
+  const st=document.getElementById('sect'); if(cur&&cur.id!=='intro'&&cur.id!=='outro'){const [n,...r]=cur.chapter.split(' ');st.innerHTML=`<b>${n}</b>&nbsp; ${r.join(' ')}`;const so=win(t,cur.start,cur.end-0.1,.3);st.style.opacity=so;st.style.transform=`translateX(-50%) translateY(${(1-so)*-30}px)`}else st.style.opacity=0;
+  return true;
+};
+</script>
+</body>
+</html>
