@@ -1,0 +1,44 @@
+i1	Hello friends! Many people think Claude AI is just a chatbot for asking questions. But you can get so much done with Claude that hours of work can take minutes.
+i2	In this video we go one by one through what Claude AI can do: writing, learning, translation, understanding photos and documents, Excel and data, coding, building apps, research and more.
+i3	With every job I will give you an easy example you can try today. Watch till the end, because I will also share some important cautions. Let's begin.
+wr1	The first and most common job is writing. Claude can write emails, letters, applications, resumes, social media posts and even video scripts for you.
+wr2	Just say who it is for, what you want to say and the tone. For example: write a polite email to my boss for two days of leave. In seconds the full email is ready.
+wr3	And not only new writing. Give it your own text and say: fix the grammar, make it shorter, or make it more professional. Claude is your personal editor too.
+dc1	The second job is understanding long documents. Upload a PDF, a Word file or a long report and ask for a summary.
+dc2	Say you have a fifty-page agreement. Ask what the payment terms are, or whether anything in it is risky for you. Claude reads the whole document and answers your question directly.
+dc3	You can also give several files and have them compared, like which of two quotations is cheaper and better. It saves a lot of reading time.
+ln1	The third job is study and learning. Claude is like a teacher who never gets tired, and you can ask as many questions as you want.
+ln2	For any hard topic you can say: explain it as if I am a class 10 student. Claude explains it step by step in simple language with examples.
+ln3	It can make a quiz from your notes, give practice questions for exams and help you prepare for interviews. It checks your answers and tells you where you went wrong.
+tr1	The fourth job is translation. Claude can translate between Hindi, English, Bengali and many other languages. It does not just swap words; it understands the meaning and tone.
+tr2	Write your message in Hindi and ask for professional English. Or ask for the meaning of an English letter in simple Hindi. Very useful if your English is weak.
+vs1	The fifth job is one few people know. Claude can also look at photos and screenshots and understand them. Upload any image and ask questions about it.
+vs2	For example, upload a photo of a bill and ask what the total is and which charge is the highest. Or give a photo of handwritten notes and ask for typed text.
+vs3	Charts, graphs, tables or a screenshot of an error: Claude can read them all. Just remember, Claude understands images, but creating photo-like pictures is not its main job.
+dt1	The sixth job is Excel and data. Upload your Excel or CSV file and say: analyze this month's sales and tell me which product sold the most.
+dt2	Claude reads the data, finds totals, averages and trends, and can make charts too. If you don't know an Excel formula, describe what you need and it writes and explains the formula.
+dt3	Claude can also create new files for you: Excel sheets, Word documents, PowerPoint presentations and PDFs that you can download directly.
+cd1	The seventh job is coding. Claude is considered very strong at coding. It can write code in Python, JavaScript, HTML and almost every popular language.
+cd2	If your code throws an error, paste the error message. Claude tells you where the mistake is, why it happens and how to fix it. You can also ask what someone else's code does.
+cd3	For developers there is a separate tool called Claude Code, which reads a whole project's files on your computer and writes and fixes code itself. We have made a full video on it.
+ar1	The eighth job is the most fun. Without learning to code, you can have Claude build small apps and tools. This feature is called Artifacts.
+ar2	Just write: build me an EMI calculator. Claude builds a working calculator right next to the chat, and you can use it there.
+ar3	The same way you can get games, quizzes, web pages, diagrams and dashboards. Don't like it? Say change the colour or add this button and it updates at once. Then you can share it with others.
+rs1	The ninth job is research. Claude can search the web, bring fresh information from the internet and give source links with the answer so you can check for yourself.
+rs2	For example, ask: which is the best phone in a budget of twenty thousand, compare and tell me. Claude reads several websites and prepares a clean comparison.
+rs3	For deep research there is a Research mode, where Claude works for several minutes, digs through many sources and builds a full report. Great for market research or a full study of a topic.
+pj1	The tenth job is organizing your work. Claude has a feature called Projects, where you keep all the chats, files and instructions for one job in one place.
+pj2	For example, make a project for your business and add your price list and company information. Now in every chat of that project Claude already knows it all, and you don't have to explain again.
+cn1	The eleventh job is connecting with other apps. With Connectors, Claude can connect to your Gmail, Google Calendar, Google Drive and many other tools.
+cn2	Then you can ask: what meetings do I have today, or summarize last week's important emails. Claude looks in those apps only with your permission.
+cn3	Claude now also works like an agent. You give one big task and it completes it on its own in many steps: reading files, building a report and showing you the result.
+bz1	The twelfth job: help in business. From a small shopkeeper to a big company, Claude can be very useful. Product descriptions, advertising lines and replies to customer messages can all be written.
+bz2	You can get drafts of business plans, proposals and quotations. Give meeting notes and get a summary and a to-do list. It works like an assistant.
+bz3	And in daily life too: a trip plan, a diet chart for the week, a budget, or a list of pros and cons before a big decision. Claude can do all of this.
+lm1	Now some important cautions. First, Claude can sometimes give wrong information. So always check important facts, numbers and dates yourself.
+lm2	Second, for big decisions about health, law and money, do take information from Claude, but take the final advice from an expert.
+lm3	Third, never put your passwords, OTPs or bank details into any AI chat. And the more clearly you write your question, the better the answer you get.
+rc1	So let's quickly recap. With Claude you can write, understand documents, study, translate and get photos read.
+rc2	Plus data analysis, coding, building apps, research, Projects, connections to other apps and lots of business work. It is not just a chatbot; it is a complete work partner.
+o1	Try one of these jobs on Claude today, and tell me in the comments which feature you found most useful.
+o2	If you liked this video, please like and share it, and subscribe to the Learn Vexa channel for more videos like this. Thank you!

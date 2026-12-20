@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter SemiBold,40,&H001B1E1F,&H001B1E1F,&HE6FFFFFF,&HE6FFFFFF,0,0,0,0,100,100,0,0,3,14,0,2,300,300,34,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:12.70,Cap,,0,0,0,,{\fad(80,80)}Hello friends! Many people think Claude AI is just a chatbot for asking questions. But you can get so much done with Claude that hours of work can take minutes.
+Dialogue: 0,0:00:12.65,0:00:25.72,Cap,,0,0,0,,{\fad(80,80)}In this video we go one by one through what Claude AI can do: writing, learning, translation, understanding photos and documents, Excel and data, coding, building apps, research and more.
+Dialogue: 0,0:00:25.67,0:00:37.91,Cap,,0,0,0,,{\fad(80,80)}With every job I will give you an easy example you can try today. Watch till the end, because I will also share some important cautions. Let's begin.
+Dialogue: 0,0:00:38.22,0:00:47.74,Cap,,0,0,0,,{\fad(80,80)}The first and most common job is writing. Claude can write emails, letters, applications, resumes, social media posts and even video scripts for you.
+Dialogue: 0,0:00:47.69,0:01:00.06,Cap,,0,0,0,,{\fad(80,80)}Just say who it is for, what you want to say and the tone. For example: write a polite email to my boss for two days of leave. In seconds the full email is ready.
+Dialogue: 0,0:01:00.01,0:01:11.17,Cap,,0,0,0,,{\fad(80,80)}And not only new writing. Give it your own text and say: fix the grammar, make it shorter, or make it more professional. Claude is your personal editor too.
+Dialogue: 0,0:01:11.47,0:01:20.68,Cap,,0,0,0,,{\fad(80,80)}The second job is understanding long documents. Upload a PDF, a Word file or a long report and ask for a summary.
+Dialogue: 0,0:01:20.63,0:01:32.51,Cap,,0,0,0,,{\fad(80,80)}Say you have a fifty-page agreement. Ask what the payment terms are, or whether anything in it is risky for you. Claude reads the whole document and answers your question directly.
+Dialogue: 0,0:01:32.46,0:01:40.11,Cap,,0,0,0,,{\fad(80,80)}You can also give several files and have them compared, like which of two quotations is cheaper and better. It saves a lot of reading time.
+Dialogue: 0,0:01:40.41,0:01:48.41,Cap,,0,0,0,,{\fad(80,80)}The third job is study and learning. Claude is like a teacher who never gets tired, and you can ask as many questions as you want.
+Dialogue: 0,0:01:48.36,0:01:58.06,Cap,,0,0,0,,{\fad(80,80)}For any hard topic you can say: explain it as if I am a class 10 student. Claude explains it step by step in simple language with examples.
+Dialogue: 0,0:01:58.01,0:02:08.49,Cap,,0,0,0,,{\fad(80,80)}It can make a quiz from your notes, give practice questions for exams and help you prepare for interviews. It checks your answers and tells you where you went wrong.
+Dialogue: 0,0:02:08.79,0:02:24.47,Cap,,0,0,0,,{\fad(80,80)}The fourth job is translation. Claude can translate between Hindi, English, Bengali and many other languages. It does not just swap words; it understands the meaning and tone.
+Dialogue: 0,0:02:24.42,0:02:37.21,Cap,,0,0,0,,{\fad(80,80)}Write your message in Hindi and ask for professional English. Or ask for the meaning of an English letter in simple Hindi. Very useful if your English is weak.
+Dialogue: 0,0:02:37.51,0:02:46.23,Cap,,0,0,0,,{\fad(80,80)}The fifth job is one few people know. Claude can also look at photos and screenshots and understand them. Upload any image and ask questions about it.
+Dialogue: 0,0:02:46.18,0:02:57.26,Cap,,0,0,0,,{\fad(80,80)}For example, upload a photo of a bill and ask what the total is and which charge is the highest. Or give a photo of handwritten notes and ask for typed text.
+Dialogue: 0,0:02:57.21,0:03:07.50,Cap,,0,0,0,,{\fad(80,80)}Charts, graphs, tables or a screenshot of an error: Claude can read them all. Just remember, Claude understands images, but creating photo-like pictures is not its main job.
+Dialogue: 0,0:03:07.79,0:03:17.97,Cap,,0,0,0,,{\fad(80,80)}The sixth job is Excel and data. Upload your Excel or CSV file and say: analyze this month's sales and tell me which product sold the most.
+Dialogue: 0,0:03:17.92,0:03:28.89,Cap,,0,0,0,,{\fad(80,80)}Claude reads the data, finds totals, averages and trends, and can make charts too. If you don't know an Excel formula, describe what you need and it writes and explains the formula.
+Dialogue: 0,0:03:28.84,0:03:38.85,Cap,,0,0,0,,{\fad(80,80)}Claude can also create new files for you: Excel sheets, Word documents, PowerPoint presentations and PDFs that you can download directly.
+Dialogue: 0,0:03:39.15,0:03:51.11,Cap,,0,0,0,,{\fad(80,80)}The seventh job is coding. Claude is considered very strong at coding. It can write code in Python, JavaScript, HTML and almost every popular language.
+Dialogue: 0,0:03:51.06,0:04:03.22,Cap,,0,0,0,,{\fad(80,80)}If your code throws an error, paste the error message. Claude tells you where the mistake is, why it happens and how to fix it. You can also ask what someone else's code does.
+Dialogue: 0,0:04:03.17,0:04:12.18,Cap,,0,0,0,,{\fad(80,80)}For developers there is a separate tool called Claude Code, which reads a whole project's files on your computer and writes and fixes code itself. We have made a full video on it.
+Dialogue: 0,0:04:12.48,0:04:21.78,Cap,,0,0,0,,{\fad(80,80)}The eighth job is the most fun. Without learning to code, you can have Claude build small apps and tools. This feature is called Artifacts.
+Dialogue: 0,0:04:21.73,0:04:30.09,Cap,,0,0,0,,{\fad(80,80)}Just write: build me an EMI calculator. Claude builds a working calculator right next to the chat, and you can use it there.
+Dialogue: 0,0:04:30.04,0:04:43.21,Cap,,0,0,0,,{\fad(80,80)}The same way you can get games, quizzes, web pages, diagrams and dashboards. Don't like it? Say change the colour or add this button and it updates at once. Then you can share it with others.
+Dialogue: 0,0:04:43.51,0:04:52.09,Cap,,0,0,0,,{\fad(80,80)}The ninth job is research. Claude can search the web, bring fresh information from the internet and give source links with the answer so you can check for yourself.
+Dialogue: 0,0:04:52.04,0:05:01.74,Cap,,0,0,0,,{\fad(80,80)}For example, ask: which is the best phone in a budget of twenty thousand, compare and tell me. Claude reads several websites and prepares a clean comparison.
+Dialogue: 0,0:05:01.69,0:05:13.09,Cap,,0,0,0,,{\fad(80,80)}For deep research there is a Research mode, where Claude works for several minutes, digs through many sources and builds a full report. Great for market research or a full study of a topic.
+Dialogue: 0,0:05:13.39,0:05:23.21,Cap,,0,0,0,,{\fad(80,80)}The tenth job is organizing your work. Claude has a feature called Projects, where you keep all the chats, files and instructions for one job in one place.
+Dialogue: 0,0:05:23.16,0:05:33.79,Cap,,0,0,0,,{\fad(80,80)}For example, make a project for your business and add your price list and company information. Now in every chat of that project Claude already knows it all, and you don't have to explain again.
+Dialogue: 0,0:05:34.09,0:05:42.79,Cap,,0,0,0,,{\fad(80,80)}The eleventh job is connecting with other apps. With Connectors, Claude can connect to your Gmail, Google Calendar, Google Drive and many other tools.
+Dialogue: 0,0:05:42.74,0:05:52.51,Cap,,0,0,0,,{\fad(80,80)}Then you can ask: what meetings do I have today, or summarize last week's important emails. Claude looks in those apps only with your permission.
+Dialogue: 0,0:05:52.46,0:06:03.22,Cap,,0,0,0,,{\fad(80,80)}Claude now also works like an agent. You give one big task and it completes it on its own in many steps: reading files, building a report and showing you the result.
+Dialogue: 0,0:06:03.52,0:06:15.99,Cap,,0,0,0,,{\fad(80,80)}The twelfth job: help in business. From a small shopkeeper to a big company, Claude can be very useful. Product descriptions, advertising lines and replies to customer messages can all be written.
+Dialogue: 0,0:06:15.94,0:06:25.23,Cap,,0,0,0,,{\fad(80,80)}You can get drafts of business plans, proposals and quotations. Give meeting notes and get a summary and a to-do list. It works like an assistant.
+Dialogue: 0,0:06:25.18,0:06:35.96,Cap,,0,0,0,,{\fad(80,80)}And in daily life too: a trip plan, a diet chart for the week, a budget, or a list of pros and cons before a big decision. Claude can do all of this.
+Dialogue: 0,0:06:36.26,0:06:47.21,Cap,,0,0,0,,{\fad(80,80)}Now some important cautions. First, Claude can sometimes give wrong information. So always check important facts, numbers and dates yourself.
+Dialogue: 0,0:06:47.16,0:06:54.58,Cap,,0,0,0,,{\fad(80,80)}Second, for big decisions about health, law and money, do take information from Claude, but take the final advice from an expert.
+Dialogue: 0,0:06:54.53,0:07:02.97,Cap,,0,0,0,,{\fad(80,80)}Third, never put your passwords, OTPs or bank details into any AI chat. And the more clearly you write your question, the better the answer you get.
+Dialogue: 0,0:07:03.27,0:07:12.36,Cap,,0,0,0,,{\fad(80,80)}So let's quickly recap. With Claude you can write, understand documents, study, translate and get photos read.
+Dialogue: 0,0:07:12.31,0:07:23.15,Cap,,0,0,0,,{\fad(80,80)}Plus data analysis, coding, building apps, research, Projects, connections to other apps and lots of business work. It is not just a chatbot; it is a complete work partner.
+Dialogue: 0,0:07:23.45,0:07:30.30,Cap,,0,0,0,,{\fad(80,80)}Try one of these jobs on Claude today, and tell me in the comments which feature you found most useful.
+Dialogue: 0,0:07:30.25,0:07:38.64,Cap,,0,0,0,,{\fad(80,80)}If you liked this video, please like and share it, and subscribe to the Learn Vexa channel for more videos like this. Thank you!
