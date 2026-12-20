@@ -428,7 +428,7 @@ function at(e){const id=e.dataset.at;const p=PH[id];if(!p)return 1e9;const sc=p.
 function centre(e){if(POS.has(e))return POS.get(e);let x=e.offsetWidth/2,y=e.offsetHeight/2,n=e;
   while(n&&n.id!=='stage'&&!n.classList.contains('scene')){x+=n.offsetLeft;y+=n.offsetTop;n=n.offsetParent}
   if(e.offsetWidth>0){POS.set(e,[x,y]);return [x,y]}return [960,540]}
-const KB=[[-22,-12,1.05],[20,-8,1.045],[-16,14,1.055],[18,12,1.05]]; // Ken Burns drift (px) + end scale per scene
+const KB=[[-12,-8,1.026],[12,-6,1.024],[-10,9,1.028],[11,8,1.026]]; // Ken Burns drift (px) + end scale per scene
 window.render=async function(t){
   // drifting colour blobs + floating dots
   const bl=document.querySelectorAll('.blob'); bl.forEach((b,i)=>{const sp=[0.07,0.05,0.06][i];
@@ -448,7 +448,7 @@ window.render=async function(t){
       let px=0,py=0,pz=0; for(const e of ACT){ if(!el.contains(e))continue; const ids=e.dataset.act.split(','); if(!PH[ids[0]]||!PH[ids[ids.length-1]])continue;const a=S(ids[0]),b=E(ids[ids.length-1]);
         if(t>=a&&t<=b+0.2){const w=easeOut(clamp((t-a)/0.8,0,1))*(1-easeOut(clamp((t-b-0.2+0.6)/0.6,0,1)));const [cx,cy]=centre(e);
           if(w>pz){pz=w;px=cx;py=cy}}}
-      if(pz>0){const z=0.035*pz;k*=1+z;tx+=(960-px)*z*0.6;ty+=(540-py)*z*0.6}
+      if(pz>0){const z=0.02*pz;k*=1+z;tx+=(960-px)*z*0.6;ty+=(540-py)*z*0.6}
       // entry: slide + scale + blur in; exit: scale up + blur out
       const ein=1-o; const dir=si%2?1:-1; const entering=t<s.start+0.5;
       const sx=entering?dir*70*ein:0, sc=entering?1-0.06*ein:1+0.05*ein;
