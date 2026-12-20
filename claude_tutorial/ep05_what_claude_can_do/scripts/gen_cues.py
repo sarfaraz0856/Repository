@@ -14,7 +14,8 @@ for m in re.finditer(r'<(?:div|span)[^>]*class="([^"]*)"[^>]*>', H):
     tag = m.group(0); cls = m.group(1)
     a = re.search(r'data-at="([^"]+)"', tag); off = re.search(r'data-off="([^"]+)"', tag)
     if a:
-        t = at(a.group(1), float(off.group(1)) if off else 0)
+        try: t = at(a.group(1), float(off.group(1)) if off else 0)
+        except ValueError: t = None   # offset computed in JS (demo edit)
         if t is not None:
             if 'card' in cls or 'node' in cls or 'ask' in cls or re.search(r'\bli\b', cls): pops.append(round(t, 3))
             elif 'chip' in cls or 'arrow' in cls or 'file' in cls: chips.append(round(t, 3))

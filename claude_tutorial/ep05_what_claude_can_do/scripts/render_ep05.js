@@ -6,7 +6,7 @@ const [tim, out, a3, a4] = process.argv.slice(2); const FPS = 30;
 (async () => {
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
-  await page.goto('file://' + path.resolve(__dirname, '../graphics/scenes_ep05.html'));
+  await page.goto('file://' + path.resolve(__dirname, '../graphics/' + (process.env.SCENES_HTML || 'scenes_ep05.html')));
   await page.evaluate(T => { window.TIM = T; window.init(); }, JSON.parse(fs.readFileSync(tim)));
   await page.evaluate(() => document.fonts.ready);
   if (out === '--stills') {
