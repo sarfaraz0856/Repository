@@ -1,0 +1,114 @@
+==================================================================
+ PF DOCUMENTS SIZE & FORMAT  -  YOUTUBE UPLOAD KIT  (Service Queries)
+==================================================================
+
+ Research kaise kiya (Dec 2026):
+ • Is topic par log sabse zyada ye search karte hain: "PF photo size",
+   "EPFO passport size photo 100kb", "e-nomination photo size",
+   "photo ko KB me kaise kare", "JPG to PDF", "PDF size kam kaise kare".
+ • Zyada-tar videos sirf ek tool dikhate hain. Hamare video ki khaas
+   baatein: (1) poori size-table ek jagah (photo, cheque, 15G, JD),
+   (2) ek hi free website par photo + compress + PDF, (3) 4 galtiyan
+   jinse claim reject hota hai. Inhi ko title/thumbnail mein use kiya hai.
+ • Size limits portal par badalti rehti hain - video aur description
+   dono mein "portal par likhi limit final hai" bola gaya hai.
+
+------------------------------------------------------------------
+ 1) TITLE  (3 options - test karne ke liye)
+------------------------------------------------------------------
+
+ TITLE 1  (thumbnail_1.jpg ke saath)  <-- isse shuru kijiye
+ PF Ke Liye Photo, Aadhaar, Cheque Ka Size Kitna Ho? Document Ready Karein 2 Minute Mein (FREE)
+
+ TITLE 2  (thumbnail_2.jpg ke saath)
+ PF Photo Size 100KB & PDF Size Kaise Kam Karein | EPFO Document Size, Format Full Guide 2026
+
+ TITLE 3  (thumbnail_3.jpg ke saath)
+ PF Upload Error "File Size Too Large"? Photo, Cheque, 15G PDF Sahi Size Mein Aise Banayein
+
+ Test kaise karein:
+ YouTube Studio > Video > "Test & compare" mein teeno thumbnail daal
+ dijiye. YouTube khud bata dega kaun sa sabse zyada click ho raha hai.
+ Test ke dauran title/thumbnail haath se mat badaliye.
+
+------------------------------------------------------------------
+ 2) DESCRIPTION  (poora copy-paste kijiye; {FULL_VIDEO_LINK} ki jagah
+    PF Advance wale video ka link daal dijiye)
+------------------------------------------------------------------
+
+PF ke liye photo ka size kitna hona chahiye? Aadhaar, cheque, Form 15G ka size aur format kya ho? Is video mein EPFO / PF portal ke sabhi documents ki size-table di gayi hai, aur ek FREE website (Pi7) par LIVE dikhaya gaya hai ki photo ko 3.5 x 4.5 cm aur 100 KB kaise karein, cheque / Aadhaar ki photo ko 300 KB kaise karein, photo se PDF kaise banayein aur badi PDF ko 1 MB se kam kaise karein.
+
+Is video mein aap jaanenge:
+✅ PF mein documents kahan lagte hain - KYC, e-Nomination, Claim, Joint Declaration
+✅ Photo ka size: JPG/PNG, 3.5 x 4.5 cm, max 100 KB (chehra saaf, kaan dikhein, saada background)
+✅ Cheque / Passbook photo: JPG, 100-500 KB
+✅ Form 15G / 15H: PDF, max 1 MB
+✅ Joint Declaration proof (Aadhaar, PAN, marksheet): sirf PDF, max 2 MB (kahin 250 KB)
+✅ Passport size photo online FREE kaise banayein
+✅ Photo ko 100 KB mein compress kaise karein
+✅ JPG se PDF kaise banayein (Aadhaar front + back ek PDF mein)
+✅ PDF ka size kaise kam karein (15 MB se 900 KB)
+✅ 4 galtiyan jinse document reject ho jata hai
+
+⏱️ TIMESTAMPS
+0:00 Intro
+0:23 PF mein documents kahan lagte hain
+0:48 Document Size & Format table
+1:34 Pi7 website (free, no login)
+1:55 Passport size photo 3.5 x 4.5 cm
+2:25 Photo ko 100 KB karna
+2:41 Cheque / Aadhaar photo compress (300 KB)
+3:13 Image to PDF (Aadhaar front + back)
+3:40 Compress PDF (Form 15G 15 MB se 900 KB)
+4:04 4 zaroori tips
+4:30 Outro
+
+🔗 Video mein dikhayi gayi FREE website (koi login nahi):
+Image tools (photo, compress, image to PDF): https://image.pi7.org
+PDF tools (compress PDF): https://pdf.pi7.org
+
+🔗 Official EPFO Member Portal:
+https://unifiedportal-mem.epfindia.gov.in/memberinterface/
+
+▶️ PF Advance online apply ka poora LIVE process (pichla video):
+{FULL_VIDEO_LINK}
+
+📌 Zaroori:
+• Portal par upload button ke paas jo size / format likha ho, wahi final hai - limits badalti rehti hain
+• File ka naam simple rakhein (aadhaar.pdf), space ya special character na ho
+• Original document ki photo lein, photocopy ki photo se bachein
+• Size kam karte waqt quality itni na giraayein ki likha padha na jaaye
+
+⚠️ Disclaimer: Video mein dikhaye gaye photo, Aadhaar, cheque aur Form 15G sirf SAMPLE / demo documents hain, asli nahi. Ye video sirf jaankari ke liye hai. Final niyam ke liye hamesha official EPFO portal dekhein.
+
+Koi bhi sawaal ho to comment mein likhiye - main har comment ka reply karta hoon.
+Channel ko SUBSCRIBE zaroor karein: Service Queries
+
+#PF #EPFO #PFPhotoSize #ServiceQueries #Pi7 #PassportSizePhoto #PDFCompress #EPFOKYC #ENomination
+
+------------------------------------------------------------------
+ 3) TAGS  (YouTube Studio > Tags box mein paste kijiye; comma se alag)
+------------------------------------------------------------------
+pf photo size,pf passport size photo,epfo photo size,pf document size,pf kyc document size,pf photo size kb,epfo photo size 100kb,e nomination photo size,pf nominee photo size,pf cheque photo size,cancelled cheque upload pf size,form 15g pdf size pf,joint declaration pdf size,photo size kaise kam kare,image compress 100kb,jpg to pdf kaise banaye,pdf size kaise kam kare,pdf compress 1mb,pi7 image tool,passport size photo 3.5x4.5,pf documents kaise ready kare,pf document upload error,epfo file size too large,pf kyc kaise kare,pf claim document,aadhaar pdf size,photo ko kb me kaise kare,पीएफ फोटो साइज,पीएफ डॉक्यूमेंट साइज,service queries
+
+
+------------------------------------------------------------------
+ 4) PINNED COMMENT  (upload ke baad khud comment karke pin kijiye)
+------------------------------------------------------------------
+📌 Short mein:
+Photo = JPG/PNG, 3.5x4.5 cm, max 100 KB
+Cheque/Passbook = JPG, 100-500 KB
+Form 15G/15H = PDF, max 1 MB
+Joint Declaration proof = PDF, max 2 MB (kahin 250 KB)
+Website: image.pi7.org (free, no login)
+Portal par jo limit likhi ho wahi final maaniye. Sawaal ho to reply mein poochiye 👇
+PF Advance apply ka full video: {FULL_VIDEO_LINK}
+
+------------------------------------------------------------------
+ 5) UPLOAD SETTINGS
+------------------------------------------------------------------
+ • Category: Education  |  Language: Hindi  |  Audience: Not made for kids
+ • Subtitles: Subtitles_Hindi.srt (Hindi) aur Subtitles_English.srt (English) dono upload kijiye
+ • Thumbnail: thumbnail_1.jpg se shuru kijiye (EPFO colours)
+ • End screen: last 15 sec mein PF Advance video + Subscribe button lagaiye
+ • Cards: 0:50 par PF Advance video ka card

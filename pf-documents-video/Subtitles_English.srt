@@ -1,0 +1,446 @@
+1
+00:00:00,250 --> 00:00:04,066
+You upload a photo, a cheque or any
+document on the PF portal,
+
+2
+00:00:04,086 --> 00:00:08,051
+and a red error appears: file size
+too large, or wrong format.
+
+3
+00:00:08,373 --> 00:00:12,085
+In today's video I will explain
+which documents PF needs,
+
+4
+00:00:12,105 --> 00:00:15,443
+and what size and format each
+document should be.
+
+5
+00:00:15,773 --> 00:00:19,160
+And using a free website, I will show
+live how to bring your photo,
+
+6
+00:00:19,180 --> 00:00:22,716
+Aadhaar, cheque and PDF to the right
+size. So watch the full video.
+
+7
+00:00:23,040 --> 00:00:26,269
+First, understand where
+documents are used in PF.
+
+8
+00:00:26,607 --> 00:00:31,076
+First, KYC: linking Aadhaar, PAN
+and bank account to your PF.
+
+9
+00:00:31,407 --> 00:00:32,349
+Second, e-Nomination,
+
+10
+00:00:32,369 --> 00:00:34,882
+where your photo and the
+nominee's photo are needed.
+
+11
+00:00:35,207 --> 00:00:36,020
+Third, claims,
+
+12
+00:00:36,040 --> 00:00:40,337
+where sometimes a cheque or passbook
+photo and Form 15G are asked for.
+
+13
+00:00:40,673 --> 00:00:44,432
+And fourth, Joint Declaration, for
+correcting name or date of birth,
+
+14
+00:00:44,452 --> 00:00:48,138
+where proofs like Aadhaar, PAN or
+marksheet are uploaded as PDF.
+
+15
+00:00:48,473 --> 00:00:51,652
+Now the most important part: what
+size each document should be.
+
+16
+00:00:51,672 --> 00:00:53,275
+Look at this table carefully.
+
+17
+00:00:53,607 --> 00:00:56,163
+For Aadhaar and PAN, no file
+is uploaded in KYC.
+
+18
+00:00:56,183 --> 00:00:57,559
+You only enter the number,
+
+19
+00:00:57,579 --> 00:01:01,360
+and it is verified directly with the
+Aadhaar and Income Tax systems.
+
+20
+00:01:01,673 --> 00:01:07,598
+Profile and nominee photo: JPG or
+PNG, 3.5 by 4.5 centimetres,
+
+21
+00:01:07,618 --> 00:01:09,569
+and at most 100 KB.
+
+22
+00:01:09,907 --> 00:01:13,661
+The face should be clear, both ears
+visible, plain background,
+
+23
+00:01:13,681 --> 00:01:16,002
+and better without glasses or a cap.
+
+24
+00:01:16,340 --> 00:01:20,500
+Cheque or passbook photo: JPG, keep
+it between 100 and 500 KB.
+
+25
+00:01:20,840 --> 00:01:24,261
+Form 15G or 15H: PDF, up to 1 MB.
+
+26
+00:01:24,607 --> 00:01:28,562
+And Joint Declaration proofs: PDF
+only, each file up to 2 MB.
+
+27
+00:01:28,582 --> 00:01:30,647
+Some places have a 250 KB limit,
+
+28
+00:01:30,667 --> 00:01:34,186
+so whatever limit is written on
+the portal is final.
+
+29
+00:01:34,507 --> 00:01:37,627
+Now let's see how to make
+files of this size.
+
+30
+00:01:37,647 --> 00:01:40,488
+For this I use a free website called Pi7.
+
+31
+00:01:40,508 --> 00:01:43,081
+Its link is in the description too.
+
+32
+00:01:43,407 --> 00:01:48,218
+No login, no payment, and it works the
+same way in a mobile browser.
+
+33
+00:01:48,540 --> 00:01:52,787
+Look at the top menu: Compress Image,
+Resize, Passport Size Photo,
+
+34
+00:01:52,807 --> 00:01:55,524
+and the PDF tools too, all in one place.
+
+35
+00:01:55,840 --> 00:01:58,612
+Photo first. Click Passport
+Size Photo at the top,
+
+36
+00:01:58,632 --> 00:02:00,996
+and choose your photo with Select Image.
+
+37
+00:02:01,340 --> 00:02:06,156
+Here you choose the size. The first
+India option, 3.5 by 4.5 cm,
+
+38
+00:02:06,176 --> 00:02:08,724
+is already selected. Click Next.
+
+39
+00:02:09,040 --> 00:02:14,076
+Now set the photo in this frame so the face is in the
+centre with a little space above the head.
+
+40
+00:02:14,096 --> 00:02:15,437
+Then click Save & Next.
+
+41
+00:02:15,773 --> 00:02:19,048
+Leave the background as
+Original, and click Download.
+
+42
+00:02:19,373 --> 00:02:22,285
+Here, under the Online Submission
+photo, click Download.
+
+43
+00:02:22,305 --> 00:02:24,844
+Your photo is ready in the
+correct dimensions.
+
+44
+00:02:25,173 --> 00:02:27,430
+Now this photo must be
+brought under 100 KB.
+
+45
+00:02:27,450 --> 00:02:30,427
+Go to Compress Image at the top,
+and select this photo.
+
+46
+00:02:30,773 --> 00:02:34,909
+100 KB is already written in the size
+box, so click Compress directly.
+
+47
+00:02:35,240 --> 00:02:38,787
+See, the photo is now under 100
+KB. Click Download Image,
+
+48
+00:02:38,807 --> 00:02:41,378
+and upload this photo on the PF portal.
+
+49
+00:02:41,707 --> 00:02:45,094
+Now a cheque, passbook or Aadhaar
+photo. Again in Compress Image,
+
+50
+00:02:45,114 --> 00:02:46,083
+select the file.
+
+51
+00:02:46,407 --> 00:02:48,502
+Look here, the file is more than 3 MB,
+
+52
+00:02:48,522 --> 00:02:50,489
+which the portal will not accept.
+
+53
+00:02:50,807 --> 00:02:55,253
+In the size box, type how many KB you
+need. For a cheque we type 300,
+
+54
+00:02:55,273 --> 00:02:58,834
+so it stays between 100 and
+500. Then click Compress.
+
+55
+00:02:59,173 --> 00:03:02,823
+The file is ready in a few seconds.
+The new size is shown here.
+
+56
+00:03:02,843 --> 00:03:04,429
+Now click Download Image.
+
+57
+00:03:04,773 --> 00:03:06,250
+Remember: when taking the photo,
+
+58
+00:03:06,270 --> 00:03:08,681
+the whole document should be in
+the frame, straight,
+
+59
+00:03:08,701 --> 00:03:11,347
+and the name and account number
+must be clearly readable.
+
+60
+00:03:11,367 --> 00:03:13,367
+A blurry photo can get a claim rejected.
+
+61
+00:03:13,707 --> 00:03:15,739
+Now if the portal asks for a PDF,
+
+62
+00:03:15,759 --> 00:03:18,290
+like Aadhaar or PAN in Joint Declaration,
+
+63
+00:03:18,310 --> 00:03:22,794
+the photo has to be made into a PDF. In
+PDF Tools, go to Image to PDF.
+
+64
+00:03:23,140 --> 00:03:26,258
+Select both the front and back
+photos of the Aadhaar.
+
+65
+00:03:26,278 --> 00:03:27,947
+Both will go into one PDF.
+
+66
+00:03:28,273 --> 00:03:29,515
+Tick this box below,
+
+67
+00:03:29,535 --> 00:03:32,921
+and in the size enter the limit
+written on the portal,
+
+68
+00:03:32,941 --> 00:03:35,973
+for example 500 KB. Then
+click Convert To PDF.
+
+69
+00:03:36,307 --> 00:03:40,248
+The PDF is ready and within the
+size limit. Download it.
+
+70
+00:03:40,573 --> 00:03:42,422
+And if you already have a PDF,
+
+71
+00:03:42,442 --> 00:03:45,100
+like a scanned Form 15G
+that is very large,
+
+72
+00:03:45,120 --> 00:03:46,932
+open the Compress PDF tool.
+
+73
+00:03:47,273 --> 00:03:50,672
+Now select your file. See,
+this file is 15 MB,
+
+74
+00:03:50,692 --> 00:03:52,829
+and the limit is only 1 MB.
+
+75
+00:03:53,173 --> 00:03:57,349
+In target size, type a little
+under 1 MB, like 900 KB,
+
+76
+00:03:57,369 --> 00:03:59,286
+and click Compress PDF.
+
+77
+00:03:59,607 --> 00:04:03,266
+In a few seconds the PDF is smaller,
+and still clearly readable.
+
+78
+00:04:03,286 --> 00:04:04,105
+Download it.
+
+79
+00:04:04,440 --> 00:04:06,285
+Finally, four important tips. First,
+
+80
+00:04:06,305 --> 00:04:09,912
+read the size and format written near
+the upload button on the portal,
+
+81
+00:04:09,932 --> 00:04:11,876
+because these limits keep changing.
+
+82
+00:04:12,207 --> 00:04:15,043
+Second, keep the file name
+simple, like aadhaar.pdf.
+
+83
+00:04:15,063 --> 00:04:17,610
+No spaces or special
+characters in the name.
+
+84
+00:04:17,940 --> 00:04:20,677
+Third, always photograph the
+original document,
+
+85
+00:04:20,697 --> 00:04:23,877
+avoid photos of photocopies,
+and keep good lighting.
+
+86
+00:04:24,207 --> 00:04:25,619
+And fourth, while reducing size,
+
+87
+00:04:25,639 --> 00:04:28,572
+do not lower the quality so much that
+the text becomes unreadable.
+
+88
+00:04:28,592 --> 00:04:30,288
+Do not make it smaller than needed.
+
+89
+00:04:30,607 --> 00:04:33,945
+So this is how you can prepare all
+your PF documents at home,
+
+90
+00:04:33,965 --> 00:04:35,526
+in exactly the right size.
+
+91
+00:04:35,840 --> 00:04:40,851
+I showed the complete live process of applying for
+PF Advance online in my previous video.
+
+92
+00:04:40,871 --> 00:04:42,734
+Its link is in the description.
+
+93
+00:04:43,073 --> 00:04:45,621
+If you have any query, write
+it in the comments.
+
+94
+00:04:45,641 --> 00:04:47,965
+I will definitely reply to every comment.
+
+95
+00:04:48,307 --> 00:04:50,770
+If the video was useful,
+like and share it,
+
+96
+00:04:50,790 --> 00:04:53,542
+and do subscribe to the
+Service Queries channel.
+
+97
+00:04:53,562 --> 00:04:55,828
+See you in the next video, thank you!
