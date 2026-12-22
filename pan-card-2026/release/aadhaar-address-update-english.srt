@@ -1,0 +1,292 @@
+1
+00:00:00,318 --> 00:00:02,455
+Want to change the address
+on your Aadhaar card?
+
+2
+00:00:02,495 --> 00:00:04,315
+You can now do it online from your phone.
+
+3
+00:00:04,736 --> 00:00:09,204
+Watch the whole process, step by
+step, in UIDAI's Aadhaar App.
+
+4
+00:00:09,625 --> 00:00:12,645
+I will also cover the fee, the time
+it takes and how to check the status.
+
+5
+00:00:13,066 --> 00:00:16,216
+One thing first: these screens are
+drawn only to explain the steps.
+
+6
+00:00:16,638 --> 00:00:19,065
+In the real app, the options
+may look a little different.
+
+7
+00:00:20,105 --> 00:00:22,341
+Before you start, keep four things ready.
+
+8
+00:00:22,763 --> 00:00:28,265
+One, the Aadhaar App on your phone. It is
+on both the Play Store and the App Store.
+
+9
+00:00:28,686 --> 00:00:32,084
+Two, the mobile number
+registered with your Aadhaar.
+
+10
+00:00:32,505 --> 00:00:37,992
+Three, a document for the new
+address, as a JPG, PNG or PDF file.
+
+11
+00:00:38,414 --> 00:00:43,038
+The document should be in your own name,
+and the scan should be clear and in colour.
+
+12
+00:00:43,460 --> 00:00:47,224
+And four, the fee of 75
+rupees, which is paid online.
+
+13
+00:00:48,264 --> 00:00:51,942
+Now open the Aadhaar App and
+log in with your 6-digit PIN.
+
+14
+00:00:52,364 --> 00:00:54,542
+After logging in, go to Services.
+
+15
+00:00:54,964 --> 00:00:58,089
+Select the Address Update option here.
+
+16
+00:00:58,511 --> 00:01:01,707
+There are two ways to update the
+address: with your own document,
+
+17
+00:01:01,747 --> 00:01:03,399
+or with a family member's Aadhaar.
+
+18
+00:01:03,821 --> 00:01:06,154
+Let us look at the
+own-document option first.
+
+19
+00:01:07,194 --> 00:01:09,969
+First, upload your address document.
+
+20
+00:01:10,391 --> 00:01:14,633
+Then fill in the new address, exactly
+as it is written in the document.
+
+21
+00:01:15,055 --> 00:01:18,094
+Next comes the preview, in English
+and in the local language.
+
+22
+00:01:18,515 --> 00:01:23,204
+Read the preview carefully. Check the
+spelling, the house number and the PIN code.
+
+23
+00:01:23,625 --> 00:01:26,383
+If you spot a mistake, correct
+it before you go ahead.
+
+24
+00:01:27,423 --> 00:01:32,095
+Now comes Face Authentication,
+a verification with your face.
+
+25
+00:01:32,517 --> 00:01:34,638
+After that, pay the fee of 75 rupees.
+
+26
+00:01:35,060 --> 00:01:38,293
+Once the request is submitted,
+download the acknowledgement slip.
+
+27
+00:01:38,715 --> 00:01:42,365
+The slip carries the SRN number,
+which is used to track the request.
+
+28
+00:01:42,787 --> 00:01:45,134
+Keep this number safe,
+you will need it later.
+
+29
+00:01:46,174 --> 00:01:49,365
+Now the second option: address update
+with a family member's Aadhaar.
+
+30
+00:01:49,786 --> 00:01:51,584
+It is also called the
+Head of Family method.
+
+31
+00:01:52,005 --> 00:01:56,556
+Enter the family member's Aadhaar number
+and select your relation with them.
+
+32
+00:01:56,978 --> 00:02:00,760
+Then complete Face Authentication
+and pay 75 rupees.
+
+33
+00:02:01,182 --> 00:02:04,025
+The request now goes
+to that family member.
+
+34
+00:02:04,447 --> 00:02:08,782
+In their own Aadhaar App they go to
+Services, then Family Member Request.
+
+35
+00:02:09,204 --> 00:02:13,337
+There they enter the SRN and approve.
+Only then does the request move ahead.
+
+36
+00:02:14,377 --> 00:02:16,463
+Now, what happens after the request.
+
+37
+00:02:16,885 --> 00:02:22,088
+UIDAI's site says an address
+update can take up to 30 days.
+
+38
+00:02:22,510 --> 00:02:26,105
+To see the status, the site has
+a Check Update Status option.
+
+39
+00:02:26,526 --> 00:02:28,659
+That is where your SRN number is used.
+
+40
+00:02:29,081 --> 00:02:32,288
+Once the address is updated, the new
+address shows in the Aadhaar App.
+
+41
+00:02:32,710 --> 00:02:38,065
+UIDAI also states that submitting a
+request does not guarantee the update.
+
+42
+00:02:39,105 --> 00:02:42,468
+The same address update is also
+available on the myAadhaar portal.
+
+43
+00:02:42,890 --> 00:02:46,277
+For the portal too, your mobile number
+must be registered with Aadhaar.
+
+44
+00:02:46,699 --> 00:02:51,269
+The app updates only two things:
+the mobile number and the address.
+
+45
+00:02:51,691 --> 00:02:55,975
+Name, gender, email and date of
+birth cannot be updated in the app.
+
+46
+00:02:56,397 --> 00:03:00,316
+For photo, fingerprints and iris you
+have to visit an Aadhaar Seva Kendra.
+
+47
+00:03:01,356 --> 00:03:03,849
+Now the questions people ask the most.
+
+48
+00:03:04,271 --> 00:03:07,858
+What is the fee? An address update
+through the Aadhaar App costs 75 rupees.
+
+49
+00:03:08,280 --> 00:03:11,154
+How long does it take? The
+site says up to 30 days.
+
+50
+00:03:11,575 --> 00:03:16,408
+No document in your own name? Use
+the family member's Aadhaar option.
+
+51
+00:03:16,830 --> 00:03:19,512
+Using a different mobile
+number in the app?
+
+52
+00:03:19,552 --> 00:03:22,170
+Then there is an OTP verification as well.
+
+53
+00:03:22,592 --> 00:03:26,513
+How do you track the request? With the
+SRN number on the acknowledgement slip.
+
+54
+00:03:26,935 --> 00:03:33,176
+Need help? Call UIDAI's
+toll-free number, 1947.
+
+55
+00:03:34,216 --> 00:03:36,304
+So, in short, the whole process once more.
+
+56
+00:03:36,725 --> 00:03:41,348
+Log in to the Aadhaar App with your PIN
+and select Address Update under Services.
+
+57
+00:03:41,770 --> 00:03:46,285
+Upload the document, fill in the
+new address and check the preview.
+
+58
+00:03:46,707 --> 00:03:51,765
+Complete Face Authentication, pay
+75 rupees and download the slip.
+
+59
+00:03:52,186 --> 00:03:56,244
+And remember, never share
+your OTP or PIN with anyone.
+
+60
+00:03:56,665 --> 00:03:58,948
+If you liked the video, like and share it,
+
+61
+00:03:58,988 --> 00:04:02,045
+and subscribe to the Service
+Queries channel. Thank you!
+
