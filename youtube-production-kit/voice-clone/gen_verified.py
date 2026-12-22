@@ -3,6 +3,7 @@ Every comma-chunk is transcribed right after it is generated (Whisper forced to 
   - babble before the first / after the last matching word is cut off at the pause,
   - a take with a wrong, missing or extra word in the middle is thrown away and re-generated with another seed.
 usage: gen_verified.py --ref voice_reference.wav --text lines.txt --out dir [--tries 5]
+Re-running the same command resumes: a line whose wav and report entry already exist is skipped.
 lines.txt: "<line number>|<text in Devanagari>" per line  ->  dir/line_NNN.wav (48 kHz mono) + dir/report.json"""
 import argparse, os, re, sys, json, difflib, subprocess, tempfile
 import numpy as np, torch, torchaudio as ta, librosa
@@ -136,9 +137,16 @@ def trim(wv, thr=10 ** (-45 / 20)):
 
 
 report = {}
+rp = os.path.join(a.out, 'report.json')
+if os.path.exists(rp):
+    try: report = {int(k): v for k, v in json.load(open(rp)).items()}
+    except Exception: report = {}
 rows = [l.rstrip("\n").split("|", 1) for l in open(a.text, encoding='utf-8') if l.strip()]
 for num, line in rows:
-    n = int(num); pieces = []; rep = []
+    n = int(num)
+    if os.path.exists(os.path.join(a.out, f'line_{n:03d}.wav')) and n in report:
+        print(n, "SKIP (already done)", flush=True); continue      # resume after an interruption
+    pieces = []; rep = []
     for ci, c in enumerate(chunks(line)):
         best = None
         for k in range(a.tries):
