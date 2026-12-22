@@ -25,7 +25,7 @@ Y = (255, 214, 0); W = (255, 255, 255); RED = (214, 30, 30)
 G = (255, 205, 80)
 O = (255, 120, 20)
 # A: the 10:02 blast – text left
-im = base('k_KF2.png', 1.25, 1.25, shift=200, side='left', dark=0.75).convert('RGB')
+im = base('k_KE3a.png', 2.0, 1.25, shift=-160, side='left', dark=0.6).convert('RGB')
 text(im, (55, 50), 'KRAKATOA', ImageFont.truetype(IN + 'InterDisplay-Black.otf', 150), O, 8)
 text(im, (55, 235), 'इतिहास की', ImageFont.truetype(HI, 100), W, 7)
 text(im, (55, 360), 'सबसे ऊँची आवाज़', ImageFont.truetype(HI, 104), Y, 7)

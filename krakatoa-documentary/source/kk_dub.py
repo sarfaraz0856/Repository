@@ -79,7 +79,7 @@ def pc(im, t, fi):
         yc = SY1 - 24
         od.polygon([(SX0 + 26, yc - 10), (SX0 + 26, yc + 10), (SX0 + 42, yc)], fill=(255, 255, 255, A))
         od.polygon([(SX0 + 64, yc - 5), (SX0 + 71, yc - 5), (SX0 + 79, yc - 11), (SX0 + 79, yc + 11), (SX0 + 71, yc + 5), (SX0 + 64, yc + 5)], fill=(255, 255, 255, A))
-        od.text((SX0 + 100, yc), f'0:{34 + int(t):02d} / 19:04', font=f(IN + 'Inter-Medium.otf', 18), fill=(255, 255, 255, A), anchor='lm')
+        od.text((SX0 + 100, yc), f'{(58 + int(t)) // 60}:{(58 + int(t)) % 60:02d} / 18:57', font=f(IN + 'Inter-Medium.otf', 18), fill=(255, 255, 255, A), anchor='lm')
         rr(od, (SX1 - 132, yc - 10, SX1 - 104, yc + 10), 3, outline=(255, 255, 255, A), width=2); od.text((SX1 - 118, yc), 'CC', font=f(IN + 'Inter-Bold.otf', 11), fill=(255, 255, 255, A), anchor='mm')
         for (x0, y0, dx, dy) in [(SX1 - 46, yc - 10, 1, 1), (SX1 - 22, yc - 10, -1, 1), (SX1 - 46, yc + 10, 1, -1), (SX1 - 22, yc + 10, -1, -1)]:
             od.line((x0, y0, x0 + 7 * dx, y0), fill=(255, 255, 255, A), width=3); od.line((x0, y0, x0, y0 + 7 * dy), fill=(255, 255, 255, A), width=3)
@@ -143,7 +143,7 @@ def phone(im, t, fi):
     d.text((PX0 + 34, PY0 + 23), '9:41', font=f(IN + 'Inter-SemiBold.otf', 15), fill='white', anchor='lm')
     fr = Image.open(f'{D}/src/{src[fi % len(src)]}').convert('RGB').resize((PX1 - PX0, VY1 - VY0), Image.LANCZOS); im.paste(fr, (PX0, VY0))
     d.text((PX0 + 16, VY1 + 30), 'Krakatoa 1883 | Hindi Documentary', font=f(IN + 'Inter-SemiBold.otf', 17), fill='white', anchor='lm')
-    d.text((PX0 + 16, VY1 + 56), 'Itihaas Ke Saaye  •  19:04', font=f(IN + 'Inter-Regular.otf', 14), fill=(170, 170, 170), anchor='lm')
+    d.text((PX0 + 16, VY1 + 56), 'Itihaas Ke Saaye  •  18:57', font=f(IN + 'Inter-Regular.otf', 14), fill=(170, 170, 170), anchor='lm')
     for i, w in enumerate([300, 250, 320, 200, 280]):
         rr(d, (PX0 + 16, VY1 + 100 + i * 70, PX0 + 16 + 110, VY1 + 100 + i * 70 + 58), 8, fill=(40, 40, 40))
         rr(d, (PX0 + 140, VY1 + 108 + i * 70, PX0 + 140 + w * 0.65, VY1 + 120 + i * 70), 5, fill=(48, 48, 48))

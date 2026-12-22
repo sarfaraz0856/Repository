@@ -32,7 +32,7 @@ TH = {
  'Tamil':   ('கிரகட்டோவா', 'வரலாற்றின்', 'மிகப் பெரிய சத்தம்', 'முழு ஆவணப்படம்  |  1883', FD + 'NotoSansTamil-Black.ttf', FD + 'NotoSansTamil-Bold.ttf', 76, 'left'),
 }
 for lang, (t1, t2, t3, bx, f1, f2, sz, side) in TH.items():
-    im = base('k_KF2.png', 1.25, 1.25, shift=200, side='left', dark=0.8).convert('RGB')
+    im = base('k_KE3a.png', 2.0, 1.25, shift=-160, side='left', dark=0.6).convert('RGB')
     if side == 'right': im = im.transpose(Image.FLIP_LEFT_RIGHT)
     x, an = (55, 'la') if side == 'left' else (1225, 'ra')
     big = 150 if lang in ('English', 'Spanish') else int(sz * 1.35)
