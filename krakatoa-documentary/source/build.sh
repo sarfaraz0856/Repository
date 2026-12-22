@@ -20,5 +20,5 @@ for lg in "$@"; do
   fi
   cp $K/README.txt $B/
   (cd $Z && zip -q -0 -r Krakatoa-0$n-$L.zip Krakatoa-0$n-$L)
-  ls -la --block-size=K $Z/Krakatoa-0$n-$L.zip; ls -la --block-size=K $B
+  ls -la --block-size=K $Z/Krakatoa-0$n-$L.zip; unzip -l $Z/Krakatoa-0$n-$L.zip | tail -n +4; rm -rf $B
 done
