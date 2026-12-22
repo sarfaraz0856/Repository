@@ -6,7 +6,7 @@ FAQ and the Enrolment & Update page - read on 22 December 2026. UIDAI's site did
 the build server, so the video has NO recording of the real site or app: the steps are shown on drawn demo
 screens that carry a 'DEMO' tag."""
 from common import AI, UPLOAD_BASE
-NAME = "AADHAAR ADDRESS UPDATE ONLINE (AADHAAR APP)"; NAME_EN = "Aadhaar Address Update Online"; LENGTH = "@LENGTH@"
+NAME = "AADHAAR ADDRESS UPDATE ONLINE (AADHAAR APP)"; NAME_EN = "Aadhaar Address Update Online"; LENGTH = "4:03"
 THUMB_FILE = "aadhaar-address-update-thumbnail-{i}.jpg"
 SUB = "रिसर्च: सर्च पैटर्न + UIDAI के ऑफिशियल पेज, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -55,7 +55,16 @@ LINKS = ["UIDAI (official site): https://uidai.gov.in/",
          "UIDAI toll-free number: 1947 | Email: help@uidai.gov.in"]
 RELATED = ["PAN Card address change video: [yahan iska link dalein]",
            "PAN Aadhaar link video: [yahan iska link dalein]"]
-CHAP = []  # @CHAP@
+CHAP = [("0:00", "Aadhaar mein address change karna hai?"),
+        ("0:19", "Shuru karne se pehle char cheezein"),
+        ("0:47", "Login, Services aur Address Update"),
+        ("1:06", "Document upload, naya address, preview"),
+        ("1:27", "Face Authentication, Rs 75 fee aur slip (SRN)"),
+        ("1:45", "Family member ke Aadhaar se (Head of Family)"),
+        ("2:14", "Request ke baad: time aur status"),
+        ("2:38", "myAadhaar portal, aur app se kya update hota hai"),
+        ("3:01", "Common queries"),
+        ("3:33", "Short mein poora process")]
 STEPS_HEAD = "Steps (Aadhaar App)"; STEPS_NUM = True
 STEPS = ["Aadhaar App open karein aur 6-digit PIN se login karein",
          "Services mein jaayein",
