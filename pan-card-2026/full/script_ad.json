@@ -1,0 +1,401 @@
+[
+ [
+  "XA",
+  "आधार कार्ड में एड्रेस चेंज करना है? ये काम अब मोबाइल से ऑनलाइन हो जाता है।",
+  "Aadhaar card mein address change karna hai? Ye kaam ab mobile se online ho jaata hai.",
+  "Want to change the address on your Aadhaar card? You can now do it online from your phone.",
+  "voice_adf/line_001.wav"
+ ],
+ [
+  "XA",
+  "यू आई डी ए आई के आधार ऐप से, पूरा प्रोसेस स्टेप बाय स्टेप देखिए।",
+  "UIDAI ke Aadhaar App se, poora process step by step dekhiye.",
+  "Watch the whole process, step by step, in UIDAI's Aadhaar App.",
+  "voice_adf/line_002.wav"
+ ],
+ [
+  "XA",
+  "साथ में फीस, टाइम, और स्टेटस चेक करना भी बताऊंगा।",
+  "Saath mein fees, time, aur status check karna bhi bataunga.",
+  "I will also cover the fee, the time it takes and how to check the status.",
+  "voice_adf/line_003.wav"
+ ],
+ [
+  "XA",
+  "पहले एक बात बता दूं, ये स्क्रीन समझाने के लिए बनाई गई हैं।",
+  "Pehle ek baat bata doon, ye screen samjhane ke liye banayi gayi hain.",
+  "One thing first: these screens are drawn only to explain the steps.",
+  "voice_adf/line_004.wav"
+ ],
+ [
+  "XA",
+  "असली ऐप में, ऑप्शन थोड़े अलग दिख सकते हैं।",
+  "Asli app mein, option thode alag dikh sakte hain.",
+  "In the real app, the options may look a little different.",
+  "voice_adf/line_005.wav"
+ ],
+ [
+  "XB",
+  "शुरू करने से पहले, चार चीज़ें रेडी रखिए।",
+  "Shuru karne se pehle, chaar cheezein ready rakhiye.",
+  "Before you start, keep four things ready.",
+  "voice_adf/line_006.wav"
+ ],
+ [
+  "XB",
+  "एक, फोन में आधार ऐप होना चाहिए। ये प्ले स्टोर और ऐप स्टोर दोनों पर मिलता है।",
+  "Ek, phone mein Aadhaar App hona chahiye. Ye Play Store aur App Store dono par milta hai.",
+  "One, the Aadhaar App on your phone. It is on both the Play Store and the App Store.",
+  "voice_adf/line_007.wav"
+ ],
+ [
+  "XB",
+  "दो, वो मोबाइल नंबर, जो आधार में रजिस्टर्ड है।",
+  "Do, wo mobile number, jo Aadhaar mein registered hai.",
+  "Two, the mobile number registered with your Aadhaar.",
+  "voice_adf/line_008.wav"
+ ],
+ [
+  "XB",
+  "तीन, नए एड्रेस का डॉक्यूमेंट। ये जे पी जी, पी एन जी या पी डी एफ में होना चाहिए।",
+  "Teen, naye address ka document. Ye JPG, PNG ya PDF mein hona chahiye.",
+  "Three, a document for the new address, as a JPG, PNG or PDF file.",
+  "voice_adf/line_009.wav"
+ ],
+ [
+  "XB",
+  "डॉक्यूमेंट आपके अपने नाम का हो, और उसका स्कैन क्लियर और कलर्ड हो।",
+  "Document aapke apne naam ka ho, aur uska scan clear aur coloured ho.",
+  "The document should be in your own name, and the scan should be clear and in colour.",
+  "voice_adf/line_010.wav"
+ ],
+ [
+  "XB",
+  "और चार, पचहत्तर रुपये की फीस, जो ऑनलाइन पे होती है।",
+  "Aur chaar, pachhattar rupaye ki fees, jo online pay hoti hai.",
+  "And four, the fee of 75 rupees, which is paid online.",
+  "voice_adf/line_011.wav"
+ ],
+ [
+  "XC",
+  "अब आधार ऐप ओपन कीजिए, और छह डिजिट के पिन से लॉगिन कीजिए।",
+  "Ab Aadhaar App open kijiye, aur chhah digit ke PIN se login kijiye.",
+  "Now open the Aadhaar App and log in with your 6-digit PIN.",
+  "voice_adf/line_012.wav"
+ ],
+ [
+  "XC",
+  "लॉगिन के बाद, सर्विसेज़ में जाइए।",
+  "Login ke baad, Services mein jaiye.",
+  "After logging in, go to Services.",
+  "voice_adf/line_013.wav"
+ ],
+ [
+  "XC",
+  "यहां एड्रेस अपडेट का ऑप्शन सेलेक्ट कीजिए।",
+  "Yahan Address Update ka option select kijiye.",
+  "Select the Address Update option here.",
+  "voice_adf/line_014.wav"
+ ],
+ [
+  "XC",
+  "एड्रेस अपडेट के दो ऑप्शन हैं। अपने डॉक्यूमेंट से, या फैमिली मेंबर के आधार से।",
+  "Address update ke do option hain. Apne document se, ya family member ke Aadhaar se.",
+  "There are two ways to update the address: with your own document, or with a family member's Aadhaar.",
+  "voice_adf/line_015.wav"
+ ],
+ [
+  "XC",
+  "पहले अपने डॉक्यूमेंट वाला ऑप्शन देखते हैं।",
+  "Pehle apne document wala option dekhte hain.",
+  "Let us look at the own-document option first.",
+  "voice_adf/line_016.wav"
+ ],
+ [
+  "XD",
+  "सबसे पहले, अपना एड्रेस वाला डॉक्यूमेंट अपलोड कीजिए।",
+  "Sabse pehle, apna address wala document upload kijiye.",
+  "First, upload your address document.",
+  "voice_adf/line_017.wav"
+ ],
+ [
+  "XD",
+  "फिर नया एड्रेस भरिए। एड्रेस बिल्कुल वैसा ही लिखिए, जैसा डॉक्यूमेंट में है।",
+  "Phir naya address bhariye. Address bilkul waisa hi likhiye, jaisa document mein hai.",
+  "Then fill in the new address, exactly as it is written in the document.",
+  "voice_adf/line_018.wav"
+ ],
+ [
+  "XD",
+  "फिर प्रिव्यू आता है, इंग्लिश और लोकल लैंग्वेज दोनों में।",
+  "Phir preview aata hai, English aur local language dono mein.",
+  "Next comes the preview, in English and in the local language.",
+  "voice_adf/line_019.wav"
+ ],
+ [
+  "XD",
+  "प्रिव्यू ध्यान से पढ़िए। स्पेलिंग, हाउस नंबर और पिन कोड, सब चेक कीजिए।",
+  "Preview dhyaan se padhiye. Spelling, house number aur PIN code, sab check kijiye.",
+  "Read the preview carefully. Check the spelling, the house number and the PIN code.",
+  "voice_adf/line_020.wav"
+ ],
+ [
+  "XD",
+  "कोई मिस्टेक दिखे, तो आगे बढ़ने से पहले ठीक कर लीजिए।",
+  "Koi mistake dikhe, to aage badhne se pehle theek kar lijiye.",
+  "If you spot a mistake, correct it before you go ahead.",
+  "voice_adf/line_021.wav"
+ ],
+ [
+  "XE",
+  "अब फेस ऑथेंटिकेशन होता है। यानी आपके चेहरे से वेरिफिकेशन।",
+  "Ab Face Authentication hota hai. Yaani aapke chehre se verification.",
+  "Now comes Face Authentication, a verification with your face.",
+  "voice_adf/line_022.wav"
+ ],
+ [
+  "XE",
+  "इसके बाद, पचहत्तर रुपये की फीस पे कीजिए।",
+  "Iske baad, pachhattar rupaye ki fees pay kijiye.",
+  "After that, pay the fee of 75 rupees.",
+  "voice_adf/line_023.wav"
+ ],
+ [
+  "XE",
+  "रिक्वेस्ट सबमिट होने पर, एक्नॉलेजमेंट स्लिप डाउनलोड कीजिए।",
+  "Request submit hone par, acknowledgement slip download kijiye.",
+  "Once the request is submitted, download the acknowledgement slip.",
+  "voice_adf/line_024.wav"
+ ],
+ [
+  "XE",
+  "इस स्लिप में एस आर एन नंबर होता है। इसी से रिक्वेस्ट ट्रैक होती है।",
+  "Is slip mein SRN number hota hai. Isi se request track hoti hai.",
+  "The slip carries the SRN number, which is used to track the request.",
+  "voice_adf/line_025.wav"
+ ],
+ [
+  "XE",
+  "ये नंबर संभाल कर रखिए, आगे काम आएगा।",
+  "Ye number sambhal kar rakhiye, aage kaam aayega.",
+  "Keep this number safe, you will need it later.",
+  "voice_adf/line_026.wav"
+ ],
+ [
+  "XF",
+  "अब दूसरा ऑप्शन देखिए। फैमिली मेंबर के आधार से एड्रेस अपडेट।",
+  "Ab doosra option dekhiye. Family member ke Aadhaar se address update.",
+  "Now the second option: address update with a family member's Aadhaar.",
+  "voice_adf/line_027.wav"
+ ],
+ [
+  "XF",
+  "इसे हेड ऑफ फैमिली मेथड भी कहते हैं।",
+  "Ise Head of Family method bhi kehte hain.",
+  "It is also called the Head of Family method.",
+  "voice_adf/line_028.wav"
+ ],
+ [
+  "XF",
+  "इसमें फैमिली मेंबर का आधार नंबर डालिए, और उनसे अपना रिलेशन सेलेक्ट कीजिए।",
+  "Ismein family member ka Aadhaar number daaliye, aur unse apna relation select kijiye.",
+  "Enter the family member's Aadhaar number and select your relation with them.",
+  "voice_adf/line_029.wav"
+ ],
+ [
+  "XF",
+  "फिर फेस ऑथेंटिकेशन कीजिए, और पचहत्तर रुपये पे कीजिए।",
+  "Phir Face Authentication kijiye, aur pachhattar rupaye pay kijiye.",
+  "Then complete Face Authentication and pay 75 rupees.",
+  "voice_adf/line_030.wav"
+ ],
+ [
+  "XF",
+  "अब ये रिक्वेस्ट, उस फैमिली मेंबर के पास जाती है।",
+  "Ab ye request, us family member ke paas jaati hai.",
+  "The request now goes to that family member.",
+  "voice_adf/line_031.wav"
+ ],
+ [
+  "XF",
+  "उन्हें अपने आधार ऐप में, सर्विसेज़ में, फैमिली मेंबर रिक्वेस्ट में जाना है।",
+  "Unhein apne Aadhaar App mein, Services mein, Family Member Request mein jaana hai.",
+  "In their own Aadhaar App they go to Services, then Family Member Request.",
+  "voice_adf/line_032.wav"
+ ],
+ [
+  "XF",
+  "वहां एस आर एन डालकर, अप्रूव करना है। तभी रिक्वेस्ट आगे बढ़ती है।",
+  "Wahan SRN daalkar, approve karna hai. Tabhi request aage badhti hai.",
+  "There they enter the SRN and approve. Only then does the request move ahead.",
+  "voice_adf/line_033.wav"
+ ],
+ [
+  "XG",
+  "अब बात करते हैं, रिक्वेस्ट के बाद क्या होता है।",
+  "Ab baat karte hain, request ke baad kya hota hai.",
+  "Now, what happens after the request.",
+  "voice_adf/line_034.wav"
+ ],
+ [
+  "XG",
+  "यू आई डी ए आई की साइट पर लिखा है, एड्रेस अपडेट में तीस दिन तक लग सकते हैं।",
+  "UIDAI ki site par likha hai, address update mein tees din tak lag sakte hain.",
+  "UIDAI's site says an address update can take up to 30 days.",
+  "voice_adf/line_035.wav"
+ ],
+ [
+  "XG",
+  "स्टेटस देखना हो, तो साइट पर चेक अपडेट स्टेटस का ऑप्शन है।",
+  "Status dekhna ho, to site par Check Update Status ka option hai.",
+  "To see the status, the site has a Check Update Status option.",
+  "voice_adf/line_036.wav"
+ ],
+ [
+  "XG",
+  "वहां अपना एस आर एन नंबर काम आता है।",
+  "Wahan apna SRN number kaam aata hai.",
+  "That is where your SRN number is used.",
+  "voice_adf/line_037.wav"
+ ],
+ [
+  "XG",
+  "अपडेट होने के बाद, नया एड्रेस आधार ऐप में दिखने लगता है।",
+  "Update hone ke baad, naya address Aadhaar App mein dikhne lagta hai.",
+  "Once the address is updated, the new address shows in the Aadhaar App.",
+  "voice_adf/line_038.wav"
+ ],
+ [
+  "XG",
+  "यू आई डी ए आई ने ये भी लिखा है, रिक्वेस्ट डालने से अपडेट की गारंटी नहीं होती।",
+  "UIDAI ne ye bhi likha hai, request daalne se update ki guarantee nahin hoti.",
+  "UIDAI also states that submitting a request does not guarantee the update.",
+  "voice_adf/line_039.wav"
+ ],
+ [
+  "XH",
+  "यही एड्रेस अपडेट, माय आधार पोर्टल पर भी होता है।",
+  "Yahi address update, myAadhaar portal par bhi hota hai.",
+  "The same address update is also available on the myAadhaar portal.",
+  "voice_adf/line_040.wav"
+ ],
+ [
+  "XH",
+  "पोर्टल के लिए भी, मोबाइल नंबर आधार में रजिस्टर्ड होना चाहिए।",
+  "Portal ke liye bhi, mobile number Aadhaar mein registered hona chahiye.",
+  "For the portal too, your mobile number must be registered with Aadhaar.",
+  "voice_adf/line_041.wav"
+ ],
+ [
+  "XH",
+  "ऐप से बस दो चीज़ें अपडेट होती हैं। मोबाइल नंबर, और एड्रेस।",
+  "App se bas do cheezein update hoti hain. Mobile number, aur address.",
+  "The app updates only two things: the mobile number and the address.",
+  "voice_adf/line_042.wav"
+ ],
+ [
+  "XH",
+  "नाम, जेंडर, ईमेल और डेट ऑफ बर्थ, ऐप से अपडेट नहीं होते।",
+  "Naam, gender, email aur date of birth, app se update nahin hote.",
+  "Name, gender, email and date of birth cannot be updated in the app.",
+  "voice_adf/line_043.wav"
+ ],
+ [
+  "XH",
+  "फोटो, फिंगरप्रिंट और आइरिस के लिए, आधार सेवा केंद्र जाना होता है।",
+  "Photo, fingerprint aur iris ke liye, Aadhaar Seva Kendra jaana hota hai.",
+  "For photo, fingerprints and iris you have to visit an Aadhaar Seva Kendra.",
+  "voice_adf/line_044.wav"
+ ],
+ [
+  "XI",
+  "अब वो सवाल, जो लोग सबसे ज़्यादा पूछते हैं।",
+  "Ab wo sawaal, jo log sabse zyada poochhte hain.",
+  "Now the questions people ask the most.",
+  "voice_adf/line_045.wav"
+ ],
+ [
+  "XI",
+  "फीस कितनी है? ऐप से एड्रेस अपडेट की फीस पचहत्तर रुपये है।",
+  "Fees kitni hai? App se address update ki fees pachhattar rupaye hai.",
+  "What is the fee? An address update through the Aadhaar App costs 75 rupees.",
+  "voice_adf/line_046.wav"
+ ],
+ [
+  "XI",
+  "कितना टाइम लगता है? साइट पर लिखा है, तीस दिन तक।",
+  "Kitna time lagta hai? Site par likha hai, tees din tak.",
+  "How long does it take? The site says up to 30 days.",
+  "voice_adf/line_047.wav"
+ ],
+ [
+  "XI",
+  "अपने नाम का डॉक्यूमेंट नहीं है, तो? फैमिली मेंबर के आधार वाला ऑप्शन यूज़ कीजिए।",
+  "Apne naam ka document nahin hai, to? Family member ke Aadhaar wala option use kijiye.",
+  "No document in your own name? Use the family member's Aadhaar option.",
+  "voice_adf/line_048.wav"
+ ],
+ [
+  "XI",
+  "ऐप में लॉगिन वाला नंबर अलग है, तो? तब ओ टी पी से वेरिफिकेशन भी होता है।",
+  "App mein login wala number alag hai, to? Tab OTP se verification bhi hota hai.",
+  "Using a different mobile number in the app? Then there is an OTP verification as well.",
+  "voice_adf/line_049.wav"
+ ],
+ [
+  "XI",
+  "रिक्वेस्ट ट्रैक कैसे करें? एक्नॉलेजमेंट स्लिप के एस आर एन नंबर से।",
+  "Request track kaise karein? Acknowledgement slip ke SRN number se.",
+  "How do you track the request? With the SRN number on the acknowledgement slip.",
+  "voice_adf/line_050.wav"
+ ],
+ [
+  "XI",
+  "हेल्प चाहिए, तो? यू आई डी ए आई के टोल फ्री नंबर, वन नाइन फोर सेवन पर कॉल कीजिए।",
+  "Help chahiye, to? UIDAI ke toll free number, one nine four seven par call kijiye.",
+  "Need help? Call UIDAI's toll-free number, 1947.",
+  "voice_adf/line_051.wav"
+ ],
+ [
+  "XJ",
+  "तो शॉर्ट में, पूरा प्रोसेस एक बार फिर।",
+  "To short mein, poora process ek baar phir.",
+  "So, in short, the whole process once more.",
+  "voice_adf/line_052.wav"
+ ],
+ [
+  "XJ",
+  "आधार ऐप में पिन से लॉगिन कीजिए, सर्विसेज़ में एड्रेस अपडेट सेलेक्ट कीजिए।",
+  "Aadhaar App mein PIN se login kijiye, Services mein Address Update select kijiye.",
+  "Log in to the Aadhaar App with your PIN and select Address Update under Services.",
+  "voice_adf/line_053.wav"
+ ],
+ [
+  "XJ",
+  "डॉक्यूमेंट अपलोड कीजिए, नया एड्रेस भरिए, और प्रिव्यू चेक कीजिए।",
+  "Document upload kijiye, naya address bhariye, aur preview check kijiye.",
+  "Upload the document, fill in the new address and check the preview.",
+  "voice_adf/line_054.wav"
+ ],
+ [
+  "XJ",
+  "फेस ऑथेंटिकेशन कीजिए, पचहत्तर रुपये पे कीजिए, और स्लिप डाउनलोड कर लीजिए।",
+  "Face Authentication kijiye, pachhattar rupaye pay kijiye, aur slip download kar lijiye.",
+  "Complete Face Authentication, pay 75 rupees and download the slip.",
+  "voice_adf/line_055.wav"
+ ],
+ [
+  "XJ",
+  "और याद रखिए, ओ टी पी और पिन, किसी के साथ शेयर नहीं करने हैं।",
+  "Aur yaad rakhiye, OTP aur PIN, kisi ke saath share nahin karne hain.",
+  "And remember, never share your OTP or PIN with anyone.",
+  "voice_adf/line_056.wav"
+ ],
+ [
+  "XJ",
+  "वीडियो अच्छा लगा हो, तो लाइक और शेयर कीजिए, और सर्विस क्वेरीज़ चैनल को सब्सक्राइब कीजिए। थैंक यू!",
+  "Video achchha laga ho, to like aur share kijiye, aur Service Queries channel ko subscribe kijiye. Thank you!",
+  "If you liked the video, like and share it, and subscribe to the Service Queries channel. Thank you!",
+  "voice_adf/line_057.wav"
+ ]
+]
