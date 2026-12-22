@@ -1,0 +1,450 @@
+1
+00:00:00,250 --> 00:00:03,930
+When you withdraw your PF money, if you
+do not attach this one form,
+
+2
+00:00:03,950 --> 00:00:06,746
+10% tax can be deducted
+straight from your money.
+
+3
+00:00:07,073 --> 00:00:11,794
+Earlier, Form 15G was filled for
+this. But from 1 April 2026,
+
+4
+00:00:11,814 --> 00:00:14,820
+a new form has replaced it: Form 121.
+
+5
+00:00:15,140 --> 00:00:18,432
+In today's video, I will fill
+this new form line by line,
+
+6
+00:00:18,452 --> 00:00:20,989
+and tell you who can fill
+it and who cannot.
+
+7
+00:00:21,009 --> 00:00:22,998
+So watch the video till the end.
+
+8
+00:00:23,340 --> 00:00:25,917
+First, understand when tax
+is deducted on PF.
+
+9
+00:00:26,240 --> 00:00:28,608
+If your service is less than 5 years,
+
+10
+00:00:28,628 --> 00:00:33,148
+and you are withdrawing Rs 50,000 or
+more, then 10% TDS is deducted.
+
+11
+00:00:33,473 --> 00:00:36,180
+And if your PAN card is not
+linked to your PF account,
+
+12
+00:00:36,200 --> 00:00:37,643
+even more tax is deducted.
+
+13
+00:00:37,973 --> 00:00:40,040
+But if your service is 5 years or more,
+
+14
+00:00:40,060 --> 00:00:43,090
+or the amount is less than Rs
+50,000, no tax is deducted,
+
+15
+00:00:43,110 --> 00:00:45,648
+and you do not need to fill
+this form at all.
+
+16
+00:00:45,973 --> 00:00:49,303
+Now understand who can fill this
+form. It has three conditions.
+
+17
+00:00:49,640 --> 00:00:53,089
+First, you must be a resident of India,
+and you must have a PAN card.
+
+18
+00:00:53,407 --> 00:00:55,536
+Second, even after adding the PF amount,
+
+19
+00:00:55,556 --> 00:00:58,963
+the tax on your total income for
+the whole year must be zero.
+
+20
+00:00:59,307 --> 00:01:01,543
+And third, if your age is below 60 years,
+
+21
+00:01:01,563 --> 00:01:04,735
+this PF amount should not be more
+than the tax-free limit.
+
+22
+00:01:04,755 --> 00:01:07,416
+In the new tax regime this
+limit is Rs 4 lakh.
+
+23
+00:01:07,740 --> 00:01:08,201
+Remember,
+
+24
+00:01:08,221 --> 00:01:11,731
+filling this form with wrong
+information can lead to legal action.
+
+25
+00:01:11,751 --> 00:01:14,181
+So fill it only if you
+meet the conditions.
+
+26
+00:01:14,507 --> 00:01:17,605
+Now let us look at the form. This is
+an Income Tax Department form,
+
+27
+00:01:17,625 --> 00:01:19,803
+and the download link is in
+the description.
+
+28
+00:01:20,140 --> 00:01:24,082
+It has two parts, Part A and Part B.
+You have to fill only Part A.
+
+29
+00:01:24,102 --> 00:01:26,873
+Part B is filled by EPFO,
+so leave it blank.
+
+30
+00:01:27,207 --> 00:01:30,603
+Take a printout of the form, and fill
+it with a blue or black pen,
+
+31
+00:01:30,623 --> 00:01:32,048
+in clear capital letters.
+
+32
+00:01:32,373 --> 00:01:36,611
+At number 1, write your full name,
+exactly as it is on your PAN card.
+
+33
+00:01:36,631 --> 00:01:38,365
+Do not write a short name.
+
+34
+00:01:38,707 --> 00:01:42,096
+At number 2, write your full address,
+with house number, street,
+
+35
+00:01:42,116 --> 00:01:44,323
+locality, district, state and PIN code.
+
+36
+00:01:44,640 --> 00:01:47,584
+At number 3, write your PAN number.
+This is the most important one,
+
+37
+00:01:47,604 --> 00:01:49,548
+the form will not be accepted without it.
+
+38
+00:01:49,873 --> 00:01:53,513
+At number 4, in Status, write
+Individual. And at number 5,
+
+39
+00:01:53,533 --> 00:01:54,609
+write Resident.
+
+40
+00:01:54,940 --> 00:01:58,616
+5(a) asks whether your age is 60
+years or more. If it is less,
+
+41
+00:01:58,636 --> 00:02:01,091
+write No, and if it is more, write Yes.
+
+42
+00:02:01,407 --> 00:02:04,908
+At number 6 and 7, write your
+email ID and mobile number.
+
+43
+00:02:04,928 --> 00:02:06,727
+In country code, write +91.
+
+44
+00:02:07,040 --> 00:02:09,994
+At number 8, you have to
+write the Tax Year.
+
+45
+00:02:10,014 --> 00:02:14,253
+If you are withdrawing money between
+April 2026 and March 2027,
+
+46
+00:02:14,273 --> 00:02:15,350
+write 2026-27.
+
+47
+00:02:15,673 --> 00:02:19,868
+Now comes the income section.
+Most mistakes happen here,
+
+48
+00:02:19,888 --> 00:02:21,448
+so watch carefully.
+
+49
+00:02:21,773 --> 00:02:24,234
+At number 9, you have to write
+the nature of income.
+
+50
+00:02:24,254 --> 00:02:25,855
+Here write PF Withdrawal, that is,
+
+51
+00:02:25,875 --> 00:02:28,104
+the amount received from
+the Provident Fund.
+
+52
+00:02:28,440 --> 00:02:31,921
+At number 10, write the amount you
+are withdrawing from PF.
+
+53
+00:02:31,941 --> 00:02:33,702
+For example here, Rs 1,80,000.
+
+54
+00:02:33,722 --> 00:02:36,582
+You will find this amount in
+your PF passbook.
+
+55
+00:02:36,907 --> 00:02:41,140
+Number 11 asks whether you have given
+this form anywhere else this year,
+
+56
+00:02:41,160 --> 00:02:45,248
+for example in a bank for an FD. If
+not, write zero in both places.
+
+57
+00:02:45,573 --> 00:02:49,327
+At number 12, write the total of the
+amounts at number 10 and 11.
+
+58
+00:02:49,347 --> 00:02:51,626
+Here it will be the same Rs 1,80,000.
+
+59
+00:02:51,940 --> 00:02:55,711
+At number 13, write your estimated
+total income for the whole year,
+
+60
+00:02:55,731 --> 00:02:59,333
+that is salary, interest and this PF
+amount, all added together.
+
+61
+00:02:59,353 --> 00:03:01,181
+For example here, Rs 3,80,000.
+
+62
+00:03:01,507 --> 00:03:02,153
+At number 14,
+
+63
+00:03:02,173 --> 00:03:05,586
+write the details of your income tax
+returns of the last two years.
+
+64
+00:03:05,606 --> 00:03:08,451
+If you have not filed a return,
+write Not Filed here.
+
+65
+00:03:08,773 --> 00:03:10,025
+Now in the declaration below,
+
+66
+00:03:10,045 --> 00:03:12,261
+write your name and PAN number
+in the blank spaces.
+
+67
+00:03:12,281 --> 00:03:14,867
+And on the next page, write the
+Tax Year in both places.
+
+68
+00:03:15,207 --> 00:03:17,865
+Then write the place and date,
+and put your signature.
+
+69
+00:03:17,885 --> 00:03:20,048
+Also write your name below the signature.
+
+70
+00:03:20,373 --> 00:03:22,808
+Below this is Part B. Do not
+write anything in it.
+
+71
+00:03:23,140 --> 00:03:25,849
+Now, how to submit it. Scan
+the filled form,
+
+72
+00:03:25,869 --> 00:03:28,667
+or take a clear photo of
+it and make a PDF.
+
+73
+00:03:29,007 --> 00:03:30,624
+Keep the PDF size below 1 MB.
+
+74
+00:03:30,644 --> 00:03:35,424
+I have shown how to make a PDF from a photo and
+reduce its size in my previous video.
+
+75
+00:03:35,444 --> 00:03:37,324
+Its link is in the description.
+
+76
+00:03:37,640 --> 00:03:41,026
+Then, while filling the online
+claim on the PF portal,
+
+77
+00:03:41,046 --> 00:03:44,306
+wherever it asks you to upload
+Form 15G or Form 121,
+
+78
+00:03:44,326 --> 00:03:45,843
+upload this PDF there.
+
+79
+00:03:46,173 --> 00:03:47,965
+Finally, four important points.
+
+80
+00:03:48,307 --> 00:03:50,693
+First, this form only stops TDS
+from being deducted.
+
+81
+00:03:50,713 --> 00:03:52,221
+If tax is payable on your income,
+
+82
+00:03:52,241 --> 00:03:54,454
+you will still have to pay
+it in your return.
+
+83
+00:03:54,773 --> 00:03:58,869
+Second, your PAN card must be linked
+in the KYC of your PF account.
+
+84
+00:03:59,207 --> 00:04:01,942
+Third, this form has to be filled
+fresh in every tax year.
+
+85
+00:04:01,962 --> 00:04:04,847
+And it has to be given separately
+for the bank and for PF.
+
+86
+00:04:05,173 --> 00:04:08,193
+And fourth, even if TDS has been
+deducted, do not worry.
+
+87
+00:04:08,213 --> 00:04:11,438
+You can get it refunded by filing
+your income tax return.
+
+88
+00:04:11,773 --> 00:04:14,326
+So in this way, by filling
+the new Form 121,
+
+89
+00:04:14,346 --> 00:04:16,581
+you can save the TDS deducted on PF.
+
+90
+00:04:16,907 --> 00:04:19,701
+The video on getting PF documents
+ready in the right size,
+
+91
+00:04:19,721 --> 00:04:21,690
+and the video on applying for PF Advance,
+
+92
+00:04:21,710 --> 00:04:23,489
+both links are in the description.
+
+93
+00:04:23,807 --> 00:04:26,412
+If you have any query, please
+write it in the comments.
+
+94
+00:04:26,432 --> 00:04:28,518
+I will definitely reply to every comment.
+
+95
+00:04:28,840 --> 00:04:31,699
+If you found the video useful,
+please like and share it,
+
+96
+00:04:31,719 --> 00:04:34,168
+and do subscribe to the
+Service Queries channel.
+
+97
+00:04:34,188 --> 00:04:36,220
+See you in the next video. Thank you.

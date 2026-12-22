@@ -1,0 +1,44 @@
+When you withdraw your PF money, if you do not attach this one form, 10% tax can be deducted straight from your money.
+Earlier, Form 15G was filled for this. But from 1 April 2026, a new form has replaced it: Form 121.
+In today's video, I will fill this new form line by line, and tell you who can fill it and who cannot. So watch the video till the end.
+First, understand when tax is deducted on PF.
+If your service is less than 5 years, and you are withdrawing Rs 50,000 or more, then 10% TDS is deducted.
+And if your PAN card is not linked to your PF account, even more tax is deducted.
+But if your service is 5 years or more, or the amount is less than Rs 50,000, no tax is deducted, and you do not need to fill this form at all.
+Now understand who can fill this form. It has three conditions.
+First, you must be a resident of India, and you must have a PAN card.
+Second, even after adding the PF amount, the tax on your total income for the whole year must be zero.
+And third, if your age is below 60 years, this PF amount should not be more than the tax-free limit. In the new tax regime this limit is Rs 4 lakh.
+Remember, filling this form with wrong information can lead to legal action. So fill it only if you meet the conditions.
+Now let us look at the form. This is an Income Tax Department form, and the download link is in the description.
+It has two parts, Part A and Part B. You have to fill only Part A. Part B is filled by EPFO, so leave it blank.
+Take a printout of the form, and fill it with a blue or black pen, in clear capital letters.
+At number 1, write your full name, exactly as it is on your PAN card. Do not write a short name.
+At number 2, write your full address, with house number, street, locality, district, state and PIN code.
+At number 3, write your PAN number. This is the most important one, the form will not be accepted without it.
+At number 4, in Status, write Individual. And at number 5, write Resident.
+5(a) asks whether your age is 60 years or more. If it is less, write No, and if it is more, write Yes.
+At number 6 and 7, write your email ID and mobile number. In country code, write +91.
+At number 8, you have to write the Tax Year. If you are withdrawing money between April 2026 and March 2027, write 2026-27.
+Now comes the income section. Most mistakes happen here, so watch carefully.
+At number 9, you have to write the nature of income. Here write PF Withdrawal, that is, the amount received from the Provident Fund.
+At number 10, write the amount you are withdrawing from PF. For example here, Rs 1,80,000. You will find this amount in your PF passbook.
+Number 11 asks whether you have given this form anywhere else this year, for example in a bank for an FD. If not, write zero in both places.
+At number 12, write the total of the amounts at number 10 and 11. Here it will be the same Rs 1,80,000.
+At number 13, write your estimated total income for the whole year, that is salary, interest and this PF amount, all added together. For example here, Rs 3,80,000.
+At number 14, write the details of your income tax returns of the last two years. If you have not filed a return, write Not Filed here.
+Now in the declaration below, write your name and PAN number in the blank spaces. And on the next page, write the Tax Year in both places.
+Then write the place and date, and put your signature. Also write your name below the signature.
+Below this is Part B. Do not write anything in it.
+Now, how to submit it. Scan the filled form, or take a clear photo of it and make a PDF.
+Keep the PDF size below 1 MB. I have shown how to make a PDF from a photo and reduce its size in my previous video. Its link is in the description.
+Then, while filling the online claim on the PF portal, wherever it asks you to upload Form 15G or Form 121, upload this PDF there.
+Finally, four important points.
+First, this form only stops TDS from being deducted. If tax is payable on your income, you will still have to pay it in your return.
+Second, your PAN card must be linked in the KYC of your PF account.
+Third, this form has to be filled fresh in every tax year. And it has to be given separately for the bank and for PF.
+And fourth, even if TDS has been deducted, do not worry. You can get it refunded by filing your income tax return.
+So in this way, by filling the new Form 121, you can save the TDS deducted on PF.
+The video on getting PF documents ready in the right size, and the video on applying for PF Advance, both links are in the description.
+If you have any query, please write it in the comments. I will definitely reply to every comment.
+If you found the video useful, please like and share it, and do subscribe to the Service Queries channel. See you in the next video. Thank you.
