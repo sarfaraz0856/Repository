@@ -1,9 +1,9 @@
-You upload a photo, a cheque or any document on the PF portal, and a red error appears: file size too large, or wrong format.
+You upload a photo, a cheque or any document on the PF portal, and a red error shows on the screen: file size too large, or wrong format.
 In today's video I will explain which documents PF needs, and what size and format each document should be.
 And using a free website, I will show live how to bring your photo, Aadhaar, cheque and PDF to the right size. So watch the full video.
 First, understand where documents are used in PF.
 First, KYC: linking Aadhaar, PAN and bank account to your PF.
-Second, e-Nomination, where your photo and the nominee's photo are needed.
+Second, adding a nominee, that is e-Nomination, where your photo and the nominee's photo are needed.
 Third, claims, where sometimes a cheque or passbook photo and Form 15G are asked for.
 And fourth, Joint Declaration, for correcting name or date of birth, where proofs like Aadhaar, PAN or marksheet are uploaded as PDF.
 Now the most important part: what size each document should be. Look at this table carefully.
@@ -17,7 +17,7 @@ Now let's see how to make files of this size. For this I use a free website call
 No login, no payment, and it works the same way in a mobile browser.
 Look at the top menu: Compress Image, Resize, Passport Size Photo, and the PDF tools too, all in one place.
 Photo first. Click Passport Size Photo at the top, and choose your photo with Select Image.
-Here you choose the size. The first India option, 3.5 by 4.5 cm, is already selected. Click Next.
+Here you choose the size. The first India box, 3.5 by 4.5 cm, is already selected. Click Next below.
 Now set the photo in this frame so the face is in the centre with a little space above the head. Then click Save & Next.
 Leave the background as Original, and click Download.
 Here, under the Online Submission photo, click Download. Your photo is ready in the correct dimensions.
@@ -26,19 +26,19 @@ Now this photo must be brought under 100 KB. Go to Compress Image at the top, an
 See, the photo is now under 100 KB. Click Download Image, and upload this photo on the PF portal.
 Now a cheque, passbook or Aadhaar photo. Again in Compress Image, select the file.
 Look here, the file is more than 3 MB, which the portal will not accept.
-In the size box, type how many KB you need. For a cheque we type 300, so it stays between 100 and 500. Then click Compress.
+In the size box, type how many KB you need. For a cheque we type 300, so it stays between 100 and 500. Then click the Compress button.
 The file is ready in a few seconds. The new size is shown here. Now click Download Image.
 Remember: when taking the photo, the whole document should be in the frame, straight, and the name and account number must be clearly readable. A blurry photo can get a claim rejected.
 Now if the portal asks for a PDF, like Aadhaar or PAN in Joint Declaration, the photo has to be made into a PDF. In PDF Tools, go to Image to PDF.
 Select both the front and back photos of the Aadhaar. Both will go into one PDF.
-Tick this box below, and in the size enter the limit written on the portal, for example 500 KB. Then click Convert To PDF.
+Tick this box below, and in the size enter the limit written on the portal, for example 500 KB. Then click the blue button below.
 The PDF is ready and within the size limit. Download it.
 And if you already have a PDF, like a scanned Form 15G that is very large, open the Compress PDF tool.
 Now select your file. See, this file is 15 MB, and the limit is only 1 MB.
 In target size, type a little under 1 MB, like 900 KB, and click Compress PDF.
 In a few seconds the PDF is smaller, and still clearly readable. Download it.
 Finally, four important tips. First, read the size and format written near the upload button on the portal, because these limits keep changing.
-Second, keep the file name simple, like aadhaar.pdf. No spaces or special characters in the name.
+Second, keep the file name simple, like aadhaar.pdf. Do not keep spaces or symbols in the name.
 Third, always photograph the original document, avoid photos of photocopies, and keep good lighting.
 And fourth, while reducing size, do not lower the quality so much that the text becomes unreadable. Do not make it smaller than needed.
 So this is how you can prepare all your PF documents at home, in exactly the right size.

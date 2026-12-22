@@ -53,15 +53,15 @@ Is video mein aap jaanenge:
 ⏱️ TIMESTAMPS
 0:00 Intro
 0:23 PF mein documents kahan lagte hain
-0:48 Document Size & Format table
-1:34 Pi7 website (free, no login)
-1:55 Passport size photo 3.5 x 4.5 cm
-2:25 Photo ko 100 KB karna
-2:41 Cheque / Aadhaar photo compress (300 KB)
-3:13 Image to PDF (Aadhaar front + back)
-3:40 Compress PDF (Form 15G 15 MB se 900 KB)
-4:04 4 zaroori tips
-4:30 Outro
+0:49 Document Size & Format table
+1:36 Pi7 website (free, no login)
+1:58 Passport size photo 3.5 x 4.5 cm
+2:27 Photo ko 100 KB karna
+2:44 Cheque / Aadhaar photo compress (300 KB)
+3:17 Image to PDF (Aadhaar front + back)
+3:43 Compress PDF (Form 15G 15 MB se 900 KB)
+4:07 4 zaroori tips
+4:34 Outro
 
 🔗 Video mein dikhayi gayi FREE website (koi login nahi):
 Image tools (photo, compress, image to PDF): https://image.pi7.org
