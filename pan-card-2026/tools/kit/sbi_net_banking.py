@@ -42,8 +42,8 @@ ALT = ["SBI Net Banking Registration Kaise Kare | New User Registration Online |
        "SBI Net Banking Kaise Chalu Kare | Debit Card, YONO App Ya Branch Se | Step By Step Hindi",
        "SBI Internet Banking New User Registration | Username Password Kaise Banaye | Hindi",
        "YONO SBI Net-Banking Registration | Naya Portal, Teeno Option | Full Process Hindi"]
-DESC_TOP = ("SBI net banking ka registration kaise karein – SBI ke official portal (onlinesbi.sbi.bank.in) par, har step screen "
-            "recording ke saath. Registration ke teen option hain: Debit Card, YONO Mobile App aur Branch Activation.\n\n"
+DESC_TOP = ("SBI net banking ka registration kaise karein – SBI ke official portal (onlinesbi.sbi.bank.in) par, step by step. "
+            "Registration ke teen option hain: Debit Card, YONO Mobile App aur Branch Activation.\n\n"
             "Video mein: 'New User Registration / Activation' kahan milta hai, teeno option, Account Identification form mein kya "
             "bharna hai, Proceed ke baad ke step, username aur password ke rules, login page, aur bank ke apne security tips. "
             "Phir login ke baad: Security Questions, Add New Payee, Send Money, Statement download aur e-Secure Lock.\n\n"
