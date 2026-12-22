@@ -1,5 +1,5 @@
-import re, json, sys, numpy as np, soundfile as sf
-SP='/tmp/claude-0/-home-user-Repository/e9030dae-354f-5620-b3c1-fd930f1b1f9d/scratchpad'
+import os, re, json, sys, numpy as np, soundfile as sf
+SP=os.environ.get('SP', '/tmp/claude-0/-home-user-Repository/e9030dae-354f-5620-b3c1-fd930f1b1f9d/scratchpad')   # scratch dir that holds kit/
 CHUNK_MIN_CHARS=26
 def chunks(text):
     parts=[p.strip() for p in re.split(r'(?<=[,।?!])\s+', text) if p.strip()]

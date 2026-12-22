@@ -10,7 +10,7 @@ P = os.environ.get('PFX', 'dl')
 texts = [l.strip() for l in open(f'{K}/{P}_text.txt') if l.strip()]
 only = set(int(x) for x in sys.argv[1].split(',')) if len(sys.argv) > 1 else None
 from faster_whisper import WhisperModel
-m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=4)
+m = WhisperModel(os.environ.get("ASR_MODEL", "large-v3-turbo"), device="cpu", compute_type="int8", cpu_threads=4)
 def asr(x, sr):
     y = np.interp(np.linspace(0, len(x) - 1, int(len(x) * 16000 / sr)), np.arange(len(x)), x).astype(np.float32)
     segs, _ = m.transcribe(y, language="hi", beam_size=5, condition_on_previous_text=False,
@@ -20,7 +20,13 @@ def asr(x, sr):
         for lat, dev in (('1800 1234', 'वन एट डबल ज़ीरो, वन टू थ्री फोर'), ('1800 2100', 'वन एट डबल ज़ीरो, टू वन डबल ज़ीरो'), ('18001234', 'वन एट डबल ज़ीरो, वन टू थ्री फोर'), ('18002100', 'वन एट डबल ज़ीरो, टू वन डबल ज़ीरो'),
                          ('180', 'एक सौ अस्सी'), ('20', 'बीस'), ('SBI', 'एस बी आई'), ('ATM', 'ए टी एम'), ('QR', 'क्यू आर'), ('YONO', 'योनो'), ('Yono', 'योनो')):
             t = t.replace(lat, dev)
-    for lat, dev in (('OTP', 'ओ टी पी'), ('PDF', 'पी डी एफ' if P == 'cs' else 'पीडीएफ'), ('JPEG', 'जे पी ई जी'), ('JPG', 'जे पी ई जी'), ('DPI', 'डी पी आई'), ('KB', 'के बी'), ('kb', 'के बी'), ('e-PAN', 'ई पैन'), ('PAN', 'पैन'), ('UPI', 'यू पी आई'), ('GSTN', 'जी एस टी एन'), ('NSDL', 'एन एस डी एल'), ('UTI', 'यू टी आई'), ('ID', 'आईडी'), ('SMS', 'एस एम एस'), ('PTN', 'पी टी एन'), ('TAN', 'टैन'), ('option', 'ऑप्शन'), ('reprint', 'रीप्रिंट'), ('DSC', 'डी एस सी'), ('e-KYC', 'ई केवाईसी'), ('KYC', 'केवाईसी'), ('CR-01', 'सी आर ज़ीरो वन'), ('CR01', 'सी आर ज़ीरो वन'), ('CR 01', 'सी आर ज़ीरो वन'), ('e-Sign', 'ई साइन'), ('Protean', 'प्रोटियन'), ('Instant', 'इंस्टेंट')):
+    if P == 'ad':   # Aadhaar address update video
+        for lat, dev in (('U-I-D-A-I', 'यू आई डी ए आई'), ('UIDAI', 'यू आई डी ए आई'), ('SRN', 'एस आर एन'), ('JPG', 'जे पी जी'), ('PNG', 'पी एन जी'), ('1947', 'वन नाइन फोर सेवन'), ('75', 'पचहत्तर'),
+                         ('play store', 'प्ले स्टोर'), ('Play Store', 'प्ले स्टोर'), ('app store', 'ऐप स्टोर'), ('App Store', 'ऐप स्टोर'), ('request', 'रिक्वेस्ट'), ('submit', 'सबमिट'),
+                         ('acknowledgement', 'एक्नॉलेजमेंट'), ('slip', 'स्लिप'), ('family member', 'फैमिली मेंबर'), ('address update', 'एड्रेस अपडेट'), ('head of family method', 'हेड ऑफ फैमिली मेथड'),
+                         ('face authentication', 'फेस ऑथेंटिकेशन'), ('track', 'ट्रैक'), ('Help', 'हेल्प'), ('PIN', 'पिन')):
+            t = t.replace(lat, dev)
+    for lat, dev in (('OTP', 'ओ टी पी'), ('PDF', 'पी डी एफ' if P in ('cs', 'ad') else 'पीडीएफ'), ('JPEG', 'जे पी ई जी'), ('JPG', 'जे पी ई जी'), ('DPI', 'डी पी आई'), ('KB', 'के बी'), ('kb', 'के बी'), ('e-PAN', 'ई पैन'), ('PAN', 'पैन'), ('UPI', 'यू पी आई'), ('GSTN', 'जी एस टी एन'), ('NSDL', 'एन एस डी एल'), ('UTI', 'यू टी आई'), ('ID', 'आईडी'), ('SMS', 'एस एम एस'), ('PTN', 'पी टी एन'), ('TAN', 'टैन'), ('option', 'ऑप्शन'), ('reprint', 'रीप्रिंट'), ('DSC', 'डी एस सी'), ('e-KYC', 'ई केवाईसी'), ('KYC', 'केवाईसी'), ('CR-01', 'सी आर ज़ीरो वन'), ('CR01', 'सी आर ज़ीरो वन'), ('CR 01', 'सी आर ज़ीरो वन'), ('e-Sign', 'ई साइन'), ('Protean', 'प्रोटियन'), ('Instant', 'इंस्टेंट')):
         t = t.replace(lat, dev)   # the recogniser sometimes writes abbreviations in Latin letters
     for num, dev in (('959', 'नाइन हंड्रेड फिफ्टी नाइन'), ('57575', 'फाइव सेवन फाइव सेवन फाइव' if P == 'st' else 'पांच सात पांच सात पांच'), ('8.26', 'आठ रुपये छब्बीस'), ('2026', 'दो हज़ार छब्बीस'), ('10वीं', 'दसवीं'), ('200', 'दो सौ'), ('300', 'तीन सौ'), ('1,011', 'एक हज़ार ग्यारह'), ('1011', 'एक हज़ार ग्यारह'), ('101', 'एक सौ एक'), ('107', 'एक सौ सात'), ('72', 'बहत्तर'), ('66', 'छियासठ'), ('50', 'पचास'), ('1996', 'उन्नीस सौ छियानवे'), ('30', 'तीस'), ('15', 'पंद्रह'), ('12', 'बारह'), ('10', 'दस'), ('04', 'ज़ीरो चार'), ('26', 'छब्बीस'), ('8', 'आठ'), ('6', 'छह'), ('3', 'तीन'), ('2', 'दो'), ('1', 'एक')):
         t = t.replace(num, dev)   # ... and numbers as digits
