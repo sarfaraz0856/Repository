@@ -8,6 +8,7 @@ import { CcFullComposition } from "./ccfull/CcFullVideo";
 import { ShortComposition } from "./ccshort/ShortVideo";
 import { MistakesShortComposition } from "./ccshort2/MistakesShort";
 import { CibilComposition } from "./cibil/CibilVideo";
+import { UpiComposition } from "./upi/UpiVideo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -22,6 +23,7 @@ export const RemotionRoot: React.FC = () => {
       <ShortComposition />
       <MistakesShortComposition />
       <CibilComposition />
+      <UpiComposition />
     </>
   );
 };
