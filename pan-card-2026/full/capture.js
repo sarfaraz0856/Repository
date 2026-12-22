@@ -10,7 +10,8 @@ const AUDIT = !!process.env.AUDIT; // dry run: no video, writes <out>.audit.json
 const T = JSON.parse(fs.readFileSync(TL, 'utf8')).segments[SEG]; // {dur, lines:[{start,end}]}
 // v3: no fake address bar (bigger page), slightly smaller viewport so the site content appears larger,
 // captured at 2x so later zoom-ins stay sharp.
-const FPS = 30, VW = 1056, VH = 594, DSF = 2, ADDR = 42;
+// VW / VH / DSF / ADDR can be overridden from the environment (a wider window for sites whose layout needs it).
+const FPS = 30, VW = +process.env.VW || 1056, VH = +process.env.VH || 594, DSF = +process.env.DSF || 2, ADDR = +process.env.ADDR || 42;
 const ease = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2);
 const lerp = (a, b, t) => a + (b - a) * t;
 
@@ -18,7 +19,7 @@ const OVERLAY = (ADDR) => {
   const st = document.createElement('style');
   st.textContent = `
    body{ margin-top:${ADDR}px !important; }
-   #ov-addr{display:${ADDR ? 'flex' : 'none'} !important;position:fixed !important;left:0 !important;top:0 !important;right:0 !important;width:auto !important;height:${ADDR}px !important;background:#fff !important;border-bottom:1px solid #DADCE0 !important;z-index:2147483600 !important;align-items:center !important;justify-content:flex-start !important;gap:12px !important;margin:0 !important;padding:0 12px !important;font-family:Inter,Arial,sans-serif !important;box-sizing:border-box !important;transform:none !important;visibility:visible !important;opacity:1 !important}
+   #ov-addr{zoom:${ADDR ? ADDR / 42 : 1};display:${ADDR ? 'flex' : 'none'} !important;position:fixed !important;left:0 !important;top:0 !important;right:0 !important;width:auto !important;height:42px !important;background:#fff !important;border-bottom:1px solid #DADCE0 !important;z-index:2147483600 !important;align-items:center !important;justify-content:flex-start !important;gap:12px !important;margin:0 !important;padding:0 12px !important;font-family:Inter,Arial,sans-serif !important;box-sizing:border-box !important;transform:none !important;visibility:visible !important;opacity:1 !important}
    #ov-addr .ov-nav{flex:0 0 auto !important;color:#777 !important;font-size:16px !important;line-height:1 !important;letter-spacing:6px !important;margin:0 !important;padding:0 !important;width:auto !important;visibility:visible !important}
    #ov-addr .ov-bar{flex:1 1 auto !important;min-width:0 !important;width:auto !important;max-width:none !important;height:30px !important;border:0 !important;border-radius:15px !important;background:#F1F3F4 !important;display:flex !important;align-items:center !important;justify-content:flex-start !important;margin:0 !important;padding:0 14px !important;font-size:14px !important;color:#202124 !important;white-space:nowrap !important;overflow:hidden !important;box-sizing:border-box !important;visibility:visible !important}
    #ov-addr .ov-bar span{font-family:Inter,Arial,sans-serif !important;color:#202124 !important;text-indent:0 !important;text-transform:none !important;visibility:visible !important;opacity:1 !important;position:static !important;float:none !important;clip:auto !important;max-width:none !important;height:auto !important;line-height:1.2 !important}
@@ -27,7 +28,7 @@ const OVERLAY = (ADDR) => {
    #ov-addr #ov-caret{width:2px !important;height:17px !important;background:#202124 !important;margin-left:1px !important;flex:0 0 auto !important}
    #ov-cover{position:fixed;left:0;right:0;top:${ADDR}px;bottom:0;background:#fff;z-index:2147483500}
    #ov{position:fixed;inset:0;z-index:2147483646;pointer-events:none;font-family:Inter,Arial,sans-serif}
-   #ov-cur{position:absolute;width:24px;height:30px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+   #ov-cur{position:absolute;width:${Math.round(24 * (ADDR ? ADDR / 42 : 1))}px;height:${Math.round(30 * (ADDR ? ADDR / 42 : 1))}px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
    .ov-rip{position:absolute;border:3px solid #FF6A00;border-radius:50%}
    .ov-hl{position:absolute;border:3px solid #E11D2E;border-radius:7px;box-shadow:0 0 14px rgba(225,29,46,.5)}
    .ov-call{position:absolute;background:#E11D2E;color:#fff;border-radius:11px;padding:10px 16px;font-weight:800;font-size:19px;box-shadow:0 8px 22px rgba(0,0,0,.28);max-width:400px;line-height:1.3}
@@ -67,7 +68,7 @@ const OVERLAY = (ADDR) => {
   };
 };
 
-const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js'), ...require('./segments_v3.js'), ...require('./segments_dl.js'), ...require('./segments_st.js'), ...require('./segments_cr.js'), ...require('./segments_rp.js'), ...require('./segments_mn.js'), ...require('./segments_mf.js'), ...require('./segments_ep.js'), ...require('./segments_la.js'), ...require('./segments_au.js'), ...require('./segments_nb.js') };
+const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_token.js'), ...require('./segments_recreate.js'), ...require('./segments_v3.js'), ...require('./segments_dl.js'), ...require('./segments_st.js'), ...require('./segments_tc.js'), ...require('./segments_cr.js'), ...require('./segments_rp.js'), ...require('./segments_mn.js'), ...require('./segments_mf.js'), ...require('./segments_ep.js'), ...require('./segments_la.js'), ...require('./segments_au.js'), ...require('./segments_nb.js') };
 
 (async () => {
   const cfg = SEGMENTS[SEG](T.lines);
@@ -214,6 +215,8 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
       }
     }
     if (cfg.hover !== false && t > (coverOut || 0)) await p.mouse.move(cur.x, cur.y);
+    // opt-in per-frame hook (e.g. to keep a page's own animation in step with video time)
+    if (cfg.tick) await cfg.tick(p, t);
 
     // overlay
     const fade = (a, z) => Math.max(0, Math.min(1, (t - a) / 0.3, (z - t) / 0.3));

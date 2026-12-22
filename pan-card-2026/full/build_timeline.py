@@ -23,7 +23,8 @@ CARDS = {"A", "F", "F2", "I", "PH", "DA", "DN", "DP", "DT", "DI", "SA", "SN", "S
           "LA", "LB", "LC", "LD", "LE", "LF", "LG", "LH", "LI", "LJ", "LK",
           "UA", "UB", "UC", "UD", "UE", "UF",
           "WA", "WB", "WC", "WD", "WE", "WF", "WG", "WH", "WI", "WJ", "WK", "WL",
-          "XA", "XB", "XC", "XD", "XE", "XF", "XG", "XH", "XI", "XJ"}
+          "XA", "XB", "XC", "XD", "XE", "XF", "XG", "XH", "XI", "XJ",
+          "YA", "YB", "YC", "YD", "YE", "YF", "YG"}
 MIN_SLOT = {  # seconds from a line's start to the next line's start (room for on-screen actions)
     "B": {0: 2.8}, "C": {0: 1.8}, "D": {0: 1.5},
     "E": {1: 2.3, 2: 2.9, 4: 4.7, 5: 1.2, 8: 5.1, 10: 1.7, 11: 2.3, 13: 1.4},
@@ -84,6 +85,8 @@ MIN_SLOT = {  # seconds from a line's start to the next line's start (room for o
     "M1": {0: 4.4, 1: 4.2, 2: 4.6, 3: 3.0, 4: 5.0, 5: 5.6},
     "M3": {0: 3.6, 1: 4.6}, "M2": {0: 3.6, 1: 4.6, 2: 5.0, 3: 4.6, 4: 5.4},
     "M4": {0: 3.6, 1: 3.8, 2: 4.6, 3: 5.0, 4: 3.4, 5: 3.2, 6: 5.6, 7: 2.8, 8: 2.6, 9: 4.6},
+    # CSC ID / TEC certificate video (real pages of cscentrepreneur.in)
+    "Y1": {0: 5.2, 5: 4.2, 8: 4.6}, "Y2": {0: 5.0, 1: 4.6, 2: 4.6},
     "D1": {0: 4.6}, "D2": {0: 2.6, 6: 3.9, 8: 3.0, 10: 4.6}, "D3": {1: 3.4}, "D4": {1: 3.6}, "D5": {0: 4.2, 3: 3.6},
 }
 GAP, TAIL = 0.42, 0.75
