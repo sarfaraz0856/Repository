@@ -1,0 +1,18 @@
+English Dub Pack – How Wi-Fi and the Internet Work
+==================================================
+This pack is for YouTube Studio → Languages → "English" (dub / audio track).
+
+In this pack:
+  • how-wifi-and-internet-work-undersea-cable-english-thumbnail.jpg – English thumbnail
+  • how-wifi-and-internet-work-english-subtitles.srt – English subtitles
+  • how-wifi-and-internet-work-english-title-description.txt – English title, description, chapters, tags
+
+STILL TO COME: the English dub audio (WAV, exactly the video's length – 12:57)
+  The English voice is made in your own cloned voice. That needs your voice reference clip
+  (voice_reference.wav), which is not in this new session.
+  Please send the clip again – I will then make the English dub WAV and add it to this pack.
+
+Steps (once the dub WAV is in):
+  1. YouTube Studio → video → Languages → Add language → English.
+  2. Upload the dub WAV as the audio track.
+  3. Copy the English title/description from the txt file and add the English SRT as subtitles.

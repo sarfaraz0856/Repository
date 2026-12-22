@@ -1,0 +1,30 @@
+How Wi-Fi and the Internet Work – English title & description
+=============================================================
+
+TITLE:
+How Wi-Fi and the Internet Really Work | From Router to Undersea Cables to Server
+
+DESCRIPTION:
+How do Wi-Fi and the internet actually work? You press play and the video starts in under a second – yet it's stored on a server thousands of kilometres away! In this video we follow the whole journey: Wi-Fi vs internet, data packets, IP address and DNS, the fibre cable, ONT and router at home, radio waves (2.4 GHz vs 5 GHz), undersea cables, data centers and CDNs, mobile data vs Wi-Fi, speed tests (download, upload, ping, megabit vs megabyte) – plus easy tips to keep your Wi-Fi safe and fast.
+
+Chapters:
+0:00 Intro – how does a video start in one second?
+0:33 Wi-Fi vs Internet
+1:29 Data travels in packets
+2:24 IP address & DNS
+3:29 Inside your home – fibre, ONT, router
+4:19 How Wi-Fi travels through the air – 2.4 vs 5 GHz
+5:24 Cables under the sea
+6:32 Data centers & CDN
+7:26 Mobile data vs Wi-Fi
+8:13 Speed Test Lab – Mbps vs MB
+9:18 Myth or fact?
+10:14 Keep your Wi-Fi safe
+11:20 6 tips for faster Wi-Fi
+12:04 The whole journey – recap
+
+If you liked this video, please like, share and subscribe. Tell us in the comments which topic you want next. Thank you!
+(Educational explainer. Not affiliated with any internet provider, telecom company, router brand or app. Names and numbers shown are illustrative. The voiceover is made with an AI clone of my own voice.)
+
+Tags:
+how internet works, how wifi works, wifi vs internet, undersea cables, data center, cdn explained, ip address, dns explained, how a router works, 2.4 ghz vs 5 ghz, mbps vs mb, ping, mobile data vs wifi, why is my wifi slow, speed up wifi, internet explained, tech explained

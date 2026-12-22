@@ -1,10 +1,13 @@
-How Wi-Fi & the Internet Work – YouTube Upload Kit
-==================================================
+How Wi-Fi and the Internet Work – YouTube Upload Kit (complete)
+===============================================================
 
 01-upload-wifi-internet-video/  (everything here goes to YouTube)
   • wifi-internet-kaise-kaam-karta-hai-router-fiber-undersea-cable-poori-jankari-hindi.mp4
-      – final video (12:57, 1920×1080, 30 fps, -14 LUFS, no burned-in subtitles)
-  • 3 thumbnails (A, B, C) – add all three in YouTube Studio → "Test & Compare"
+      – final video (12:57, 1920×1080, 30 fps, -14 LUFS, no subtitles burned in)
+  • 3 thumbnails (A, B, C) – made from real screenshots of the video, no AI images
+      – A: wifi-full-phir-bhi-internet-nahi-chalta-thumbnail-a.jpg
+      – B: internet-samudra-ke-neeche-se-aata-hai-undersea-cable-thumbnail-b.jpg
+      – C: 100-mbps-mein-sirf-12-5-mb-kyun-thumbnail-c.jpg
   • wifi-internet-kaise-kaam-karta-hai-youtube-title-description-tags.txt
       – 3 titles (one per thumbnail), description, chapters, FAQ, tags
         (Hindi main + Hinglish + English)
@@ -13,17 +16,24 @@ How Wi-Fi & the Internet Work – YouTube Upload Kit
       – ...-hinglish-subtitles.srt  → language "Hindi (Latin)"
       – ...-english-subtitles.srt   → language "English"
 
+02-wifi-internet-english-dub-pack.zip  (for YouTube → Languages → English)
+  • English thumbnail, English SRT, English title/description/tags
+  • The English dub WAV is still to come – it needs your voice reference clip (see the read-me inside)
+
+03-extra-files-upload-nahi-karna/  (for your records only – do not upload)
+  • wifi-internet-kaise-kaam-karta-hai-voice-only-hindi.wav – voice only (no music), full video length
+  • wifi-internet-kaise-kaam-karta-hai-30-sec-short-teaser.mp4 – 30-second vertical Short (9:16) for promotion
+  • voiceover script (Hindi / Hinglish / English)
+  • theme note (this video's look and how it differs from earlier videos)
+
 Upload steps:
   1. Upload the video, language = Hindi.
   2. Paste title [A] and the description, add the tags.
   3. Set thumbnail A, then add A, B and C in "Test & Compare".
-  4. Subtitles → upload all three SRT files with the languages above.
-  5. Languages → add the English title/description (Part 3 of the txt file).
+  4. Subtitles → upload all three SRTs (with the languages above).
+  5. Languages → add the English title/description (Part 3 of the txt file, or the dub pack).
   6. The video is about 13 minutes long, so mid-roll ads can be placed.
+  7. Optionally post the 30-second teaser as a Short and link it to the full video.
 
-03-extra-files-upload-nahi-karna/  (for your records only – do not upload)
-  • voiceover script (Hindi / Hinglish / English)
-  • theme note (this video's look and how it differs from earlier videos)
-
-Note: All names and numbers (e.g. SBK Fibernet, IP addresses, speeds) are illustrative.
+Note: All names and numbers (such as SBK Fibernet, IP addresses, speeds) are made-up examples.
 This channel is not affiliated with any internet provider, telecom company, router brand or app.

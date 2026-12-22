@@ -1,0 +1,18 @@
+English Dub Pack – Wi-Fi aur Internet kaise kaam karta hai
+==========================================================
+Ye pack YouTube Studio → Languages → "English" (dub / audio track) ke liye hai.
+
+Is pack mein:
+  • how-wifi-and-internet-work-undersea-cable-english-thumbnail.jpg – English thumbnail
+  • how-wifi-and-internet-work-english-subtitles.srt – English subtitles
+  • how-wifi-and-internet-work-english-title-description.txt – English title, description, chapters, tags
+
+ABHI BAAKI: English dub audio (WAV, video ki exact length – 12:57)
+  English awaaz aapke apne cloned voice mein banti hai. Uske liye aapki voice reference clip
+  (voice_reference.wav) chahiye, jo naye session mein maujood nahi hai.
+  Clip dobara bhej dijiye – phir English dub WAV bana kar isi pack mein jod dunga.
+
+Steps (dub WAV aane ke baad):
+  1. YouTube Studio → video → Languages → Add language → English.
+  2. Audio track mein dub WAV upload kijiye.
+  3. English title/description txt se copy kijiye, English SRT subtitle mein daaliye.
