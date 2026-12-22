@@ -1,0 +1,57 @@
+{
+ "fps": 30,
+ "durationInFrames": 1231,
+ "cues": [
+  {
+   "file": "atm/vo/s1_1.wav",
+   "text": "रात के ग्यारह बजे, शहर की एक सुनसान सड़क पर, एक ATM जगमगा रहा है।",
+   "from": 36,
+   "dur": 161
+  },
+  {
+   "file": "atm/vo/s1_2.wav",
+   "text": "आप Card डालते हैं, चार अंकों का PIN दबाते हैं, और कुछ ही Seconds में, गिने हुए नोट बाहर आ जाते हैं।",
+   "from": 223,
+   "dur": 222
+  },
+  {
+   "file": "atm/vo/s1_3.wav",
+   "text": "लेकिन उन चंद Seconds में, आपकी Request सैकड़ों किलोमीटर दूर, आपके Bank तक जाती है, और वापस भी आती है।",
+   "from": 458,
+   "dur": 246
+  },
+  {
+   "file": "atm/vo/s1_4.wav",
+   "text": "Bank आपका PIN और Balance Check करता है, ATM को हाँ बोलता है, तब जाकर मशीन नोट गिनती है।",
+   "from": 718,
+   "dur": 211
+  },
+  {
+   "file": "atm/vo/s1_5.wav",
+   "text": "आज हम समझेंगे, कि ATM असल में कैसे काम करता है, Card से Cash तक, एक-एक Step में।",
+   "from": 956,
+   "dur": 200
+  }
+ ],
+ "beats": {
+  "street": 108,
+  "glow": 155,
+  "zoom": 215,
+  "card": 230,
+  "pin": 295,
+  "secs": 351,
+  "cash": 400,
+  "net": 450,
+  "km": 572,
+  "bank": 619,
+  "back": 667,
+  "chkPin": 742,
+  "chkBal": 759,
+  "yes": 832,
+  "count": 897,
+  "title": 952,
+  "card2": 1076,
+  "cash2": 1096,
+  "end": 1231
+ }
+}

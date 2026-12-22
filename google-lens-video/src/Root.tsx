@@ -25,6 +25,8 @@ import {WifiFull} from './wifi/full/WifiFull';
 import {FT as WFT} from './wifi/full/tl';
 import {WifiLensFullSample, WifiLensPCSample} from './wifi/WifiLensPCSample';
 import WST from './wifi/timeline.json';
+import {AtmSample} from './atm/AtmSample';
+import ATMT from './atm/timeline.json';
 import {OtpThumbA, OtpThumbB, OtpThumbC, OtpThumbEN} from './otp/thumb/OtpThumb';
 import {FT as OFT} from './otp/full/tl';
 import {FastagFull} from './fastag/full/FastagFull';
@@ -51,6 +53,7 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="UPISample" component={UPISample} durationInFrames={900} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="UPIFull" component={UPIFull} durationInFrames={FT.durationInFrames} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="FastagFull" component={FastagFull} durationInFrames={FFT.durationInFrames} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="AtmSample" component={AtmSample} durationInFrames={ATMT.durationInFrames} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="WifiThumbA" component={WifiThumbA} durationInFrames={1} fps={FPS} width={1280} height={720} />
   <Composition id="WifiThumbB" component={WifiThumbB} durationInFrames={1} fps={FPS} width={1280} height={720} />
   <Composition id="WifiThumbC" component={WifiThumbC} durationInFrames={1} fps={FPS} width={1280} height={720} />
