@@ -1,6 +1,6 @@
 // Hindi YouTube thumbnails for the "Aadhaar address update online" video (1280x720), light yellow theme.
 // Usage: node make.js <fonts dir = node_modules/@fontsource/poppins/files> <out dir>
-// The Aadhaar card on them is an ILLUSTRATION marked "SAMPLE" (fictional name, masked / sample number, no emblem, no logo,
+// The Aadhaar card on them is an ILLUSTRATION (placeholder name, masked / sample number, no emblem, no logo,
 // no real photo). The phone is a drawn demo screen with a "DEMO" tag, not a screenshot of the real app.
 const { chromium } = require('playwright');
 const path = require('path');
@@ -17,11 +17,10 @@ const AAD = (badge) => `<div class=acard>
   <div class=aband></div>
   <div class=ahead><b>आधार</b><br>AADHAAR</div>
   <div class=aph><svg viewBox="0 0 76 92"><rect width="76" height="92" fill="#e4e9f1"/><circle cx="38" cy="33" r="16" fill="#a8b6c9"/><path d="M6 92c0-19 14-29 32-29s32 10 32 29z" fill="#a8b6c9"/></svg></div>
-  <div class=af style="left:112px;top:92px"><i>नाम / Name</i>SAMPLE NAME</div>
+  <div class=af style="left:112px;top:92px"><i>नाम / Name</i>YOUR NAME</div>
   <div class=af style="left:112px;top:134px"><i>पता / Address</i><u></u><u style="width:150px"></u><u style="width:110px"></u></div>
   <div class=aqr>${qr()}</div>
   <div class=anum>XXXX XXXX 0000</div>
-  <div class=asmp>SAMPLE</div>
   <div class=afoot></div>
   <div class=rs>${badge}</div>
 </div>`;

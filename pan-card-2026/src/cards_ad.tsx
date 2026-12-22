@@ -108,17 +108,16 @@ const Note: React.FC<{ at: number; color?: string; icon: React.ReactNode; childr
   </In>
 );
 
-/* SAMPLE identity card drawing: a plain illustration, not a copy of a real Aadhaar card
+/* Placeholder identity card drawing: a plain illustration, not a copy of a real Aadhaar card
    (no emblem, no logo, no QR code); the number on it is not a real number. */
 export const SampleId: React.FC<{ scale?: number; rotate?: number }> = ({ scale = 1, rotate = 0 }) => (
   <div style={{ width: 560, height: 350, scale: String(scale), rotate: `${rotate}deg`, borderRadius: 26, background: "#fff", color: INK, position: "relative", border: "3px solid rgba(18,40,76,0.25)", boxShadow: "0 26px 60px rgba(0,0,0,.4)", fontFamily: FONT, overflow: "hidden" }}>
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 64, background: O, display: "flex", alignItems: "center", padding: "0 28px", color: "#fff", fontSize: 30, fontWeight: 900, letterSpacing: 2 }}>AADHAAR</div>
-    <div style={{ position: "absolute", right: 24, top: 14, fontSize: 22, fontWeight: 900, letterSpacing: 2, background: "#FFD23F", color: INK, padding: "4px 14px", borderRadius: 8 }}>SAMPLE</div>
     <div style={{ position: "absolute", left: 30, top: 92, width: 128, height: 156, borderRadius: 14, background: "#E3E8F0", overflow: "hidden" }}>
       <div style={{ position: "absolute", left: 39, top: 28, width: 50, height: 50, borderRadius: 25, background: "#AEB8C7" }} />
       <div style={{ position: "absolute", left: 14, top: 92, width: 100, height: 90, borderRadius: 50, background: "#AEB8C7" }} />
     </div>
-    <div style={{ position: "absolute", left: 186, top: 96, fontSize: 26, fontWeight: 900 }}>SAMPLE NAME</div>
+    <div style={{ position: "absolute", left: 186, top: 96, fontSize: 26, fontWeight: 900 }}>YOUR NAME</div>
     <div style={{ position: "absolute", left: 186, top: 138, fontSize: 20, fontWeight: 800, color: O, letterSpacing: 1 }}>ADDRESS</div>
     {[0, 1, 2].map((k) => (
       <div key={k} style={{ position: "absolute", left: 186, top: 172 + k * 26, width: [320, 290, 200][k], height: 14, borderRadius: 7, background: "#D5DBE5" }} />
@@ -252,7 +251,6 @@ const PBtn: React.FC<{ t: string; press?: number; top?: number }> = ({ t, press 
   return <div style={{ marginTop: top, background: O, color: "#fff", fontSize: 26, fontWeight: 900, textAlign: "center", padding: "17px 10px", borderRadius: 16, scale: String(d), boxShadow: "0 8px 20px rgba(232,89,12,.3)" }}>{t}</div>;
 };
 const Lbl: React.FC<{ children: React.ReactNode }> = ({ children }) => <div style={{ fontSize: 20, fontWeight: 800, color: GREY, letterSpacing: 0.5, marginBottom: 8 }}>{children}</div>;
-const Sample: React.FC = () => <span style={{ fontSize: 16, fontWeight: 900, background: "#FFD23F", color: INK, padding: "2px 8px", borderRadius: 6, letterSpacing: 1, marginLeft: 8 }}>SAMPLE</span>;
 
 type Step = { t: string; s?: string; from: number };
 const Steps: React.FC<{ kicker: string; title: string; rows: Step[]; dur: number }> = ({ kicker, title, rows, dur }) => {
@@ -306,7 +304,7 @@ export const CardXC: React.FC = () => {
         </Scr>
         <Scr from={cut[1]} to={cut[2]} title="Home">
           <div style={{ background: "#fff", borderRadius: 18, padding: 20, border: "2px solid #D9DEE7" }}>
-            <div style={{ fontSize: 22, fontWeight: 800 }}>Aadhaar<Sample /></div>
+            <div style={{ fontSize: 22, fontWeight: 800 }}>Aadhaar</div>
             <div style={{ fontSize: 30, fontWeight: 900, letterSpacing: 3, marginTop: 10 }}>XXXX XXXX 0000</div>
           </div>
           <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 110, background: "#fff", borderTop: "2px solid #D9DEE7", display: "flex" }}>
@@ -343,7 +341,7 @@ export const CardXC: React.FC = () => {
 };
 
 /* ======================================================= XD - upload, new address, preview */
-const ADDR = "House No. 00, Sample Road, Sample Area, Sample City, Sample State - 000000";
+const ADDR = "House No. 00, Main Road, New Colony, Your City, Your State - 000000";
 export const CardXD: React.FC = () => {
   const f = useCurrentFrame();
   const dur = adFrames("XD");
@@ -365,12 +363,12 @@ export const CardXD: React.FC = () => {
           <div style={{ opacity: file, marginTop: 20, background: "#EAF6EE", border: `3px solid ${GREEN}`, borderRadius: 16, padding: "14px 16px", display: "flex", alignItems: "center", gap: 12 }}>
             <Icon.check size={34} color={GREEN} />
             <div style={{ fontSize: 22, fontWeight: 800 }}>address_document.pdf</div>
-            <Sample />
+            
           </div>
           <Tap at={b(0, 1.5)} x={200} y={150} />
         </Scr>
         <Scr from={cut[1]} to={cut[2]} title="Address Update">
-          <Lbl>NEW ADDRESS<Sample /></Lbl>
+          <Lbl>NEW ADDRESS</Lbl>
           <div style={{ ...hi(true), borderRadius: 18, padding: 18, minHeight: 250, fontSize: 26, fontWeight: 700, lineHeight: 1.45 }}>
             {ADDR.slice(0, n)}
             <span style={{ opacity: Math.floor(f / 8) % 2 ? 1 : 0, color: O }}>|</span>
@@ -378,7 +376,7 @@ export const CardXD: React.FC = () => {
           <div style={{ fontSize: 20, fontWeight: 700, color: GREY, marginTop: 14, lineHeight: 1.35 }}>Write it exactly as in the document</div>
         </Scr>
         <Scr from={cut[2]} to={cut[3]} title="Preview">
-          <Lbl>ENGLISH<Sample /></Lbl>
+          <Lbl>ENGLISH</Lbl>
           <div style={{ ...hi(chk), borderRadius: 18, padding: 16, fontSize: 23, fontWeight: 700, lineHeight: 1.4 }}>{ADDR}</div>
           <div style={{ height: 20 }} />
           <Lbl>LOCAL LANGUAGE</Lbl>
@@ -443,7 +441,7 @@ export const CardXE: React.FC = () => {
             <div style={{ fontSize: 28, fontWeight: 900, marginTop: 16 }}>Request submitted</div>
           </div>
           <div style={{ ...hi(srn), borderRadius: 18, padding: 18, marginTop: 26 }}>
-            <Lbl>SRN<Sample /></Lbl>
+            <Lbl>SRN</Lbl>
             <div style={{ fontSize: 30, fontWeight: 900, letterSpacing: 3 }}>•••• •••• 0000</div>
           </div>
           <PBtn t="Download acknowledgement slip" press={b(2, 2.2)} top={26} />
@@ -481,7 +479,7 @@ export const CardXF: React.FC = () => {
           <Tap at={b(0, 2.6)} x={200} y={176} />
         </Scr>
         <Scr from={cut[1]} to={cut[2]} title="Address Update">
-          <Lbl>FAMILY MEMBER&apos;S AADHAAR NUMBER<Sample /></Lbl>
+          <Lbl>FAMILY MEMBER&apos;S AADHAAR NUMBER</Lbl>
           <div style={{ ...hi(!rel), borderRadius: 16, padding: "16px 18px", fontSize: 30, fontWeight: 900, letterSpacing: 3, minHeight: 70 }}>{mask(dots)}</div>
           <div style={{ height: 24 }} />
           <Lbl>SELECT YOUR RELATION</Lbl>
@@ -508,7 +506,7 @@ export const CardXF: React.FC = () => {
           <Tap at={b(5, 3.4)} x={200} y={278} />
         </Scr>
         <Scr from={cut[4]} to={cut[5]} title="Family Member Request">
-          <Lbl>ENTER SRN<Sample /></Lbl>
+          <Lbl>ENTER SRN</Lbl>
           <div style={{ ...hi(true), borderRadius: 16, padding: "16px 18px", fontSize: 30, fontWeight: 900, letterSpacing: 3, minHeight: 70 }}>{mask(srnDots)}</div>
           <PBtn t="Approve" press={chunk("XF", 6, 1, 0.2)} top={30} />
           <Tap at={chunk("XF", 6, 1, 0.2)} x={200} y={184} />

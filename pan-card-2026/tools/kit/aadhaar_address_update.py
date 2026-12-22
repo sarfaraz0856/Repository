@@ -84,7 +84,7 @@ FAQ = [
 
 NOTE = ("Note: Ye channel UIDAI se juda nahi hai. App ka design, fees aur rules badal sakte hain – official app aur site par jo "
         "dikhe wahi final maanein. Is video mein real app ya site ki recording nahi hai: 'DEMO' tag wali screen samjhane ke liye "
-        "banayi gayi hain, aur un par dikhe naam, number aur address sample hain. Koi real request submit nahi ki gayi. "
+        "banayi gayi hain, aur un par dikhe naam, number aur address asli nahi hain. Koi real request submit nahi ki gayi. "
         "Apna OTP ya PIN kisi ko na batayein.")
 TAGS = ("aadhar card address change online, aadhaar address update online, aadhar card me address kaise change kare, "
         "aadhaar address change kaise kare, aadhaar app address update, new aadhaar app, aadhar card address update fees, "
@@ -125,7 +125,7 @@ FACT_NOTE = ("फैक्ट्स का सोर्स (22 दिसंब�
              "an update of Aadhaar data.' "
              "वीडियो में असली साइट या ऐप की कोई रिकॉर्डिंग नहीं है: UIDAI की साइट इस सर्वर के ब्राउज़र में नहीं खुली ('Web Page "
              "Blocked'), और उसे घुमाकर खोलने की कोशिश नहीं की गई। ये पेज वेब सर्च और पेज रीडर से पढ़े गए। फोन वाली स्क्रीन कोडिंग "
-             "से बनी डेमो स्क्रीन हैं (हर फ्रेम पर ऊपर 'DEMO' टैग, UIDAI का लोगो नहीं, सैंपल / छुपाए हुए नंबर) – कौन सा ऑप्शन "
+             "से बनी डेमो स्क्रीन हैं (हर फ्रेम पर ऊपर 'DEMO' टैग, UIDAI का लोगो नहीं, छुपाए हुए / बिना असली नंबर) – कौन सा ऑप्शन "
              "स्क्रीन पर कहां है, ये हमारा अपना लेआउट है; असली ऐप अलग दिख सकता है। कोई रिक्वेस्ट सबमिट नहीं हुई, कोई OTP, फेस "
              "ऑथेंटिकेशन या पेमेंट नहीं हुआ। "
              "जो बातें वीडियो में नहीं हैं क्योंकि पढ़े गए पेजों से पक्की नहीं हुईं: माय आधार पोर्टल की फीस (एक पुराने FAQ में Rs. 50, "
