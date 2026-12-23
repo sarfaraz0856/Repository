@@ -1,0 +1,67 @@
+TITANIC – ENGLISH DUB – YOUTUBE TEXT
+====================================
+Audio track: Titanic-English-Dub.wav, 14:26, the same length as the video.
+Subtitles:   Titanic-Subtitles-English.srt
+Thumbnail:   Titanic-English-Dub-Thumbnail.jpg (B is an alternative)
+
+How to add it in YouTube Studio:
+1. Open the video > Languages (left menu) > Add language > English.
+2. Under "Dub", click Add > upload Titanic-English-Dub.wav.
+3. Under "Title & description", paste the English title and description below and publish.
+4. Under "Subtitles", upload Titanic-Subtitles-English.srt ("With timing").
+5. Thumbnail: when adding the dub, YouTube can show a separate thumbnail to English viewers if your channel has the option; if not, the main thumbnail is used.
+
+
+1. TITLE  (English)
+--------
+Titanic: The Night the "Unsinkable" Ship Sank | Full Documentary (1912)
+
+Other options:
+- What Really Happened to the Titanic? | The Full Story of April 14, 1912
+- Titanic Explained: The Iceberg, the Lifeboats and the Wreck | Full Documentary
+
+
+2. DESCRIPTION  (English)
+--------------
+The full story of the RMS Titanic: the largest ship in the world, called "unsinkable", lost on her maiden voyage in less than three hours.
+
+At 11:40 p.m. on April 14, 1912, the Titanic struck an iceberg in the North Atlantic. Five watertight compartments flooded, and the ship's designer knew she was doomed. There were lifeboats for only 1,178 of the roughly 2,200 people on board, and many boats left half empty. At about 2:20 a.m. the ship broke in two and sank. More than 1,500 people died in water two degrees below zero.
+
+▶ In this video
+• How the Titanic was built in Belfast, and why people called her unsinkable
+• First class, third class, and the people on board
+• The ice warnings that never reached the bridge
+• The iceberg, the 37 seconds, and the water coming in
+• The half-empty lifeboats and the band that played to the end
+• CQD, SOS, the Carpathia racing north, and the Californian that never came
+• The break-up and the freezing water
+• The rescue at dawn and the arrival in New York
+• The inquiries, the new safety rules, and the ice patrol
+• The wreck, found in 1985, four kilometres down
+
+⏱️ Chapters
+0:00 Intro
+0:31 The Ship of Dreams
+1:33 A Floating Palace
+2:27 The Passengers
+3:26 The Maiden Voyage
+4:18 The Warnings
+5:11 The Iceberg (11:40 p.m.)
+6:06 The Water Comes In
+6:59 The Lifeboats
+8:02 The Call for Help (CQD and SOS)
+9:03 The Last Moments on Deck
+9:59 The Ship Breaks (2:20 a.m.)
+10:53 The Freezing Water
+11:42 The Rescue (Carpathia)
+12:34 The Inquiries and the Lesson
+13:28 The Wreck (1985)
+
+This is a cinematic historical reconstruction made with 3D animation (CGI). The narration is an English dub of the original Hindi documentary, with an AI-assisted voice.
+
+#Titanic #RMSTitanic #Documentary #History #Titanic1912
+
+
+3. TAGS (optional – tags are set once for the whole video)
+-------
+titanic, titanic documentary, titanic full story, rms titanic, titanic 1912, titanic sinking, how titanic sank, titanic iceberg, titanic wreck, titanic lifeboats, titanic history, unsinkable ship

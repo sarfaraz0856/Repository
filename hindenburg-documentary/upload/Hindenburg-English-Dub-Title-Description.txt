@@ -1,0 +1,64 @@
+HINDENBURG – ENGLISH DUB – YOUTUBE TEXT
+=======================================
+Audio track: Hindenburg-English-Dub.wav, 12:39, the same length as the video.
+Subtitles:   Hindenburg-Subtitles-English.srt
+Thumbnail:   Hindenburg-English-Dub-Thumbnail.jpg (B is an alternative)
+
+How to add it in YouTube Studio:
+1. Open the video > Languages (left menu) > Add language > English.
+2. Under "Dub", click Add > upload Hindenburg-English-Dub.wav.
+3. Under "Title & description", paste the English title and description below and publish.
+4. Under "Subtitles", upload Hindenburg-Subtitles-English.srt ("With timing").
+5. Thumbnail: when adding the dub, YouTube can show a separate thumbnail to English viewers if your channel has the option; if not, the main thumbnail is used.
+
+
+1. TITLE  (English)
+--------
+Hindenburg: 34 Seconds That Ended the Age of Airships | Full Documentary (1937)
+
+Other options:
+- What Really Happened to the Hindenburg? | The Full Story of May 6, 1937
+- The Hindenburg Disaster Explained: Hydrogen, the Storm and the Fire | Full Documentary
+
+
+2. DESCRIPTION  (English)
+--------------
+The full story of LZ 129 Hindenburg: the largest aircraft ever to fly, a hotel in the sky filled with hydrogen, destroyed by fire in about 34 seconds.
+
+At 7:25 p.m. on May 6, 1937, the Hindenburg was coming in to land at Lakehurst, New Jersey, after a stormy, delayed crossing from Frankfurt. People on the ground saw a small flame near the tail. Within seconds, 200,000 cubic metres of hydrogen were burning. Of the 97 people on board, 62 survived. 35 died on the ship, and one man died on the ground.
+
+▶ In this video
+• Count Zeppelin's dream and the first rigid airships
+• How a 245-metre giant was built at Friedrichshafen
+• Why it flew on hydrogen and not helium
+• The flying hotel: cabins, a lounge with a piano, and a pressurised smoking room
+• Propaganda flights and the Atlantic crossings of 1936
+• The last voyage, the storm and the delay
+• The 34 seconds of fire, and the people who escaped
+• Herbert Morrison's "Oh, the humanity!", the inquiries, and the end of the airship age
+
+⏱️ Chapters
+0:00 Intro
+0:36 Count Zeppelin's Dream
+1:26 The Giant of the Sky
+2:23 The Gas (Hydrogen or Helium)
+3:15 A Hotel in the Sky
+4:13 The Mark on the Tail
+5:05 Across the Atlantic
+5:57 The Last Voyage
+6:47 The Delay
+7:32 The Storm
+8:21 34 Seconds (7:25 p.m.)
+9:12 The Escape
+10:08 "Oh, the Humanity"
+10:56 Why Did It Burn?
+11:44 The End of an Era
+
+This is a cinematic historical reconstruction made with 3D animation (CGI). The narration is an English dub of the original Hindi documentary, with an AI-assisted voice.
+
+#Hindenburg #HindenburgDisaster #Documentary #History #Zeppelin
+
+
+3. TAGS (optional – tags are set once for the whole video)
+-------
+hindenburg, hindenburg disaster, hindenburg documentary, lz 129 hindenburg, hindenburg 1937, oh the humanity, zeppelin, airship, hydrogen airship fire, lakehurst, airship history

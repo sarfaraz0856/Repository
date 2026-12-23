@@ -1,0 +1,49 @@
+FULL DOCUMENTARIES – PLAYLIST (one playlist for every long documentary)
+============================================================
+This playlist name is not tied to one topic, so every new long documentary
+(Chernobyl, Bhopal, Fukushima, Titanic, and the next ones) can go into it.
+
+
+PLAYLIST TITLE (use this one)
+------------------------------------------------------------
+इतिहास के बड़े हादसे | Full Documentaries in Hindi
+
+Other options
+• असली कहानी | History's Biggest Disasters – Full Documentaries in Hindi
+• Itihaas Ke Saaye: Full Documentaries (Hindi)
+• वो रातें जो इतिहास बन गईं | Disaster Documentaries in Hindi
+• History's Darkest Days | Full Hindi Documentaries
+
+
+PLAYLIST DESCRIPTION (paste as it is)
+------------------------------------------------------------
+इतिहास के सबसे बड़े हादसों की सच्ची कहानियाँ, पूरी डॉक्यूमेंट्री के रूप में, हिंदी में। क्या हुआ, क्यों हुआ, और दुनिया ने उससे क्या सीखा, मिनट-दर-मिनट।
+
+The true stories of history's biggest disasters, as full documentaries narrated in Hindi, with English subtitles: Chernobyl 1986, Bhopal 1984, Fukushima 2011, the Titanic 1912, and more.
+
+Every film is a cinematic historical reconstruction made with 3D animation (CGI).
+
+New documentaries are added to this playlist. Subscribe so you don't miss the next one.
+
+#Documentary #HistoryInHindi #HindiDocumentary
+
+
+PLAYLIST SETTINGS
+------------------------------------------------------------
+• Visibility: Public
+• Order: Manual. Put the newest documentary at the top, then:
+  1. Titanic 1912
+  2. Fukushima 2011
+  3. Chernobyl 1986
+  4. Bhopal 1984
+• Each time you upload a new long documentary, add it to this playlist (Upload > Playlists > tick this one).
+• Put this playlist on your channel home page: YouTube Studio > Customisation > Layout > Add section > Single playlist.
+
+
+PLAYLIST COVER (thumbnail)
+------------------------------------------------------------
+• Documentaries-Playlist-Cover.jpg            – with the 4 names at the bottom (CHERNOBYL, BHOPAL, FUKUSHIMA, TITANIC)
+• Documentaries-Playlist-Cover-No-Names.jpg   – same picture without names, so it still fits when you add new documentaries
+• How to set it: YouTube Studio > Content > Playlists > the playlist > pencil (Edit) > thumbnail.
+  Note: YouTube lets you pick a playlist thumbnail from the videos in it; on some accounts you can't upload your own picture.
+  In that case, use the cover image as the channel home page section image or in a Community post instead.
