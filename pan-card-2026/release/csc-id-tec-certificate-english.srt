@@ -1,0 +1,335 @@
+1
+00:00:00,318 --> 00:00:04,700
+Want a CSC ID? That is, want to open
+your own Common Service Centre?
+
+2
+00:00:05,122 --> 00:00:07,712
+For that you first need a TEC certificate,
+
+3
+00:00:07,752 --> 00:00:10,718
+and right now there is an
+official notice on it.
+
+4
+00:00:11,140 --> 00:00:16,022
+In this video we go through the whole process
+step by step on the official TEC site.
+
+5
+00:00:16,444 --> 00:00:18,092
+I will cover the fee, the course,
+
+6
+00:00:18,132 --> 00:00:20,855
+the exam and the CSC registration
+that comes after it.
+
+7
+00:00:22,076 --> 00:00:27,744
+Open the official TEC site in
+your browser: cscentrepreneur.in.
+
+8
+00:00:28,165 --> 00:00:30,636
+Here, under Login to Portal,
+you see two sections.
+
+9
+00:00:31,058 --> 00:00:35,342
+For those who are already VLEs,
+there is Login with CSC Connect.
+
+10
+00:00:35,764 --> 00:00:41,077
+For new people, the Public Users section
+has the Login and Register buttons.
+
+11
+00:00:41,499 --> 00:00:45,161
+A new registration starts
+from this Register button.
+
+12
+00:00:45,583 --> 00:00:48,348
+As soon as you click Register,
+this notice opens right now.
+
+13
+00:00:49,401 --> 00:00:53,594
+It says new TEC registration
+is temporarily suspended.
+
+14
+00:00:54,015 --> 00:00:59,425
+For when registration resumes, we have to
+wait for the next official announcement.
+
+15
+00:00:59,846 --> 00:01:03,090
+After closing the notice, the same
+update is written on the page too.
+
+16
+00:01:04,028 --> 00:01:07,758
+So new registration is not happening
+right now. But learn the process,
+
+17
+00:01:07,798 --> 00:01:09,750
+so you can apply as soon as it opens.
+
+18
+00:01:10,790 --> 00:01:12,382
+First, understand what TEC is.
+
+19
+00:01:12,804 --> 00:01:17,213
+It is CSC Academy's entrepreneurship
+course. It is also called CCE.
+
+20
+00:01:17,635 --> 00:01:24,287
+As per the official FAQ, the fee is 1,300
+rupees plus GST, and it is non-refundable.
+
+21
+00:01:24,709 --> 00:01:27,439
+The course is 40 hours
+long and has 10 modules.
+
+22
+00:01:27,861 --> 00:01:33,386
+For a CSC ID you should be at least
+10th pass and 18 years of age.
+
+23
+00:01:34,426 --> 00:01:36,216
+Now, from the official user manual,
+
+24
+00:01:36,256 --> 00:01:38,882
+see what the steps will be
+once registration opens.
+
+25
+00:01:39,304 --> 00:01:44,819
+On the site's Login tab, click
+Register in the Public User section.
+
+26
+00:01:45,241 --> 00:01:49,382
+Then fill in your details in the
+form, upload your photo and submit.
+
+27
+00:01:49,804 --> 00:01:53,144
+Fill in the details exactly as per
+your photo ID. After you submit,
+
+28
+00:01:53,184 --> 00:01:54,910
+there is no option to correct them.
+
+29
+00:01:55,332 --> 00:01:59,465
+After that, complete the online payment.
+Check the amount on the payment page.
+
+30
+00:01:59,887 --> 00:02:04,634
+After the payment, the username and
+password come to your registered email.
+
+31
+00:02:05,855 --> 00:02:10,443
+Now look at the login page. Here you
+enter the username, password and captcha.
+
+32
+00:02:10,865 --> 00:02:15,120
+Did not get the username or password?
+Then click Forget Password.
+
+33
+00:02:15,542 --> 00:02:18,311
+Here you enter the
+registered mobile number,
+
+34
+00:02:18,351 --> 00:02:20,865
+and the details are sent to that number.
+
+35
+00:02:21,287 --> 00:02:26,189
+If you still do not get them, you
+are told to wait for 24 to 48 hours.
+
+36
+00:02:27,229 --> 00:02:29,802
+After login, all the modules
+appear under Learning.
+
+37
+00:02:30,224 --> 00:02:33,875
+Go through each module's PDF and
+videos, then take its assessment.
+
+38
+00:02:34,296 --> 00:02:37,465
+As soon as you clear the first assessment,
+the next one unlocks by itself.
+
+39
+00:02:37,887 --> 00:02:41,481
+To get certified, clearing all
+ten assessments is compulsory.
+
+40
+00:02:41,903 --> 00:02:46,779
+After that comes the final online
+exam. It has 50 questions,
+
+41
+00:02:46,819 --> 00:02:49,401
+and you need 50 percent to pass.
+
+42
+00:02:49,823 --> 00:02:53,020
+This exam is taken with a
+webcam, Monday to Saturday,
+
+43
+00:02:53,060 --> 00:02:55,646
+from 10 in the morning
+to 5 in the evening.
+
+44
+00:02:56,068 --> 00:02:58,648
+You get five attempts for the final exam.
+
+45
+00:02:59,070 --> 00:03:02,695
+Once you pass the exam, the certificate
+can be downloaded from the portal.
+
+46
+00:03:03,735 --> 00:03:07,849
+Now the most useful part. After the
+certificate, how do you get the CSC ID?
+
+47
+00:03:08,271 --> 00:03:14,333
+The FAQ says that those who clear the final
+exam can do the New CSC registration.
+
+48
+00:03:14,755 --> 00:03:17,719
+Your TEC username is
+your certificate number.
+
+49
+00:03:17,759 --> 00:03:20,924
+You apply for CSC registration
+with this number.
+
+50
+00:03:21,345 --> 00:03:25,808
+The address of the registration portal
+is written in the TEC FAQ and on the
+
+51
+00:03:25,848 --> 00:03:27,489
+dashboard. Use that address.
+
+52
+00:03:27,911 --> 00:03:31,765
+The CSC registration portal could
+not be recorded for this video.
+
+53
+00:03:31,805 --> 00:03:34,222
+So I am not showing its inner steps here.
+
+54
+00:03:35,262 --> 00:03:37,631
+Now the questions people ask the most.
+
+55
+00:03:38,053 --> 00:03:41,600
+Is registration open right now?
+No, as per the notice on the site,
+
+56
+00:03:41,640 --> 00:03:42,905
+it is suspended for now.
+
+57
+00:03:43,327 --> 00:03:47,664
+What is the TEC course fee? 1,300
+rupees plus GST, non-refundable.
+
+58
+00:03:48,085 --> 00:03:52,679
+Who can apply? 10th pass, and
+at least 18 years of age.
+
+59
+00:03:53,101 --> 00:03:57,297
+How long is the course? 40
+hours, with 10 modules.
+
+60
+00:03:57,719 --> 00:04:01,804
+How many attempts do you get in
+the final exam? Five attempts.
+
+61
+00:04:02,225 --> 00:04:04,156
+Need help? E-mail TEC support.
+
+62
+00:04:04,196 --> 00:04:08,294
+The e-mail and phone number are
+written at the top of the site.
+
+63
+00:04:09,334 --> 00:04:11,566
+So, in short, the whole
+process once again.
+
+64
+00:04:11,988 --> 00:04:15,921
+First register for TEC, pay the
+fee and complete the course.
+
+65
+00:04:16,343 --> 00:04:20,663
+Clear all ten assessments and the final
+exam, then download the certificate.
+
+66
+00:04:21,085 --> 00:04:24,832
+Then apply for CSC registration
+with that certificate number.
+
+67
+00:04:25,254 --> 00:04:28,572
+And remember, new TEC registration
+is suspended right now.
+
+68
+00:04:28,612 --> 00:04:31,235
+Keep checking the notice
+on the official site.
+
+69
+00:04:31,656 --> 00:04:34,433
+If you liked the video, like and share it,
+
+70
+00:04:34,473 --> 00:04:38,188
+and subscribe to the Service
+Queries channel. Thank you!
+

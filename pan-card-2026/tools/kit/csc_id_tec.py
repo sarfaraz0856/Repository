@@ -6,7 +6,7 @@ forgot-password pages and its own PDF files (FAQs, User Manual, 'CCE Important P
 The pages of that site in the video are REAL screen recordings. The CSC registration portal did not answer the
 build server, so it is not shown and its inner steps are not described."""
 from common import AI, UPLOAD_BASE
-NAME = "CSC ID KAISE MILTI HAI (TEC CERTIFICATE PROCESS)"; NAME_EN = "CSC ID - TEC Certificate Process"; LENGTH = "0:00"
+NAME = "CSC ID KAISE MILTI HAI (TEC CERTIFICATE PROCESS)"; NAME_EN = "CSC ID - TEC Certificate Process"; LENGTH = "4:38"
 THUMB_FILE = "csc-id-tec-certificate-thumbnail-{i}.jpg"
 SUB = "रिसर्च: सर्च पैटर्न + TEC की ऑफिशियल साइट, दिसंबर 2026"
 FIND_HEAD = "रिसर्च में क्या मिला (दिसंबर 2026)"
@@ -58,7 +58,15 @@ LINKS = ["TEC official site: https://cscentrepreneur.in/",
          "TEC support: tec.support@cscacademy.org | 011 4975 4923 / 011 4975 4924 (9:30 AM - 6:00 PM, Monday to Saturday)"]
 RELATED = ["Aadhaar address update video: [yahan iska link dalein]",
            "PAN Aadhaar link video: [yahan iska link dalein]"]
-CHAP = []
+CHAP = [("0:00", "CSC ID leni hai? Pehle TEC certificate"),
+        ("0:21", "TEC site: Login, Register aur official notice"),
+        ("1:10", "TEC / CCE kya hai: fee, 40 hours, 10 modules"),
+        ("1:34", "Registration ke steps (official user manual)"),
+        ("2:05", "Login page aur Forget Password"),
+        ("2:26", "Course, assessment aur final exam"),
+        ("3:03", "Certificate ke baad: CSC registration"),
+        ("3:34", "Common queries"),
+        ("4:09", "Short mein poora process")]
 STEPS_HEAD = "Process (jab TEC registration khule)"; STEPS_NUM = True
 STEPS = ["cscentrepreneur.in par Login tab mein, Public Users wale hisse se Register par click karein",
          "Form mein detail bharein (photo ID ke hisaab se), photo upload karein, Submit karein – baad mein correction nahi hota",

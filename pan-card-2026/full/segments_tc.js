@@ -19,16 +19,17 @@ const STRIP = 'div.message >> nth=1 >> span'; // the label of the "Important Upd
 // so that it moves at its real speed in the video. The text itself is never touched.
 const marquee = (tGoto, tRead) => {
   let mq = null; // seconds the marquee has run
-  const AT_READ = 12.7; // s of running after which the sentence has come well into the strip (default marquee speed)
+  const AT_READ = 13.6; // s of running after which the sentence has come well into the strip (default marquee speed)
   return async (p, t) => {
     if (t < tGoto) return;
     const has = await p.evaluate(() => document.querySelectorAll('marquee').length);
     if (!has) return;
     if (mq === null) { mq = await p.evaluate(() => { document.querySelectorAll('marquee').forEach((m) => m.stop()); return performance.now() / 1000 - 0.4; }); return; }
     // until tRead: bring it to AT_READ; after that: exactly real speed (one second of scrolling per second of video)
-    const want = t < tRead ? AT_READ * Math.min(1, (t - tGoto) / Math.max(1, tRead - tGoto)) : AT_READ + (t - tRead);
+    const want = t < tRead ? AT_READ : AT_READ + (t - tRead);
+    // run it in slices of at least 0.1 s: shorter ones are too short for the marquee to take a step
+    if (want - mq < 0.1) return;
     const run = Math.min(0.15, want - mq);
-    if (run < 0.005) return;
     mq += await p.evaluate(async (ms) => {
       const m = [...document.querySelectorAll('marquee')]; const t0 = performance.now();
       m.forEach((x) => x.start()); await new Promise((r) => setTimeout(r, ms)); m.forEach((x) => x.stop());
@@ -95,7 +96,7 @@ module.exports = {
       ],
       zoom: [
         { a: 1.7, z: tClick + 0.1, sel: '#userlogin', k: 1.45, fit: ['#userlogin', 'a:has-text("Forget Password")'] },
-        { a: tGoto + 0.7, z: e(L, 3, -0.6), sel: '#UserPhone', k: 1.6, fit: ['h1', '#submitforgetmobile', '#UserPhone'] },
+        { a: tGoto + 0.7, z: e(L, 3, -0.6), x: 720, y: 400, k: 1.5, fit: false }, // the Forget Password form (page not loaded yet when zooms are resolved)
       ],
       cursor: [
         { at: 1.6, sel: '#username', dx: 300, dy: 60 },

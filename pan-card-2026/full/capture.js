@@ -11,6 +11,7 @@ const T = JSON.parse(fs.readFileSync(TL, 'utf8')).segments[SEG]; // {dur, lines:
 // v3: no fake address bar (bigger page), slightly smaller viewport so the site content appears larger,
 // captured at 2x so later zoom-ins stay sharp.
 // VW / VH / DSF / ADDR can be overridden from the environment (a wider window for sites whose layout needs it).
+const SHOT = +process.env.SHOT || 1; // SHOT=2: frames are rendered at twice the window size (sharper when zoomed in)
 const FPS = 30, VW = +process.env.VW || 1056, VH = +process.env.VH || 594, DSF = +process.env.DSF || 2, ADDR = +process.env.ADDR || 42;
 const ease = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2);
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -259,7 +260,7 @@ const SEGMENTS = { ...require('./segments.js'), ...require('./segments_after_tok
       for (const [k, act] of (cfg.actions || []).entries()) if (act.click && t >= act.at - 0.5 && t < act.at - 0.5 + 1 / FPS) await audit(t, 'click', act.click, await box(act.click));
       continue;
     }
-    const shot = await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 92 });
+    const shot = await cdp.send('Page.captureScreenshot', SHOT > 1 ? { format: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: VW, height: VH, scale: SHOT } } : { format: 'jpeg', quality: 92 });
     if (!ff.stdin.write(Buffer.from(shot.data, 'base64'))) await new Promise((r) => ff.stdin.once('drain', r));
   }
   if (AUDIT) { fs.writeFileSync(OUT + '.audit.json', JSON.stringify(Object.values(aud), null, 1)); await b.close(); console.log('audit', SEG, Object.keys(aud).length, 'issues'); return; }
