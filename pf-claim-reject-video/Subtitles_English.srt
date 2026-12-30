@@ -1,0 +1,426 @@
+1
+00:00:00,250 --> 00:00:03,568
+Is your PF claim getting rejected again
+and again? The money is yours,
+
+2
+00:00:03,588 --> 00:00:05,721
+and still it is not reaching your account?
+
+3
+00:00:06,040 --> 00:00:09,034
+According to figures from
+EPFO's annual report,
+
+4
+00:00:09,054 --> 00:00:11,920
+about one in every five
+claims gets rejected.
+
+5
+00:00:11,940 --> 00:00:15,340
+And most of the time the
+reason is a small mistake.
+
+6
+00:00:15,673 --> 00:00:19,879
+In this video I will tell you the ten most
+common reasons a claim is rejected,
+
+7
+00:00:19,899 --> 00:00:23,171
+and the fix for each one. Do watch
+the video till the end.
+
+8
+00:00:23,507 --> 00:00:26,874
+First of all, find out why
+your claim was rejected.
+
+9
+00:00:27,207 --> 00:00:30,124
+Log in to the Member Portal.
+Under Online Services,
+
+10
+00:00:30,144 --> 00:00:34,132
+open Track Claim Status. The reason
+for rejection is written there.
+
+11
+00:00:34,473 --> 00:00:38,415
+Read that reason carefully,
+because the fix depends on it.
+
+12
+00:00:38,435 --> 00:00:41,433
+Now let us look at the reasons one by one.
+
+13
+00:00:41,773 --> 00:00:45,514
+Reason number one. A mismatch in
+name, date of birth or gender.
+
+14
+00:00:45,840 --> 00:00:50,860
+If the spelling of your name or your date of birth is
+different in your Aadhaar card and your PF record,
+
+15
+00:00:50,880 --> 00:00:52,173
+the claim gets rejected.
+
+16
+00:00:52,507 --> 00:00:55,403
+The fix is to get your
+details corrected online,
+
+17
+00:00:55,423 --> 00:00:59,685
+using the Joint Declaration option in
+the Manage menu of the portal.
+
+18
+00:01:00,007 --> 00:01:03,381
+Reason number two. KYC is
+incomplete. That means Aadhaar,
+
+19
+00:01:03,401 --> 00:01:06,508
+PAN or bank account is not
+verified on the portal.
+
+20
+00:01:06,840 --> 00:01:12,730
+The fix is to open KYC in the Manage menu and
+check whether all three show Verified.
+
+21
+00:01:12,750 --> 00:01:14,779
+Update whatever is pending.
+
+22
+00:01:15,107 --> 00:01:18,018
+Reason number three. A mistake
+in the bank account.
+
+23
+00:01:18,038 --> 00:01:20,374
+The account number or IFSC code is wrong,
+
+24
+00:01:20,394 --> 00:01:24,489
+the code changed after a bank merger,
+or the account has been closed.
+
+25
+00:01:24,807 --> 00:01:28,074
+Remember, the bank account must
+be in your own name,
+
+26
+00:01:28,094 --> 00:01:30,539
+and the name must match your PF record.
+
+27
+00:01:30,559 --> 00:01:33,850
+The fix is to add the correct
+bank account in KYC.
+
+28
+00:01:34,173 --> 00:01:37,112
+Reason number four. The date
+of leaving the job,
+
+29
+00:01:37,132 --> 00:01:39,640
+that is the Date of Exit, is not updated.
+
+30
+00:01:39,660 --> 00:01:41,920
+In the record you are still employed,
+
+31
+00:01:41,940 --> 00:01:44,844
+so a claim for the full
+amount gets rejected.
+
+32
+00:01:45,173 --> 00:01:49,937
+The fix is that you can enter this date
+yourself using Mark Exit in the Manage menu.
+
+33
+00:01:49,957 --> 00:01:53,219
+This option opens two months
+after the last PF deposit.
+
+34
+00:01:53,540 --> 00:01:57,347
+Enter the date carefully, because it
+is difficult to change later.
+
+35
+00:01:57,673 --> 00:02:01,370
+Reason number five. The joining
+or exit date is wrong,
+
+36
+00:02:01,390 --> 00:02:04,537
+or the service dates of two
+companies overlap.
+
+37
+00:02:04,557 --> 00:02:06,820
+This is called service overlap.
+
+38
+00:02:07,140 --> 00:02:10,242
+The fix is to check your dates
+in Service History.
+
+39
+00:02:10,262 --> 00:02:11,616
+If there is a mistake,
+
+40
+00:02:11,636 --> 00:02:15,950
+get it corrected through your company
+or through Joint Declaration.
+
+41
+00:02:16,273 --> 00:02:17,255
+Reason number six.
+
+42
+00:02:17,275 --> 00:02:21,208
+The PF of your old company has not been
+transferred to the new company,
+
+43
+00:02:21,228 --> 00:02:23,751
+or two UANs have been
+created in your name.
+
+44
+00:02:24,073 --> 00:02:26,604
+The fix is to transfer the old PF first.
+
+45
+00:02:26,624 --> 00:02:31,577
+The One Member One EPF Account option under
+Online Services is meant for this.
+
+46
+00:02:31,597 --> 00:02:33,448
+After that, file the claim.
+
+47
+00:02:33,773 --> 00:02:36,669
+Reason number seven. Choosing the
+wrong form or the wrong reason.
+
+48
+00:02:36,689 --> 00:02:38,238
+For example, you needed an advance,
+
+49
+00:02:38,258 --> 00:02:40,362
+and you filled the form for
+the full amount.
+
+50
+00:02:40,707 --> 00:02:45,696
+Remember. Form 31 is for an advance.
+Form 19 is for the full PF.
+
+51
+00:02:45,716 --> 00:02:48,898
+And Form 10C is for the pension amount.
+
+52
+00:02:49,240 --> 00:02:52,332
+Reason number eight. You are not
+yet eligible for that claim.
+
+53
+00:02:52,352 --> 00:02:54,322
+For example, your service is too short,
+
+54
+00:02:54,342 --> 00:02:57,482
+or the required time after leaving
+the job is not complete.
+
+55
+00:02:57,807 --> 00:03:02,389
+The withdrawal rules changed in
+2026. So before filing a claim,
+
+56
+00:03:02,409 --> 00:03:05,461
+do check your eligibility on the portal.
+
+57
+00:03:05,807 --> 00:03:08,563
+Reason number nine. Wrong or
+blurry documents.
+
+58
+00:03:08,583 --> 00:03:11,580
+The uploaded document is not
+clear, is incomplete,
+
+59
+00:03:11,600 --> 00:03:14,144
+or the wrong document has been attached.
+
+60
+00:03:14,473 --> 00:03:18,971
+The fix is to scan the document clearly
+and upload it in the right size.
+
+61
+00:03:18,991 --> 00:03:23,740
+I have explained the full method of
+preparing documents in a separate video.
+
+62
+00:03:23,760 --> 00:03:25,835
+Its link is in the description.
+
+63
+00:03:26,173 --> 00:03:29,702
+Reason number ten. Your previous
+claim is still under process,
+
+64
+00:03:29,722 --> 00:03:31,706
+and you filed the same claim again.
+
+65
+00:03:31,726 --> 00:03:34,203
+Or that money has already been withdrawn.
+
+66
+00:03:34,540 --> 00:03:39,648
+The fix is to check the old claim in Track
+Claim Status before filing a new one.
+
+67
+00:03:39,973 --> 00:03:44,690
+Two more things. If a month's deposit is
+not showing in your passbook,
+
+68
+00:03:44,710 --> 00:03:46,261
+talk to your company.
+
+69
+00:03:46,607 --> 00:03:49,128
+And if your company has its own PF trust,
+
+70
+00:03:49,148 --> 00:03:52,934
+the claim is filed with the
+company's trust, not with EPFO.
+
+71
+00:03:53,273 --> 00:03:56,146
+Now the question is, what to do
+after a claim is rejected.
+
+72
+00:03:56,473 --> 00:04:01,260
+First, read the reason for rejection.
+Second, correct that mistake.
+
+73
+00:04:01,280 --> 00:04:03,562
+Third, file a new claim again.
+
+74
+00:04:03,907 --> 00:04:07,440
+Remember, a rejected claim does
+not restart on its own.
+
+75
+00:04:07,460 --> 00:04:09,464
+You have to file a new claim.
+
+76
+00:04:09,807 --> 00:04:13,992
+And if the claim is being rejected
+even when everything is correct,
+
+77
+00:04:14,012 --> 00:04:17,004
+register a complaint on
+EPFO's grievance portal.
+
+78
+00:04:17,024 --> 00:04:19,414
+Its link is also in the description.
+
+79
+00:04:19,740 --> 00:04:22,587
+Check these five things
+before filing a claim,
+
+80
+00:04:22,607 --> 00:04:25,541
+and the chance of rejection
+becomes very low.
+
+81
+00:04:25,873 --> 00:04:29,981
+One, name and date of birth are the same
+in Aadhaar and the PF record.
+
+82
+00:04:30,001 --> 00:04:31,723
+Two, KYC is fully verified.
+
+83
+00:04:32,040 --> 00:04:35,086
+Three, the bank account is
+correct and active. Four,
+
+84
+00:04:35,106 --> 00:04:37,976
+the date of leaving the job
+is updated. And five,
+
+85
+00:04:37,996 --> 00:04:39,954
+you have chosen the right form.
+
+86
+00:04:40,273 --> 00:04:44,814
+How to apply for PF advance, and how to
+fill Form 121 that saves tax,
+
+87
+00:04:44,834 --> 00:04:48,599
+links to both these videos are
+also in the description.
+
+88
+00:04:48,940 --> 00:04:52,282
+If your claim was rejected
+for some other reason,
+
+89
+00:04:52,302 --> 00:04:56,481
+write that reason in the comments.
+I will definitely reply.
+
+90
+00:04:56,807 --> 00:05:00,256
+If you found the video
+useful, like it, share it,
+
+91
+00:05:00,276 --> 00:05:04,583
+and do subscribe to the channel
+Service Queries. Thank you.
