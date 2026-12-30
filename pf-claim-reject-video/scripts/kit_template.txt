@@ -1,0 +1,114 @@
+==================================================================
+ PF CLAIM REJECT: 10 KAARAN + HAL  -  YOUTUBE UPLOAD KIT  (Service Queries)
+==================================================================
+
+ Research kaise kiya (Dec 2026):
+ • EPFO ki Annual Report ke aankdon (media reports) ke mutabik 2024-25 mein
+   lagbhag 796 lakh claims mein se ~174 lakh reject hue - yani har 5 mein
+   se lagbhag 1. Yahi video ka hook hai.
+ • Log YouTube par ye search karte hain: "epf claim rejected",
+   "pf claim rejected reason", "pf claim rejected solution",
+   "pf claim rejected how to apply again", "pf claim rejected service
+   overlap". Ye sab title / tags mein rakhe gaye hain.
+ • Is video mein portal ki koi asli screen nahi hai - saare card khud
+   banaye gaye hain, isliye kisi ki private jaankari nahi dikhti.
+ • 2026 mein PF nikalne ke niyam badle hain (naukri chhodne ke baad ka
+   waiting time). Isliye video mein mahine ki ginti nahi boli gayi,
+   sirf "portal par eligibility dekhein" kaha gaya hai.
+
+------------------------------------------------------------------
+ 1) TITLE  (3 options - test karne ke liye)
+------------------------------------------------------------------
+
+ TITLE 1  (thumbnail_1.jpg ke saath)  <-- isse shuru kijiye
+ PF Claim Reject Kyon Hota Hai? 10 Kaaran Aur Unka Hal (2026) | PF Claim Rejected Solution
+
+ TITLE 2  (thumbnail_2.jpg ke saath)
+ PF Claim Baar-Baar Reject? Ye 10 Galtiyan Theek Karein | EPF Claim Rejected Reason Hindi
+
+ TITLE 3  (thumbnail_3.jpg ke saath)
+ PF Ka Paisa Atka Hai? Claim Reject Hone Ke 10 Kaaran + Dobara Apply Kaise Karein
+
+ Test kaise karein:
+ YouTube Studio > Video > "Test & compare" mein teeno thumbnail daal
+ dijiye. YouTube khud bata dega kaun sa sabse zyada click ho raha hai.
+ Test ke dauran title/thumbnail haath se mat badaliye.
+
+------------------------------------------------------------------
+ 2) DESCRIPTION  (poora copy-paste kijiye; {DOCUMENTS_VIDEO_LINK},
+    {PF_ADVANCE_VIDEO_LINK} aur {FORM_121_VIDEO_LINK} ki jagah apne
+    videos ke link daaliye)
+------------------------------------------------------------------
+
+PF claim baar-baar reject ho raha hai? Is video mein PF claim reject hone ke 10 sabse aam kaaran aur har kaaran ka hal bataya gaya hai - naam / janm-tareekh mismatch, KYC adhoori, bank account ki galti, Date of Exit update na hona, service overlap, purana PF transfer na hona, galat form, eligibility, galat documents aur pehle se pending claim. Saath hi: reject hone ka kaaran kahan dekhein, reject ke baad kya karein, aur claim daalne se pehle ki 5-point checklist.
+
+Is video mein aap jaanenge:
+✅ Reject hone ka kaaran kahan dikhta hai (Online Services > Track Claim Status)
+✅ Kaaran 1: Naam / Janm-tareekh / Gender mismatch (Joint Declaration)
+✅ Kaaran 2: KYC adhoori - Aadhaar, PAN, Bank verified nahi
+✅ Kaaran 3: Bank account / IFSC ki galti
+✅ Kaaran 4: Date of Exit update nahi (Manage > Mark Exit)
+✅ Kaaran 5: Joining / Exit tareekh galat - Service Overlap
+✅ Kaaran 6: Purana PF transfer nahi hua / 2 UAN
+✅ Kaaran 7: Galat form - Form 31, Form 19, Form 10C ka fark
+✅ Kaaran 8: Abhi eligible nahi
+✅ Kaaran 9: Galat ya dhundhle documents
+✅ Kaaran 10: Pichhla claim abhi process mein hai
+✅ Reject ke baad kya karein + EPFO shikayat portal
+✅ Claim se pehle 5-point checklist
+
+⏱️ TIMESTAMPS
+{CHAPTERS}
+
+🔗 Official EPFO Member Portal:
+https://unifiedportal-mem.epfindia.gov.in/memberinterface/
+
+🔗 EPFO Shikayat (Grievance) Portal - EPFiGMS:
+https://epfigms.gov.in/
+
+▶️ PF ke documents sahi size / PDF mein kaise ready karein:
+{DOCUMENTS_VIDEO_LINK}
+
+▶️ PF Advance online apply ka poora LIVE process:
+{PF_ADVANCE_VIDEO_LINK}
+
+▶️ PF par TDS bachane wala Form 121 (purana Form 15G) kaise bharein:
+{FORM_121_VIDEO_LINK}
+
+📌 Zaroori:
+• Reject hua claim apne aap dobara nahi chalta - galti theek karke NAYA claim daalna hota hai
+• Bank account aapke apne naam par hona chahiye
+• Date of Exit soch-samajhkar daalein - baad mein badalna mushkil hota hai
+• 2026 mein PF nikalne ke niyam badle hain - claim se pehle portal par apni eligibility dekh lein
+
+⚠️ Disclaimer: Ye video sirf jaankari ke liye hai. Video ke saare card samjhane ke liye banaye gaye hain, ye EPFO portal ki asli screen nahi hain - portal par menu ka naam ya jagah thodi alag ho sakti hai. Niyam badalte rehte hain - final niyam ke liye official EPFO website dekhein.
+
+Aapka claim kisi aur kaaran se reject hua hai? Wo kaaran comment mein likhiye - main har comment ka reply karta hoon.
+Channel ko SUBSCRIBE zaroor karein: Service Queries
+
+#PFClaimRejected #PF #EPFO #PFWithdrawal #EPFClaim #ServiceQueries
+
+------------------------------------------------------------------
+ 3) TAGS  (YouTube Studio > Tags box mein paste kijiye; comma se alag)
+------------------------------------------------------------------
+{TAGS}
+
+------------------------------------------------------------------
+ 4) PINNED COMMENT  (upload ke baad khud comment karke pin kijiye)
+------------------------------------------------------------------
+📌 Short mein - claim daalne se pehle ye 5 cheezein check karein:
+1. Aadhaar aur PF record mein naam + janm-tareekh ek jaisi
+2. KYC poori verified (Aadhaar, PAN, Bank)
+3. Bank account sahi aur chaalu
+4. Date of Exit update
+5. Sahi form (31 = Advance, 19 = Poora PF, 10C = Pension ka paisa)
+Aapka claim kis kaaran se reject hua? Reply mein likhiye 👇
+
+------------------------------------------------------------------
+ 5) UPLOAD SETTINGS
+------------------------------------------------------------------
+ • Category: Education  |  Language: Hindi  |  Audience: Not made for kids
+ • Subtitles: Subtitles_Hindi.srt (Hindi) aur Subtitles_English.srt (English) dono upload kijiye
+ • Thumbnail: thumbnail_1.jpg se shuru kijiye (EPFO colours)
+ • End screen: last 15 sec mein PF Advance video + Form 121 video + Subscribe button
+ • Cards: "Documents" wali line par Documents video ka card
