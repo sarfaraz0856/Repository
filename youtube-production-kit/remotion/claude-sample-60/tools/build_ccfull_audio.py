@@ -30,7 +30,16 @@ def load(i, text):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(CLIPS, f"line_{i + 1:03d}.wav"), "-af", af, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
     c = np.frombuffer(raw, np.float32).copy()
-    return cap_pauses(declick(c)) if BED else c
+    return edge_fade(cap_pauses(declick(c))) if BED else c
+
+def edge_fade(c, ms=6.0):
+    """Fade the first and last few ms of a clip: the cut itself can leave a click the declicker misses,
+    because at a clip edge there is no neighbouring sample to repair it from."""
+    n = min(int(SR * ms / 1000.0), len(c) // 2)
+    if n > 1:
+        r = np.linspace(0.0, 1.0, n, dtype=np.float32)
+        c[:n] *= r; c[-n:] *= r[::-1]
+    return c
 
 def declick(c, thr=12.0):
     """Repair sample-level clicks: a jump far above the local envelope is replaced by its neighbours."""
