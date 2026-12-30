@@ -1,0 +1,441 @@
+1
+00:00:00,318 --> 00:00:04,390
+Do you want to apply for a new
+PAN card from your mobile?
+
+2
+00:00:04,812 --> 00:00:10,175
+In this video we will see the full process on
+Protean's official site, in a mobile browser.
+
+3
+00:00:10,597 --> 00:00:13,923
+I will tell you how to get the
+documents ready on the phone, the fee,
+
+4
+00:00:13,963 --> 00:00:15,143
+and how to fill the form.
+
+5
+00:00:15,565 --> 00:00:19,042
+Watch till the end so that you make
+no mistake while filling the form.
+
+6
+00:00:20,264 --> 00:00:24,363
+First, open this official Protean
+site in your mobile browser.
+
+7
+00:00:24,785 --> 00:00:29,319
+The site address is shown at the top,
+and it is also in the description.
+
+8
+00:00:29,741 --> 00:00:35,768
+It says here that from 1 April 2026,
+new forms have started for a new PAN.
+
+9
+00:00:36,190 --> 00:00:39,671
+An Indian citizen now
+has to fill Form No. 93.
+
+10
+00:00:40,093 --> 00:00:43,806
+Scroll down a little; here
+is the Form 93 section.
+
+11
+00:00:44,275 --> 00:00:47,973
+Fill this form only if you
+do not already have a PAN.
+
+12
+00:00:48,395 --> 00:00:51,982
+One person can have only one
+PAN; having two PANs is illegal.
+
+13
+00:00:52,404 --> 00:00:56,445
+Below it are the links for the
+guidelines, the document list and Apply.
+
+14
+00:00:57,667 --> 00:01:02,238
+Before applying, once tap the
+'Documents to be Submitted' link.
+
+15
+00:01:02,758 --> 00:01:07,356
+Three types of proof are listed here:
+identity, address and date of birth.
+
+16
+00:01:07,778 --> 00:01:11,226
+The Aadhaar card is accepted as
+proof of both identity and address.
+
+17
+00:01:11,648 --> 00:01:15,127
+But in the date of birth column,
+'No' is written against Aadhaar.
+
+18
+00:01:16,375 --> 00:01:21,990
+So for date of birth, keep a document like
+a passport, driving licence or voter ID.
+
+19
+00:01:22,412 --> 00:01:25,434
+The class 10 mark sheet is also
+accepted as date of birth proof.
+
+20
+00:01:26,594 --> 00:01:29,983
+An electricity bill or bank
+statement works as address proof,
+
+21
+00:01:30,023 --> 00:01:32,400
+but it must not be older
+than three months.
+
+22
+00:01:33,440 --> 00:01:36,703
+Now, before filling the form, get all
+of this ready on the phone itself.
+
+23
+00:01:37,125 --> 00:01:39,330
+In the scan-and-upload mode, the photo,
+
+24
+00:01:39,370 --> 00:01:42,265
+signature and copies of the
+documents are uploaded.
+
+25
+00:01:42,687 --> 00:01:46,707
+For the photo, take a clear picture with the
+phone in which the full face is visible.
+
+26
+00:01:47,129 --> 00:01:52,330
+For the signature, sign on plain white paper
+with a black pen and take a photo of it.
+
+27
+00:01:52,752 --> 00:01:58,714
+As per Protean's article, the photo and
+signature should be JPEG files under 50 KB.
+
+28
+00:01:59,135 --> 00:02:03,761
+The document copy should be a PDF,
+with every page under 300 KB.
+
+29
+00:02:04,183 --> 00:02:09,733
+For this, crop the file and make it
+smaller with any photo resize app.
+
+30
+00:02:10,155 --> 00:02:14,533
+And treat the limit shown on
+the upload page as final.
+
+31
+00:02:15,573 --> 00:02:19,351
+Now the fee; this is taken
+from Protean's fee table.
+
+32
+00:02:19,773 --> 00:02:23,837
+In the online paperless mode, the fee
+for a physical PAN card is Rs. 101.
+
+33
+00:02:24,259 --> 00:02:27,736
+And if you only want the
+e-PAN, the fee is Rs. 66.
+
+34
+00:02:28,158 --> 00:02:34,177
+If you choose e-KYC or e-Sign, an
+e-Sign charge of Rs. 5.90 also applies.
+
+35
+00:02:34,599 --> 00:02:39,898
+These fees include tax, and the amount
+shown on the payment page is final.
+
+36
+00:02:41,120 --> 00:02:46,271
+As soon as you tap the Apply link, this
+Online PAN application page appears.
+
+37
+00:02:46,693 --> 00:02:49,662
+Here at the top, the New
+Application tab is selected.
+
+38
+00:02:50,084 --> 00:02:52,398
+Now tap the Application Type dropdown.
+
+39
+00:02:53,356 --> 00:02:58,020
+And select the option New PAN -
+Form No. 93 (Indian Citizen).
+
+40
+00:02:58,442 --> 00:03:03,343
+Now fill in your name below: first name,
+middle name, and last name or surname.
+
+41
+00:03:04,442 --> 00:03:07,931
+The red note above says: if
+your Aadhaar name has initials,
+
+42
+00:03:07,971 --> 00:03:09,426
+write the full name here.
+
+43
+00:03:09,848 --> 00:03:13,095
+And the name as per Aadhaar is
+what gets printed on the PAN card.
+
+44
+00:03:13,516 --> 00:03:17,847
+Do not add a title like Shri,
+Dr. or Kumari before the name.
+
+45
+00:03:18,269 --> 00:03:21,469
+Now fill in the date of birth,
+email ID and mobile number.
+
+46
+00:03:24,996 --> 00:03:28,360
+Enter your own email, because the
+token number is sent to this email.
+
+47
+00:03:28,782 --> 00:03:30,705
+Now tick the consent box below.
+
+48
+00:03:32,600 --> 00:03:35,803
+Then complete the captcha
+and tap the Submit button.
+
+49
+00:03:37,145 --> 00:03:41,549
+I am not submitting here, because
+that would create a real application.
+
+50
+00:03:42,589 --> 00:03:48,293
+On submitting, a token number is generated; it
+is shown on the screen and also sent by email.
+
+51
+00:03:48,715 --> 00:03:52,565
+With this token number, you can complete
+the rest of the form later too.
+
+52
+00:03:52,987 --> 00:03:55,838
+Next, you have to select the mode
+of submitting the documents.
+
+53
+00:03:56,260 --> 00:04:01,584
+The e-KYC and e-Sign modes are
+paperless; no papers have to be sent.
+
+54
+00:04:02,005 --> 00:04:08,779
+In the physical mode, the signed acknowledgement
+and proofs have to reach Pune within 15 days.
+
+55
+00:04:09,201 --> 00:04:13,000
+And in Form 93, giving the
+Aadhaar number is compulsory.
+
+56
+00:04:14,040 --> 00:04:18,978
+After this, the form asks for
+gender, Aadhaar number and address.
+
+57
+00:04:19,400 --> 00:04:23,733
+Then come source of income,
+father's name and mother's name.
+
+58
+00:04:24,155 --> 00:04:28,370
+Here you also select which parent's
+name will be printed on the PAN card.
+
+59
+00:04:28,792 --> 00:04:31,255
+The whole form is to be
+filled in English only,
+
+60
+00:04:31,295 --> 00:04:33,279
+and the starred fields are compulsory.
+
+61
+00:04:34,501 --> 00:04:39,694
+Filling the AO code in the form is also
+compulsory; Protean has this page for it.
+
+62
+00:04:40,115 --> 00:04:45,781
+The AO code has four parts: area code,
+AO type, range code and AO number.
+
+63
+00:04:46,203 --> 00:04:50,825
+The AO code lists are given here
+as Excel files, region-wise.
+
+64
+00:04:51,247 --> 00:04:54,635
+Look up your city's code in
+the file for your region.
+
+65
+00:04:55,056 --> 00:04:59,125
+Inside the form too, there is an
+option to search the AO code.
+
+66
+00:05:00,165 --> 00:05:01,674
+When the form is complete,
+
+67
+00:05:01,714 --> 00:05:05,547
+a confirmation screen appears;
+check all the details again there.
+
+68
+00:05:05,969 --> 00:05:10,980
+In the paperless mode, payment is made by
+debit card, credit card or net banking.
+
+69
+00:05:11,402 --> 00:05:15,253
+In the e-Sign mode, an OTP comes to
+the mobile number linked with Aadhaar.
+
+70
+00:05:15,675 --> 00:05:17,635
+Do not share this OTP with anyone.
+
+71
+00:05:18,056 --> 00:05:19,515
+After a successful payment,
+
+72
+00:05:19,555 --> 00:05:23,178
+the acknowledgement appears on the
+screen and also comes by email.
+
+73
+00:05:23,600 --> 00:05:27,551
+It has a 15-digit acknowledgement
+number; keep it saved.
+
+74
+00:05:28,591 --> 00:05:30,112
+Three days after applying,
+
+75
+00:05:30,152 --> 00:05:33,593
+you can track the status with
+this acknowledgement number.
+
+76
+00:05:34,015 --> 00:05:40,094
+For the status you can also call Protean's
+call centre; the number is on the screen.
+
+77
+00:05:40,515 --> 00:05:44,999
+If everything is in order, the PAN card
+is normally dispatched in two weeks.
+
+78
+00:05:45,421 --> 00:05:49,169
+And the e-PAN comes to
+your email ID as a PDF.
+
+79
+00:05:50,209 --> 00:05:52,293
+Now the questions people ask the most.
+
+80
+00:05:52,715 --> 00:05:57,889
+Does this site work on mobile? Yes, as
+you saw, it opens in a mobile browser.
+
+81
+00:05:58,311 --> 00:06:02,715
+What is the fee? In the paperless mode,
+Rs. 101 for the physical card and Rs.
+
+82
+00:06:02,755 --> 00:06:03,985
+66 for only the e-PAN.
+
+83
+00:06:04,406 --> 00:06:09,056
+Does Aadhaar work as date of birth proof?
+No, the list says 'No' against Aadhaar.
+
+84
+00:06:09,478 --> 00:06:14,347
+In how many days does the PAN card come?
+It is normally dispatched in two weeks.
+
+85
+00:06:14,769 --> 00:06:16,398
+What if the form is left midway?
+
+86
+00:06:16,438 --> 00:06:19,320
+Complete it in Resume Application
+with the token number.
+
+87
+00:06:20,360 --> 00:06:24,185
+So in short, first get the documents
+and photo ready on the phone.
+
+88
+00:06:24,607 --> 00:06:29,129
+Then, on Protean's official site,
+select Form 93 and fill in the details.
+
+89
+00:06:29,551 --> 00:06:33,777
+Keep both the token number and
+the acknowledgement number saved.
+
+90
+00:06:34,199 --> 00:06:36,712
+If you liked the video, like and share it,
+
+91
+00:06:36,752 --> 00:06:40,115
+and subscribe to the Service
+Queries channel. Thank you!
+

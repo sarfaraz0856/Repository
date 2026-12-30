@@ -4,7 +4,9 @@
    python make_srt.py <raw.srt> <out.srt> hi|en"""
 import re, sys
 src, out, lang = sys.argv[1:4]
-HI = [# SBI Net Banking registration video
+HI = [# PAN apply on mobile video
+      ("डॉक्यूमेंट्स टू बी सबमिटेड", "'Documents to be Submitted'"), ("पांच रुपये नब्बे पैसे", "₹5.90"),
+      # SBI Net Banking registration video
       ("ऑनलाइन एस बी आई, डॉट एस बी आई, डॉट बैंक, डॉट इन", "onlinesbi.sbi.bank.in"),
       ("न्यू यूज़र रजिस्ट्रेशन, एक्टिवेशन", "'New User Registration / Activation'"), ("न्यू यूज़र रजिस्ट्रेशन", "New User Registration"),
       ("योनो एस बी आई नेट बैंकिंग", "YONO SBI Net-Banking"), ("योनो मोबाइल ऐप", "YONO Mobile App"), ("योनो ऐप", "YONO ऐप"),

@@ -376,7 +376,7 @@ export const CardZG: React.FC = () => {
     <Frame kicker="AFTER APPLYING" title="Status and delivery" dur={dur}>
       <Grid min={290} big={42} sub={31} rows={[
         { i: <Icon.search size={54} color={O} />, t: "Track the status after 3 days", s: "With the acknowledgement number", from: b(0), to: b(1) },
-        { i: <Icon.phone size={54} color={O} />, t: "Protean call centre: 020-2721 8080", s: "You can also call for the status", from: b(1), to: b(2) },
+        { i: <Icon.phone size={54} color={O} />, t: "Call centre: 020-2721 8080", s: "Protean – you can also call for the status", from: b(1), to: b(2) },
         { i: <Icon.mailbox size={54} color={GREEN} />, t: "Dispatch: normally two weeks", s: "If everything in the application is in order", from: b(2), to: b(3) },
         { i: <Icon.mail size={54} color={GREEN} />, t: "e-PAN by email", s: "Comes to your email ID as a PDF", from: b(3), to: dur },
       ]} />
