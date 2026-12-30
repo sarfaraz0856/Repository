@@ -24,7 +24,8 @@ CARDS = {"A", "F", "F2", "I", "PH", "DA", "DN", "DP", "DT", "DI", "SA", "SN", "S
           "UA", "UB", "UC", "UD", "UE", "UF",
           "WA", "WB", "WC", "WD", "WE", "WF", "WG", "WH", "WI", "WJ", "WK", "WL",
           "XA", "XB", "XC", "XD", "XE", "XF", "XG", "XH", "XI", "XJ",
-          "YA", "YB", "YC", "YD", "YE", "YF", "YG"}
+          "YA", "YB", "YC", "YD", "YE", "YF", "YG",
+          "ZA", "ZB", "ZC", "ZD", "ZE", "ZF", "ZG", "ZH", "ZI"}
 MIN_SLOT = {  # seconds from a line's start to the next line's start (room for on-screen actions)
     "B": {0: 2.8}, "C": {0: 1.8}, "D": {0: 1.5},
     "E": {1: 2.3, 2: 2.9, 4: 4.7, 5: 1.2, 8: 5.1, 10: 1.7, 11: 2.3, 13: 1.4},
@@ -88,6 +89,9 @@ MIN_SLOT = {  # seconds from a line's start to the next line's start (room for o
     # CSC ID / TEC certificate video (real pages of cscentrepreneur.in)
     "Y1": {0: 5.2, 5: 4.2, 8: 4.6}, "Y2": {0: 5.0, 1: 4.6, 2: 4.6},
     "D1": {0: 4.6}, "D2": {0: 2.6, 6: 3.9, 8: 3.0, 10: 4.6}, "D3": {1: 3.4}, "D4": {1: 3.6}, "D5": {0: 4.2, 3: 3.6},
+    # PAN apply on mobile video (real Protean pages in a phone-size browser window)
+    "Z1": {0: 4.6, 4: 4.6}, "Z2": {0: 5.6, 3: 5.2, 4: 5.0, 5: 4.6, 6: 5.6},
+    "Z3": {0: 5.4, 2: 3.6, 3: 4.6, 4: 6.6, 8: 7.4, 10: 4.2, 11: 5.0}, "Z4": {0: 4.6, 2: 4.6},
 }
 GAP, TAIL = 0.42, 0.75
 src = sys.argv[1]

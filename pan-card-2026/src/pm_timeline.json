@@ -1,0 +1,658 @@
+{
+ "order": [
+  "ZA",
+  "Z1",
+  "Z2",
+  "ZB",
+  "ZC",
+  "Z3",
+  "ZD",
+  "ZE",
+  "Z4",
+  "ZF",
+  "ZG",
+  "ZH",
+  "ZI"
+ ],
+ "total": 423.866,
+ "segments": {
+  "ZA": {
+   "dur": 22.36,
+   "lines": [
+    {
+     "start": 0.35,
+     "end": 4.488,
+     "idx": 0,
+     "dur": 4.138,
+     "wav": "voice_pmf/line_001.wav"
+    },
+    {
+     "start": 4.908,
+     "end": 10.908,
+     "idx": 1,
+     "dur": 6.0,
+     "wav": "voice_pmf/line_002.wav"
+    },
+    {
+     "start": 11.328,
+     "end": 17.052,
+     "idx": 2,
+     "dur": 5.724,
+     "wav": "voice_pmf/line_003.wav"
+    },
+    {
+     "start": 17.472,
+     "end": 21.61,
+     "idx": 3,
+     "dur": 4.138,
+     "wav": "voice_pmf/line_004.wav"
+    }
+   ],
+   "offset": 0.0
+  },
+  "Z1": {
+   "dur": 40.585,
+   "lines": [
+    {
+     "start": 0.55,
+     "end": 5.516,
+     "idx": 4,
+     "dur": 4.966,
+     "wav": "voice_pmf/line_005.wav"
+    },
+    {
+     "start": 5.936,
+     "end": 10.211,
+     "idx": 5,
+     "dur": 4.276,
+     "wav": "voice_pmf/line_006.wav"
+    },
+    {
+     "start": 10.631,
+     "end": 16.7,
+     "idx": 6,
+     "dur": 6.069,
+     "wav": "voice_pmf/line_007.wav"
+    },
+    {
+     "start": 17.12,
+     "end": 21.12,
+     "idx": 7,
+     "dur": 4.0,
+     "wav": "voice_pmf/line_008.wav"
+    },
+    {
+     "start": 21.54,
+     "end": 26.161,
+     "idx": 8,
+     "dur": 4.621,
+     "wav": "voice_pmf/line_009.wav"
+    },
+    {
+     "start": 26.581,
+     "end": 30.236,
+     "idx": 9,
+     "dur": 3.655,
+     "wav": "voice_pmf/line_010.wav"
+    },
+    {
+     "start": 30.656,
+     "end": 34.794,
+     "idx": 10,
+     "dur": 4.138,
+     "wav": "voice_pmf/line_011.wav"
+    },
+    {
+     "start": 35.214,
+     "end": 39.835,
+     "idx": 11,
+     "dur": 4.621,
+     "wav": "voice_pmf/line_012.wav"
+    }
+   ],
+   "offset": 22.36
+  },
+  "Z2": {
+   "dur": 38.987,
+   "lines": [
+    {
+     "start": 0.55,
+     "end": 5.929,
+     "idx": 12,
+     "dur": 5.379,
+     "wav": "voice_pmf/line_013.wav"
+    },
+    {
+     "start": 6.349,
+     "end": 10.97,
+     "idx": 13,
+     "dur": 4.621,
+     "wav": "voice_pmf/line_014.wav"
+    },
+    {
+     "start": 11.39,
+     "end": 15.528,
+     "idx": 14,
+     "dur": 4.138,
+     "wav": "voice_pmf/line_015.wav"
+    },
+    {
+     "start": 15.948,
+     "end": 19.603,
+     "idx": 15,
+     "dur": 3.655,
+     "wav": "voice_pmf/line_016.wav"
+    },
+    {
+     "start": 21.148,
+     "end": 27.079,
+     "idx": 16,
+     "dur": 5.931,
+     "wav": "voice_pmf/line_017.wav"
+    },
+    {
+     "start": 27.499,
+     "end": 31.085,
+     "idx": 17,
+     "dur": 3.586,
+     "wav": "voice_pmf/line_018.wav"
+    },
+    {
+     "start": 32.099,
+     "end": 38.237,
+     "idx": 18,
+     "dur": 6.138,
+     "wav": "voice_pmf/line_019.wav"
+    }
+   ],
+   "offset": 62.945
+  },
+  "ZB": {
+   "dur": 43.902,
+   "lines": [
+    {
+     "start": 0.35,
+     "end": 4.281,
+     "idx": 19,
+     "dur": 3.931,
+     "wav": "voice_pmf/line_020.wav"
+    },
+    {
+     "start": 4.701,
+     "end": 10.08,
+     "idx": 20,
+     "dur": 5.379,
+     "wav": "voice_pmf/line_021.wav"
+    },
+    {
+     "start": 10.5,
+     "end": 15.259,
+     "idx": 21,
+     "dur": 4.759,
+     "wav": "voice_pmf/line_022.wav"
+    },
+    {
+     "start": 15.679,
+     "end": 21.403,
+     "idx": 22,
+     "dur": 5.724,
+     "wav": "voice_pmf/line_023.wav"
+    },
+    {
+     "start": 21.823,
+     "end": 28.099,
+     "idx": 23,
+     "dur": 6.276,
+     "wav": "voice_pmf/line_024.wav"
+    },
+    {
+     "start": 28.519,
+     "end": 33.209,
+     "idx": 24,
+     "dur": 4.69,
+     "wav": "voice_pmf/line_025.wav"
+    },
+    {
+     "start": 33.629,
+     "end": 38.525,
+     "idx": 25,
+     "dur": 4.897,
+     "wav": "voice_pmf/line_026.wav"
+    },
+    {
+     "start": 38.945,
+     "end": 43.152,
+     "idx": 26,
+     "dur": 4.207,
+     "wav": "voice_pmf/line_027.wav"
+    }
+   ],
+   "offset": 101.932
+  },
+  "ZC": {
+   "dur": 25.401,
+   "lines": [
+    {
+     "start": 0.35,
+     "end": 4.074,
+     "idx": 27,
+     "dur": 3.724,
+     "wav": "voice_pmf/line_028.wav"
+    },
+    {
+     "start": 4.494,
+     "end": 9.46,
+     "idx": 28,
+     "dur": 4.966,
+     "wav": "voice_pmf/line_029.wav"
+    },
+    {
+     "start": 9.88,
+     "end": 13.052,
+     "idx": 29,
+     "dur": 3.172,
+     "wav": "voice_pmf/line_030.wav"
+    },
+    {
+     "start": 13.472,
+     "end": 19.058,
+     "idx": 30,
+     "dur": 5.586,
+     "wav": "voice_pmf/line_031.wav"
+    },
+    {
+     "start": 19.478,
+     "end": 24.651,
+     "idx": 31,
+     "dur": 5.172,
+     "wav": "voice_pmf/line_032.wav"
+    }
+   ],
+   "offset": 145.834
+  },
+  "Z3": {
+   "dur": 66.074,
+   "lines": [
+    {
+     "start": 0.55,
+     "end": 5.584,
+     "idx": 32,
+     "dur": 5.034,
+     "wav": "voice_pmf/line_033.wav"
+    },
+    {
+     "start": 6.004,
+     "end": 9.453,
+     "idx": 33,
+     "dur": 3.448,
+     "wav": "voice_pmf/line_034.wav"
+    },
+    {
+     "start": 9.873,
+     "end": 13.045,
+     "idx": 34,
+     "dur": 3.172,
+     "wav": "voice_pmf/line_035.wav"
+    },
+    {
+     "start": 13.473,
+     "end": 18.783,
+     "idx": 35,
+     "dur": 5.31,
+     "wav": "voice_pmf/line_036.wav"
+    },
+    {
+     "start": 19.203,
+     "end": 24.031,
+     "idx": 36,
+     "dur": 4.828,
+     "wav": "voice_pmf/line_037.wav"
+    },
+    {
+     "start": 25.803,
+     "end": 30.976,
+     "idx": 37,
+     "dur": 5.172,
+     "wav": "voice_pmf/line_038.wav"
+    },
+    {
+     "start": 31.396,
+     "end": 34.775,
+     "idx": 38,
+     "dur": 3.379,
+     "wav": "voice_pmf/line_039.wav"
+    },
+    {
+     "start": 35.195,
+     "end": 39.333,
+     "idx": 39,
+     "dur": 4.138,
+     "wav": "voice_pmf/line_040.wav"
+    },
+    {
+     "start": 39.753,
+     "end": 42.994,
+     "idx": 40,
+     "dur": 3.241,
+     "wav": "voice_pmf/line_041.wav"
+    },
+    {
+     "start": 47.153,
+     "end": 51.084,
+     "idx": 41,
+     "dur": 3.931,
+     "wav": "voice_pmf/line_042.wav"
+    },
+    {
+     "start": 51.504,
+     "end": 54.193,
+     "idx": 42,
+     "dur": 2.69,
+     "wav": "voice_pmf/line_043.wav"
+    },
+    {
+     "start": 55.704,
+     "end": 59.083,
+     "idx": 43,
+     "dur": 3.379,
+     "wav": "voice_pmf/line_044.wav"
+    },
+    {
+     "start": 60.704,
+     "end": 65.324,
+     "idx": 44,
+     "dur": 4.621,
+     "wav": "voice_pmf/line_045.wav"
+    }
+   ],
+   "offset": 171.235
+  },
+  "ZD": {
+   "dur": 31.821,
+   "lines": [
+    {
+     "start": 0.35,
+     "end": 5.936,
+     "idx": 45,
+     "dur": 5.586,
+     "wav": "voice_pmf/line_046.wav"
+    },
+    {
+     "start": 6.356,
+     "end": 10.425,
+     "idx": 46,
+     "dur": 4.069,
+     "wav": "voice_pmf/line_047.wav"
+    },
+    {
+     "start": 10.845,
+     "end": 14.569,
+     "idx": 47,
+     "dur": 3.724,
+     "wav": "voice_pmf/line_048.wav"
+    },
+    {
+     "start": 14.989,
+     "end": 20.231,
+     "idx": 48,
+     "dur": 5.241,
+     "wav": "voice_pmf/line_049.wav"
+    },
+    {
+     "start": 20.651,
+     "end": 27.064,
+     "idx": 49,
+     "dur": 6.414,
+     "wav": "voice_pmf/line_050.wav"
+    },
+    {
+     "start": 27.484,
+     "end": 31.071,
+     "idx": 50,
+     "dur": 3.586,
+     "wav": "voice_pmf/line_051.wav"
+    }
+   ],
+   "offset": 237.309
+  },
+  "ZE": {
+   "dur": 20.222,
+   "lines": [
+    {
+     "start": 0.35,
+     "end": 4.557,
+     "idx": 51,
+     "dur": 4.207,
+     "wav": "voice_pmf/line_052.wav"
+    },
+    {
+     "start": 4.977,
+     "end": 8.632,
+     "idx": 52,
+     "dur": 3.655,
+     "wav": "voice_pmf/line_053.wav"
+    },
+    {
+     "start": 9.052,
+     "end": 14.156,
+     "idx": 53,
+     "dur": 5.103,
+     "wav": "voice_pmf/line_054.wav"
+    },
+    {
+     "start": 14.576,
+     "end": 19.472,
+     "idx": 54,
+     "dur": 4.897,
+     "wav": "voice_pmf/line_055.wav"
+    }
+   ],
+   "offset": 269.13
+  },
+  "Z4": {
+   "dur": 24.98,
+   "lines": [
+    {
+     "start": 0.55,
+     "end": 5.309,
+     "idx": 55,
+     "dur": 4.759,
+     "wav": "voice_pmf/line_056.wav"
+    },
+    {
+     "start": 5.729,
+     "end": 10.832,
+     "idx": 56,
+     "dur": 5.103,
+     "wav": "voice_pmf/line_057.wav"
+    },
+    {
+     "start": 11.252,
+     "end": 16.149,
+     "idx": 57,
+     "dur": 4.897,
+     "wav": "voice_pmf/line_058.wav"
+    },
+    {
+     "start": 16.569,
+     "end": 20.086,
+     "idx": 58,
+     "dur": 3.517,
+     "wav": "voice_pmf/line_059.wav"
+    },
+    {
+     "start": 20.506,
+     "end": 24.23,
+     "idx": 59,
+     "dur": 3.724,
+     "wav": "voice_pmf/line_060.wav"
+    }
+   ],
+   "offset": 289.352
+  },
+  "ZF": {
+   "dur": 31.614,
+   "lines": [
+    {
+     "start": 0.35,
+     "end": 6.074,
+     "idx": 60,
+     "dur": 5.724,
+     "wav": "voice_pmf/line_061.wav"
+    },
+    {
+     "start": 6.494,
+     "end": 11.873,
+     "idx": 61,
+     "dur": 5.379,
+     "wav": "voice_pmf/line_062.wav"
+    },
+    {
+     "start": 12.293,
+     "end": 16.362,
+     "idx": 62,
+     "dur": 4.069,
+     "wav": "voice_pmf/line_063.wav"
+    },
+    {
+     "start": 16.782,
+     "end": 19.334,
+     "idx": 63,
+     "dur": 2.552,
+     "wav": "voice_pmf/line_064.wav"
+    },
+    {
+     "start": 19.754,
+     "end": 25.478,
+     "idx": 64,
+     "dur": 5.724,
+     "wav": "voice_pmf/line_065.wav"
+    },
+    {
+     "start": 25.898,
+     "end": 30.864,
+     "idx": 65,
+     "dur": 4.966,
+     "wav": "voice_pmf/line_066.wav"
+    }
+   ],
+   "offset": 314.332
+  },
+  "ZG": {
+   "dur": 22.153,
+   "lines": [
+    {
+     "start": 0.35,
+     "end": 5.729,
+     "idx": 66,
+     "dur": 5.379,
+     "wav": "voice_pmf/line_067.wav"
+    },
+    {
+     "start": 6.149,
+     "end": 12.356,
+     "idx": 67,
+     "dur": 6.207,
+     "wav": "voice_pmf/line_068.wav"
+    },
+    {
+     "start": 12.776,
+     "end": 17.673,
+     "idx": 68,
+     "dur": 4.897,
+     "wav": "voice_pmf/line_069.wav"
+    },
+    {
+     "start": 18.093,
+     "end": 21.403,
+     "idx": 69,
+     "dur": 3.31,
+     "wav": "voice_pmf/line_070.wav"
+    }
+   ],
+   "offset": 345.946
+  },
+  "ZH": {
+   "dur": 33.752,
+   "lines": [
+    {
+     "start": 0.35,
+     "end": 3.247,
+     "idx": 70,
+     "dur": 2.897,
+     "wav": "voice_pmf/line_071.wav"
+    },
+    {
+     "start": 3.667,
+     "end": 9.804,
+     "idx": 71,
+     "dur": 6.138,
+     "wav": "voice_pmf/line_072.wav"
+    },
+    {
+     "start": 10.224,
+     "end": 16.087,
+     "idx": 72,
+     "dur": 5.862,
+     "wav": "voice_pmf/line_073.wav"
+    },
+    {
+     "start": 16.507,
+     "end": 22.162,
+     "idx": 73,
+     "dur": 5.655,
+     "wav": "voice_pmf/line_074.wav"
+    },
+    {
+     "start": 22.582,
+     "end": 27.202,
+     "idx": 74,
+     "dur": 4.621,
+     "wav": "voice_pmf/line_075.wav"
+    },
+    {
+     "start": 27.622,
+     "end": 33.002,
+     "idx": 75,
+     "dur": 5.379,
+     "wav": "voice_pmf/line_076.wav"
+    }
+   ],
+   "offset": 368.099
+  },
+  "ZI": {
+   "dur": 22.015,
+   "lines": [
+    {
+     "start": 0.35,
+     "end": 4.557,
+     "idx": 76,
+     "dur": 4.207,
+     "wav": "voice_pmf/line_077.wav"
+    },
+    {
+     "start": 4.977,
+     "end": 10.149,
+     "idx": 77,
+     "dur": 5.172,
+     "wav": "voice_pmf/line_078.wav"
+    },
+    {
+     "start": 10.569,
+     "end": 14.156,
+     "idx": 78,
+     "dur": 3.586,
+     "wav": "voice_pmf/line_079.wav"
+    },
+    {
+     "start": 14.576,
+     "end": 21.265,
+     "idx": 79,
+     "dur": 6.69,
+     "wav": "voice_pmf/line_080.wav"
+    }
+   ],
+   "offset": 401.851
+  }
+ }
+}

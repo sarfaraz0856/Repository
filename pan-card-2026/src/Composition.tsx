@@ -21,6 +21,7 @@ import { Short1, Short2, shFrames } from "./shorts";
 import { CardWH, CardWI, CardWJ, CardWK, CardWL } from "./demo2_nb";
 import { CardXA, CardXB, CardXC, CardXD, CardXE, CardXF, CardXG, CardXH, CardXI, CardXJ, adFrames } from "./cards_ad";
 import { CardYA, CardYB, CardYC, CardYD, CardYE, CardYF, CardYG, tcFrames } from "./cards_tc";
+import { CardZA, CardZB, CardZC, CardZD, CardZE, CardZF, CardZG, CardZH, CardZI, PhoneZ1, PhoneZ2, PhoneZ3, PhoneZ4, pmFrames } from "./cards_pm";
 
 type Scene = { id: number; title: string; from: number; dur: number; beats: number[]; ends: number[]; en: string[] };
 const T = timeline as { fps: number; total: number; scenes: Scene[] };
@@ -84,6 +85,9 @@ export const MyComposition = () => {
     ))}
     {([["CardYA", CardYA, "YA"], ["CardYB", CardYB, "YB"], ["CardYC", CardYC, "YC"], ["CardYD", CardYD, "YD"], ["CardYE", CardYE, "YE"], ["CardYF", CardYF, "YF"], ["CardYG", CardYG, "YG"]] as const).map(([id, C, k]) => (
       <Composition key={id} id={id} component={C} durationInFrames={tcFrames(k)} fps={30} width={1920} height={1080} />
+    ))}
+    {([["CardZA", CardZA, "ZA"], ["CardZB", CardZB, "ZB"], ["CardZC", CardZC, "ZC"], ["CardZD", CardZD, "ZD"], ["CardZE", CardZE, "ZE"], ["CardZF", CardZF, "ZF"], ["CardZG", CardZG, "ZG"], ["CardZH", CardZH, "ZH"], ["CardZI", CardZI, "ZI"], ["PhoneZ1", PhoneZ1, "Z1"], ["PhoneZ2", PhoneZ2, "Z2"], ["PhoneZ3", PhoneZ3, "Z3"], ["PhoneZ4", PhoneZ4, "Z4"]] as const).map(([id, C, k]) => (
+      <Composition key={id} id={id} component={C} durationInFrames={pmFrames(k)} fps={30} width={1920} height={1080} />
     ))}
     {[1, 2, 3].map((v) => (
       <Composition key={v} id={`Thumb${v}`} component={() => <Thumb v={v} />} durationInFrames={1} fps={30} width={1280} height={720} />
