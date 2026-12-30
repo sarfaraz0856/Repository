@@ -264,7 +264,7 @@ export async function DF2(ctx) {   // the ground shakes
 export async function DF3(ctx) {   // the air blast flattens the forest
   const c = V3(-1300, 0, -500), W = land(ctx, 'ash', c, { extent: 900, trees: 9000, treeR: 1300, gap: 0.42, ferns: 0, fine: null }); const { scene, camera } = W;
   const dust = ashFall(ctx, scene, 2600, { size: [240, 90, 240], speed: 3, color: [0.2, 0.18, 0.15], thick: 0.07, wind: [-140, 10] });
-  return { scene, camera, look: look('ash', { uExposure: 1.5 }),
+  return { scene, camera, look: look('ash', { uExposure: 3.2 }),
     update(t) { const fx = c.x + 1500 - 190 * t; W.trees.set((i, x, z, r) => ({ fall: 1.45 * smoothstep(0, 1, (x - fx) / 60 - r * 0.5) * (0.85 + 0.15 * r), dir: Math.PI + (r - 0.5) * 0.5 }));
       const cp = V3(c.x - 100, 190, c.z + 520), hit = smoothstep(-200, 0, cp.x - fx + 100) ; dust(t, camera, smoothstep(c.x + 300, c.x - 100, fx), { center: camera.position });
       move(camera, ctx, t, 16, cp, V3(c.x - 240, 150, c.z + 420), V3(c.x + 100, 20, c.z - 100), V3(c.x - 200, 10, c.z - 100), { focal: 26, shake: 0.1 + 1.2 * smoothstep(c.x + 200, c.x - 100, fx), shakeFreq: 4 }); return ret(ctx, camera); } };
