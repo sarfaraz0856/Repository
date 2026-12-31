@@ -30,7 +30,7 @@ def band(im, top=0.0, bot=0.0):
     y = np.linspace(0, 1, 720); a = np.maximum(np.clip((0.4 - y) / 0.4, 0, 1) * top, np.clip((y - 0.68) / 0.32, 0, 1) * bot)[:, None] * np.ones((1, 1280))
     return Image.composite(Image.new('RGB', im.size), im, Image.fromarray((a * 255).astype(np.uint8)))
 # A: the king and the impact
-L_ = plain('DA5.png', 1.15, 1.25, 1.4).crop((500, 0, 1140, 720)); R_ = plain('DE3.png', 1.0, 1.2, 1.4).crop((200, 0, 840, 720))
+L_ = plain('DA5.png', 1.15, 1.25, 1.4).crop((500, 0, 1140, 720)); R_ = plain('DE3.png', 1.0, 1.2, 1.4).crop((440, 0, 1080, 720))
 im = Image.new('RGB', (1280, 720)); im.paste(L_, (0, 0)); im.paste(R_, (640, 0)); im = band(im, 0.75, 0.75)
 d = ImageDraw.Draw(im); d.rectangle((634, 0, 646, 720), fill=(255, 255, 255))
 text(im, (640, 20), 'डायनासोर का आख़िरी दिन', HF(104), Y, 8, anchor='ma')
