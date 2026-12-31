@@ -10,8 +10,8 @@
    "pf claim rejected reason", "pf claim rejected solution",
    "pf claim rejected how to apply again", "pf claim rejected service
    overlap". Ye sab title / tags mein rakhe gaye hain.
- • Is video mein portal ki koi asli screen nahi hai - saare card khud
-   banaye gaye hain, isliye kisi ki private jaankari nahi dikhti.
+ • Video mein EPFO portal ki asli screen recording hai (PF Advance wali recording,
+   private jaankari blur). Neeche sirf chhoti patti mein kaaran aur hal likha hai.
  • 2026 mein PF nikalne ke niyam badle hain (naukri chhodne ke baad ka
    waiting time). Isliye video mein mahine ki ginti nahi boli gayi,
    sirf "portal par eligibility dekhein" kaha gaya hai.
@@ -96,7 +96,7 @@ https://epfigms.gov.in/
 • Date of Exit soch-samajhkar daalein - baad mein badalna mushkil hota hai
 • 2026 mein PF nikalne ke niyam badle hain - claim se pehle portal par apni eligibility dekh lein
 
-⚠️ Disclaimer: Ye video sirf jaankari ke liye hai. Video ke saare card samjhane ke liye banaye gaye hain, ye EPFO portal ki asli screen nahi hain - portal par menu ka naam ya jagah thodi alag ho sakti hai. Niyam badalte rehte hain - final niyam ke liye official EPFO website dekhein.
+⚠️ Disclaimer: Ye video sirf jaankari ke liye hai. Screen recording PF Advance claim ke samay ki hai - portal par menu ka naam ya jagah thodi alag ho sakti hai. Niyam badalte rehte hain - final niyam ke liye official EPFO website dekhein.
 
 Aapka claim kisi aur kaaran se reject hua hai? Wo kaaran comment mein likhiye - main har comment ka reply karta hoon.
 Channel ko SUBSCRIBE zaroor karein: Service Queries
