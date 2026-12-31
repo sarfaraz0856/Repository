@@ -24,6 +24,20 @@ sys.path.insert(0, HERE)
 CLONE_WORDS = {"Sales": "सेल्स", "Rows": "रोज़", "rows": "रोज़"}
 
 
+# Lines the cloned voice garbled in the first pass (checked with whisper). Kokoro needed English
+# numbers ("थ्री लाख ..."); Chatterbox reads Hindi numbers cleanly, as line 25 showed.
+CLONE_LINES = {
+    14: "क्रिएट टेबल बॉक्स में रेंज अपने आप आ गई, ए दो से आई एक सौ बयासी तक। ध्यान रखिए, "
+        "माई टेबल हैज़ हेडर्स टिक होना चाहिए। फिर ओके दबाइए।",
+    28: "चौथा, एवरेज सेल्स पर ऑर्डर। टोटल सेल्स को टोटल ऑर्डर्स से डिवाइड किया, और इफ़ एरर में लपेट दिया, "
+        "ताकि कभी ऑर्डर्स ज़ीरो हों, तो एरर न आए। जवाब, लगभग सात हज़ार नौ सौ चौंतीस।",
+    29: "पांचवां, पेंडिंग सेल्स अमाउंट। इसमें सम इफ़्स की एक एक्स्ट्रा कंडीशन है, पेमेंट स्टेटस, पेंडिंग। "
+        "पेंडिंग सेल्स अमाउंट है, तीन लाख, बहत्तर हज़ार, नौ सौ पचासी।",
+    33: "ईस्ट, तीन लाख इक्यावन हज़ार तीस। वेस्ट, तीन लाख तिरासी हज़ार छह सौ पचहत्तर, यह सबसे स्ट्रॉन्ग रीजन है। "
+        "नॉर्थ, तीन लाख पचपन हज़ार एक सौ तीस। और साउथ, तीन लाख अड़तीस हज़ार तीन सौ पचपन।",
+}
+
+
 def clone_text(tts):
     import pronunciation
     t = pronunciation.apply(tts)
@@ -39,7 +53,7 @@ def clone_text(tts):
 
 def lines():
     import build_video as bv
-    return [clone_text(b["tts"]) for b in bv.BEATS]
+    return [CLONE_LINES.get(i) or clone_text(b["tts"]) for i, b in enumerate(bv.BEATS, 1)]
 
 
 if __name__ == "__main__":
