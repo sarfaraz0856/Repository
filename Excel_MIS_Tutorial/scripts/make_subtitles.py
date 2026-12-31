@@ -6,8 +6,8 @@ Separate YouTube caption files for the no-voice video (output/mis_tutorial_no_vo
   subtitles/youtube_english.srt   - English translation, same cues and timings
 
 The video has no narration, so each cue stays on screen for its whole step
-(beat), not just the length of a spoken sentence. Timings are read from the
-timeline written by `MIS_MODE=novoice python3 scripts/build_video.py`.
+(beat), not just the length of a spoken sentence. Timings come from
+build_video.timeline() (scripts/beat_timing.json), shared by all video versions.
 
 Usage: python3 scripts/make_subtitles.py
 """
@@ -19,7 +19,6 @@ sys.path.insert(0, HERE)
 import build_video as bv   # noqa: E402
 
 ROOT = os.path.dirname(HERE)
-TIMELINE = f"{bv.WORK}/timeline_novoice.json"
 
 ENGLISH = [
     "Hello friends, and welcome to the channel.",
@@ -121,7 +120,7 @@ def write(path, lines, timeline):
 
 
 if __name__ == "__main__":
-    timeline = json.load(open(TIMELINE, encoding="utf-8"))
+    timeline = bv.timeline()
     hinglish = [plain(b["caption"]) for b in bv.BEATS]
     assert len(timeline) == len(hinglish) == len(ENGLISH), (len(timeline), len(hinglish), len(ENGLISH))
     write(f"{ROOT}/subtitles/youtube_hinglish.srt", hinglish, timeline)

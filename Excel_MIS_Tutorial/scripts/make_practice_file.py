@@ -29,7 +29,7 @@ os.environ["MIS_MODE"] = "novoice"
 sys.path.insert(0, HERE)
 import build_video as bv              # noqa: E402
 _starts = {}
-for _row in json.load(open(f"{bv.WORK}/timeline_novoice.json", encoding="utf-8")):
+for _row in bv.timeline():
     _starts.setdefault(_row["scene"], _row["start"])
 
 FONT = "Calibri"                      # same font as the video workbook

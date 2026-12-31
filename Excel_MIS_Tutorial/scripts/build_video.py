@@ -762,6 +762,15 @@ def beat_dur(b):
     return round(max(LEAD + sp + TAIL, LEAD + last * sp + 0.9 / SPEED) + b["extra"], 3)
 
 
+def timeline():
+    """scene / start / dur of every beat on the published videos' timeline (scripts/beat_timing.json),
+    so the upload kit, subtitles and practice file need no build cache."""
+    out = []
+    for b, t in zip(BEATS, json.load(open(TIMING))):
+        out.append(dict(scene=b["scene"], start=t["start"], dur=beat_dur(dict(b, speech=t["speech"]))))
+    return out
+
+
 def speech_slots():
     """(speech seconds, room for a cloned line) per beat, on the existing video's timeline.
     Room ends 0.12 s before the beat does, so a line never runs into the next caption."""
@@ -774,10 +783,10 @@ def speech_slots():
 
 
 def fit_clone(i, src, sp, room):
-    """Peak-normalise one cloned line; speed it up (pitch kept) only if it is longer than its room,
-    slow it down a little (at most 5 %) if it is much shorter than the speech it replaces."""
+    """Peak-normalise one cloned line; speed it up (pitch kept) only if it is longer than its room.
+    Shorter lines are left at the speaker's own pace: the voice matters more than exact action sync."""
     d = sf.info(src).duration
-    tempo = d / room if d > room else (max(0.95, d / (0.92 * sp)) if d < 0.92 * sp else 1.0)
+    tempo = d / room if d > room else 1.0
     dst = f"{WORK}/clone/beat_{i:03d}.wav"
     af = (f"rubberband=tempo={tempo:.4f}:pitchq=quality," if abs(tempo - 1) > 1e-3 else "") + "loudnorm=I=-20:TP=-2:LRA=11"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", af, "-ar", str(A.SR), "-ac", "1", dst], check=True)

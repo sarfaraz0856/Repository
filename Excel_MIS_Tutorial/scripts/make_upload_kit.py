@@ -4,7 +4,7 @@ YouTube upload kit (A4 PDF) for output/mis_tutorial_no_voice.mp4:
 titles, description with chapters, tags, hashtags, upload settings,
 thumbnail previews and caption files.
 
-Chapter times come from the no-voice build timeline. YouTube rejects "<" and
+Chapter times come from the videos' beat timing (build_video.timeline()). YouTube rejects "<" and
 ">" in titles, descriptions and tags, so the checks below enforce that.
 
 Usage: python3 scripts/make_upload_kit.py
@@ -22,7 +22,7 @@ os.makedirs(OUTDIR, exist_ok=True)
 FONTS = f"{ROOT}/assets/fonts"
 
 # ---------------------------------------------------------------- chapters
-timeline = json.load(open(f"{bv.WORK}/timeline_novoice.json", encoding="utf-8"))
+timeline = bv.timeline()
 CHAPTER_NAMES = {
     1: "Introduction", 2: "Understanding the raw data", 3: "Convert data to an Excel Table (Ctrl + T)",
     4: "Sales Amount with structured references", 5: "KPI cards: SUMIFS, COUNTIFS, IFERROR",

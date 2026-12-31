@@ -25,7 +25,17 @@ mis_tutorial_no_voice.mp4   (UPLOAD THIS ONE)
     practice/Sales_MIS_Solution.xlsx - the finished workbook shown in the video.
     Build: python3 scripts/make_practice_file.py
 
-mis_tutorial_animated.mp4   (earlier version, kept)
+mis_tutorial_my_voice.mp4   (VIDEO WITH VOICE - use this one)
+  Same picture and timing (10:45) with the narration in the channel owner's own cloned
+  voice + background music + sound effects; Hinglish captions burned in.
+  Voice: the owner's Voice Clone Kit (14 s voice_reference.wav + make_voice.py, kept outside
+  the repository), Chatterbox Multilingual 0.1.7 (Resemble AI, MIT), run unchanged.
+  scripts/clone_voice.py writes the Devanagari lines; scripts/clone_voice_qa.py checks them
+  (Whisper large-v3-turbo + speaker similarity, mean 0.926). Garbled lines were remade.
+  Build: MIS_VOICE_DIR=<kit>/voice_out python3 scripts/build_video.py
+  Publish with "Altered or synthetic content" = Yes.
+
+mis_tutorial_animated.mp4   (earlier version, kept: Kokoro AI voice, superseded by my_voice)
   With AI voice and burned-in Hinglish captions; subtitles/subtitles.srt belongs to it.
 
 mis_tutorial_animated.mp4

@@ -57,7 +57,7 @@ Note: this video is an animated walkthrough of Microsoft Excel 365 with backgrou
 #MISReport #ExcelDashboard #ExcelTutorial
 
 ========================================================================
-DESCRIPTION  (video WITH voice: mis_tutorial_animated.mp4)
+DESCRIPTION  (video WITH voice: mis_tutorial_my_voice.mp4, your cloned voice)
 ========================================================================
 Learn how to build a complete Sales MIS Report in Excel, step by step: from 180 rows of raw sales data to a clean, interactive MIS dashboard with KPIs, Pivot Tables, Pivot Charts and Slicers.
 Hinglish captions are on screen. Turn on CC for English subtitles.
@@ -99,9 +99,11 @@ How to practise: download the files, open Sales_MIS_Practice.xlsx in Excel 365, 
 
 Useful for MIS executives, accounts and sales teams, Excel beginners and office job interview preparation.
 
-Note: this video is an animated walkthrough of Microsoft Excel 365. The Hindi voiceover is AI-generated (text-to-speech), not a human narrator. The sample data is fictional.
+Note: this video is an animated walkthrough of Microsoft Excel 365. The narration is AI-generated: a clone of my own voice made with text-to-speech (Chatterbox). The sample data is fictional.
 
 #MISReport #ExcelDashboard #ExcelTutorial
+
+For the video WITH voice set Altered or synthetic content = Yes in YouTube Studio.
 
 ========================================================================
 TAGS  (paste into the Tags box)
