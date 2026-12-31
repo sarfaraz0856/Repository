@@ -120,7 +120,7 @@ export const U03: React.FC<SceneProps> = ({ dur, L }) => {
             <div style={{ background: K.border, color: K.sub, borderRadius: 12, padding: "12px 28px", fontSize: 26, fontWeight: 800 }}>Decline</div>
             <div style={{ background: BAD, color: "#fff", borderRadius: 12, padding: "12px 28px", fontSize: 26, fontWeight: 800 }}>PAY</div>
           </div>
-          <div style={{ marginTop: 16, ...pop(f, a(3)) }}><Tag tone="bad" style={{ fontSize: 26 }}>⚠ "PAY" or "APPROVE" always means money LEAVES</Tag></div>
+          <div style={{ marginTop: 16, ...pop(f, a(3)) }}><Tag tone="bad" style={{ fontSize: 23, whiteSpace: "normal", maxWidth: 500 }}>⚠ "PAY" or "APPROVE" = money LEAVES</Tag></div>
         </Box>
       </div>
       <div style={{ position: "absolute", left: 620, top: 640, ...pop(f, a(4) + 14) }}>

@@ -52,7 +52,7 @@ export const U09: React.FC<SceneProps> = ({ dur, L }) => {
           <div style={{ fontSize: 28, color: OK, fontWeight: 800, marginTop: 6 }}>Payment Successful</div>
           <div style={{ fontSize: 22, color: K.sub, marginTop: 10 }}>UPI Ref 4482 7739 1100</div>
         </div>
-        <div style={{ position: "absolute", left: 60, top: 150, transform: "rotate(-10deg)", ...pop(f, a(3)) }}>
+        <div style={{ position: "absolute", left: 104, top: 236, transform: "rotate(-10deg)", ...pop(f, a(3)) }}>
           <div style={{ border: `5px solid ${BAD}`, color: BAD, borderRadius: 14, padding: "8px 24px", fontSize: 42, fontWeight: 900, letterSpacing: 3, background: "rgba(255,255,255,0.85)" }}>FAKE</div>
         </div>
       </div>
@@ -67,7 +67,7 @@ export const U09: React.FC<SceneProps> = ({ dur, L }) => {
           <div key={t} style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 28, fontWeight: 800, marginTop: 18, ...rise(f, a(6) + i * 10) }}><Icon d={d} size={44} color={OK} />{t}</div>
         ))}
       </Box>
-      <div style={{ position: "absolute", left: 620, top: 640, ...pop(f, a(7)) }}><Tag tone="bad" style={{ fontSize: 32, padding: "16px 30px" }}>Only your bank confirms a payment, never their phone</Tag></div>
+      <div style={{ position: "absolute", left: 620, top: 706, ...pop(f, a(7)) }}><Tag tone="bad" style={{ fontSize: 30, padding: "14px 28px" }}>Only your bank confirms a payment, never their phone</Tag></div>
       <Banner f={f} a={a(8)} tone="ok" y={830}>A soundbox announces every payment out loud</Banner>
     </BoardShell>
   );
