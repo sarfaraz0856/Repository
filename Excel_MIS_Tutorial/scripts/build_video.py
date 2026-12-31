@@ -15,7 +15,7 @@ HONEST SCOPE
 
 Usage: python3 scripts/build_video.py
 """
-import hashlib, html as _html, json, os, re, subprocess, sys
+import glob, hashlib, html as _html, json, os, re, subprocess, sys
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -28,13 +28,14 @@ import audio_fx as A
 import pronunciation
 
 ROOT = os.path.dirname(HERE)
-SCR = "/tmp/claude-0/-home-user-Repository/33d85502-7cf9-5098-8064-f58aa938ec5b/scratchpad"
+# build cache (frames, clips, audio, TTS); set MIS_SCR to keep it somewhere else
+SCR = os.environ.get("MIS_SCR", "/tmp/mis_build")
 WORK = f"{SCR}/v3"
 TTS_MODELS = f"{SCR}/tts"
 RECALC = f"{SCR}/recalc/Sales_MIS_Report.xlsx"   # LibreOffice-recalculated copy (values only)
 for d in ("html", "png", "clips", "audio", "tts", "assets"):
     os.makedirs(f"{WORK}/{d}", exist_ok=True)
-CHROME = "/opt/pw-browsers/chromium-1194/chrome-linux/chrome"
+CHROME = (sorted(glob.glob("/opt/pw-browsers/chromium-*/chrome-linux*/chrome")) or ["chromium"])[-1]
 FPS = 30
 RENDER_H = 1180          # headless Chromium under-paints a 1080 viewport; render taller, crop
 SPEED = 1.15         # whole video plays 1.15x faster than the original 0.92-speed build
@@ -49,6 +50,16 @@ TAG = "_novoice" if NO_VOICE else ""
 if NO_VOICE:
     OUT = f"{ROOT}/output/mis_tutorial_no_voice.mp4"
     ui.WATERMARK = "Animated recreation"
+# MIS_VOICE_DIR=<kit>/voice_out -> narration in the owner's cloned voice (scripts/clone_voice.py).
+# The beat timing stays that of the existing voiced video (scripts/beat_timing.json), so only the
+# audio is rebuilt: the picture is copied from VIDEO_SRC and every on-screen action keeps its time.
+VOICE_DIR = os.environ.get("MIS_VOICE_DIR")
+TIMING = f"{HERE}/beat_timing.json"
+VIDEO_SRC = f"{ROOT}/output/mis_tutorial_animated.mp4"
+if VOICE_DIR:
+    assert not NO_VOICE, "MIS_VOICE_DIR is for the voiced video"
+    OUT = f"{ROOT}/output/mis_tutorial_my_voice.mp4"
+    TAG = "_myvoice"
 
 # ================================================================== workbook
 WBS = openpyxl.load_workbook(f"{ROOT}/workbook/Sales_MIS_Report.xlsx")
@@ -744,24 +755,69 @@ def resolve(target, frame, html):
 
 
 # ================================================================== build
+def beat_dur(b):
+    fr = [f for f, _ in b["frames"]] + [f for f, _, _ in b["cursor"]] + [f for f, _ in b["sfx"]]
+    last = max(fr + [0.0])
+    sp = b["speech"]
+    return round(max(LEAD + sp + TAIL, LEAD + last * sp + 0.9 / SPEED) + b["extra"], 3)
+
+
+def speech_slots():
+    """(speech seconds, room for a cloned line) per beat, on the existing video's timeline.
+    Room ends 0.12 s before the beat does, so a line never runs into the next caption."""
+    timing = json.load(open(TIMING))
+    out = []
+    for b, t in zip(BEATS, timing):
+        b = dict(b, speech=t["speech"])
+        out.append((t["speech"], beat_dur(b) - LEAD - 0.12))
+    return out
+
+
+def fit_clone(i, src, sp, room):
+    """Peak-normalise one cloned line; speed it up (pitch kept) only if it is longer than its room,
+    slow it down a little (at most 5 %) if it is much shorter than the speech it replaces."""
+    d = sf.info(src).duration
+    tempo = d / room if d > room else (max(0.95, d / (0.92 * sp)) if d < 0.92 * sp else 1.0)
+    dst = f"{WORK}/clone/beat_{i:03d}.wav"
+    af = (f"rubberband=tempo={tempo:.4f}:pitchq=quality," if abs(tempo - 1) > 1e-3 else "") + "loudnorm=I=-20:TP=-2:LRA=11"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", af, "-ar", str(A.SR), "-ac", "1", dst], check=True)
+    a, _ = sf.read(dst, dtype="float32")
+    sf.write(dst, a * (0.89 / (float(np.abs(a).max()) or 1.0)), A.SR)
+    return dst, tempo
+
+
 def main():
     # ---------- 1. voice
-    print(f"[1/6] TTS for {len(BEATS)} beats (voice {VOICE}) ...", flush=True)
-    voice = A.Voice(TTS_MODELS, f"{WORK}/tts", voice=VOICE, speed=VOICE_SPEED)
-    for i, b in enumerate(BEATS):
-        b["wav"], b["speech"] = voice.say(pronunciation.apply(b["tts"]))
+    if VOICE_DIR:
+        print(f"[1/6] cloned voice from {VOICE_DIR} ...", flush=True)
+        os.makedirs(f"{WORK}/clone", exist_ok=True)
+        tempos = []
+        for i, (b, (sp, room)) in enumerate(zip(BEATS, speech_slots()), 1):
+            b["speech"] = sp
+            b["wav"], tp = fit_clone(i, f"{VOICE_DIR}/line_{i:03d}.wav", sp, room)
+            tempos.append(tp)
+        print(f"      tempo min {min(tempos):.3f} max {max(tempos):.3f}, "
+              f"{sum(t > 1.001 for t in tempos)} lines sped up, {sum(t < 0.999 for t in tempos)} slowed", flush=True)
+    else:
+        print(f"[1/6] TTS for {len(BEATS)} beats (voice {VOICE}) ...", flush=True)
+        voice = A.Voice(TTS_MODELS, f"{WORK}/tts", voice=VOICE, speed=VOICE_SPEED)
+        for i, b in enumerate(BEATS):
+            b["wav"], b["speech"] = voice.say(pronunciation.apply(b["tts"]))
 
     # ---------- 2. timeline
     t = INTRO_DUR
     for b in BEATS:
-        sp = b["speech"]
-        fr = [f for f, _ in b["frames"]] + [f for f, _, _ in b["cursor"]] + [f for f, _ in b["sfx"]]
-        last = max(fr + [0.0])
-        b["dur"] = round(max(LEAD + sp + TAIL, LEAD + last * sp + 0.9 / SPEED) + b["extra"], 3)
+        b["dur"] = beat_dur(b)
         b["start"] = t
         t += b["dur"]
     total = t + OUTRO_DUR
+    if VOICE_DIR:   # must land on the existing picture's timeline
+        drift = max(abs(b["start"] - t0["start"]) for b, t0 in zip(BEATS, json.load(open(TIMING))))
+        assert drift < 0.01, f"timeline drift {drift:.3f}s"
     print(f"      narration {sum(b['speech'] for b in BEATS):.1f}s, video {total:.1f}s = {total/60:.2f} min", flush=True)
+
+    if VOICE_DIR:
+        return build_audio_only(total)
 
     # ---------- 3. frames + cursor
     print("[2/6] rendering frames + resolving cursor targets ...", flush=True)
@@ -817,15 +873,39 @@ def main():
     silent = f"{WORK}/video_silent{TAG}.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent], check=True)
 
+    finish(total, sfx_events, silent)
+
+
+def build_audio_only(total):
+    """Cloned-voice build: same sound-effect times as the full build, picture copied from VIDEO_SRC."""
+    print("[2/6] sound-effect times (picture is reused) ...", flush=True)
+    sfx_events = [(0.25, "whoosh")]
+    prev_scene = None
+    for b in BEATS:
+        T = lambda f: LEAD + f * b["speech"]
+        sfx_events += [(b["start"] + T(f), "click") for f, _, click in b["cursor"] if click]
+        sfx_events += [(b["start"] + T(f), kind) for f, kind in b["sfx"]]
+        if b["scene"] != prev_scene:
+            sfx_events.append((b["start"] + 0.02, "whoosh"))
+            prev_scene = b["scene"]
+    sfx_events.sort()
+    vdur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                 VIDEO_SRC], capture_output=True, text=True).stdout)
+    assert abs(vdur - total) < 0.1, f"{VIDEO_SRC} is {vdur:.2f}s, timeline {total:.2f}s"
+    finish(total, sfx_events, VIDEO_SRC)
+
+
+def finish(total, sfx_events, silent):
     # ---------- 5. audio
     print("[4/6] building voice / sfx / music tracks ...", flush=True)
-    vt = np.zeros(int(total * A.TTS_SR) + A.TTS_SR, np.float32)
+    vsr = A.SR if VOICE_DIR else A.TTS_SR
+    vt = np.zeros(int(total * vsr) + vsr, np.float32)
     for b in BEATS:
         a, _ = sf.read(b["wav"], dtype="float32")
-        i = int((b["start"] + LEAD) * A.TTS_SR)
+        i = int((b["start"] + LEAD) * vsr)
         vt[i:i + len(a)] += a
-    vt = vt[: int(total * A.TTS_SR)]
-    sf.write(f"{WORK}/audio/voice.wav", vt, A.TTS_SR)
+    vt = vt[: int(total * vsr)]
+    sf.write(f"{WORK}/audio/voice.wav", vt, vsr)
     sfx_events.append((total - OUTRO_DUR + 0.1, "whoosh"))
     sf.write(f"{WORK}/audio/sfx.wav", A.render_sfx(sfx_events, total), A.SR)
     sf.write(f"{WORK}/audio/music.wav", A.render_music(total), A.SR)
@@ -864,7 +944,7 @@ def main():
                     "-c:v", "copy", "-af", ln, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-movflags", "+faststart", "-shortest", OUT], check=True)
     print("[6/6] writing synced subtitles ...", flush=True)
-    if not NO_VOICE:
+    if not NO_VOICE and not VOICE_DIR:   # the cloned build keeps the timing, so subtitles.srt still fits
         write_srt(BEATS)
     json.dump([dict(i=i + 1, scene=b["scene"], start=round(b["start"], 3), dur=b["dur"], speech=round(b["speech"], 3),
                     wav=b["wav"], caption=re.sub(r"<[^>]+>", "", b["caption"]), tts=b["tts"])

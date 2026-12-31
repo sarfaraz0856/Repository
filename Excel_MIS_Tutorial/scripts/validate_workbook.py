@@ -97,7 +97,7 @@ ok("Product totals reconcile to Total Sales",
 
 # ---------- Part C: compare to LibreOffice-recalculated cache (optional) ----------
 import os
-RECALC = "/tmp/claude-0/-home-user-Repository/33d85502-7cf9-5098-8064-f58aa938ec5b/scratchpad/recalc/Sales_MIS_Report.xlsx"
+RECALC = os.path.join(os.environ.get("MIS_SCR", "/tmp/mis_build"), "recalc", "Sales_MIS_Report.xlsx")
 recalc_report = []
 if os.path.exists(RECALC):
     wb2 = openpyxl.load_workbook(RECALC, data_only=True)
