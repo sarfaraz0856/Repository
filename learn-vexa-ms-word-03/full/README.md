@@ -63,7 +63,14 @@ Same soft design as video 02 v4 (`mix_v4.py`, `master4.sh`): keys and clicks are
 
 ## Final check
 
-FILECHECK
+The final file was checked after the last render:
+
+- H.264 1920×1080 at 30 fps, 10,074 frames, AAC audio, 335.9 s (5:36). The whole file decodes without errors.
+- Loudness -16.0 LUFS, loudness range 2.4 LU, peak -1.7 dB.
+- No black or frozen stretches. Frames sampled every 4 s were viewed on contact sheets.
+- Every voice line sits unchanged in the voice track (63 of 63 match the checked files).
+- Each line was transcribed again from the final mix, with music and effects on, and compared with the clean-line transcript. One line (`bd2`) came back half-transcribed from a short cut; a wider cut of the same mix gave the full sentence, and voice level there is normal.
+- Two labels in the Find and Replace step covered part of the company name. They were moved and the video was rendered again.
 
 What remains: the clone keeps a slight accent on a few words (for example "एनक्लोज़र" can sound close to "एन्क्रोज़र", and "टैब" close to "टैप"). These are intelligible and were left as they are. All audio checks were done by transcript, spectrogram and measurement, not by ear, so one listen before upload is recommended.
 

@@ -378,7 +378,7 @@
   const tOld = W('fr1', 'दूसरी');
   hl(tOld, B('fr1').e + 0.2, 'word:to3:Sunrise Enterprises', {color: '#F5B301'});
   hl(tOld, B('fr1').e + 0.2, 'word:p1:Sunrise Enterprises', {color: '#F5B301'});
-  call(tOld, B('fr1').e + 0.2, 'COMPANY NAME  (2 PLACES)', 'word:to3:Sunrise Enterprises', {dir: 'right'});
+  call(tOld, B('fr1').e + 0.2, 'COMPANY NAME  (2 PLACES)', 'word:to3:Sunrise Enterprises Pvt. Ltd.,', {dir: 'right'});
   const tH = W('fr2', 'कंट्रोल') + 0.1;
   keys(tH, ['Ctrl', 'H'], 1.4);
   dlg(tH + 0.5, 'replace', {});
@@ -400,7 +400,7 @@
   docCam(tOK2 + 0.1, 540, 1.4);
   hl(tOK2 + 0.4, B('fr4').e + 0.4, 'word:to3:Bluestar Industries', {color: GREEN});
   hl(tOK2 + 0.4, B('fr4').e + 0.4, 'word:p1:Bluestar Industries', {color: GREEN});
-  call(tOK2 + 0.5, B('fr4').e + 0.4, 'NEW COMPANY NAME ✓', 'word:to3:Bluestar Industries', {dir: 'right'});
+  call(tOK2 + 0.5, B('fr4').e + 0.4, 'NEW COMPANY NAME ✓', 'word:to3:Bluestar Industries Pvt. Ltd.,', {dir: 'right'});
   E.move(tOK2 + 0.6, {x: 1400, y: 820});
   need('fr5', tOK2 + 1.2);
   hl(W('fr5', 'पता'), W('fr5', 'और फ़ाइल'), 'para:to4', {color: '#F5B301'});
