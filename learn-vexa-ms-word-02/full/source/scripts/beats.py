@@ -80,7 +80,7 @@ ph4|फ़ोटो लाइन के अंदर आ गई, और ना�
 ph5|पिक्चर फ़ॉर्मेट टैब में, रैप टेक्स्ट पर क्लिक कीजिए, और स्क्वेयर चुनिए।|*Picture Format* tab mein, *Wrap Text* par click kijiye, aur *Square* chuniye.
 ph6|अब फ़ोटो को आसानी से कहीं भी ड्रैग कर सकते हैं। इसे ऊपर राइट साइड में ले जाते हैं।|Ab photo ko aasani se kahin bhi *drag* kar sakte hain. Ise upar *right side* mein le jaate hain.
 ph7|कॉर्नर से ड्रैग करके साइज़ थोड़ा छोटा कीजिए, और पिक्चर बॉर्डर से एक पतली बॉर्डर लगा दीजिए।|*Corner* se drag karke size thoda chhota kijiye, aur *Picture Border* se ek patli border laga dijiye.
-fc1|रिज़्यूमे लगभग तैयार है। अब एक बार पूरा पेज चेक करते हैं।|Resume lagbhag taiyaar hai. Ab ek baar *poora page check* karte hain.
+fc1|रिज़्यूमे तैयार हो चुका है। अब एक बार पूरा पेज चेक करते हैं।|Resume taiyaar ho chuka hai. Ab ek baar *poora page check* karte hain.
 fc2|स्पेलिंग की कोई गलती नहीं होनी चाहिए। लाल लाइन दिखे, तो राइट क्लिक करके उसे ठीक कीजिए।|*Spelling* ki koi galti nahi honi chahiye. *Laal line* dikhe, toh *right click* karke use theek kijiye.
 fc3|फिर कंट्रोल पी दबाकर, प्रिंट प्रीव्यू में देखिए, कि सब कुछ एक ही पेज में आ रहा है।|Phir *Ctrl + P* dabakar, *Print Preview* mein dekhiye, ki sab kuch *ek hi page* mein aa raha hai.
 sv1|अब रिज़्यूमे को सेव करते हैं। कंट्रोल एस दबाइए, और ब्राउज़ पर क्लिक कीजिए।|Ab resume ko *save* karte hain. *Ctrl + S* dabaiye, aur *Browse* par click kijiye.

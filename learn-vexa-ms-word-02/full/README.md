@@ -1,6 +1,6 @@
 # Learn Vexa – MS Word Complete Course · Video 02 (Full)
 
-**Professional Resume in MS Word, Step by Step** — about 8:28, 1920×1080, 30 fps, -16 LUFS.
+**Professional Resume in MS Word, Step by Step** — about 8:29, 1920×1080, 30 fps, -16 LUFS.
 
 The video file `LearnVexa_MSWord_EP02_FULL.mp4` is in this folder.
 
@@ -36,7 +36,7 @@ There are no subtitles, as requested. The mouse moves like a person's, with curv
 | `youtube_chapters.txt` | YouTube chapters. Paste them into the description. |
 | `voice_script_devanagari.txt` | Narration script, one line per beat (98 beats). |
 | `narration_hinglish_roman.txt` | The same script in roman Hinglish. |
-| `voice_lines/` | Final cleaned voice-clone wav for each beat (v3). |
+| `voice_lines/` | Final cleaned voice-clone wav for each beat (v4). |
 | `voice_qc_report.tsv` | QC for each line: final take, speaker similarity, length before and after cleanup, muted regions, and Whisper large-v3-turbo transcript. |
 | `source/` | Remotion sources (`src2/`) and the voice, QC, cleanup and mix scripts (`scripts/`). |
 
@@ -94,3 +94,30 @@ Final file check (`source/scripts/finalqc.sh`): H.264 1920×1080 at 30 fps, 508.
 What remains: the clone has a slight accent on a few words (for example "टैब" can sound close to "टैप"). These are intelligible and were left as they are.
 
 To rebuild v3 from the takes: run `source/scripts/clean.py`, then `source/scripts/final3.sh` (timeline → SFX → mix → master), then render and mux.
+
+## Final audit (v4): softer sound effects, 11 lines improved
+
+A second full audit of v3, with the sound checked first.
+
+What was checked:
+
+- **Sound effects:** a spectrogram of the whole mix, viewed by eye, and the level of every key, click and whoosh measured on the effects track.
+- **Words:** every one of the 98 lines cut out of the final mix, transcribed with Whisper large-v3-turbo and compared with the script and with the clean voice lines.
+- **Cleanup:** every muted region compared with the word timings, to find any place where the cleanup removed speech.
+- **Picture and file:** contact sheets of the whole video, resolution, frame rate, loudness, peak, decode, black and frozen frames.
+
+What was found and fixed:
+
+- **Sound effects were still too loud.** In v3 every key and click reached the limiter and came out at the same level (about -16.5 dBFS), so the "quieter under the voice" rule from v2 had no effect. In v4 (`source/scripts/mix_v4.py`, `master4.sh`) keys are about -35 dBFS under the voice and -27 dBFS in pauses, clicks about -26 and -22 dBFS, and the effects track is never limited.
+- **Scroll sound removed.** A fast ratchet sound (16 ticks a second) played while the page scrolled at about 5:57–6:05.
+- **One clipped word restored.** In `td1` the v3 cleanup removed the first sound of "ऊपर". The mute now covers only the noise in the pause.
+- **10 lines replaced with clearer takes** (`t1`, `td3`, `tr3`, `tr4`, `tp5`, `fh7`, `ph2`, `hl3`, `dc2`, and `fc1`). Each had one slurred word in v3, for example "मिलते", "मत", "करते ही", "लिखिए", "भेजने", "क्लिक", "चौड़ाई", "ऊपर". Three new seeds were generated for each line and the clearest take was kept.
+- **One line reworded.** In `fc1` the clone could not say "लगभग" clearly in any take, so the line is now "रिज़्यूमे तैयार हो चुका है। अब एक बार पूरा पेज चेक करते हैं।"
+
+Result: 0 of 98 lines flagged by the static scan, line loudness varies by 0.2 dB, speaker similarity of the new lines is 0.88–0.93. The video was re-timed and re-rendered; it is 8:29 long and the chapter times in `youtube_chapters.txt` are updated.
+
+Final file check: H.264 1920×1080 at 30 fps, 509.05 s, -15.8 LUFS, peak -1.7 dBFS, no black or frozen frames, and the whole file decodes without errors. The final limiter never engages (the mix peaks below its threshold).
+
+What remains: `nm2` says "साफ़" with a soft final consonant, and a few English words keep a slight accent. These are intelligible and were left as they are. All audio checks were done by transcript, spectrogram and measurement, not by ear, so one listen before upload is still recommended.
+
+To rebuild v4 from the takes: run `source/scripts/clean.py`, then `source/scripts/final4.sh`, then render and mux.
