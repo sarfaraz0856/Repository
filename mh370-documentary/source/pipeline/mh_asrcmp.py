@@ -10,7 +10,7 @@ for a, b, t, lp, ns in asr:
     n = norm(t); pos.append((len(txt), a, b)); txt += n
 R = []; off = 0.0
 import os
-for c in range(18):
+for c in range(17):
     sec = f'mh{c}'; J = json.load(open(f'out/mhcut/{sec}.json'))
     for i, (t0, line) in enumerate(L[sec]):
         t = off + J['starts'][i]; d = J['dur'][i]; n = norm(line.replace('|', ''))

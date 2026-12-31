@@ -9,7 +9,7 @@ def ir(rng, t60, n, lp):
     h = rng.standard_normal(int(n * SR)) * np.exp(-6.9 * np.arange(int(n * SR)) / SR / t60)
     b, a = signal.butter(2, lp / (SR / 2)); h = signal.lfilter(b, a, h); return h / np.sqrt(np.sum(h ** 2))
 db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
-for c in (range(18) if len(sys.argv) < 4 else [int(sys.argv[3])]):
+for c in (range(17) if len(sys.argv) < 4 else [int(sys.argv[3])]):
     sec = f'mh{c}'; _, mix = wavfile.read(f'out/mhcut/{sec}/' + (sys.argv[2] if len(sys.argv) > 2 else 'mix.wav')); mix = mix.astype(np.float64); N = len(mix)
     voice = np.zeros(N); spans = []; prev = 0.0
     for i, (t0, _) in enumerate(L[sec]):
