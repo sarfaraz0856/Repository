@@ -123,7 +123,7 @@ Aapka claim kis kaaran se reject hua? Reply mein likhiye 👇
  5) UPLOAD SETTINGS
 ------------------------------------------------------------------
  • Category: Education  |  Language: Hindi  |  Audience: Not made for kids
- • Subtitles: Subtitles_Hindi.srt (Hindi) aur Subtitles_English.srt (English) dono upload kijiye
+ • Subtitles: is video ke saath subtitle file nahi di gayi hai (aapke kehne par)
  • Thumbnail: thumbnail_1.jpg se shuru kijiye (EPFO colours)
  • End screen: last 15 sec mein PF Advance video + Form 121 video + Subscribe button
  • Cards: "Documents" wali line par Documents video ka card
