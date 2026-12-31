@@ -117,7 +117,7 @@ signature and copies of the
 documents are uploaded.
 
 25
-00:01:42,687 --> 00:01:46,707
+00:01:42,687 --> 00:01:46,852
 For the photo, take a clear picture with the
 phone in which the full face is visible.
 
