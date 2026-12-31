@@ -11,7 +11,7 @@ make_practice_file.py and make_upload_kit.py.
 
 Usage: python3 scripts/make_final_package.py
 """
-import html, json, os, shutil, subprocess, sys, zipfile
+import html, json, os, re, shutil, subprocess, sys, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -27,7 +27,7 @@ GUIDE = f"{ROOT}/output/Final_Guide.pdf"
 # (folder in the package, source file)
 FILES = [
     ("1_Video_Without_Voice", "output/mis_tutorial_no_voice.mp4"),
-    ("2_Video_With_Voice", "output/mis_tutorial_animated.mp4"),
+    ("2_Video_With_Voice", "output/mis_tutorial_my_voice.mp4"),
     ("2_Video_With_Voice", "subtitles/subtitles.srt"),
     ("3_Thumbnails", "output/thumbnails/thumbnail_A_raw_to_dashboard.jpg"),
     ("3_Thumbnails", "output/thumbnails/thumbnail_B_kpi_dashboard.jpg"),
@@ -50,6 +50,14 @@ def probe(path):
     return f"{v['width']}×{v['height']} · {eval(v['r_frame_rate']):.0f} fps · {int(secs // 60)}:{int(secs % 60):02d}"
 
 
+def loudness(path):
+    err = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-af", "ebur128=peak=true", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    i = re.findall(r"I:\s+(-?[0-9.]+) LUFS", err)[-1]
+    pk = re.findall(r"Peak:\s+(-?[0-9.]+) dBFS", err)[-1]
+    return f"−{i.lstrip('-')} LUFS / peak −{pk.lstrip('-')} dBFS"
+
+
 def size(path):
     b = os.path.getsize(path)
     return f"{b / 2**20:.1f} MB" if b > 2**20 else f"{max(1, b // 1024)} KB"
@@ -60,10 +68,10 @@ def cues(path):
 
 
 e = html.escape
-NV, WV = f"{ROOT}/output/mis_tutorial_no_voice.mp4", f"{ROOT}/output/mis_tutorial_animated.mp4"
+NV, WV = f"{ROOT}/output/mis_tutorial_no_voice.mp4", f"{ROOT}/output/mis_tutorial_my_voice.mp4"
 DESC = {
     "mis_tutorial_no_voice.mp4": f"Main upload. Sirf music + sound effects, koi voice nahi, screen par subtitles nahi. {probe(NV)}",
-    "mis_tutorial_animated.mp4": f"AI Hindi voice + Hinglish captions screen par. {probe(WV)}",
+    "mis_tutorial_my_voice.mp4": f"Aapki cloned awaaz + background music + Hinglish captions screen par. {probe(WV)}",
     "subtitles.srt": "Voice wale video ki Hinglish captions (video mein pehle se jali hui hain; upload optional)",
     "thumbnail_A_raw_to_dashboard.jpg": "1280×720 · Raw data → Dashboard (pehle isse lagayein)",
     "thumbnail_B_kpi_dashboard.jpg": "1280×720 · KPI dashboard",
@@ -107,7 +115,7 @@ ol,ul{{margin:1mm 0 1mm 5mm;padding-left:3mm}} li{{margin:.8mm 0}}
 <h2>2. Kaunsa video upload karein</h2>
 <ul>
 <li><b>Recommended: bina voice wala video</b> (<code>1_Video_Without_Voice</code>). Saath mein English aur Hinglish dono SRT upload karein; viewer CC se language chun leta hai.</li>
-<li><b>Voice wala video</b> lagana ho to description <code>YouTube_Copy_Paste.txt</code> ke "WITH voice" section se lein. Isme likha hai ki voice AI-generated hai. Hinglish captions video mein pehle se hain; sirf English SRT upload karein.</li>
+<li><b>Voice wala video</b> (aapki cloned awaaz) lagana ho to description <code>YouTube_Copy_Paste.txt</code> ke "WITH voice" section se lein. Isme likha hai ki narration aapki awaaz ka AI clone hai. YouTube Studio mein <b>Altered or synthetic content = Yes</b> rakhein. Hinglish captions video mein pehle se hain; sirf English SRT upload karein.</li>
 <li>Dono videos ki length (10:45) aur har step ka time bilkul same hai, isliye chapters aur English SRT dono par sahi baithte hain.</li>
 <li>Ek hi channel par dono ek saath publish na karein; YouTube same content ko duplicate maan sakta hai. Doosra wala alag channel ya baad mein "voice version" ke roop mein.</li>
 </ul>
@@ -127,13 +135,13 @@ ol,ul{{margin:1mm 0 1mm 5mm;padding-left:3mm}} li{{margin:.8mm 0}}
 <h2>4. Zaroori notes (publish se pehle padhein)</h2>
 <ul>
 <li><b>Animated recreation:</b> video Excel 365 ka animated recreation hai (HTML se frame-by-frame bana), asli screen recording nahi. Har frame ke title bar par "Animated recreation" likha hai. Saare numbers asli workbook se aate hain.</li>
-<li><b>AI voice:</b> voice wale video ki awaaz Kokoro-82M text-to-speech (open source) ki hai, insaan ki nahi. Description mein yeh likha hai; isse hatana nahi.</li>
+<li><b>Cloned voice:</b> voice wale video ki narration aapki awaaz ka AI clone hai: aapki Voice Clone Kit (14 s <code>voice_reference.wav</code>), Chatterbox Multilingual 0.1.7 (Resemble AI, MIT license, monetization allowed), kit ki <code>make_voice.py</code> bina badlav. Har line speech recognition (Whisper large-v3-turbo) se suni gayi; jo line galat thi, dobara banayi. Description mein clone ki baat likhi hai; use hatana nahi. Audio mein Chatterbox ka inaudible Perth watermark hota hai.</li>
 <li><b>Music aur sound effects</b> script se khud banaye gaye hain, koi copyright track nahi. Fonts (Anton, Montserrat) SIL Open Font License ke hain.</li>
 <li><b>Sample data fictional hai</b> (180 October 2026 transactions); koi asli company ka data nahi.</li>
 <li><b>Pivot Tables / Charts / Slicers:</b> video mein dikhaye gaye hain, par .xlsx files mein native pivots nahi hain (unhe Python se banana sambhav nahi). Viewers practice file ke Start_Here tasks se Excel mein khud banate hain; Pivot_Analysis sheet mein steps likhe hain.</li>
 <li><b>Solution file mein Read_Me sheet hai</b>; video mein nahi dikhti. Practice file mein uski jagah Start_Here sheet hai.</li>
 <li><b>SEO:</b> title, tags, description standard YouTube practice par bane hain, par live search-volume data se check nahi hue (vidIQ credits kam the). Publish se pehle YouTube search box mein "mis report in excel" type karke suggestions dekh lein.</li>
-<li><b>Check kiya gaya:</b> dono videos 645.5 s; bina voice wala −16.0 LUFS / peak −3.2 dBFS, voice wala −14.8 LUFS / peak −2.3 dBFS. Practice self-check: khaali file 0/16, sahi answers 16/16, ek galat answer 15/16.</li>
+<li><b>Check kiya gaya:</b> dono videos 645.5 s; bina voice wala {loudness(NV)}, voice wala {loudness(WV)}. Practice self-check: khaali file 0/16, sahi answers 16/16, ek galat answer 15/16.</li>
 </ul>
 
 <h2>5. Workbook ke sahi answers (October 2026)</h2>

@@ -98,15 +98,15 @@ HASHTAGS = ["#MISReport", "#ExcelDashboard", "#ExcelTutorial"]
 PINNED = ("📥 Free practice file + solution: PASTE-YOUR-LINK-HERE  |  Which part should I explain in more detail next: monthly MIS automation, a Power Query version, "
           "or an XLOOKUP dashboard? Comment below 👇")
 
-# The voiced video (mis_tutorial_animated.mp4) has the same timing, so chapters and SRTs fit it too;
+# The voiced video (mis_tutorial_my_voice.mp4, the creator's cloned voice) has the same timing, so chapters and SRTs fit it too;
 # only the CC line and the closing note change.
 DESCRIPTION_VOICE = DESCRIPTION.replace(
     "Turn on CC for English or Hinglish subtitles. (Hinglish subtitles available: CC on karein.)",
     "Hinglish captions are on screen. Turn on CC for English subtitles.").replace(
     "Note: this video is an animated walkthrough of Microsoft Excel 365 with background music and sound effects "
     "(no voiceover). The sample data is fictional.",
-    "Note: this video is an animated walkthrough of Microsoft Excel 365. The Hindi voiceover is AI-generated "
-    "(text-to-speech), not a human narrator. The sample data is fictional.")
+    "Note: this video is an animated walkthrough of Microsoft Excel 365. The narration is AI-generated: "
+    "a clone of my own voice made with text-to-speech (Chatterbox). The sample data is fictional.")
 assert DESCRIPTION_VOICE != DESCRIPTION and DESCRIPTION_VOICE.count("AI-generated") == 1
 
 # ---------------------------------------------------------------- checks
@@ -200,7 +200,7 @@ YouTube rejects "&lt;" and "&gt;" in descriptions, so the SUMIFS date range is w
 <tr><td>Category</td><td>Education</td></tr>
 <tr><td>Video language</td><td>English (the on-screen text is English; there is no speech)</td></tr>
 <tr><td>Caption certification</td><td>None</td></tr>
-<tr><td>Altered or synthetic content</td><td>Likely "No": it is an animated software walkthrough with no voice and no realistic people or events. The description also says it is an animated walkthrough.</td></tr>
+<tr><td>Altered or synthetic content</td><td>Video without voice: likely "No" (animated software walkthrough, no voice, no realistic people or events).<br><b>Video with voice: "Yes"</b>. The narration is an AI clone of your own voice, which sounds like a real person.</td></tr>
 <tr><td>Pinned comment</td><td>{e(PINNED)}</td></tr>
 <tr><td>End screen</td><td>Subscribe element + "Best for viewer" video, last 20 s (the closing card runs about 6 s, so the end screen overlaps the summary too)</td></tr>
 </table>
@@ -229,7 +229,8 @@ txt = f"{OUTDIR}/YouTube_Copy_Paste.txt"
 open(txt, "w", encoding="utf-8").write("\n".join([
     RULE, "TITLE", RULE, TITLE, "", "Alternative titles:", *[f"- {t}" for t in ALT_TITLES], "",
     RULE, "DESCRIPTION  (video WITHOUT voice: mis_tutorial_no_voice.mp4)", RULE, DESCRIPTION, "",
-    RULE, "DESCRIPTION  (video WITH voice: mis_tutorial_animated.mp4)", RULE, DESCRIPTION_VOICE, "",
+    RULE, "DESCRIPTION  (video WITH voice: mis_tutorial_my_voice.mp4, your cloned voice)", RULE, DESCRIPTION_VOICE, "",
+    "For the video WITH voice set Altered or synthetic content = Yes in YouTube Studio.", "",
     RULE, "TAGS  (paste into the Tags box)", RULE, tags_csv, "",
     RULE, "HASHTAGS", RULE, " ".join(HASHTAGS), "",
     RULE, "PINNED COMMENT", RULE, PINNED, "",
