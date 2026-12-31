@@ -1,0 +1,167 @@
+A phone call comes, you press one button, and the money is gone from your account.
+Or you scan a QR code, and instead of money coming in, it leaves your account.
+Crores of UPI payments happen in India every day, which is exactly why scammers are busiest here.
+The biggest thing is this: in most of these scams, the money leaves by your own hand.
+Nothing is hacked. You are just cleverly made to do something you should never have done.
+So in this video we'll go through the 8 most common UPI scams, and how to avoid each one.
+Plus the phone settings you should change today, and the full process for getting your money back if it's gone.
+So watch till the end, because the last part may save you, or your family, real money.
+First, understand one thing, the most important line in this whole video.
+UPI is really a bridge between your bank account and your phone.
+Your money isn't held in any wallet. It stays right where it is, in your bank account.
+Your UPI PIN is the key that opens the door to that account.
+That is why every scam revolves around one thing: getting you to enter your PIN.
+In UPI, receiving money never needs a PIN.
+The PIN is needed only when money is going out of your account.
+So if someone is sending you money, you do nothing: no PIN, no scan, no code.
+The money simply arrives in your account.
+So whenever someone says "enter your PIN to receive the money", understand that they are scamming you.
+Remember just this one thing, and you'll avoid more than half of all scams automatically.
+Let's go through them one by one.
+Scam number 1: the collect request trap.
+UPI has a feature called request money, which lets someone ask you for money.
+The scammer messages you on OLX or some app saying, I'm buying your item, I'm sending the money.
+Then they send you a collect request and say, just enter your PIN and the money will arrive.
+You enter the PIN, and instead of arriving, the money is debited from your account.
+Remember: any notification that says PAY or APPROVE always sends money out, never brings it in.
+How to avoid it: never approve a request someone else sent you, whatever they say.
+And if unknown requests keep coming, go into the app settings and turn collect requests off.
+One more thing: scammers often pose as army men, so you trust them and enter the PIN in a hurry.
+Scam number 2: the fraud QR code.
+Many people think that scanning a QR code brings money in.
+The truth is, a QR code is always for sending money, never for receiving it.
+The scammer sends you a QR code and says, scan this and your refund will come.
+You scan it, enter your PIN, and your money goes to them.
+Another version: scammers stick their own sticker over the real QR code at a shop.
+Then the customer's money goes to the scammer, not to the shopkeeper.
+So while paying, always check that the name on your screen is really the shop's.
+And if you run a shop, look at your own QR code once a day and check that no sticker has been stuck on it.
+Scam number 3: the "wrong transfer" refund scam.
+Some money suddenly arrives in your account, say 5,000 rupees.
+Then a call comes: sorry, the money went to your account by mistake, please send it back.
+You feel bad for them and send the money to the number they give you.
+In reality that money came from someone's stolen account, and now you are part of that case too.
+Often no money arrives at all, only a fake message that looks like it's from the bank.
+How to avoid it: never send money back yourself on such a call.
+Call your bank, tell them, and let the bank handle the process.
+And always check your balance in the bank's own app, never trust a message.
+Scam number 4: the fake customer care number.
+This one is the most common right now, and even educated people fall for it.
+What happens is, your payment gets stuck and you search Google for a customer care number.
+The number at the top is often one a scammer planted there.
+You call, they speak very sweetly, and then say a small verification is needed.
+Then they ask for your OTP, your PIN, or a screen sharing app.
+Remember: never take a customer care number from a Google search.
+Always take it from your bank's official app, or from the back of your ATM card.
+Scam number 5: screen sharing apps.
+The scammer says, download an app so I can solve your problem.
+These apps, like AnyDesk or TeamViewer, actually show them your entire phone.
+They then see your password and your OTP live, and empty the account while you watch.
+Avoiding this is very simple.
+No bank and no company ever asks you to download a screen sharing app.
+If anyone says that, cut the call immediately.
+And if you did install one by mistake, turn off your internet, delete the app, and then call your bank.
+Scam number 6: the KYC update message.
+A message arrives saying your KYC has expired and your account will be blocked today.
+There's a link below it, and out of fear people tap that link.
+The link opens a fake website that looks just like the bank's.
+You fill in your details there, and they go straight to the scammer.
+How to avoid it: never do KYC through a link in an SMS or on WhatsApp.
+Always do KYC from the bank's official app, or by going to the branch.
+And one more thing: a real bank never pushes you with "today only, right now".
+Scam number 7: the fake payment screenshot.
+This one happens mostly to shopkeepers.
+The customer takes the goods, pretends to pay, and shows a screenshot.
+The screenshot looks completely real, because fake payment apps exist now.
+In a crowd the shopkeeper doesn't look carefully, and the customer walks away.
+How to avoid it: never trust a screenshot.
+Either check your bank's message on your own phone, or listen to the soundbox.
+Whether the money arrived is told by your bank alone, not by the customer's phone.
+And the best fix is to get a soundbox, which announces every payment out loud.
+Scam number 8: links that play on greed.
+You've won cashback, you've won a lottery, earn 2,000 a day working from home.
+Messages like this arrive on WhatsApp and Telegram every day.
+Either they ask you for a small fee, or they get you to open a link.
+Some links install a virus on your phone the moment you tap them.
+Remember one simple rule: nobody gives money away for free.
+If an offer looks too good to be true, then it isn't true.
+Now some more scams that have grown very fast recently.
+First, the electricity bill message.
+A message arrives saying your electricity bill is unpaid and the connection will be cut tonight.
+There's a number below it, and in panic people call it.
+Then the same story: they get you to download an app, or ask for your PIN.
+Remember, the electricity board never threatens to cut your connection over WhatsApp or SMS.
+Second, the job and part-time work scam.
+First you're given small tasks, and you really are paid a little money.
+Then once you trust them, you're asked to invest a big amount, and after that they disappear.
+And third, instant loan apps.
+These apps give a loan in minutes with no paperwork, but they take your entire contact list and your photos.
+Then to collect, they call your family and friends and shame you.
+Always borrow from a bank, or from a company registered with the RBI.
+Now another danger few people know about: SIM swap.
+Here the scammer steals your details and gets a duplicate SIM for your number.
+After that, all your OTPs start going to their phone.
+The biggest sign is that your phone suddenly stops getting any network.
+If it shows No Service for hours for no reason, don't take it lightly.
+Call your telecom company at once from another phone, and tell your bank too.
+Now something very useful: how to recognise a scam call.
+First sign: hurry. They keep saying, do it now, or you'll lose the money.
+Second sign: fear. Your account will be blocked, a case will be filed, the connection will be cut.
+Third sign: greed. You've won a prize, cashback is waiting for you.
+Fourth sign: they ask you to download an app, or to show them your screen.
+And fifth sign: on some pretext, they ask for your OTP or PIN.
+If you see even one of these signs, just cut the call.
+A real bank is never in a hurry, and gives you time to think.
+Now the settings you can change today.
+First, lower your UPI limit.
+Most apps set a daily limit of 1 lakh, but if you spend 5,000 a day, keep the limit at that.
+Even if a scam happens, the loss stops there.
+Second, don't keep a lot of money in the account you use for UPI.
+Keep a separate account with a little money in it, and your savings in another one.
+Third, keep SMS and email alerts on for every transaction.
+Fourth, put an app lock on your phone, and never make your date of birth your UPI PIN.
+And fifth, never give unknown apps permission to read your SMS.
+Now the most important part: what to do if the fraud has already happened.
+Here one thing matters more than anything else, and that is time.
+The sooner you report it, the better your chances of getting the money back.
+First step: call 1930 immediately.
+This is the national cyber crime helpline, and it runs 24 hours.
+Second step: file the complaint online at cybercrime.gov.in.
+Third step: call your bank and get the account or card blocked.
+And fourth step: also file a complaint at your nearest police station or cyber cell.
+When you complain, keep the transaction ID, the time, the amount and their number ready.
+After the complaint you get an acknowledgement number. Save it: every update comes against it.
+And if the bank doesn't listen, you can also complain on the RBI ombudsman portal.
+And build one small habit: open your bank statement once a month and look at it.
+Now the question: do you get the money back?
+There is an RBI rule called limited liability.
+If the fraud wasn't your fault and you told the bank within 3 days, your liability is usually zero.
+If you told them within 4 to 7 days, you may have to bear a part of it.
+And if you took much longer, it is decided by the bank's own policy.
+That's why the first few hours, called the golden hour, matter the most.
+One more thing: if you entered the PIN yourself and sent the money, getting it back is hard.
+Which is why prevention is always better than the cure.
+Now some things many people believe that are simply wrong.
+Myth number 1: scanning brings money in.
+Completely wrong. Scanning is always for sending money.
+Myth number 2: just sharing your UPI ID can empty your account.
+No. Nobody can take your money with the UPI ID alone; the PIN stays with you.
+Myth number 3: whichever number is at the top of Google must be the official one.
+No. A number at the top of Google can be an ad, and it can be fake.
+And myth number 4: only older people get scammed.
+In reality the people who get caught most are the ones in a hurry, whatever their age.
+And myth number 5: once the money is gone, nothing can be done.
+Not true. If you report quickly, the money is very often stopped, and often returned.
+So let's do a quick recap.
+Receiving money never needs a PIN. Never forget that one line.
+Don't approve collect requests, and don't scan an unknown QR code.
+Take the customer care number only from the bank's app, never from Google.
+Never download a screen sharing app, and never do KYC through a link.
+Keep your UPI limit low, and don't keep much money in the UPI account.
+And if something goes wrong, call 1930 immediately.
+Do show this video to your family, especially anyone new to UPI.
+If a scam like this has happened to you or to someone you know, tell us in the comments.
+One comment from you can stop someone else from getting caught.
+If you found the video useful, like it, and do share it.
+And for more simple videos on money and technology, subscribe to our channel Service Queries, and press the bell icon.
+See you in the next video, thank you!

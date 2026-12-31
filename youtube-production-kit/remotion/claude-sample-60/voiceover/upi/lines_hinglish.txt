@@ -1,0 +1,167 @@
+Ek phone aata hai, aap sirf ek button dabate hain, aur account se paise gayab.
+Ya ek QR code scan karte hain, aur paise aane ki jagah, aapke account se chale jaate hain.
+India mein har din UPI se karodon payment hote hain, aur isi wajah se scam karne wale bhi sabse zyada yahin active hain.
+Sabse badi baat ye hai, ki inmein se zyadatar scam mein, paise aapke apne haathon se jaate hain.
+Koi hacking nahi hoti, bas aapko chalaki se kuch aisa karwa diya jata hai, jo aapko karna hi nahi chahiye tha.
+To aaj is video mein hum UPI ke 8 sabse common scam dekhenge, aur har ek se bachne ka tarika bhi.
+Saath mein, phone ki wo settings jo aaj hi badal leni chahiye, aur agar paise chale jayein, to unhe wapas paane ka poora process.
+To video ko end tak dekhiye, kyunki aakhri wala part shayad aapke ya aapke gharwalon ke paise bacha de.
+Sabse pehle ek baat samajh lijiye, jo is poore video ki sabse zaroori line hai.
+UPI asal mein aapke bank account aur aapke phone ke beech ka ek pul hai.
+Aapka paisa kisi wallet mein nahi rakha jata, wo seedhe aapke bank account mein hi rehta hai.
+UPI PIN hi wo chaabi hai, jo us account ka darwaza kholti hai.
+Isiliye scammer ka poora khel sirf ek cheez ke aas paas ghoomta hai, ki aap kisi tarah apna PIN daal dein.
+UPI mein, paise lene ke liye kabhi bhi PIN nahi lagta.
+PIN sirf tab lagta hai, jab paise aapke account se bahar ja rahe hon.
+Matlab koi aapko paise bhej raha hai, to aapko kuch bhi nahi karna hai, na PIN, na scan, na koi code.
+Paise apne aap aapke account mein aa jayenge.
+To jab bhi koi kahe, ki paise receive karne ke liye PIN daaliye, to samajh jaiye ki wo aadmi scam kar raha hai.
+Bas yahi ek baat yaad rakhiye, to aap aadhe se zyada scam se apne aap bach jayenge.
+Chaliye ab ek ek karke saare scam dekhte hain.
+Scam number 1, collect request wala trap.
+UPI mein ek feature hota hai, request money, jisse koi aapse paise maang sakta hai.
+Scammer aapko OLX ya kisi app par message karta hai, ki main aapka saaman khareed raha hoon, paise bhej raha hoon.
+Phir wo aapko ek collect request bhejta hai, aur bolta hai ki bas PIN daal dijiye, paise aa jayenge.
+Aap PIN daalte hain, aur paise aane ki jagah, aapke account se kat jaate hain.
+Yaad rakhiye, jis notification mein PAY ya APPROVE likha ho, usmein paise hamesha jaate hain, aate nahi.
+Bachne ka tarika, kisi ki bheji hui request ko kabhi approve mat kijiye, chahe wo kuch bhi bole.
+Aur agar aapko anjaani request baar baar aa rahi hain, to app ki setting mein jaakar collect request band kar dijiye.
+Ek baat aur, scammer aksar fauji hone ka natak karte hain, taaki aap bharosa kar lein aur jaldi mein PIN daal dein.
+Scam number 2, fraud QR code.
+Bahut logon ko lagta hai ki QR code scan karne se paise aate hain.
+Sach ye hai, ki QR code hamesha paise bhejne ke liye hota hai, lene ke liye nahi.
+Scammer aapko QR code bhejkar kehta hai, ise scan kijiye, refund aa jayega.
+Aap scan karte hain, PIN daalte hain, aur aapke paise uske paas chale jaate hain.
+Ek doosra tarika ye hai, ki dukaanon par lage asli QR code ke upar, scammer apna sticker chipka dete hain.
+Phir customer ka paisa dukaandaar ke paas nahi, scammer ke paas jata hai.
+To payment karte waqt hamesha check kijiye, ki screen par jo naam dikh raha hai, wo dukaandaar ka hi hai.
+Aur dukaandaar hain, to din mein ek baar apna QR code khud dekh lijiye, ki koi sticker to nahi laga.
+Scam number 3, galat transfer wala refund scam.
+Aapke account mein achanak kuch paise aate hain, maan lijiye 5,000 rupaye.
+Phir ek call aata hai, ki sorry, galti se aapke account mein paise chale gaye, please wapas kar dijiye.
+Aap sochte hain, bechara aadmi hai, aur uske diye hue number par paise bhej dete hain.
+Asal mein wo paise kisi aur ke chori kiye hue account se aaye the, aur ab aap bhi us case mein phans jaate hain.
+Kai baar to paise aate bhi nahi, sirf ek fake message aata hai jo bank jaisa dikhta hai.
+Bachne ka tarika, aise kisi bhi call par khud se paise mat bhejiye.
+Apne bank ko call kijiye, unhe bataiye, aur bank ko hi process karne dijiye.
+Aur haan, apne account ka balance hamesha bank ke app mein khud check kijiye, kisi message ke bharose mat rahiye.
+Scam number 4, fake customer care number.
+Ye scam aajkal sabse zyada chal raha hai, aur padhe likhe log bhi ismein phans jaate hain.
+Hota ye hai, ki aapka payment atak jata hai, aur aap Google par customer care number search karte hain.
+Upar jo number dikhta hai, wo kai baar scammer ka daala hua hota hai.
+Aap call karte hain, wo bahut meetha bolta hai, aur phir kehta hai ki ek chhota sa verification karna hoga.
+Phir wo aapse OTP, PIN, ya screen sharing app, kuch bhi maang leta hai.
+Yaad rakhiye, customer care ka number Google search se mat lijiye.
+Number hamesha apne bank ke official app mein se, ya apne ATM card ke peeche se lijiye.
+Scam number 5, screen sharing app.
+Scammer kehta hai, ki problem solve karne ke liye ek app download kijiye.
+Ye apps, jaise AnyDesk ya TeamViewer, asal mein aapka poora phone usko dikha dete hain.
+Phir wo aapka password, OTP, sab kuch live dekh leta hai, aur aapke saamne hi account khali kar deta hai.
+Bachne ka tarika bahut seedha hai.
+Koi bhi bank, koi bhi company, kabhi bhi aapse screen sharing app download karne ko nahi kehti.
+Agar koi aisa bole, to turant call kaat dijiye.
+Aur agar galti se aisa koi app install kar liya hai, to phone ka internet band kijiye, app hataiye, aur phir bank ko call kijiye.
+Scam number 6, KYC update wala message.
+Aapke paas message aata hai, ki aapka KYC expire ho gaya hai, account aaj hi block ho jayega.
+Neeche ek link hota hai, aur dar ki wajah se log us link par click kar dete hain.
+Wo link bank ki website jaisi dikhne wali ek fake website par le jata hai.
+Aap wahan apni detail bharte hain, aur wo seedha scammer ke paas pahunch jati hai.
+Bachne ka tarika, SMS ya WhatsApp ke kisi bhi link se KYC mat kijiye.
+KYC hamesha bank ke official app se, ya branch mein jaakar kijiye.
+Aur ek baat, asli bank kabhi bhi aaj hi, abhi hi wala dar nahi dikhata.
+Scam number 7, fake payment screenshot.
+Ye khaaskar dukaandaaron ke saath hota hai.
+Customer saaman leta hai, payment karne ka natak karta hai, aur ek screenshot dikha deta hai.
+Screenshot bilkul asli jaisa dikhta hai, kyunki aajkal fake payment apps bhi aa gaye hain.
+Dukaandaar bheed mein theek se nahi dekhta, aur customer nikal jata hai.
+Bachne ka tarika, screenshot par kabhi bharosa mat kijiye.
+Ya to apne phone mein bank ka message check kijiye, ya soundbox ki aawaz suniye.
+Paisa aaya hai ya nahi, ye sirf aapka bank batayega, customer ka phone nahi.
+Aur sabse achha tarika ye hai, ki soundbox lagwa lijiye, jo har payment ki aawaz laga deta hai.
+Scam number 8, lalach wale link.
+Cashback jeet gaye hain, lottery lagi hai, work from home mein daily 2,000 kamaiye.
+Aise message WhatsApp aur Telegram par roz aate hain.
+Inmein ya to aapse chhoti si fees maangi jati hai, ya koi link khulwaya jata hai.
+Kuch link to aise hote hain, jo click karte hi aapke phone mein virus daal dete hain.
+Ek aasaan rule yaad rakhiye, muft mein koi kisi ko paise nahi deta.
+Agar koi offer sach hone ke liye bahut achha lag raha hai, to wo sach hai hi nahi.
+Ab kuch aur scam, jo pichhle kuch time mein bahut tezi se badhe hain.
+First, bijli bill wala message.
+Message aata hai, ki aapka bijli bill jama nahi hua, aaj raat connection kaat diya jayega.
+Neeche ek number hota hai, aur ghabrahat mein log us par call kar dete hain.
+Phir wahi kahani, koi app download karwaya jata hai, ya PIN maanga jata hai.
+Yaad rakhiye, bijli vibhag kabhi bhi WhatsApp ya SMS se aapka connection kaatne ki dhamki nahi deta.
+Second, naukri aur part time kaam wala scam.
+Pehle aapse chhote chhote task karwaye jaate hain, aur sach mein thode paise bhi diye jaate hain.
+Phir bharosa banne ke baad, bada amount invest karne ko kaha jata hai, aur uske baad wo log gayab ho jaate hain.
+Aur third, instant loan app.
+Ye apps bina kisi kaagaz ke minton mein loan de dete hain, lekin aapke phone ki saari contact list aur photo utha lete hain.
+Phir paise vasoolne ke liye aapke gharwalon aur doston ko phone karke badnaam kiya jata hai.
+Loan hamesha bank se, ya RBI mein registered company se hi lijiye.
+Ab ek aur khatra, jiske baare mein kam log jaante hain, SIM swap.
+Ismein scammer aapki detail churakar, aapke number ka duplicate SIM nikalwa leta hai.
+Phir aapke saare OTP uske phone par jaane lagte hain.
+Sabse bada ishara ye hai, ki aapke phone mein achanak network aana band ho jaye.
+Agar bina wajah kai ghante tak No Service dikhe, to ise halke mein mat lijiye.
+Turant doosre phone se apni telecom company ko call kijiye, aur bank ko bhi bata dijiye.
+Ab ek bahut kaam ki baat, ki scam wali call ko pehchanein kaise.
+First ishara, jaldbaazi. Saamne wala baar baar kahega, abhi kijiye, warna nuksaan ho jayega.
+Second ishara, dar. Account block ho jayega, case ho jayega, connection kat jayega.
+Third ishara, lalach. Aapka inaam nikla hai, cashback mila hai.
+Fourth ishara, wo aapse koi app download karne, ya screen dikhane ko kahega.
+Aur fifth ishara, wo kisi bhi bahane se OTP ya PIN maangega.
+Inmein se koi bhi ek ishara dikh jaye, to bas call kaat dijiye.
+Asli bank ko koi jaldi nahi hoti, aur wo aapko sochne ka time deta hai.
+Ab baat un settings ki, jo aap aaj hi badal sakte hain.
+First, apni UPI limit kam kar dijiye.
+Zyadatar apps mein daily limit 1 lakh hoti hai, lekin agar aapka roz ka kharch 5,000 hai, to limit bhi utni hi rakhiye.
+Agar scam ho bhi gaya, to nuksaan utne tak hi ruk jayega.
+Second, jis account se UPI chalate hain, usmein bahut zyada paise mat rakhiye.
+Ek alag account rakhiye, jismein thoda paisa ho, aur baaki saving alag account mein.
+Third, har transaction ka SMS aur email alert chaalu rakhiye.
+Fourth, phone mein app lock lagaiye, aur UPI PIN kabhi bhi apni janmtarikh mat rakhiye.
+Aur fifth, anjaan apps ko kabhi bhi SMS padhne ki permission mat dijiye.
+Ab sabse zaroori part, agar fraud ho hi jaye to kya karein.
+Yahan ek cheez sabse zyada maayne rakhti hai, aur wo hai time.
+Jitni jaldi aap report karenge, paise wapas milne ke chance utne hi zyada honge.
+First step, turant 1930 par call kijiye.
+Ye cyber crime ki national helpline hai, aur 24 ghante chaalu rehti hai.
+Second step, cybercrime.gov.in par online shikayat darj kijiye.
+Third step, apne bank ko call karke account ya card block karwaiye.
+Aur fourth step, nazdeeki police station ya cyber cell mein bhi shikayat de dijiye.
+Shikayat karte waqt, transaction ID, time, amount, aur saamne wale ka number, ye sab taiyar rakhiye.
+Shikayat ke baad aapko ek acknowledgement number milta hai, use sambhaalkar rakhiye, aage har update usi se milega.
+Aur agar bank sunwaai na kare, to RBI ke ombudsman portal par bhi shikayat kar sakte hain.
+Aur ek chhoti si aadat daaliye, mahine mein ek baar apna bank statement kholkar dekh lijiye.
+Ab sawaal, kya paise wapas milte hain?
+Dekhiye, RBI ka ek rule hai, jise limited liability kehte hain.
+Agar fraud mein aapki koi galti nahi hai, aur aapne 3 days ke andar bank ko bata diya hai, to aam taur par aapki zimmedari zero hoti hai.
+Agar aapne 4 se 7 days ke andar bataya, to kuch hissa aapko bhi bharna pad sakta hai.
+Aur agar aapne bahut der kar di, to bank ki policy ke hisaab se faisla hota hai.
+Isiliye pehle kuch ghante, jinhe golden hour kehte hain, sabse zyada kaam ke hote hain.
+Ek baat aur, agar aapne khud apni marzi se PIN daalkar paise bheje hain, to wapsi mushkil hoti hai.
+Isiliye bachav, ilaaj se hamesha behtar hai.
+Ab kuch aisi baatein, jin par bahut log bharosa karte hain, lekin wo galat hain.
+Myth number 1, scan karne se paise aa jaate hain.
+Bilkul galat, scan hamesha paise bhejne ke liye hota hai.
+Myth number 2, sirf UPI ID bata dene se account khali ho sakta hai.
+Nahi, sirf UPI ID se koi aapke paise nahi nikal sakta, PIN aapke paas hi rehta hai.
+Myth number 3, jo bhi number Google par sabse upar hai, wo official hi hoga.
+Nahi, Google par upar dikhne wala number ad bhi ho sakta hai, aur fake bhi.
+Aur myth number 4, buzurgon ke saath hi scam hota hai.
+Asal mein sabse zyada shikaar wo log hote hain jo jaldi mein hote hain, chahe unki umar kuch bhi ho.
+Aur myth number 5, ek baar paise chale gaye to kuch nahi ho sakta.
+Aisa nahi hai, agar aap jaldi report karein, to bahut baar paise roke bhi jaate hain aur wapas bhi milte hain.
+To chaliye, jaldi se recap kar lete hain.
+Paise lene ke liye kabhi PIN nahi lagta, ye baat kabhi mat bhooliye.
+Collect request approve mat kijiye, aur anjaana QR code scan mat kijiye.
+Customer care number sirf bank ke app se lijiye, Google se nahi.
+Screen sharing app kabhi download mat kijiye, aur kisi link se KYC mat kijiye.
+UPI limit kam rakhiye, aur UPI wale account mein zyada paise mat rakhiye.
+Aur agar kuch galat ho jaye, to turant 1930 par call kijiye.
+Ye video apne gharwalon ko zaroor dikhaiye, khaaskar unhe jo naye naye UPI istemaal kar rahe hain.
+Aapke saath ya aapke kisi jaanne wale ke saath kabhi aisa scam hua hai, to comment mein zaroor bataiye.
+Aapka ek comment kisi aur ko phansne se bacha sakta hai.
+Video kaam ka laga ho to like kijiye, aur share zaroor kijiye.
+Aur aise hi paise aur technology ki aasaan video ke liye, hamare channel Service Queries ko subscribe kijiye, aur bell icon daba dijiye.
+Agli video mein phir milenge, thank you!

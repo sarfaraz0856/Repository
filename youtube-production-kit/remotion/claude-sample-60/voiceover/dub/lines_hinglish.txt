@@ -1,0 +1,85 @@
+Aapki video sirf Hindi mein hai, to wo zyadatar Hindi samajhne wale logon tak hi pahunchti hai.
+Lekin agar wahi video English mein bhi sunai de, to duniya bhar ke naye viewers use dekh sakte hain.
+Aur iske liye aapko doosri video upload karne ki zaroorat nahi hai.
+YouTube ke Multi-language audio feature se, ek hi video mein aap doosri language ka audio track jod sakte hain.
+Aaj main step by step dikhaunga, ki apni YouTube video ko English mein dub kaise karein.
+Script translate karne se lekar, English voice banane, audio sync karne aur YouTube Studio mein upload karne tak, sab kuch.
+Maine abhi apni ek video ke liye ye poora process khud kiya hai, to aapko practical tareeka hi bataunga.
+Pehle samajhte hain ki Multi-language audio hota kya hai.
+Ismein aapki video ek hi rehti hai. Wahi link, wahi views, wahi comments.
+Bas uske andar ek se zyada audio tracks hote hain, jaise ek Hindi mein aur ek English mein.
+Viewer, player mein settings wale gear icon par click karke, Audio track mein apni language chun sakta hai.
+Aur kai baar YouTube, viewer ki language ke hisaab se sahi track apne aap bhi chala deta hai.
+Iska fayda ye hai ki aapki ek hi video, alag-alag deshon ke viewers tak pahunch sakti hai.
+Ab ek zaroori baat. Ye feature abhi har channel par nahi dikhta.
+YouTube ise dheere-dheere roll out kar raha hai, aur ye un creators ko milta hai jinke paas Advanced features ka access hai.
+Check karne ke liye YouTube Studio mein Settings kholein, phir Channel, aur phir Feature eligibility.
+Wahan Advanced features mein dekhein ki access on hai ya nahi. Zaroorat ho, to phone verification se shuruaat karein.
+Agar phir bhi audio track jodne ka option nahi dikh raha, to matlab abhi aapke channel par ye feature nahi aaya hai.
+Tab bhi aap English title, description aur subtitles zaroor jod sakte hain.
+Ab sawaal aata hai, dub banayein kaise? Iske do tareeke hain.
+Pehla tareeka hai YouTube ka Automatic dubbing, jismein YouTube khud AI se aapki video ka translated audio bana deta hai.
+Ye abhi sattaais languages mein milta hai, aur aisi video par auto-dubbed likha hua dikhta hai.
+Ye aasaan hai, lekin ismein awaaz aur translation par aapka poora control nahi hota.
+Doosra tareeka hai apna khud ka dub banana, jismein script, awaaz aur timing, sab aap tay karte hain.
+Aaj hum yahi doosra tareeka seekhenge, kyunki ismein quality par aapka poora control rehta hai.
+Ek baat yaad rakhiye. Agar kisi language mein auto dub pehle se hai, to apna dub upload karne se pehle use delete karna hoga.
+Step one, apni script ko English mein translate karein.
+Sabse aasaan tareeka hai, apni Hindi script ya subtitles ki file, Claude ya kisi doosre AI tool ko dena.
+Aur usse kahein ki har line ka natural English translation de, word by word nahi.
+Yahan ek bahut zaroori trick hai. English lines ko chhota aur saaf rakhne ko kahein.
+Kyunki English aksar Hindi se lambi ho jaati hai, aur phir wo apni Hindi line ke time mein fit nahi hoti.
+Isliye har line ke saath uski timing bhi dein, taaki translation usi duration ke hisaab se bane.
+Translation aane ke baad use ek baar khud padhein, aur technical words, names aur numbers zaroor check karein.
+Translation jitna achha hoga, dub utna hi natural lagega.
+Step two, English voice taiyaar karein.
+Agar aapki English achhi hai, to sabse achha hai ki aap khud apni awaaz mein record karein.
+Doosra option hai koi AI voice tool, jismein aap English script daal kar voiceover bana sakte hain.
+Kuch tools mein aap apni awaaz ka AI clone bhi bana sakte hain, taaki English dub mein bhi aapki hi awaaz lage.
+Lekin voice clone sirf apni awaaz ka banayein, ya usi vyakti ki permission se, jiski awaaz hai.
+Voice banate samay har line ki alag file banayein, taaki galti ho to sirf wahi line dobara banani pade.
+Phir har line ko dhyaan se sunein. Kahin shabd galat, dohraya hua, ya aakhir mein ajeeb awaaz to nahi hai.
+Mere dub mein bhi kuch lines mein aisi galtiyan thi. Unhe dobara banaya, tab jaakar audio saaf hua.
+Step three, audio ko video ke saath sync karein. Ye sabse important step hai.
+Har English line ko usi jagah rakhein, jahan video mein Hindi line shuru hoti hai.
+Agar koi English line apni jagah se lambi hai, to use thoda sa tez kar sakte hain, ya translation chhota kar sakte hain.
+Lekin speed bahut zyada na badhayein, warna awaaz unnatural lagegi.
+Phir usmein wahi background music aur sound effects jodein, jo original video mein hain.
+Kyunki jab viewer English track chunta hai, to poora audio badal jaata hai, sirf awaaz nahi.
+Final audio ki length video jitni hi honi chahiye, aur loudness bhi original ke aas-paas rakhein.
+File ko WAV ya MP3 jaise audio format mein export karein. Usmein video nahi hona chahiye.
+Step four, ab dub ko YouTube par upload karte hain.
+Computer par YouTube Studio kholein, aur left menu mein Languages par click karein.
+Kuch accounts mein ye option, Subtitles naam se bhi dikh sakta hai.
+Ab wo video chunein, jismein dub jodna hai.
+Yahan Add language par click karein, aur English select karein.
+Ab English wali row mein, Audio ke neeche Add par click karein.
+Apni English audio file select karein, aur upload poora hone dein.
+Upload ke baad ek baar preview mein sunkar check karein ki sync sahi hai, phir Publish par click karein.
+Bas, aapki video mein ab English audio track jud gaya hai.
+Step five, English title aur description jodein.
+Usi English row mein, Title and description ke neeche Add par click karein.
+Yahan English mein title likhein, unhi words mein, jinse English mein log search karte hain.
+Description mein bhi English summary, chapters aur zaroori links daalein.
+Isse English viewers ko aapki video search mein mil sakti hai, aur unhe title apni language mein dikhega.
+Phir Publish par click karein.
+Step six, English subtitles bhi jod dein.
+English row mein Subtitles ke neeche Add par click karein, aur Upload file chunein.
+With timing select karke, apni English SRT file upload karein.
+Subtitles se wo log bhi video samajh paate hain, jo bina awaaz ke dekhte hain.
+Aur agar aapne AI voice ya voice clone ka istemaal kiya hai, to video ki details mein Altered content wale sawaal par Yes chunna safe rehta hai.
+Ab check karte hain ki sab theek se kaam kar raha hai.
+Apni video kholein, gear icon par click karein, Audio track mein English chunein, aur kuch hisse sunein.
+Shuruaat, beech aur aakhir, teenon jagah check karein ki awaaz screen ke saath match kar rahi hai.
+Ab kuch common galtiyan, jinse bachna hai.
+Pehli, audio file ki length video se alag hona.
+Doosri, English track mein background music bhool jaana, jisse video khaali-khaali lagti hai.
+Teesri, aisa music ya content daalna jo original audio mein nahi hai. Aisa karne par YouTube wo track hata bhi sakta hai.
+Aur chauthi, AI translation ko bina padhe use karna.
+To recap karte hain.
+Pehle check karein ki aapke channel par Multi-language audio hai, phir script translate karein.
+Phir English voice banayein, use video ke saath sync karein, aur music ke saath final audio banayein.
+Uske baad YouTube Studio mein English audio, title, description aur subtitles jod dein.
+Bas itna karke, aapki ek hi video do languages ke viewers tak pahunch sakti hai.
+Agar ye video helpful lagi ho to like zaroor karein, aur aise hi YouTube aur AI tutorials ke liye channel subscribe karein.
+Milte hain agli video mein. Thank you!
