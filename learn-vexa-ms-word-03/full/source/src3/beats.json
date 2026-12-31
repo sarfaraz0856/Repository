@@ -1,0 +1,317 @@
+[
+ {
+  "id": "h1",
+  "hi": "रिज़्यूमे तो आपने बना लिया। लेकिन क्या आपको पता है, कि रिज़्यूमे के साथ, एक कवर लेटर भी भेजा जाता है?",
+  "en": "Resume toh aapne bana liya. Lekin kya aapko pata hai, ki resume ke saath, ek *Cover Letter* bhi bheja jaata hai?"
+ },
+ {
+  "id": "h2",
+  "hi": "कवर लेटर से कंपनी को पता चलता है, कि आप इस जॉब के लिए, सही क्यों हैं।",
+  "en": "Cover letter se company ko pata chalta hai, ki aap is job ke liye, *sahi kyon hain*."
+ },
+ {
+  "id": "h3",
+  "hi": "आज के इस वीडियो में, हम माइक्रोसॉफ्ट वर्ड में, एक प्रोफेशनल कवर लेटर, और जॉब एप्लिकेशन लिखना सीखेंगे। वेलकम टू लर्न वेक्सा!",
+  "en": "Aaj ke is video mein, hum *Microsoft Word* mein, ek professional *Cover Letter*, aur *Job Application* likhna seekhenge. Welcome to *LEARN VEXA*!"
+ },
+ {
+  "id": "h4",
+  "hi": "हम लेटर का फ़ॉर्मेट, डेट इन्सर्ट करना, लाइन स्पेसिंग, फ़ाइंड एंड रिप्लेस, और पीडीएफ़, सब कुछ स्टेप बाय स्टेप करेंगे। चलिए शुरू करते हैं!",
+  "en": "Hum *letter ka format*, *date insert* karna, *line spacing*, *Find and Replace*, aur *PDF*, sab kuch step by step karenge. Chaliye shuru karte hain!"
+ },
+ {
+  "id": "w1",
+  "hi": "सबसे पहले समझते हैं, कि कवर लेटर होता क्या है।",
+  "en": "Sabse pehle samajhte hain, ki *cover letter* hota kya hai."
+ },
+ {
+  "id": "w2",
+  "hi": "कवर लेटर, एक पेज का छोटा सा लेटर होता है, जो रिज़्यूमे के साथ भेजा जाता है।",
+  "en": "Cover letter, *ek page* ka chhota sa letter hota hai, jo resume ke saath bheja jaata hai."
+ },
+ {
+  "id": "w3",
+  "hi": "रिज़्यूमे में आपकी पूरी जानकारी होती है। और कवर लेटर में आप बताते हैं, कि आप किस पोस्ट के लिए अप्लाई कर रहे हैं, और क्यों।",
+  "en": "Resume mein aapki poori jaankari hoti hai. Aur cover letter mein aap batate hain, ki aap *kis post* ke liye apply kar rahe hain, aur *kyon*."
+ },
+ {
+  "id": "st1",
+  "hi": "एक प्रोफेशनल लेटर का फ़ॉर्मेट, हमेशा एक जैसा होता है।",
+  "en": "Ek professional letter ka *format*, hamesha ek jaisa hota hai."
+ },
+ {
+  "id": "st2",
+  "hi": "सबसे ऊपर, आपका नाम और कॉन्टैक्ट डिटेल्स। फिर डेट, और कंपनी का पता।",
+  "en": "Sabse upar, aapka *naam* aur *contact details*. Phir *date*, aur *company ka pata*."
+ },
+ {
+  "id": "st3",
+  "hi": "उसके बाद सब्जेक्ट लाइन, और ग्रीटिंग। जैसे, डियर सर या मैडम।",
+  "en": "Uske baad *subject line*, aur *greeting*. Jaise, *Dear Sir ya Madam*."
+ },
+ {
+  "id": "st4",
+  "hi": "फिर तीन छोटे पैराग्राफ़। और लास्ट में, क्लोज़िंग के साथ आपका नाम।",
+  "en": "Phir *teen chhote paragraph*. Aur last mein, *closing* ke saath aapka naam."
+ },
+ {
+  "id": "bd1",
+  "hi": "वर्ड खोलकर, ब्लैंक डॉक्यूमेंट पर क्लिक कीजिए।",
+  "en": "Word kholkar, *Blank document* par click kijiye."
+ },
+ {
+  "id": "bd2",
+  "hi": "लेआउट टैब में, मार्जिन्स को नॉर्मल ही रहने दीजिए। लेटर के लिए यही सबसे अच्छा है।",
+  "en": "*Layout* tab mein, *Margins* ko *Normal* hi rehne dijiye. Letter ke liye yahi sabse accha hai."
+ },
+ {
+  "id": "sd1",
+  "hi": "अब होम टैब पर आकर, सबसे ऊपर अपना नाम टाइप कीजिए।",
+  "en": "Ab *Home* tab par aakar, sabse upar apna *naam* type kijiye."
+ },
+ {
+  "id": "sd2",
+  "hi": "नाम को सेलेक्ट करके, बोल्ड कीजिए, और फ़ॉन्ट साइज़ सोलह कर दीजिए।",
+  "en": "Naam ko select karke, *Bold* kijiye, aur *font size 16* kar dijiye."
+ },
+ {
+  "id": "sd3",
+  "hi": "नाम के नीचे, अपना पता, फ़ोन नंबर, और ईमेल आईडी लिखिए।",
+  "en": "Naam ke neeche, apna *pata*, *phone number*, aur *email ID* likhiye."
+ },
+ {
+  "id": "sd4",
+  "hi": "इन लाइन्स को सेलेक्ट करके, नो स्पेसिंग स्टाइल लगा दीजिए, ताकि लाइन्स पास पास आ जाएँ।",
+  "en": "In lines ko select karke, *No Spacing* style laga dijiye, taaki lines paas paas aa jaayein."
+ },
+ {
+  "id": "sd5",
+  "hi": "फिर पिछले वीडियो की तरह, बॉर्डर्स में से बॉटम बॉर्डर लगा दीजिए। इससे लेटरहेड जैसा लुक आता है।",
+  "en": "Phir pichhle video ki tarah, *Borders* mein se *Bottom Border* laga dijiye. Isse *letterhead* jaisa look aata hai."
+ },
+ {
+  "id": "dt1",
+  "hi": "अब डेट डालते हैं। नीचे वाली खाली लाइन में क्लिक कीजिए।",
+  "en": "Ab *date* daalte hain. Neeche wali khaali line mein click kijiye."
+ },
+ {
+  "id": "dt2",
+  "hi": "डेट खुद टाइप करने की ज़रूरत नहीं है। इन्सर्ट टैब में, डेट एंड टाइम पर क्लिक कीजिए।",
+  "en": "Date khud type karne ki zaroorat nahi hai. *Insert* tab mein, *Date and Time* par click kijiye."
+ },
+ {
+  "id": "dt3",
+  "hi": "यहाँ से अपनी पसंद का फ़ॉर्मेट चुनिए, और ओके कर दीजिए। आज की डेट अपने आप आ गई।",
+  "en": "Yahan se apni pasand ka *format* chuniye, aur *OK* kar dijiye. Aaj ki date apne aap aa gayi."
+ },
+ {
+  "id": "dt4",
+  "hi": "इसका शॉर्टकट है, ऑल्ट, शिफ़्ट, डी।",
+  "en": "Iska shortcut hai, *Alt + Shift + D*."
+ },
+ {
+  "id": "rv1",
+  "hi": "डेट के नीचे, जिसे लेटर भेजना है, उसकी डिटेल्स लिखते हैं। सबसे पहले लिखिए, टू।",
+  "en": "Date ke neeche, jise letter bhejna hai, uski details likhte hain. Sabse pehle likhiye, *To*."
+ },
+ {
+  "id": "rv2",
+  "hi": "अब एक प्रो ट्रिक। लाइन बदलने के लिए, एंटर की जगह, शिफ़्ट एंटर दबाइए।",
+  "en": "Ab ek *pro trick*. Line badalne ke liye, Enter ki jagah, *Shift + Enter* dabaiye."
+ },
+ {
+  "id": "rv3",
+  "hi": "इससे नई लाइन तो बनती है, लेकिन बीच में एक्स्ट्रा स्पेस नहीं आती।",
+  "en": "Isse nayi line toh banti hai, lekin beech mein *extra space* nahi aati."
+ },
+ {
+  "id": "rv4",
+  "hi": "इसी तरह लिखिए, द एचआर मैनेजर, कंपनी का नाम, और कंपनी का पता।",
+  "en": "Isi tarah likhiye, *The HR Manager*, *company ka naam*, aur *company ka pata*."
+ },
+ {
+  "id": "sb1",
+  "hi": "अब सबसे ज़रूरी लाइन, सब्जेक्ट। इसमें साफ़ लिखिए, कि आप किस पोस्ट के लिए अप्लाई कर रहे हैं।",
+  "en": "Ab sabse zaroori line, *Subject*. Isme saaf likhiye, ki aap *kis post* ke liye apply kar rahe hain."
+ },
+ {
+  "id": "sb2",
+  "hi": "सब्जेक्ट लाइन को सेलेक्ट करके, बोल्ड, और अंडरलाइन कर दीजिए। कंट्रोल बी, और कंट्रोल यू।",
+  "en": "Subject line ko select karke, *Bold*, aur *Underline* kar dijiye. *Ctrl + B*, aur *Ctrl + U*."
+ },
+ {
+  "id": "gr1",
+  "hi": "इसके बाद ग्रीटिंग लिखिए। डियर सर या मैडम, और उसके बाद कॉमा।",
+  "en": "Iske baad *greeting* likhiye. *Dear Sir ya Madam*, aur uske baad *comma*."
+ },
+ {
+  "id": "b1",
+  "hi": "अब लेटर का मेन हिस्सा, यानी बॉडी। इसे तीन छोटे पैराग्राफ़ में लिखिए।",
+  "en": "Ab letter ka main hissa, yaani *body*. Ise *teen chhote paragraph* mein likhiye."
+ },
+ {
+  "id": "b2",
+  "hi": "पहले पैराग्राफ़ में बताइए, कि आप किस पोस्ट के लिए अप्लाई कर रहे हैं, और इस जॉब के बारे में, आपको कहाँ से पता चला।",
+  "en": "*Pehle paragraph* mein bataiye, ki aap kis post ke liye apply kar rahe hain, aur is job ke baare mein, aapko kahan se pata chala."
+ },
+ {
+  "id": "b3",
+  "hi": "दूसरे पैराग्राफ़ में, अपनी पढ़ाई, स्किल्स, और एक्सपीरियंस लिखिए। वही बातें लिखिए, जो इस जॉब के काम की हैं।",
+  "en": "*Doosre paragraph* mein, apni *padhai*, *skills*, aur *experience* likhiye. Wahi baatein likhiye, jo is job ke kaam ki hain."
+ },
+ {
+  "id": "b4",
+  "hi": "तीसरे पैराग्राफ़ में बताइए, कि रिज़्यूमे साथ में अटैच है, और आप इंटरव्यू के लिए तैयार हैं। लास्ट में थैंक यू लिखना मत भूलिए।",
+  "en": "*Teesre paragraph* mein bataiye, ki resume saath mein *attach* hai, aur aap *interview* ke liye taiyaar hain. Last mein *Thank you* likhna mat bhooliye."
+ },
+ {
+  "id": "f1",
+  "hi": "अब तीनों पैराग्राफ़ सेलेक्ट कीजिए, और जस्टिफ़ाई कर दीजिए। कंट्रोल जे।",
+  "en": "Ab teenon paragraph select kijiye, aur *Justify* kar dijiye. *Ctrl + J*."
+ },
+ {
+  "id": "f2",
+  "hi": "फिर लाइन स्पेसिंग में, वन पॉइंट वन फ़ाइव चुनिए। इससे लेटर पढ़ने में आसान हो जाता है।",
+  "en": "Phir *Line Spacing* mein, *1.15* chuniye. Isse letter padhne mein aasaan ho jaata hai."
+ },
+ {
+  "id": "cl1",
+  "hi": "अब क्लोज़िंग। योर्स फ़ेथफ़ुली लिखकर, कॉमा लगाइए।",
+  "en": "Ab *closing*. *Yours faithfully* likhkar, comma lagaiye."
+ },
+ {
+  "id": "cl2",
+  "hi": "साइन करने के लिए, थोड़ी जगह छोड़िए, और नीचे अपना पूरा नाम लिखिए।",
+  "en": "*Sign* karne ke liye, thodi jagah chhodiye, aur neeche apna *poora naam* likhiye."
+ },
+ {
+  "id": "cl3",
+  "hi": "सबसे नीचे एनक्लोज़र लिखिए। यानी लेटर के साथ, आप क्या भेज रहे हैं। जैसे, रिज़्यूमे।",
+  "en": "Sabse neeche *Enclosure* likhiye. Yaani letter ke saath, aap kya bhej rahe hain. Jaise, *Resume*."
+ },
+ {
+  "id": "sp1",
+  "hi": "लेटर भेजने से पहले, स्पेलिंग ज़रूर चेक कीजिए। एक छोटी सी गलती भी, बुरा इम्प्रेशन डालती है।",
+  "en": "Letter bhejne se pehle, *spelling* zaroor check kijiye. Ek chhoti si galti bhi, bura impression daalti hai."
+ },
+ {
+  "id": "sp2",
+  "hi": "रिव्यू टैब में, स्पेलिंग एंड ग्रामर पर क्लिक कीजिए। या सीधे एफ़ सेवन दबाइए।",
+  "en": "*Review* tab mein, *Spelling and Grammar* par click kijiye. Ya seedhe *F7* dabaiye."
+ },
+ {
+  "id": "sp3",
+  "hi": "वर्ड ने गलती पकड़ ली। सही स्पेलिंग पर क्लिक करते ही, वो ठीक हो गई।",
+  "en": "Word ne galti pakad li. *Sahi spelling* par click karte hi, wo theek ho gayi."
+ },
+ {
+  "id": "sv1",
+  "hi": "अब कंट्रोल एस दबाकर, फ़ाइल सेव कीजिए। नाम में अपना नाम, और साथ में कवर लेटर लिखिए।",
+  "en": "Ab *Ctrl + S* dabakar, file save kijiye. Naam mein apna naam, aur saath mein *Cover Letter* likhiye."
+ },
+ {
+  "id": "sv2",
+  "hi": "ईमेल से भेजने के लिए, इसे पीडीएफ़ में भी सेव कीजिए। फ़ाइल, सेव ऐज़, और टाइप में पीडीएफ़ चुनिए।",
+  "en": "Email se bhejne ke liye, ise *PDF* mein bhi save kijiye. *File*, *Save As*, aur type mein *PDF* chuniye."
+ },
+ {
+  "id": "sv3",
+  "hi": "लीजिए, आपका कवर लेटर, पीडीएफ़ में तैयार है।",
+  "en": "Lijiye, aapka cover letter, *PDF* mein taiyaar hai."
+ },
+ {
+  "id": "fr1",
+  "hi": "अब एक बहुत काम की ट्रिक। अगर यही लेटर, किसी दूसरी कंपनी को भेजना हो, तो पूरा लेटर दोबारा टाइप मत कीजिए।",
+  "en": "Ab ek bahut kaam ki *trick*. Agar yahi letter, kisi *doosri company* ko bhejna ho, toh poora letter dobara type mat kijiye."
+ },
+ {
+  "id": "fr2",
+  "hi": "कंट्रोल एच दबाइए। फ़ाइंड एंड रिप्लेस खुल जाएगा।",
+  "en": "*Ctrl + H* dabaiye. *Find and Replace* khul jaayega."
+ },
+ {
+  "id": "fr3",
+  "hi": "फ़ाइंड व्हाट में, पुरानी कंपनी का नाम लिखिए। और रिप्लेस विद में, नई कंपनी का नाम।",
+  "en": "*Find what* mein, purani company ka naam likhiye. Aur *Replace with* mein, nayi company ka naam."
+ },
+ {
+  "id": "fr4",
+  "hi": "अब रिप्लेस ऑल पर क्लिक कीजिए। देखिए, पूरे लेटर में, कंपनी का नाम बदल गया।",
+  "en": "Ab *Replace All* par click kijiye. Dekhiye, poore letter mein, company ka naam badal gaya."
+ },
+ {
+  "id": "fr5",
+  "hi": "बस पता और पोस्ट चेक कर लीजिए, और फ़ाइल को नए नाम से सेव कर लीजिए।",
+  "en": "Bas *pata* aur *post* check kar lijiye, aur file ko *naye naam* se save kar lijiye."
+ },
+ {
+  "id": "ja1",
+  "hi": "अब बात करते हैं, जॉब एप्लिकेशन की। स्कूल, ऑफ़िस, या सरकारी नौकरी में, अक्सर एप्लिकेशन माँगी जाती है।",
+  "en": "Ab baat karte hain, *Job Application* ki. School, office, ya sarkari naukri mein, aksar *application* maangi jaati hai."
+ },
+ {
+  "id": "ja2",
+  "hi": "इसका फ़ॉर्मेट भी ऐसा ही होता है। बस दो छोटे बदलाव कीजिए।",
+  "en": "Iska format bhi aisa hi hota hai. Bas *do chhote badlav* kijiye."
+ },
+ {
+  "id": "ja3",
+  "hi": "पहला, डियर की जगह, रिस्पेक्टेड सर या मैडम लिखिए।",
+  "en": "Pehla, Dear ki jagah, *Respected Sir ya Madam* likhiye."
+ },
+ {
+  "id": "ja4",
+  "hi": "दूसरा, लास्ट में एनक्लोज़र्स की पूरी लिस्ट दीजिए। जैसे रिज़्यूमे, मार्कशीट की कॉपी, और आई डी प्रूफ़।",
+  "en": "Doosra, last mein *enclosures ki poori list* dijiye. Jaise *resume*, *marksheet ki copy*, aur *ID proof*."
+ },
+ {
+  "id": "ja5",
+  "hi": "इन लाइन्स को सेलेक्ट करके, नंबरिंग पर क्लिक कीजिए। एक, दो, तीन, लिस्ट अपने आप बन गई।",
+  "en": "In lines ko select karke, *Numbering* par click kijiye. Ek, do, teen, list apne aap ban gayi."
+ },
+ {
+  "id": "tp1",
+  "hi": "जाते जाते, कुछ ज़रूरी टिप्स।",
+  "en": "Jaate jaate, kuch *zaroori tips*."
+ },
+ {
+  "id": "tp2",
+  "hi": "पहला, कवर लेटर हमेशा एक पेज का रखिए। छोटा, और साफ़।",
+  "en": "Pehla, cover letter hamesha *ek page* ka rakhiye. Chhota, aur saaf."
+ },
+ {
+  "id": "tp3",
+  "hi": "दूसरा, हर कंपनी के लिए, कंपनी का नाम और पोस्ट, ध्यान से बदलिए।",
+  "en": "Doosra, har company ke liye, *company ka naam* aur *post*, dhyan se badaliye."
+ },
+ {
+  "id": "tp4",
+  "hi": "तीसरा, ईमेल में, रिज़्यूमे और कवर लेटर, दोनों पीडीएफ़ में अटैच कीजिए।",
+  "en": "Teesra, email mein, *resume* aur *cover letter*, dono *PDF* mein attach kijiye."
+ },
+ {
+  "id": "rc1",
+  "hi": "तो दोस्तो, आज हमने वर्ड में, प्रोफेशनल कवर लेटर, और जॉब एप्लिकेशन लिखना सीखा।",
+  "en": "Toh dosto, aaj humne Word mein, professional *Cover Letter*, aur *Job Application* likhna seekha."
+ },
+ {
+  "id": "rc2",
+  "hi": "लेटर फ़ॉर्मेट, डेट एंड टाइम, शिफ़्ट एंटर, लाइन स्पेसिंग, स्पेल चेक, फ़ाइंड एंड रिप्लेस, और नंबरिंग।",
+  "en": "*Letter format*, *Date and Time*, *Shift + Enter*, *Line Spacing*, *Spell Check*, *Find and Replace*, aur *Numbering*."
+ },
+ {
+  "id": "rc3",
+  "hi": "आज की प्रैक्टिस, आप अपनी पसंद की जॉब के लिए, अपना खुद का कवर लेटर लिखिए।",
+  "en": "Aaj ki practice, aap apni pasand ki job ke liye, *apna khud ka cover letter* likhiye."
+ },
+ {
+  "id": "rc4",
+  "hi": "नेक्स्ट वीडियो में हम सीखेंगे, वर्ड में टेबल का पूरा इस्तेमाल। टाइम टेबल, और बिल कैसे बनाते हैं।",
+  "en": "Next video mein hum seekhenge, Word mein *Table* ka poora istemaal. *Time Table*, aur *Bill* kaise banate hain."
+ },
+ {
+  "id": "rc5",
+  "hi": "अगर वीडियो पसंद आया हो, तो लाइक कीजिए, शेयर कीजिए, और लर्न वेक्सा को सब्सक्राइब ज़रूर कीजिए। थैंक यू!",
+  "en": "Agar video pasand aaya ho, toh *like* kijiye, *share* kijiye, aur *LEARN VEXA* ko *subscribe* zaroor kijiye. Thank you!"
+ }
+]

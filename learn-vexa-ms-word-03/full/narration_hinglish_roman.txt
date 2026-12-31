@@ -1,0 +1,63 @@
+[h1] Resume toh aapne bana liya. Lekin kya aapko pata hai, ki resume ke saath, ek Cover Letter bhi bheja jaata hai?
+[h2] Cover letter se company ko pata chalta hai, ki aap is job ke liye, sahi kyon hain.
+[h3] Aaj ke is video mein, hum Microsoft Word mein, ek professional Cover Letter, aur Job Application likhna seekhenge. Welcome to LEARN VEXA!
+[h4] Hum letter ka format, date insert karna, line spacing, Find and Replace, aur PDF, sab kuch step by step karenge. Chaliye shuru karte hain!
+[w1] Sabse pehle samajhte hain, ki cover letter hota kya hai.
+[w2] Cover letter, ek page ka chhota sa letter hota hai, jo resume ke saath bheja jaata hai.
+[w3] Resume mein aapki poori jaankari hoti hai. Aur cover letter mein aap batate hain, ki aap kis post ke liye apply kar rahe hain, aur kyon.
+[st1] Ek professional letter ka format, hamesha ek jaisa hota hai.
+[st2] Sabse upar, aapka naam aur contact details. Phir date, aur company ka pata.
+[st3] Uske baad subject line, aur greeting. Jaise, Dear Sir ya Madam.
+[st4] Phir teen chhote paragraph. Aur last mein, closing ke saath aapka naam.
+[bd1] Word kholkar, Blank document par click kijiye.
+[bd2] Layout tab mein, Margins ko Normal hi rehne dijiye. Letter ke liye yahi sabse accha hai.
+[sd1] Ab Home tab par aakar, sabse upar apna naam type kijiye.
+[sd2] Naam ko select karke, Bold kijiye, aur font size 16 kar dijiye.
+[sd3] Naam ke neeche, apna pata, phone number, aur email ID likhiye.
+[sd4] In lines ko select karke, No Spacing style laga dijiye, taaki lines paas paas aa jaayein.
+[sd5] Phir pichhle video ki tarah, Borders mein se Bottom Border laga dijiye. Isse letterhead jaisa look aata hai.
+[dt1] Ab date daalte hain. Neeche wali khaali line mein click kijiye.
+[dt2] Date khud type karne ki zaroorat nahi hai. Insert tab mein, Date and Time par click kijiye.
+[dt3] Yahan se apni pasand ka format chuniye, aur OK kar dijiye. Aaj ki date apne aap aa gayi.
+[dt4] Iska shortcut hai, Alt + Shift + D.
+[rv1] Date ke neeche, jise letter bhejna hai, uski details likhte hain. Sabse pehle likhiye, To.
+[rv2] Ab ek pro trick. Line badalne ke liye, Enter ki jagah, Shift + Enter dabaiye.
+[rv3] Isse nayi line toh banti hai, lekin beech mein extra space nahi aati.
+[rv4] Isi tarah likhiye, The HR Manager, company ka naam, aur company ka pata.
+[sb1] Ab sabse zaroori line, Subject. Isme saaf likhiye, ki aap kis post ke liye apply kar rahe hain.
+[sb2] Subject line ko select karke, Bold, aur Underline kar dijiye. Ctrl + B, aur Ctrl + U.
+[gr1] Iske baad greeting likhiye. Dear Sir ya Madam, aur uske baad comma.
+[b1] Ab letter ka main hissa, yaani body. Ise teen chhote paragraph mein likhiye.
+[b2] Pehle paragraph mein bataiye, ki aap kis post ke liye apply kar rahe hain, aur is job ke baare mein, aapko kahan se pata chala.
+[b3] Doosre paragraph mein, apni padhai, skills, aur experience likhiye. Wahi baatein likhiye, jo is job ke kaam ki hain.
+[b4] Teesre paragraph mein bataiye, ki resume saath mein attach hai, aur aap interview ke liye taiyaar hain. Last mein Thank you likhna mat bhooliye.
+[f1] Ab teenon paragraph select kijiye, aur Justify kar dijiye. Ctrl + J.
+[f2] Phir Line Spacing mein, 1.15 chuniye. Isse letter padhne mein aasaan ho jaata hai.
+[cl1] Ab closing. Yours faithfully likhkar, comma lagaiye.
+[cl2] Sign karne ke liye, thodi jagah chhodiye, aur neeche apna poora naam likhiye.
+[cl3] Sabse neeche Enclosure likhiye. Yaani letter ke saath, aap kya bhej rahe hain. Jaise, Resume.
+[sp1] Letter bhejne se pehle, spelling zaroor check kijiye. Ek chhoti si galti bhi, bura impression daalti hai.
+[sp2] Review tab mein, Spelling and Grammar par click kijiye. Ya seedhe F7 dabaiye.
+[sp3] Word ne galti pakad li. Sahi spelling par click karte hi, wo theek ho gayi.
+[sv1] Ab Ctrl + S dabakar, file save kijiye. Naam mein apna naam, aur saath mein Cover Letter likhiye.
+[sv2] Email se bhejne ke liye, ise PDF mein bhi save kijiye. File, Save As, aur type mein PDF chuniye.
+[sv3] Lijiye, aapka cover letter, PDF mein taiyaar hai.
+[fr1] Ab ek bahut kaam ki trick. Agar yahi letter, kisi doosri company ko bhejna ho, toh poora letter dobara type mat kijiye.
+[fr2] Ctrl + H dabaiye. Find and Replace khul jaayega.
+[fr3] Find what mein, purani company ka naam likhiye. Aur Replace with mein, nayi company ka naam.
+[fr4] Ab Replace All par click kijiye. Dekhiye, poore letter mein, company ka naam badal gaya.
+[fr5] Bas pata aur post check kar lijiye, aur file ko naye naam se save kar lijiye.
+[ja1] Ab baat karte hain, Job Application ki. School, office, ya sarkari naukri mein, aksar application maangi jaati hai.
+[ja2] Iska format bhi aisa hi hota hai. Bas do chhote badlav kijiye.
+[ja3] Pehla, Dear ki jagah, Respected Sir ya Madam likhiye.
+[ja4] Doosra, last mein enclosures ki poori list dijiye. Jaise resume, marksheet ki copy, aur ID proof.
+[ja5] In lines ko select karke, Numbering par click kijiye. Ek, do, teen, list apne aap ban gayi.
+[tp1] Jaate jaate, kuch zaroori tips.
+[tp2] Pehla, cover letter hamesha ek page ka rakhiye. Chhota, aur saaf.
+[tp3] Doosra, har company ke liye, company ka naam aur post, dhyan se badaliye.
+[tp4] Teesra, email mein, resume aur cover letter, dono PDF mein attach kijiye.
+[rc1] Toh dosto, aaj humne Word mein, professional Cover Letter, aur Job Application likhna seekha.
+[rc2] Letter format, Date and Time, Shift + Enter, Line Spacing, Spell Check, Find and Replace, aur Numbering.
+[rc3] Aaj ki practice, aap apni pasand ki job ke liye, apna khud ka cover letter likhiye.
+[rc4] Next video mein hum seekhenge, Word mein Table ka poora istemaal. Time Table, aur Bill kaise banate hain.
+[rc5] Agar video pasand aaya ho, toh like kijiye, share kijiye, aur LEARN VEXA ko subscribe zaroor kijiye. Thank you!
