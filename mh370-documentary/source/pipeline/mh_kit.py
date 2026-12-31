@@ -5,7 +5,7 @@ S = '/tmp/claude-0/s/574460277321/scratchpad'
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
 SECS = [f'mh{i}' for i in range(17)]
 NAMES = ['Cold open', 'That Night', 'The Last Words', 'Vanished', 'The Turn Back', 'Hours of Confusion', 'A Clue from Space', 'Seven Arcs', 'The Final Hours',
-         'The Biggest Search', 'The Sea Gives Something Back', 'What the Debris Tells Us', 'What Could Have Happened?', 'The Investigation Report',
+         'The Biggest Search', 'The Sea Gives Back', 'What the Debris Says', 'What Happened?', 'The Final Report',
          'The Search Resumes', 'How Flying Changed', 'The Wait']
 L = json.load(open(f'{S}/doc/lines.json')); EN = json.load(open(f'{S}/mh/mh_en.json'))
 info = {s: json.load(open(f'out/mhcut/{s}.json')) for s in SECS}

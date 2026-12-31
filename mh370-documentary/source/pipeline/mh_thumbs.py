@@ -29,11 +29,10 @@ def plain(p, b=1.15, c=1.2, col=1.35):
 def band(im, top=0.0, bot=0.0):
     y = np.linspace(0, 1, 720); a = np.maximum(np.clip((0.4 - y) / 0.4, 0, 1) * top, np.clip((y - 0.68) / 0.32, 0, 1) * bot)[:, None] * np.ones((1, 1280))
     return Image.composite(Image.new('RGB', im.size), im, Image.fromarray((a * 255).astype(np.uint8)))
-# A: the aircraft and the radar screen
-L_ = plain('ME1_0200.png', 1.1, 1.2, 1.3).crop((330, 0, 970, 720)); R_ = plain('MB1_0200.png', 1.5, 1.25, 1.4).crop((420, 0, 1060, 720))
-im = Image.new('RGB', (1280, 720)); im.paste(L_, (0, 0)); im.paste(R_, (640, 0)); im = band(im, 0.8, 0.75)
-d = ImageDraw.Draw(im); d.rectangle((634, 0, 646, 720), fill=(255, 255, 255))
-text(im, (640, 18), 'MH370: ग़ायब विमान', HF(108), Y, 8, anchor='ma')
+# A: the aircraft at dawn
+im = band(plain('ME1_0200.png', 1.05, 1.2, 1.35), 0.8, 0.75)
+d = ImageDraw.Draw(im)
+text(im, (640, 18), 'MH370: ग़ायब विमान', HF(118), Y, 8, anchor='ma')
 box(im, (50, 630), '239 लोग सवार', HF(46), (20, 90, 170))
 f = HF(46); l, t, r, b = d.textbbox((0, 0), '12 साल से लापता', font=f); box(im, (1230 - (r - l), 630), '12 साल से लापता', f, RED)
 im.save('MH370-Documentary-Thumbnail-A.jpg', quality=92)

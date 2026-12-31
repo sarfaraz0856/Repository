@@ -30,7 +30,7 @@ C = {
              caps=[('36,000 KM UP', 'A COMMUNICATIONS SATELLITE', 0), ('08:19', 'THE LAST HANDSHAKE', 13), ('6 MORE HOURS IN THE AIR', '', 14)], mood='tense', amb=['night']),
  'mh7': dict(card=('CHAPTER 7', 'SEVEN ARCS'), shots=[('MD1', 8, 16), ('MD2', 2, 16), ('INFO_arcs', 0, 19.5), ('MD3', 0, 16), ('INFO_arcs', 19.5, 30)],
              caps=[('TIME = DISTANCE', '', 3), ('NORTH OR SOUTH?', '', 10)], mood='tense', amb=['night']),
- 'mh8': dict(card=('CHAPTER 8', 'THE FINAL HOURS'), shots=[('ME1', 0, 16), ('ME2', 0, 16), ('MH1', 0, 10), ('ME3', 0, 16), ('ME4', 0, 16)],
+ 'mh8': dict(card=('CHAPTER 8', 'THE FINAL HOURS'), shots=[('ME1', 0, 16), ('ME2', 0, 16), ('ME1', 6, 16), ('ME3', 0, 16), ('ME4', 0, 16)],
              caps=[('SOUTH, FOR SIX HOURS', '', 2), ('2 PHONE CALLS', 'NO ANSWER', 4), ('08:19', 'FUEL RUNS OUT', 11), ('THE SEVENTH ARC', '', 14)], mood='dark', amb=['wind', 'sea']),
  'mh9': dict(card=('CHAPTER 9', 'THE BIGGEST SEARCH'), shots=[('ME4', 4, 12), ('INFO_search', 0, 9.8), ('MF1', 0, 16), ('MC2', 0, 10), ('MF3', 0, 16), ('MF2', 0, 16), ('MF4', 0, 16)],
              caps=[('24 MARCH 2014', '"THE FLIGHT ENDED IN THE SOUTHERN INDIAN OCEAN"', 0), ('30 DAYS', 'BLACK-BOX BEACON BATTERY', 8), ('4 KM DEEP', '', 11), ('120,000 KM² SEARCHED', '', 14), ('JANUARY 2017', 'SEARCH SUSPENDED', 18)], mood='dark', amb=['sea', 'wind'], ev=[('wave', 'MF1', 0, 16)]),
