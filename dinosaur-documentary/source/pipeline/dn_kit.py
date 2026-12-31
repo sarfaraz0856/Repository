@@ -14,11 +14,11 @@ for s in SECS: off[s] = t; t += info[s]['LC']
 TOTAL = t
 M = f'{OUT}/Dinosaur-master-1080p.mp4'
 lst = f'{OUT}/list.txt'; open(lst, 'w').write(''.join(f"file '{os.path.abspath(f'out/dncut/{s}.mp4')}'\n" for s in SECS))
-subprocess.run(['ffmpeg', '-v', 'warning', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-map', '0:v', '-map', '0:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
+if not os.environ.get('SRT_ONLY'): subprocess.run(['ffmpeg', '-v', 'warning', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-map', '0:v', '-map', '0:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
                 '-ar', '48000', '-movflags', '+faststart', '-metadata', 'title=The Last Day of the Dinosaurs (Hindi documentary)', M], check=True)
 os.remove(lst)
 def ts(x):
-    x = max(0, x); return f'{int(x // 3600):02d}:{int(x % 3600 // 60):02d}:{int(x % 60):02d},{int(round((x % 1) * 1000)) % 1000:03d}'
+    m = int(round(max(0, x) * 1000)); return f'{m // 3600000:02d}:{m // 60000 % 60:02d}:{m // 1000 % 60:02d},{m % 1000:03d}'
 NUM = [('छह करोड़ साठ लाख साल', '6.6 करोड़ साल'), ('सोलह करोड़ साल', '16 करोड़ साल'), ('तेईस करोड़ साल', '23 करोड़ साल'), ('तीन लाख साल', '3 लाख साल'), ('बारह मीटर', '12 मीटर'),
        ('आठ टन', '8 टन'), ('दस मीटर', '10 मीटर'), ('पंद्रह मीटर', '15 मीटर'), ('तीस करोड़ साल', '30 करोड़ साल'), ('दस से पंद्रह किलोमीटर', '10 से 15 किलोमीटर'),
        ('बीस किलोमीटर प्रति सेकंड', '20 किलोमीटर प्रति सेकंड'), ('बीस गुना', '20 गुना'), ('तीस किलोमीटर', '30 किलोमीटर'), ('दस मिनट', '10 मिनट'), ('एक सौ अस्सी किलोमीटर', '180 किलोमीटर'),
@@ -41,6 +41,10 @@ for s, name in zip(SECS, NAMES):
         e = EN[s][i]; parts = [e] if len(e) <= 84 else [x.strip() for x in re.split(r'(?<=[.,]) (?=[A-Za-z\"])', e, 1)]
         tt = o + st[i] + 0.05; tl = sum(len(p) for p in parts)
         for p in parts: d = du[i] * len(p) / tl; en.append([tt, tt + d + 0.2, p]); tt += d
+k = 0
+while k < len(hi) - 1:
+    if hi[k][1] - hi[k][0] < 0.9 and hi[k + 1][0] - hi[k][1] < 0.3 and len(hi[k][2]) + len(hi[k + 1][2]) < 60: hi[k] = [hi[k][0], hi[k + 1][1], hi[k][2] + ' ' + hi[k + 1][2]]; del hi[k + 1]
+    else: k += 1
 for cues in (hi, en):
     for k in range(len(cues) - 1): cues[k][1] = min(cues[k][1], cues[k + 1][0] - 0.02)
 open(f'{OUT}/Dinosaur-Subtitles-Hindi.srt', 'w').write(''.join(f'{k + 1}\n{ts(a)} --> {ts(b)}\n{x}\n\n' for k, (a, b, x) in enumerate(hi)))
