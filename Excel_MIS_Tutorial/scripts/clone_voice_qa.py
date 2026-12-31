@@ -47,8 +47,9 @@ def bad_line(v):
 
 
 ref = embed(f"{KIT}/voice_reference.wav")
-asr = WhisperModel("small", device="cpu", compute_type="int8")
-path = f"{KIT}/qa.json"
+# ASR_MODEL=mobiuslabsgmbh/faster-whisper-large-v3-turbo for a second opinion: "small" garbles long Hindi clips
+asr = WhisperModel(os.environ.get("ASR_MODEL", "small"), device="cpu", compute_type="int8")
+path = f"{KIT}/qa{os.environ.get('QA_TAG', '')}.json"
 qa = json.load(open(path)) if os.path.exists(path) else {}
 for n in range(lo, hi + 1):
     wav = f"{KIT}/voice_out/line_{n:03d}.wav"
