@@ -13,7 +13,8 @@ several takes and each take is checked on its own:
         The kit seeds a take by its line number, so a chunk never gets a line number it had before.
   score KIT ROUND
         per take: cut what is not speech from both ends (Silero VAD), then faster-whisper "small"
-        (the kit's check) against the chunk text, pace, and noise left inside the take
+        (the kit's check) against the chunk text: missing, extra or repeated words, pace, and
+        noise left inside the take
   pick KIT
         best take per chunk over all rounds -> KIT/picks.json, and the chunks that still fail
   assemble KIT
@@ -26,9 +27,10 @@ import difflib, glob, json, os, re, sys, unicodedata
 
 SR = 48000
 PACE = 14.5                  # the kit's "natural Hindi pace", characters per second
-SCORE_MIN, RECALL_MIN = 0.78, 0.74
-PACE_OK = (0.62, 1.45)
-JUNK_DB, JUNK_S = -42.0, 0.30
+SCORE_MIN, RECALL_MIN, EXTRA_MAX = 0.78, 0.74, 1.30
+PACE_OK = (0.55, 1.45)
+JUNK_DB, JUNK_S = -42.0, 0.30      # loud non-speech between the words
+BURST_S = 0.20                     # a run of loud noise-like frames (clean takes stay under 0.12 s)
 
 FOLD = str.maketrans({"ट": "त", "ठ": "थ", "ड": "द", "ढ": "ध", "ण": "न", "ष": "स", "श": "स", "ी": "ि", "ू": "ु",
                       "ै": "े", "ौ": "ो", "ऑ": "आ", "ॉ": "ा", "ई": "इ", "ऊ": "उ", "ऐ": "ए", "औ": "ओ", "ञ": "न",
@@ -91,6 +93,26 @@ def plan(kit, rnd, cands, only, batch):
     print(f"{rnd}: {len(todo)} takes of {len(ids)} chunks in {len(batches)} batches, about {secs:.0f} s of speech")
 
 
+def burst(y, sr):
+    """Longest run (s) of loud frames with a flat, noise-like spectrum: the model's noise bursts.
+    Fricatives are as flat but short and much quieter."""
+    import numpy as np
+    n, hop = 1024, 480
+    if len(y) < 2 * n:
+        return 0.0
+    fr = np.array([y[i:i + n] for i in range(0, len(y) - n, hop)]) * np.hanning(n)
+    S = np.abs(np.fft.rfft(fr, axis=1)) ** 2 + 1e-12
+    f = np.fft.rfftfreq(n, 1 / sr)
+    S = S[:, (f > 150) & (f < 8000)]
+    e = S.sum(1)
+    bad = (10 * np.log10(e / e.max()) > -15) & (np.exp(np.mean(np.log(S), 1)) / np.mean(S, 1) > 0.12)
+    best = cur = 0
+    for b in bad:
+        cur = cur + 1 if b else 0
+        best = max(best, cur)
+    return best * hop / sr
+
+
 def clean(y, sr, vad):
     """Keep the speech, drop what the model added before and after it. Returns (samples, junk_s):
     junk_s = seconds of loud non-speech left between the speech parts."""
@@ -136,31 +158,35 @@ def score(kit, rnd):
             y, junk = clean(y, sr, None)
             text = chunks[i]["text"]
             if len(y) < sr // 4:
-                res[str(n)] = dict(id=i, score=0, recall=0, pace=0, junk=9, dur=0, cut=raw, prob=0, heard="")
+                res[str(n)] = dict(id=i, score=0, recall=0, extra=0, pace=0, junk=9, burst=0, dur=0, cut=raw, prob=0, heard="")
                 continue
             sf.write(f"{d}/clean/line_{n:03d}.wav", y, sr)
             y16 = librosa.resample(y, orig_sr=sr, target_sr=16000)
-            segs, _ = asr.transcribe(y16, language="hi", beam_size=5, word_timestamps=True)
+            segs, _ = asr.transcribe(y16, language="hi", beam_size=5)
             segs = list(segs)
             heard = " ".join(s.text.strip() for s in segs)
-            probs = [w.probability for s in segs for w in s.words]
             sc, rc = text_match(text, heard)
             dur = len(y) / sr
-            res[str(n)] = dict(id=i, score=round(sc, 3), recall=round(rc, 3), pace=round(dur / (len(text) / PACE), 2),
-                               junk=round(junk, 2), dur=round(dur, 2), cut=round(raw - dur, 2),
-                               prob=round(float(np.mean(probs)) if probs else 0, 2), heard=heard)
-            json.dump(res, open(path, "w"), ensure_ascii=False, indent=1)
+            res[str(n)] = dict(id=i, score=round(sc, 3), recall=round(rc, 3),
+                               extra=round(len(skel(heard)) / max(1, len(skel(text))), 2),
+                               pace=round(dur / (len(text) / PACE), 2), junk=round(junk, 2),
+                               burst=round(burst(y, sr), 2), dur=round(dur, 2), cut=round(raw - dur, 2),
+                               prob=round(float(np.exp(np.mean([s.avg_logprob for s in segs]))) if segs else 0, 2),
+                               heard=heard)
         json.dump(res, open(path, "w"), ensure_ascii=False, indent=1)
         print(f"{d}: {len(res)} takes scored", flush=True)
 
 
+def sound_ok(v):
+    return PACE_OK[0] <= v["pace"] <= PACE_OK[1] and v["junk"] < JUNK_S and v["burst"] < BURST_S
+
+
 def ok(v):
-    return (v["score"] >= SCORE_MIN and v["recall"] >= RECALL_MIN and PACE_OK[0] <= v["pace"] <= PACE_OK[1]
-            and v["junk"] < JUNK_S)
+    return v["score"] >= SCORE_MIN and v["recall"] >= RECALL_MIN and v["extra"] <= EXTRA_MAX and sound_ok(v)
 
 
 def rank(v):
-    return (ok(v), v["junk"] < JUNK_S and PACE_OK[0] <= v["pace"] <= PACE_OK[1], round(v["score"] + v["recall"], 2), v["prob"])
+    return (ok(v), sound_ok(v), round(v["score"] + v["recall"] - max(0, v["extra"] - 1.1), 2), v["prob"])
 
 
 def pick(kit):
@@ -181,7 +207,8 @@ def pick(kit):
     for i in fail:
         v = picks[i]
         t = next(c["text"] for c in chunks if cid(c) == i)
-        print(f"  {i:6s} takes {count[i]}  score {v['score']:.2f} recall {v['recall']:.2f} pace {v['pace']:.2f} junk {v['junk']:.2f}\n"
+        print(f"  {i:6s} takes {count[i]}  score {v['score']:.2f} recall {v['recall']:.2f} extra {v['extra']:.2f} "
+              f"pace {v['pace']:.2f} junk {v['junk']:.2f} burst {v['burst']:.2f}\n"
               f"         text:  {t}\n         heard: {v['heard']}")
     print("fail:", ",".join(fail))
 
