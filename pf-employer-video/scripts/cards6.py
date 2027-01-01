@@ -73,6 +73,6 @@ else:
     D = json.load(open('/root/pf6/durs.json')); tot = sum(D); acc = 0; lst = []
     for i in range(40):
         c = card(i); n = round(D[i] * 30); c.save(f'/root/pf6/rec/c{i:02d}.png')
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-i', f'/root/pf6/rec/c{i:02d}.png', '-vf', f"fade=in:0:8,drawbox=x=0:y=1072:w='1920*({acc}+t)/{tot}':h=8:color=0x0D8C86:t=fill", '-frames:v', str(n), '-r', '30',
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', '30', '-i', f'/root/pf6/rec/c{i:02d}.png', '-vf', f"fade=in:0:8,drawbox=x=0:y=1072:w={max(2, int(1920 * (acc + D[i]) / tot))}:h=8:color=0x0D8C86:t=fill", '-frames:v', str(n), '-r', '30',
                         '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', f'/root/pf6/rec/s{i:02d}.mp4'], check=True); acc += D[i]; lst.append(f"file 's{i:02d}.mp4'\n")
     open('/root/pf6/rec/list.txt', 'w').write(''.join(lst)); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', '/root/pf6/rec/list.txt', '-c', 'copy', '/root/pf6/video.mp4'], check=True); print('RENDERDONE')
