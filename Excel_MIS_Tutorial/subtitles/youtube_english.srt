@@ -25,7 +25,7 @@ is explained too. Let's get started!
 6
 00:00:46,651 --> 00:00:56,642
 First, let's understand the data. This is the Raw_Data
-sheet — it holds 180 transactions for October 2026.
+sheet — it holds 180 invoices for October 2026.
 
 7
 00:00:56,892 --> 00:01:05,090
@@ -102,7 +102,7 @@ column and the status bar shows Sum: 1,428,190.00.
 
 22
 00:03:27,902 --> 00:03:36,549
-Now the heart of the dashboard — KPI cards.
+Now to the Dashboard sheet — KPI cards first.
 Remember: never type final values by hand.
 
 23
@@ -171,8 +171,8 @@ Same for Product-wise: Tea A 385,320 • Tea B 432,820
 
 36
 00:06:10,440 --> 00:06:17,102
-Along with formulas, let's learn Pivot Tables
-— an instant summary with drag-and-drop.
+Along with formulas, let's learn Pivot
+Tables — they build a summary instantly.
 
 37
 00:06:17,352 --> 00:06:25,102

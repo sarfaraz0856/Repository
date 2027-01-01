@@ -27,11 +27,24 @@ mis_tutorial_no_voice.mp4   (UPLOAD THIS ONE)
 
 mis_tutorial_my_voice.mp4   (VIDEO WITH VOICE - use this one)
   Same picture and timing (10:45) with the narration in the channel owner's own cloned
-  voice + background music + sound effects; Hinglish captions burned in.
+  voice + background music + sound effects. No captions on screen: upload the two SRT files.
   Voice: the owner's Voice Clone Kit (14 s voice_reference.wav + make_voice.py, kept outside
   the repository), Chatterbox Multilingual 0.1.7 (Resemble AI, MIT), run unchanged.
-  scripts/clone_voice.py writes the Devanagari lines; scripts/clone_voice_qa.py checks them
-  (Whisper large-v3-turbo + speaker similarity, mean 0.926). Garbled lines were remade.
+  How the narration is made:
+    scripts/clone_voice.py   Devanagari lines (text), the kit's own comma pieces (chunks),
+                             speech slot per line (slots), fit check (check)
+    scripts/clone_chunks.py  plan / score / pick / assemble. Every piece is generated several
+                             times (183 pieces, 517 takes). Per take: sound that is not speech
+                             is cut from both ends (Silero VAD), a steady hum at an end is cut,
+                             takes with a noise burst or a hum inside are dropped, and the rest
+                             is read by speech recognition (Whisper large-v3-turbo) against the
+                             script. The best take of each piece is joined.
+    scripts/clone_voice_qa.py  final check of the 65 joined lines (text, speaker similarity,
+                             burst, hum)
+  The kit names Whisper "small" for the check; on these short Hinglish pieces its transcript
+  changed from run to run, so the larger model is used for checking. Generation is the kit's.
+  Seven lines say the same thing in easier words where one phrase was slurred in every take
+  (CLONE_LINES in clone_voice.py). All checks are automatic; nobody listened to the result.
   Build: MIS_VOICE_DIR=<kit>/voice_out python3 scripts/build_video.py
   Publish with "Altered or synthetic content" = Yes.
 

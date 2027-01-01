@@ -60,7 +60,7 @@ Note: this video is an animated walkthrough of Microsoft Excel 365 with backgrou
 DESCRIPTION  (video WITH voice: mis_tutorial_my_voice.mp4, your cloned voice)
 ========================================================================
 Learn how to build a complete Sales MIS Report in Excel, step by step: from 180 rows of raw sales data to a clean, interactive MIS dashboard with KPIs, Pivot Tables, Pivot Charts and Slicers.
-Hinglish captions are on screen. Turn on CC for English subtitles.
+Turn on CC for English or Hinglish subtitles. (Hinglish subtitles available: CC on karein.)
 
 📥 FREE practice file (Excel): PASTE-YOUR-LINK-HERE
 Same 180-row sales data as the video. Yellow cells to fill, step-by-step tasks with video times, and a self-check sheet that scores your answers out of 16. The finished solution file is included.

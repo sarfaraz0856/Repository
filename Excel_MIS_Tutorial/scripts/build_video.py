@@ -380,7 +380,7 @@ B("Main sirf dikhaunga nahi, har formula samjhaunga bhi. Toh chaliye shuru karte
 # -------------------------------- Scene 2 : Raw data
 scene(2, "Scene 2 &bull; Raw Data")
 RPRE = dict(table=False, blank=H_BLANK)
-B("Sabse pehle data samajhte hain. Yeh <b>Raw_Data</b> sheet hai — isme October 2026 ki <b>180 transactions</b> hain.",
+B("Sabse pehle data samajhte hain. Yeh <b>Raw_Data</b> sheet hai — isme October 2026 ki <b>180 invoices</b> hain.",
   "सबसे पहले data को समझते हैं। यह Raw Data sheet है, और इसमें October दो हज़ार छब्बीस की, कुल एक सौ अस्सी transactions हैं।",
   [(0.0, D0), (0.12, raw("A3", hls=("A2:I2",), **RPRE))],
   cursor=[(0.08, "id:sheet-Raw_Data", True), (0.5, "cell:A3", True)])
@@ -511,7 +511,7 @@ B("Isi tarah <b>Product-wise</b>: Tea A 385,320 • Tea B 432,820 • Tea C <b>6
 
 # -------------------------------- Scene 7 : Pivot Table
 scene(7, "Scene 7 &bull; Pivot Table")
-B("Formulas ke saath <b>Pivot Table</b> bhi seekhte hain — drag-and-drop se instant summary.",
+B("Formulas ke saath <b>Pivot Table</b> bhi seekhte hain — isse summary turant ban jaati hai.",
   "Formulas के साथ-साथ, अब pivot table भी सीखते हैं — drag and drop से instant summary।",
   [(0.0, dash("G16")), (0.12, raw("C5")), (0.6, raw("C5", tab="Insert"))],
   cursor=[(0.08, "id:sheet-Raw_Data", True), (0.35, "cell:C5", True), (0.58, "id:tab-Insert", True)])

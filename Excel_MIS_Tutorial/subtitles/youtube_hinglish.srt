@@ -25,7 +25,7 @@ samjhaunga bhi. Toh chaliye shuru karte hain!
 6
 00:00:46,651 --> 00:00:56,642
 Sabse pehle data samajhte hain. Yeh Raw_Data sheet
-hai — isme October 2026 ki 180 transactions hain.
+hai — isme October 2026 ki 180 invoices hain.
 
 7
 00:00:56,892 --> 00:01:05,090
@@ -102,8 +102,8 @@ select karein toh status bar mein Sum: 1,428,190.00.
 
 22
 00:03:27,902 --> 00:03:36,549
-Ab dashboard ka dil — KPI cards. Yaad rakhiye,
-final values kabhi haath se type nahi karte.
+Ab Dashboard sheet par — sabse pehle KPI cards. Yaad
+rakhiye, final values kabhi haath se type nahi karte.
 
 23
 00:03:36,799 --> 00:03:43,503
@@ -173,7 +173,7 @@ Isi tarah Product-wise: Tea A 385,320 • Tea B 432,820
 36
 00:06:10,440 --> 00:06:17,102
 Formulas ke saath Pivot Table bhi seekhte
-hain — drag-and-drop se instant summary.
+hain — isse summary turant ban jaati hai.
 
 37
 00:06:17,352 --> 00:06:25,102
@@ -280,8 +280,8 @@ tak refresh aur validation na ho.
 
 58
 00:09:24,196 --> 00:09:33,354
-Raw_Data mein nayi row aaye — Table hone se
-SUMIFS / COUNTIFS use apne aap pakad lete hain.
+Raw_Data mein nayi row aaye — Table hone se SUMIFS
+/ COUNTIFS use apne aap shaamil kar lete hain.
 
 59
 00:09:33,604 --> 00:09:43,060

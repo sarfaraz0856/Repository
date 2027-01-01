@@ -11,6 +11,7 @@ its output.
   python3 scripts/clone_voice.py text  KIT/script.txt   one Devanagari line per beat
   python3 scripts/clone_voice.py chunks KIT/chunks.json the same lines cut into the kit's chunks
                                                         (input of scripts/clone_chunks.py)
+  python3 scripts/clone_voice.py slots KIT/slots.json   speech slot and room per line in the video
   (cbx venv) python KIT/make_voice.py --ref KIT/voice_reference.wav --text KIT/script.txt --out KIT/voice_out --takes 3
   python3 scripts/clone_voice.py check KIT/voice_out    durations vs the video's speech slots
 
@@ -30,7 +31,24 @@ CLONE_WORDS = {"Sales": "सेल्स", "Rows": "रोज़", "rows": "र�
 #  * Kokoro needed English numbers ("थ्री लाख ..."); Chatterbox reads Hindi amounts cleanly.
 #  * Cell and row references stay English ("ए टू", "आई वन एटी टू"), as the owner asked.
 #  * 22, 28, 58: plainer office wording the owner asked for ("डैशबोर्ड शीट पर", no "लपेट दिया").
+#  * 2, 4, 6, 18, 26, 36, 63: the voice kept slurring one phrase in every take ("ड्रैग एंड ड्रॉप",
+#    "ट्रांज़ैक्शन्स", "पिवट टेबल्स, चार्ट्स और स्लाइसर्स", a lone "एम आई एस"), so the sentence says the
+#    same thing in easier words.
 CLONE_LINES = {
+    2: "आज हम बनाएंगे एक कम्प्लीट और प्रोफ़ेशनल, सेल्स एम आई एस रिपोर्ट, बिल्कुल उसी तरह, "
+       "जैसे कंपनीज़ में एम आई एस एग्ज़ीक्यूटिव्स बनाते हैं।",
+    4: "इस वीडियो के एंड तक आपके पास होगा एक लाइव डैशबोर्ड, के पी आईज़, रीजन और प्रोडक्ट एनालिसिस, "
+       "और साथ में पिवट टेबल, चार्ट और स्लाइसर।",
+    63: "एक्सेल टेबल, स्ट्रक्चर्ड रेफ़रेंस फ़ॉर्मूला, सम इफ़्स और काउंट इफ़्स फ़ॉर्मूला, के पी आईज़, रीजन और प्रोडक्ट एनालिसिस, "
+        "और साथ में पिवट टेबल, चार्ट और स्लाइसर।",
+    # the same formula, with the commas placed so that no piece starts on the lone word "ऐट";
+    # "ब्रैकेट्स क्लोज़" came out slurred in every take, "क्लोज़ ब्रैकेट" does not
+    18: "एच थ्री सेल में टाइप कीजिए, इक्वल्स, ब्रैकेट, ऐट, क्यू टी वाई, क्लोज़ ब्रैकेट, स्टार, फिर ब्रैकेट ऐट, "
+        "ब्रैकेट यूनिट प्राइस, और दो बार क्लोज़ ब्रैकेट।",
+    6: "सबसे पहले डेटा को समझते हैं। यह रॉ डेटा शीट है, और इसमें अक्टूबर दो हज़ार छब्बीस की, कुल एक सौ अस्सी इनवॉइस हैं।",
+    26: "दूसरा, टोटल ऑर्डर्स। क्योंकि एक रो एक यूनीक इनवॉइस है, हम काउंट इफ़्स से अक्टूबर के नॉन ब्लैंक इनवॉइसेज़ गिनते हैं। "
+        "टोटल आता है, एक सौ अस्सी।",
+    36: "फ़ॉर्मूलाज़ के साथ साथ, अब पिवट टेबल भी सीखते हैं, जिससे समरी तुरंत बन जाती है।",
     10: "एक यूज़फ़ुल शॉर्टकट, कंट्रोल और डाउन ऐरो दबाइए। कर्सर सीधा आख़िरी रो, यानी रो नंबर वन एटी टू पर पहुंच जाता है। "
         "मतलब हेडर के नीचे कुल एक सौ अस्सी डेटा रोज़।",
     14: "क्रिएट टेबल बॉक्स में रेंज अपने आप आ गई, ए टू से आई वन एटी टू तक। ध्यान रखिए, "
@@ -103,6 +121,11 @@ if __name__ == "__main__":
                 out.append(dict(beat=beat, idx=k, text=c, gap=gap))
         json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"{path}: {len(out)} chunks in {beat} lines")
+    elif cmd == "slots":
+        import json
+        import build_video as bv
+        json.dump(bv.speech_slots(), open(path, "w"))
+        print(path)
     elif cmd == "check":
         import build_video as bv
         import soundfile as sf
