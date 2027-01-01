@@ -99,10 +99,8 @@ PINNED = ("📥 Free practice file + solution: PASTE-YOUR-LINK-HERE  |  Which pa
           "or an XLOOKUP dashboard? Comment below 👇")
 
 # The voiced video (mis_tutorial_my_voice.mp4, the creator's cloned voice) has the same timing, so chapters and SRTs fit it too;
-# only the CC line and the closing note change.
+# neither video has burned-in captions, so only the closing note changes.
 DESCRIPTION_VOICE = DESCRIPTION.replace(
-    "Turn on CC for English or Hinglish subtitles. (Hinglish subtitles available: CC on karein.)",
-    "Hinglish captions are on screen. Turn on CC for English subtitles.").replace(
     "Note: this video is an animated walkthrough of Microsoft Excel 365 with background music and sound effects "
     "(no voiceover). The sample data is fictional.",
     "Note: this video is an animated walkthrough of Microsoft Excel 365. The narration is AI-generated: "

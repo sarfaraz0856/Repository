@@ -42,7 +42,7 @@ ENGLISH = [
     "@ means the value from this same row. Unit Price is two words, so it needs double brackets.",
     "Press Enter and the formula fills the whole column automatically — all 180 rows at once.",
     "Check: row 3 is 55 × 120.00 = 6,600.00 ✔. Select the column and the status bar shows Sum: 1,428,190.00.",
-    "Now the heart of the dashboard — KPI cards. Remember: never type final values by hand.",
+    "Now to the Dashboard sheet — KPI cards first. Remember: never type final values by hand.",
     "Everything comes from formulas — when the data changes, the numbers update by themselves.",
     "Total Sales (B6): SUMIFS adds only October's Sales Amount — the date range comes from DATE().",
     "Result: 1,428,190.00 — that's 14 lakh 28 thousand 190.",

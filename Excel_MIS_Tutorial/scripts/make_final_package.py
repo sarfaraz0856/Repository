@@ -28,7 +28,6 @@ GUIDE = f"{ROOT}/output/Final_Guide.pdf"
 FILES = [
     ("1_Video_Without_Voice", "output/mis_tutorial_no_voice.mp4"),
     ("2_Video_With_Voice", "output/mis_tutorial_my_voice.mp4"),
-    ("2_Video_With_Voice", "subtitles/subtitles.srt"),
     ("3_Thumbnails", "output/thumbnails/thumbnail_A_raw_to_dashboard.jpg"),
     ("3_Thumbnails", "output/thumbnails/thumbnail_B_kpi_dashboard.jpg"),
     ("3_Thumbnails", "output/thumbnails/thumbnail_C_pivot_slicer.jpg"),
@@ -71,8 +70,7 @@ e = html.escape
 NV, WV = f"{ROOT}/output/mis_tutorial_no_voice.mp4", f"{ROOT}/output/mis_tutorial_my_voice.mp4"
 DESC = {
     "mis_tutorial_no_voice.mp4": f"Main upload. Sirf music + sound effects, koi voice nahi, screen par subtitles nahi. {probe(NV)}",
-    "mis_tutorial_my_voice.mp4": f"Aapki cloned awaaz + background music + Hinglish captions screen par. {probe(WV)}",
-    "subtitles.srt": "Voice wale video ki Hinglish captions (video mein pehle se jali hui hain; upload optional)",
+    "mis_tutorial_my_voice.mp4": f"Aapki cloned awaaz + background music + sound effects, screen par subtitles nahi. {probe(WV)}",
     "thumbnail_A_raw_to_dashboard.jpg": "1280×720 · Raw data → Dashboard (pehle isse lagayein)",
     "thumbnail_B_kpi_dashboard.jpg": "1280×720 · KPI dashboard",
     "thumbnail_C_pivot_slicer.jpg": "1280×720 · Pivot + Slicer",
@@ -115,7 +113,7 @@ ol,ul{{margin:1mm 0 1mm 5mm;padding-left:3mm}} li{{margin:.8mm 0}}
 <h2>2. Kaunsa video upload karein</h2>
 <ul>
 <li><b>Recommended: bina voice wala video</b> (<code>1_Video_Without_Voice</code>). Saath mein English aur Hinglish dono SRT upload karein; viewer CC se language chun leta hai.</li>
-<li><b>Voice wala video</b> (aapki cloned awaaz) lagana ho to description <code>YouTube_Copy_Paste.txt</code> ke "WITH voice" section se lein. Isme likha hai ki narration aapki awaaz ka AI clone hai. YouTube Studio mein <b>Altered or synthetic content = Yes</b> rakhein. Hinglish captions video mein pehle se hain; sirf English SRT upload karein.</li>
+<li><b>Voice wala video</b> (aapki cloned awaaz) lagana ho to description <code>YouTube_Copy_Paste.txt</code> ke "WITH voice" section se lein. Isme likha hai ki narration aapki awaaz ka AI clone hai. YouTube Studio mein <b>Altered or synthetic content = Yes</b> rakhein. Is video par bhi koi subtitle nahi hai; English aur Hinglish dono SRT upload karein.</li>
 <li>Dono videos ki length (10:45) aur har step ka time bilkul same hai, isliye chapters aur English SRT dono par sahi baithte hain.</li>
 <li>Ek hi channel par dono ek saath publish na karein; YouTube same content ko duplicate maan sakta hai. Doosra wala alag channel ya baad mein "voice version" ke roop mein.</li>
 </ul>

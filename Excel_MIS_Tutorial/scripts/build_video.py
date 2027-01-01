@@ -51,11 +51,11 @@ if NO_VOICE:
     OUT = f"{ROOT}/output/mis_tutorial_no_voice.mp4"
     ui.WATERMARK = "Animated recreation"
 # MIS_VOICE_DIR=<kit>/voice_out -> narration in the owner's cloned voice (scripts/clone_voice.py).
-# The beat timing stays that of the existing voiced video (scripts/beat_timing.json), so only the
-# audio is rebuilt: the picture is copied from VIDEO_SRC and every on-screen action keeps its time.
+# The beat timing stays that of the published videos (scripts/beat_timing.json), so every on-screen
+# action keeps its time. The picture has no captions (the owner asked for them to be removed; the
+# SRT files carry them); it is rendered once and kept in the build cache, later runs redo the audio.
 VOICE_DIR = os.environ.get("MIS_VOICE_DIR")
 TIMING = f"{HERE}/beat_timing.json"
-VIDEO_SRC = f"{ROOT}/output/mis_tutorial_animated.mp4"
 if VOICE_DIR:
     assert not NO_VOICE, "MIS_VOICE_DIR is for the voiced video"
     OUT = f"{ROOT}/output/mis_tutorial_my_voice.mp4"
@@ -455,7 +455,7 @@ B("Check: row 3 mein <b>55 × 120.00 = 6,600.00</b> ✔. Column select karein to
 
 # -------------------------------- Scene 5 : KPIs
 scene(5, "Scene 5 &bull; KPI Summary")
-B("Ab dashboard ka dil — <b>KPI cards</b>. Yaad rakhiye, final values kabhi haath se type nahi karte.",
+B("Ab Dashboard sheet par — sabse pehle <b>KPI cards</b>. Yaad rakhiye, final values kabhi haath se type nahi karte.",
   "अब आता है dashboard का दिल — KPI cards। याद रखिए, final values हम कभी हाथ से type नहीं करते।",
   [(0.0, raw("H4")), (0.12, dash("A1"))], cursor=[(0.08, "id:sheet-MIS_Dashboard", True), (0.7, "cell:D6", False)])
 B("Sab kuch formula se aata hai — data badla, toh number apne aap update.",
@@ -635,7 +635,7 @@ scene(11, "Scene 11 &bull; Refresh &amp; Validate")
 B("Report tab tak bharosemand nahi jab tak <b>refresh</b> aur <b>validation</b> na ho.",
   "कोई भी MIS report तब तक भरोसेमंद नहीं, जब तक उसका refresh और validation न हो।",
   dash("A1", sheets=SHEETS1), cursor=[(0.6, "cell:F3", False)])
-B("Raw_Data mein nayi row aaye — Table hone se SUMIFS / COUNTIFS use <b>apne aap</b> pakad lete hain.",
+B("Raw_Data mein nayi row aaye — Table hone se SUMIFS / COUNTIFS use <b>apne aap</b> shaamil kar lete hain.",
   "अगर Raw Data में नई row add होती है, तो table होने की वजह से sum ifs और count ifs उसे अपने आप पकड़ लेते हैं।",
   [(0.0, dash("A1", sheets=SHEETS1)), (0.15, raw(f"A{LAST+1}", top=LAST - 20, sheets=SHEETS1, hls=(f"A{LAST}:I{LAST+1}",)))],
   cursor=[(0.1, "id:sheet-Raw_Data", True), (0.6, f"cell:A{LAST+1}", True)])
@@ -773,7 +773,7 @@ def timeline():
 
 def speech_slots():
     """(speech seconds, room for a cloned line) per beat, on the existing video's timeline.
-    Room ends 0.12 s before the beat does, so a line never runs into the next caption."""
+    Room ends 0.12 s before the beat does, so a line never runs into the next step."""
     timing = json.load(open(TIMING))
     out = []
     for b, t in zip(BEATS, timing):
@@ -782,16 +782,24 @@ def speech_slots():
     return out
 
 
+VOICE_RMS_DB = -16.8     # level of the spoken parts of every cloned line
+
+
 def fit_clone(i, src, sp, room):
-    """Peak-normalise one cloned line; speed it up (pitch kept) only if it is longer than its room.
-    Shorter lines are left at the speaker's own pace: the voice matters more than exact action sync."""
+    """Bring one cloned line to the common level; speed it up (pitch kept) only if it is longer than
+    its room. Shorter lines keep the speaker's own pace: the voice matters more than exact action sync.
+    One fixed gain per line: loudnorm's dynamic mode lifted the faint noise after the words."""
     d = sf.info(src).duration
     tempo = d / room if d > room else 1.0
     dst = f"{WORK}/clone/beat_{i:03d}.wav"
-    af = (f"rubberband=tempo={tempo:.4f}:pitchq=quality," if abs(tempo - 1) > 1e-3 else "") + "loudnorm=I=-20:TP=-2:LRA=11"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", af, "-ar", str(A.SR), "-ac", "1", dst], check=True)
+    af = ["-af", f"rubberband=tempo={tempo:.4f}:pitchq=quality"] if abs(tempo - 1) > 1e-3 else []
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, *af, "-ar", str(A.SR), "-ac", "1", dst], check=True)
     a, _ = sf.read(dst, dtype="float32")
-    sf.write(dst, a * (0.89 / (float(np.abs(a).max()) or 1.0)), A.SR)
+    hop = A.SR // 50
+    fr = np.sqrt(np.array([np.mean(a[k:k + hop] ** 2) for k in range(0, len(a) - hop, hop)]))
+    spoken = fr[fr > fr.max() * 10 ** (-30 / 20)]
+    gain = min(10 ** (VOICE_RMS_DB / 20) / float(np.sqrt(np.mean(spoken ** 2))), 0.97 / float(np.abs(a).max()))
+    sf.write(dst, a * gain, A.SR)
     return dst, tempo
 
 
@@ -825,8 +833,9 @@ def main():
         assert drift < 0.01, f"timeline drift {drift:.3f}s"
     print(f"      narration {sum(b['speech'] for b in BEATS):.1f}s, video {total:.1f}s = {total/60:.2f} min", flush=True)
 
-    if VOICE_DIR:
-        return build_audio_only(total)
+    silent = f"{WORK}/video_silent{TAG}.mp4"
+    if VOICE_DIR and os.path.exists(silent):
+        return build_audio_only(total, silent)
 
     # ---------- 3. frames + cursor
     print("[2/6] rendering frames + resolving cursor targets ...", flush=True)
@@ -838,7 +847,7 @@ def main():
     for bi, b in enumerate(BEATS):
         sp = b["speech"]
         T = lambda f: LEAD + f * sp
-        htmls = [(T(f) if f > 0 else 0.0, fr, fr.html("" if NO_VOICE else b["caption"], b["badge"])) for f, fr in b["frames"]]
+        htmls = [(T(f) if f > 0 else 0.0, fr, fr.html("" if NO_VOICE or VOICE_DIR else b["caption"], b["badge"])) for f, fr in b["frames"]]
         htmls.sort(key=lambda x: x[0])
         pngs = [(tt, render_png(hh)) for tt, _, hh in htmls]
         for tt, _, hh in htmls:
@@ -879,14 +888,13 @@ def main():
     clips.append(card_clip(OUTRO, OUTRO_DUR, "outro"))
     lst = f"{WORK}/clips/list{TAG}.txt"
     open(lst, "w").write("".join(f"file '{c}'\n" for c in clips))
-    silent = f"{WORK}/video_silent{TAG}.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent], check=True)
 
     finish(total, sfx_events, silent)
 
 
-def build_audio_only(total):
-    """Cloned-voice build: same sound-effect times as the full build, picture copied from VIDEO_SRC."""
+def build_audio_only(total, silent):
+    """Cloned-voice build with the picture already rendered: same sound-effect times as the full build."""
     print("[2/6] sound-effect times (picture is reused) ...", flush=True)
     sfx_events = [(0.25, "whoosh")]
     prev_scene = None
@@ -899,9 +907,9 @@ def build_audio_only(total):
             prev_scene = b["scene"]
     sfx_events.sort()
     vdur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
-                                 VIDEO_SRC], capture_output=True, text=True).stdout)
-    assert abs(vdur - total) < 0.1, f"{VIDEO_SRC} is {vdur:.2f}s, timeline {total:.2f}s"
-    finish(total, sfx_events, VIDEO_SRC)
+                                 silent], capture_output=True, text=True).stdout)
+    assert abs(vdur - total) < 0.1, f"{silent} is {vdur:.2f}s, timeline {total:.2f}s"
+    finish(total, sfx_events, silent)
 
 
 def finish(total, sfx_events, silent):
@@ -953,7 +961,7 @@ def finish(total, sfx_events, silent):
                     "-c:v", "copy", "-af", ln, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-movflags", "+faststart", "-shortest", OUT], check=True)
     print("[6/6] writing synced subtitles ...", flush=True)
-    if not NO_VOICE and not VOICE_DIR:   # the cloned build keeps the timing, so subtitles.srt still fits
+    if not NO_VOICE and not VOICE_DIR:   # subtitles.srt belongs to the captioned Kokoro cut
         write_srt(BEATS)
     json.dump([dict(i=i + 1, scene=b["scene"], start=round(b["start"], 3), dur=b["dur"], speech=round(b["speech"], 3),
                     wav=b["wav"], caption=re.sub(r"<[^>]+>", "", b["caption"]), tts=b["tts"])
