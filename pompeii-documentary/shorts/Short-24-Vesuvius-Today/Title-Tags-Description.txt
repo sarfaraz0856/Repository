@@ -1,0 +1,38 @@
+Short-24-Vesuvius-Today – YouTube Short
+============================================================
+
+TITLE (use this one)
+------------------------------------------------------------
+Vesuvius: आज भी ज़िंदा है ये ज्वालामुखी 🌋 #shorts
+
+Other title options
+• Mount Vesuvius Today in Hindi | 7 लाख लोग ख़तरे में
+• पॉम्पेई को दफ़न करने वाला ज्वालामुखी आज
+
+DESCRIPTION (paste as it is)
+------------------------------------------------------------
+जिस ज्वालामुखी ने पॉम्पेई को दफ़न किया, वह आज भी ज़िंदा है। वेसुवियस आख़िरी बार 1944 में फटा। आज इसके आसपास लाखों लोग रहते हैं, और लगभग 7 लाख लोग सबसे ख़तरनाक रेड ज़ोन में बसे हैं। वैज्ञानिक दिन-रात इस पर नज़र रखते हैं। पूरी Pompeii documentary इसी चैनल पर है।
+
+#Shorts #Vesuvius #Pompeii #HistoryInHindi
+
+TAGS (paste into Tags, comma separated)
+------------------------------------------------------------
+vesuvius, mount vesuvius, vesuvius today, vesuvius red zone, naples, pompeii, active volcano, vesuvius in hindi, pompeii documentary hindi, history in hindi
+
+PINNED COMMENT
+------------------------------------------------------------
+पूरी Pompeii documentary इसी चैनल पर है 👆 क्या आप ज्वालामुखी के पास रहना चाहेंगे?
+
+------------------------------------------------------------
+UPLOAD SETTINGS
+------------------------------------------------------------
+• Video: upload the MP4 in this folder (vertical 1080x1920; it is under 60 s, so YouTube treats it as a Short).
+• Title: copy the TITLE above as it is. The first words carry the main keyword, so the title stays short enough to show fully in the Shorts feed.
+• Description: paste the DESCRIPTION above. The first three hashtags appear above the title.
+• Tags: paste the TAGS line into "Tags" (YouTube Studio > Show more).
+• Thumbnail: in the YouTube app's Shorts upload, tap "Thumbnail". Pick the strongest frame, or upload the Thumbnail.jpg in this folder if your app shows that option.
+• Subtitles: YouTube Studio > Subtitles > the Short > Add language > Hindi > Upload file > "With timing" > Hindi.srt. Do the same for English with English.srt.
+• Related video (IMPORTANT): in YouTube Studio > the Short > Details > "Related video", pick your full Pompeii documentary. The Short ends by asking viewers to tap the link below, and this is that link.
+• Altered or synthetic content: choose YES (3D animation and a cloned narration voice).
+• Audience: "No, it's not made for kids".
+• Language: Hindi. Category: Education.

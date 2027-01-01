@@ -1,0 +1,45 @@
+TITLE
+-----
+Titanic: La historia completa de aquella noche | Documental completo (1912)
+
+
+DESCRIPTION
+-----------
+La noche del 14 de abril de 1912, el RMS Titanic, el barco más grande del mundo, chocó contra un iceberg en el Atlántico Norte durante su viaje inaugural. Dos horas y cuarenta minutos después se hundió, y murieron más de 1.500 personas.
+
+Este documental de 20 minutos cuenta toda la historia: la construcción del barco "prácticamente insumergible" en Belfast, la vida en primera y tercera clase, las advertencias de hielo ignoradas, los botes salvavidas medio vacíos, la orquesta que siguió tocando, el SOS y el Carpathia, los héroes de aquella noche, datos poco conocidos y el naufragio descubierto en 1985.
+
+Con mapas e infografías animadas: el tamaño del barco, la ruta, los botes, los 16 compartimentos, la cronología y quién sobrevivió.
+
+Una reconstrucción histórica cinematográfica (CGI). Pistas de audio: hindi (original), inglés, árabe, tamil y español.
+
+0:00 Inicio
+1:16 El barco de los sueños
+2:35 Un palacio flotante
+3:43 Los pasajeros
+4:50 El viaje inaugural
+5:58 Las advertencias
+7:09 El iceberg
+8:14 Entra el agua
+9:21 Los botes salvavidas
+10:32 La llamada de auxilio
+11:47 Los últimos momentos en cubierta
+12:51 El barco se parte
+13:47 El agua helada
+14:42 El rescate
+15:40 Los héroes de aquella noche
+16:47 Las investigaciones y la lección
+17:49 Datos poco conocidos
+19:01 El naufragio
+
+#Titanic #Documental #Historia #Titanic1912
+
+
+TAGS
+----
+titanic, titanic documental, titanic historia real, hundimiento del titanic, titanic 1912, rms titanic, titanic iceberg, naufragio del titanic, documental de historia, titanic en español
+
+
+HOW TO ADD THIS LANGUAGE
+------------------------
+YouTube Studio > Languages > Add language: Spanish > Title & description: paste the title and description above. Dub: Add > upload Titanic-Spanish-Dub.wav. Subtitles: Titanic-Subtitles-Spanish.srt. Thumbnail: Titanic-Thumbnail-Spanish.jpg (language thumbnails, where available).

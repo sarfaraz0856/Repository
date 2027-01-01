@@ -1,0 +1,45 @@
+TITLE
+-----
+Krakatoa 1883: El sonido más fuerte de la historia | Documental completo
+
+
+DESCRIPTION
+-----------
+El 27 de agosto de 1883, la isla volcánica de Krakatoa, entre Java y Sumatra, estalló. La explosión se oyó a 4.800 km, su onda de presión dio siete vueltas a la Tierra, tsunamis de más de 30 metros arrasaron las ciudades de la costa y murieron más de 36.000 personas.
+
+Este documental de 19 minutos cuenta toda la historia: la montaña "dormida", los turistas que subieron al cráter en mayo, la noche del terror y el fuego de San Telmo, la explosión de las 10:02, las olas gigantes y el cañonero arrastrado 3 km tierra adentro, el fuego sobre el mar, la oscuridad al mediodía, la isla que desapareció, los cielos rojos sobre el mundo, la primera noticia global y Anak Krakatau, el hijo de Krakatoa.
+
+Con mapas e infografías animadas: el estrecho de la Sonda, la cronología, hasta dónde llegó el sonido, la onda de presión, el tamaño de las olas y la isla antes y después.
+
+Una reconstrucción histórica cinematográfica (CGI). Pistas de audio: hindi (original), inglés, árabe, tamil y español.
+
+0:00 Inicio
+1:10 En el Cinturón de Fuego
+2:06 La montaña dormida
+3:03 El primer aviso
+4:16 Un verano de advertencias
+5:16 Domingo, 26 de agosto
+6:19 La noche del terror
+7:23 Las explosiones de la mañana
+8:15 10:02 - El sonido más fuerte
+9:29 Siete vueltas al mundo
+10:27 Las olas gigantes
+11:39 Fuego sobre el mar
+12:37 Oscuridad al mediodía
+13:29 La isla que desapareció
+14:30 El balance de la tragedia
+15:31 Los cielos rojos
+16:40 La primera noticia global
+17:40 El hijo de Krakatoa
+
+#Krakatoa #Volcán #Documental #Historia
+
+
+TAGS
+----
+krakatoa, krakatoa 1883, erupción del krakatoa, volcán krakatoa, el sonido más fuerte de la historia, documental krakatoa, tsunami, volcanes, documental de historia, krakatoa en español
+
+
+HOW TO ADD THIS LANGUAGE
+------------------------
+YouTube Studio > Languages > Add language: Spanish > Title & description: paste the title and description above. Dub: Add > upload Krakatoa-Spanish-Dub.wav. Subtitles: Krakatoa-Subtitles-Spanish.srt. Thumbnail: Krakatoa-Thumbnail-Spanish.jpg (language thumbnails, where available).

@@ -1,0 +1,38 @@
+Short-15-Titanic-The-Iceberg – YouTube Short
+============================================================
+
+TITLE (use this one)
+------------------------------------------------------------
+Titanic: सिर्फ़ 37 सेकंड और हिमखंड सामने 🧊 #shorts
+
+Other title options
+• Titanic Iceberg Story in Hindi | 37 सेकंड जिसने सब बदल दिया
+• Titanic हिमखंड से कैसे टकराया? 40 सेकंड में
+
+DESCRIPTION (paste as it is)
+------------------------------------------------------------
+Titanic हिमखंड से कैसे टकराया? 14 अप्रैल 1912, रात 11:40 बजे पहरेदार फ़्रेडरिक फ़्लीट ने अंधेरे में हिमखंड देखा। उनके पास दूरबीन तक नहीं थी। जहाज़ के पास बचने के लिए सिर्फ़ क़रीब 37 सेकंड थे। पूरी Titanic documentary इसी चैनल पर है।
+
+#Shorts #Titanic #TitanicStory #HistoryInHindi
+
+TAGS (paste into Tags, comma separated)
+------------------------------------------------------------
+titanic, titanic iceberg, titanic in hindi, titanic story, titanic 1912, titanic sinking, titanic real story, titanic facts, titanic documentary hindi, history in hindi
+
+PINNED COMMENT
+------------------------------------------------------------
+पूरी Titanic documentary इसी चैनल पर है 👆 क्या आपको पता था कि पहरेदारों के पास दूरबीन नहीं थी?
+
+------------------------------------------------------------
+UPLOAD SETTINGS
+------------------------------------------------------------
+• Video: upload the MP4 in this folder (vertical 1080x1920; it is under 60 s, so YouTube treats it as a Short).
+• Title: copy the TITLE above as it is. The first words carry the main keyword, so the title stays short enough to show fully in the Shorts feed.
+• Description: paste the DESCRIPTION above. The first three hashtags appear above the title.
+• Tags: paste the TAGS line into "Tags" (YouTube Studio > Show more).
+• Thumbnail: in the YouTube app's Shorts upload, tap "Thumbnail". Pick the strongest frame, or upload the Thumbnail.jpg in this folder if your app shows that option.
+• Subtitles: YouTube Studio > Subtitles > the Short > Add language > Hindi > Upload file > "With timing" > Hindi.srt. Do the same for English with English.srt.
+• Related video (IMPORTANT): in YouTube Studio > the Short > Details > "Related video", pick your full Titanic documentary. The Short ends by asking viewers to tap the link below, and this is that link.
+• Altered or synthetic content: choose YES (3D animation and a cloned narration voice).
+• Audience: "No, it's not made for kids".
+• Language: Hindi. Category: Education.

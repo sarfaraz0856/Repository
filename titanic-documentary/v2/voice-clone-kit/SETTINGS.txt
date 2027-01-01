@@ -1,0 +1,31 @@
+VOICE CHAIN (exactly as used in Titanic v2)
+===========================================
+1) Base speech: Piper TTS (piper-tts 1.9), phrase by phrase, silence trimmed, pauses added
+   Hindi   : hi_IN-pratham-medium   length_scale 0.90  noise_scale 0.667  noise_w 0.85  pause x0.833 (0.55 s after "।", 0.30 s after "|")
+   English : en_US-ryan-high        length_scale 0.95  noise_scale 0.6    noise_w 0.8
+   Arabic  : ar_JO-kareem-medium    length_scale 0.92  noise_scale 0.6    noise_w 0.8
+   Tamil   : ta_IN-google-medium    speaker 37, length_scale 0.92  noise_scale 0.6  noise_w 0.8
+   Spanish : es_MX-ald-medium       length_scale 0.92  noise_scale 0.6    noise_w 0.8
+   Download (sherpa-onnx GitHub releases, tag "tts-models"):
+     https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-hi_IN-pratham-medium.tar.bz2
+     https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-ryan-high.tar.bz2
+     https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-ar_JO-kareem-medium.tar.bz2
+     https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-ta_IN-google-medium.tar.bz2
+     https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-es_MX-ald-medium.tar.bz2
+   (Also on huggingface.co/rhasspy/piper-voices.) Put each .onnx + .onnx.json into 06-Recipe-Same-Voice/models/.
+
+2) Voice conversion (this is what makes it "our" voice): Coqui TTS FreeVC
+   model  : voice_conversion_models/multilingual/vctk/freevc24   (coqui-tts 0.28, torch 2.x; env COQUI_TOS_AGREED=1)
+   target : 00-Reference-Voice/Channel-Voice-Reference.wav  (260 s of the channel narration voice)
+
+3) EQ / polish (ffmpeg -af):
+   highpass=f=70,afftdn=nf=-42:nr=8,deesser=i=0.35,equalizer=f=125:t=q:w=0.9:g=4,equalizer=f=320:t=q:w=1.2:g=-2.5,
+   equalizer=f=2800:t=q:w=1.2:g=1.8,highshelf=f=9000:g=1.2,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=180:makeup=2,aresample=48000
+
+4) In the video the voice sits at about -14.5 LUFS over a quiet music bed, with a light room reverb.
+
+LICENCES
+  Hindi base model hi_IN-pratham-medium: CC BY-NC-SA 4.0 (non-commercial). For a monetised channel, clone the voice
+  on a commercial service (step A in README) or use a base model with a commercial licence.
+  Tamil base model ta_IN-google-medium: CC BY-SA 4.0 (credit needed).
+  FreeVC model: see the Coqui TTS model card.
